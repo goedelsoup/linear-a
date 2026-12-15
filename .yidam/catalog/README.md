@@ -16,7 +16,7 @@ Fields per entry: entry, type, description, whether it was obtained, its artifac
 |---|---|---|---|---|---|---|
 | [sigla-browse-corpus.md](sigla-browse-corpus.md) | database | The SigLA page listing every document in the database, grouped by site. | yes | 1 | 1 | 0 |
 | [sigla-home.md](sigla-home.md) | database | The front page of the SigLA database, recording its address, authors and licence. | yes | 1 | 0 | 0 |
-| [sigla-ht-13.md](sigla-ht-13.md) | — | — | yes | — | 3 | 0 |
+| [sigla-ht-13.md](sigla-ht-13.md) | database | The SigLA record of tablet HT 13, with its dimensions, period and a sign-by-sign reading. | yes | 1 | 3 | 0 |
 | [sigla-sign-list.md](sigla-sign-list.md) | database | The sign list of the SigLA palaeographical database, giving each Linear A sign its number and conventional reading. | yes | 1 | 8 | 0 |
 | [unicode-n3973-linear-a-proposal.md](unicode-n3973-linear-a-proposal.md) | standard | The 2010 proposal that defined the Linear A Unicode block, with a code chart naming every sign by its GORILA number. | yes | 1 | 7 | 0 |
 | [wikipedia-linear-a.md](wikipedia-linear-a.md) | document | The English Wikipedia article on Linear A, at one pinned revision. | yes | 1 | 3 | 0 |

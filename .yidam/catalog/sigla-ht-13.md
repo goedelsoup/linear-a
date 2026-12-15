@@ -1,6 +1,6 @@
 ---
 name: SigLA, HT 13
-description: The SigLA record of tablet HT 13: dimensions, period and a sign-by-sign reading.
+description: The SigLA record of tablet HT 13, with its dimensions, period and a sign-by-sign reading.
 type: database
 obtained: true
 retrieved: 2026-12-15
