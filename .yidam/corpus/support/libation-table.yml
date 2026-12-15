@@ -1,9 +1,11 @@
 class: support
 label: Libation table
 description: |
-  A stone vessel or offering table, often found at peak sanctuaries, sometimes carrying an
-  inscription along its rim or sides. The inscribed examples carry the "Za" class in their
-  sigla. [inference]
+  A stone offering table, square or round, sometimes carrying an inscription along its rim
+  or sides. Younger records examples in serpentine, limestone and marble. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Za is the class for stone vessels in general, so a Za siglum does not by itself mean a
+  libation table: TL Za 1 is a ladle. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  They are often found at peak sanctuaries. [inference]
 properties:
   material: stone
   function: "Taken to be a ritual offering vessel. [inference]"

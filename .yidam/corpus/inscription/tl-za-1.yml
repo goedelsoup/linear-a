@@ -1,22 +1,29 @@
 class: inscription
 label: TL Za 1
 description: |
-  A stone vessel carrying the fullest plain statement of the libation formula:
-  A-TA-I-*301-WA-JA, O-SU-QA-RE, JA-SA-SA-RA-ME, U-NA-KA-NA-SI, I-PI-NA-MA, SI-RU-TE, with
-  the last two partly restored. [verified] [Younger, religious texts](../../catalog/younger-religious-texts.md)
+  A marble ladle, a surface find from Troullos at Archanes, Heraklion Museum 1545, published
+  in GORILA IV, pages 58 to 59. The signs were painted. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It carries the fullest plain statement of the libation formula: A-TA-I-*301-WA-JA,
+  O-SU-QA-RE, JA-SA-SA-RA-ME, U-NA-KA-NA-SI, I-PI-NA-MA, SI-RU-TE, with the last three partly
+  restored. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
   Younger uses it as the model text for the word order of the formula. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
-  Its findspot is not recorded here, because no catalogued source read so far names the site
-  behind the letters TL. That the vessel is a libation table is an [inference].
+  The formula is therefore not confined to libation tables. [inference]
 properties:
   siglum: TL Za 1
+  condition: fragmentary
   content: "The six-word libation formula, with JA-SA-SA-RA-ME third. [verified]"
 links:
-  - target: ../support/libation-table.yml
+  - target: ../site/troullos.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/ladle.yml
     relationship: inscribed-on
-    claim_tag: inference
+    claim_tag: verified
+    source: younger-other-texts
   - target: ../sign-sequence/ja-sa-sa-ra-me.yml
     relationship: attests
     claim_tag: verified
-    source: younger-religious-texts
+    source: younger-other-texts
   - target: ../inscription.ont.yml
     relationship: instance-of

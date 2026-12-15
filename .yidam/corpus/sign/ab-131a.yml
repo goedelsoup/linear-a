@@ -5,8 +5,10 @@ description: |
   word and before the transaction sign TE. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
   It names a commodity and spells no sound, so it is read the same whatever the language.
   [inference]
-  That VINa is number 131a in the sign list is held without a catalogued chart to check it
-  against. [inference]
+  Younger lists the wine logogram as AB 131, and Linear B ideogram 131 is VIN, wine.
+  [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md) [Wikipedia, Linear B](../../catalog/wikipedia-linear-b.md)
+  That the form transcribed VINa is the variant numbered 131a is held without a sign chart
+  to check it against. [inference]
 properties:
   designation: AB 131a
   series: AB

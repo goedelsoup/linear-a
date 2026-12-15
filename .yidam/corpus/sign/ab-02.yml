@@ -1,9 +1,11 @@
 class: sign
 label: AB 02
 description: |
-  A syllabogram shared with Linear B, where it has the value ro. That value is used here
-  as a conventional transliteration, and the sign number is held from the standard sign list
-  without a catalogued chart to check it against. [inference]
+  Linear B sign *02 has the value ro. [verified] [Wikipedia, Linear B](../../catalog/wikipedia-linear-b.md)
+  The Linear A sign is transliterated RO on the strength of its likeness to that sign, the
+  convention Younger describes for his whole transcription. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  That the Linear A sign list gives it the same number, AB 02, is the meaning of the AB prefix
+  and has not been checked against a Linear A sign chart. [inference]
   RO is among the twelve values Younger reports from Godart 1984 as certain. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
   How close the Linear A sound was to the Linear B one is [open].
 properties:
