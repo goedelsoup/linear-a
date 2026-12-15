@@ -17,15 +17,15 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 -->
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
-| [affiliation-anatolian.yml](hypothesis/affiliation-anatolian.yml) | hypothesis | Minoan is an Anatolian language | 3 | 3v / 0i / 2o | — | 24 |
-| [affiliation-semitic.yml](hypothesis/affiliation-semitic.yml) | hypothesis | Minoan is a Semitic language | 3 | 17v / 6i / 2o | — | 69 |
-| [affiliation-unclassified.yml](hypothesis/affiliation-unclassified.yml) | hypothesis | Minoan belongs to no known language family | 2 | 2v / 2i / 2o | — | 22 |
-| [ku-ro-semitic-cognate.yml](hypothesis/ku-ro-semitic-cognate.yml) | hypothesis | KU-RO is cognate with Semitic kl, "whole" | 4 | 6v / 2i / 2o | — | 38 |
-| [ku-ro-total.yml](hypothesis/ku-ro-total.yml) | hypothesis | KU-RO means "total" | 4 | 4v / 4i / 0o | 0v / 3i / 0o | 34 |
-| [libation-word-is-a-divine-name.yml](hypothesis/libation-word-is-a-divine-name.yml) | hypothesis | A-SA-SA-RA-ME names a goddess | 7 | 11v / 6i / 2o | — | 68 |
-| [libation-word-is-a-verb.yml](hypothesis/libation-word-is-a-verb.yml) | hypothesis | The libation word is an Akkadian verb, "sets aright" | 7 | 2v / 5i / 2o | — | 38 |
+| [affiliation-anatolian.yml](hypothesis/affiliation-anatolian.yml) | hypothesis | Minoan is an Anatolian language | 3 | 6v / 1i / 2o | — | 40 |
+| [affiliation-semitic.yml](hypothesis/affiliation-semitic.yml) | hypothesis | Minoan is a Semitic language | 3 | 23v / 7i / 2o | — | 97 |
+| [affiliation-unclassified.yml](hypothesis/affiliation-unclassified.yml) | hypothesis | Minoan belongs to no known language family | 2 | 5v / 3i / 2o | — | 34 |
+| [ku-ro-semitic-cognate.yml](hypothesis/ku-ro-semitic-cognate.yml) | hypothesis | KU-RO is cognate with Semitic kl, "whole" | 4 | 9v / 3i / 2o | — | 51 |
+| [ku-ro-total.yml](hypothesis/ku-ro-total.yml) | hypothesis | KU-RO means "total" | 4 | 7v / 4i / 0o | 0v / 3i / 0o | 42 |
+| [libation-word-is-a-divine-name.yml](hypothesis/libation-word-is-a-divine-name.yml) | hypothesis | A-SA-SA-RA-ME names a goddess | 7 | 14v / 8i / 2o | — | 83 |
+| [libation-word-is-a-verb.yml](hypothesis/libation-word-is-a-verb.yml) | hypothesis | The libation word is an Akkadian verb, "sets aright" | 7 | 4v / 6i / 2o | — | 45 |
 | [libation-word-is-the-offering.yml](hypothesis/libation-word-is-the-offering.yml) | hypothesis | JA-SA-SA-RA-ME names the thing dedicated | 6 | 3v / 2i / 2o | — | 32 |
-| [linear-b-values-carry-over.yml](hypothesis/linear-b-values-carry-over.yml) | hypothesis | Linear B sound values carry over to Linear A | 7 | 7v / 5i / 2o | — | 51 |
+| [linear-b-values-carry-over.yml](hypothesis/linear-b-values-carry-over.yml) | hypothesis | Linear B sound values carry over to Linear A | 7 | 11v / 7i / 2o | — | 73 |
 | [po-to-ku-ro-grand-total.yml](hypothesis/po-to-ku-ro-grand-total.yml) | hypothesis | PO-TO-KU-RO means "grand total" | 4 | 3v / 3i / 0o | — | 27 |
 | [ht-122.yml](inscription/ht-122.yml) | inscription | HT 122 | 5 | 4v / 0i / 1o | 4v / 0i / 0o | 32 |
 | [ht-13.yml](inscription/ht-13.yml) | inscription | HT 13 | 5 | 5v / 0i / 1o | 4v / 0i / 0o | 35 |

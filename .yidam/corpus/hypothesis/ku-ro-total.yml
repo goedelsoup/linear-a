@@ -17,6 +17,14 @@ description: |
   issue. [inference]
   It does not depend on any sound value or language, so it says what the word does and not
   what language it belongs to. [inference]
+  Chadwick in 1959 calls this the one clear meaning that analysis of usage gives. The word
+  stands repeatedly at the foot of tablets before large numbers, and on some tablets its
+  number can be shown with fair certainty to be the sum of the entries above. He compares
+  the Linear B totalling word to-so. [verified] [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md)
+  He notes one faulty sum, HT 118, where 15, 6, 4 and 10 are totalled as 30, and holds that
+  it does not undo the reading, since Linear B totals also sometimes err. [verified] [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md)
+  He reads a second word, ki-ro, with its abbreviation ki, as probably a deficit, like
+  Linear B o-pe-ro, and calls that probable and not certain. [verified] [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md)
 properties:
   kind: lexical-reading
   standing: "[inference]"
