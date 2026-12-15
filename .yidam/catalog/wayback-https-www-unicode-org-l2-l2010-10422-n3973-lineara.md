@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20261011010114/https://www.unicode.org/L2/L2010/10422-n3973-lineara.pdf
     description: the identifier this entry was added by, pinned to what `wayback:https://www.unicode.org/L2/L2010/10422-n3973-lineara.pdf` named when https://archive.org/wayback/available?url=https%3A%2F%2Fwww.unicode.org%2FL2%2FL2010%2F10422-n3973-lineara.pdf was read
+artifacts:
+  - sha256: 0f48b2111d65633acfc7c2c07242fcec1180b442869a411f86403c34defd63bd
+    bytes: 1143690
+    media_type: application/pdf
+    retrieved: 2026-12-15
+    from: 0
 ---
 
 # wayback:https://www.unicode.org/L2/L2010/10422-n3973-lineara.pdf
