@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20240529031039/https://repository.kulib.kyoto-u.ac.jp/dspace/bitstream/2433/260051/1/seinan-asia_013_99.pdf
     description: the identifier this entry was added by, pinned to what `wayback:https://repository.kulib.kyoto-u.ac.jp/dspace/bitstream/2433/260051/1/seinan-asia_013_99.pdf` named when https://archive.org/wayback/available?url=https%3A%2F%2Frepository.kulib.kyoto-u.ac.jp%2Fdspace%2Fbitstream%2F2433%2F260051%2F1%2Fseinan-asia_013_99.pdf was read
+artifacts:
+  - sha256: caca1c0830d7ac56ed3b3746afe5a8521bc415260ccf3d6441b9cbd51068cd9c
+    bytes: 954150
+    media_type: application/pdf
+    retrieved: 2026-12-15
+    from: 0
 ---
 
 # wayback:https://repository.kulib.kyoto-u.ac.jp/dspace/bitstream/2433/260051/1/seinan-asia_013_99.pdf
