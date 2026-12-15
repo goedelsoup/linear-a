@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: ia-file:antiquity_1959-06_33_130/antiquity_1959-06_33_130_djvu.txt
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 50ab327da7a1596e59ef278a815047453ac95cb0486a7d9af312feeb64620409
+    bytes: 287786
+    media_type: text/plain
+    retrieved: 2026-12-15
+    from: 0
 ---
 
 # ia-file:antiquity_1959-06_33_130/antiquity_1959-06_33_130_djvu.txt
