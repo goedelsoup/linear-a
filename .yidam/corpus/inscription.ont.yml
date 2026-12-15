@@ -35,3 +35,7 @@ edges:
     target: hypothesis
     direction: in
     description: A hypothesis that cites this inscription as evidence
+  - relationship: bears
+    target: sign
+    direction: out
+    description: A sign that occurs in this text outside any sequence, such as a logogram, numeral or fraction

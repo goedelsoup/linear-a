@@ -28,3 +28,7 @@ edges:
     target: hypothesis
     direction: in
     description: A hypothesis proposing what the sequence means
+  - relationship: varies-with
+    target: sign-sequence
+    direction: out
+    description: A sequence that differs from this one by a prefix, a suffix or one sign

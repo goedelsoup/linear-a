@@ -28,3 +28,7 @@ edges:
     target: hypothesis
     direction: in
     description: A hypothesis proposing a sound value or meaning for this sign
+  - relationship: bears
+    target: inscription
+    direction: in
+    description: An inscription in which this sign occurs outside any sequence
