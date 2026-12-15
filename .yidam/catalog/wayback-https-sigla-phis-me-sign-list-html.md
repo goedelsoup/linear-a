@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260718091900/https://sigla.phis.me/sign-list.html
     description: the identifier this entry was added by, pinned to what `wayback:https://sigla.phis.me/sign-list.html` named when https://archive.org/wayback/available?url=https%3A%2F%2Fsigla.phis.me%2Fsign-list.html was read
+artifacts:
+  - sha256: 23935d77cec5f786e1a927cfa5a650f288657c8443e8ea871721d419b8629c11
+    bytes: 237745
+    media_type: text/html
+    retrieved: 2026-12-15
+    from: 0
 ---
 
 # wayback:https://sigla.phis.me/sign-list.html
