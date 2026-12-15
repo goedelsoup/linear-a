@@ -4,7 +4,8 @@ description: |
   A five-sign sequence in the third position of the libation formula. Younger's table has
   it with initial A on PK Za 11 and PR Za 1, and with initial JA on most other formula texts.
   [verified] [Younger, religious texts](../../catalog/younger-religious-texts.md)
-  It recurs on stone libation tables from several sanctuaries. [inference]
+  Ferrara, Montecchi and Valério give it as signs 08-31-31-60-23 and list it on PR Za 1,
+  IO Zb 10, PK Za 11 and POR Zg 1. [verified] [Ferrara, Montecchi and Valério 2021](../../catalog/ferrara-archanes-formula.md)
   Whether it is a divine name, a title or an ordinary word of the formula is [open].
 properties:
   transliteration: A-SA-SA-RA-ME
@@ -13,6 +14,7 @@ properties:
 links:
   - target: ../sign/ab-08.yml
     relationship: composed-of
-    claim_tag: inference
+    claim_tag: verified
+    source: ferrara-archanes-formula
   - target: ../sign-sequence.ont.yml
     relationship: instance-of
