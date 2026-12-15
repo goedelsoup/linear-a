@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wikipedia:en/Linear_A@1389484746
     description: the identifier this entry was added by, pinned to what `wikipedia:en/Linear_A` named when https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids&format=json&formatversion=2&titles=Linear_A was read
+artifacts:
+  - sha256: 2f0ba07777dab0eaf6ad66d66f3ed307d37b107ddd01791b579a9c0cda458bac
+    bytes: 88001
+    media_type: text/x-wiki
+    retrieved: 2026-12-15
+    from: 0
 ---
 
 # wikipedia:en/Linear_A
