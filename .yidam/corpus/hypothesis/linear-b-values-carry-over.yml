@@ -53,6 +53,18 @@ description: |
   has support his revaluation of single signs to fit single words does not. [inference]
   This is the earliest source read here to give the assumption a stated error rate, and the
   rate is an analogy from two alphabets, not a count made on the scripts. [inference]
+  Pope's criticism of June 1958 turns on this assumption. Gordon read one sign as Linear B
+  ku in his first article and as mu in his second, and gave no ground for carrying one
+  Linear B value over and not another. Pope calls the point fundamental, and says that to
+  accept the change is to accept that the same sign may differ in value between the two
+  scripts, which undoes the principle Gordon's own identifications rest on. [verified] [Pope 1958b](../../catalog/pope-linear-a-question.md)
+  Gordon conceded it. His letter of May 1958 takes back the changes of ku to mu and of ki
+  to ku. [verified] [Gordon 1958](../../catalog/gordon-correspondence-1958.md)
+  The letter does not take back the reading of o signs as u and e signs as i. [inference]
+  Gordon also states a method there, each item judged on its own merits and no single
+  system that stands or falls together. [verified] [Gordon 1958](../../catalog/gordon-correspondence-1958.md)
+  That method is what Pope's objection is aimed at. Without a fixed set of values there is
+  nothing a single reading can be checked against. [inference]
 properties:
   kind: sound-value
   standing: "[open]"
