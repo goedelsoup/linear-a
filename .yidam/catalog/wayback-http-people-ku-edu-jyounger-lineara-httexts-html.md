@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20231208100907/http://people.ku.edu/~jyounger/LinearA/HTtexts.html
     description: the identifier this entry was added by, pinned to what `wayback:http://people.ku.edu/~jyounger/LinearA/HTtexts.html` named when https://archive.org/wayback/available?url=http%3A%2F%2Fpeople.ku.edu%2F~jyounger%2FLinearA%2FHTtexts.html was read
+artifacts:
+  - sha256: 5768f1bddca5b81ee8e8e041bf9fda0af0a5a7be9b5e3ad9a1d3fc8e1b71df92
+    bytes: 453959
+    media_type: text/html
+    retrieved: 2026-12-15
+    from: 0
 ---
 
 # wayback:http://people.ku.edu/~jyounger/LinearA/HTtexts.html
