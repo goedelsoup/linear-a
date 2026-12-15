@@ -1,0 +1,30 @@
+class: sign
+label: Sign
+description: |
+  One sign of the Linear A inventory: a syllabogram, logogram, numeral or fraction. It is the
+  smallest unit a reading can be proposed for.
+properties:
+  - name: designation
+    type: string
+    required: true
+    description: The standard sign number, such as AB 01 or A 301
+  - name: series
+    type: string
+    values: [AB, A]
+    description: AB for a sign with a Linear B counterpart, A for one found only in Linear A
+  - name: kind
+    type: string
+    values: [syllabogram, logogram, numeral, fraction, uncertain]
+    description: The function the sign is taken to serve
+  - name: conventional_value
+    type: string
+    description: The transliteration carried over from the Linear B counterpart, used by convention and not as a proven sound
+edges:
+  - relationship: composed-of
+    target: sign-sequence
+    direction: in
+    description: A sign-sequence that contains this sign
+  - relationship: assigns-value-to
+    target: hypothesis
+    direction: in
+    description: A hypothesis proposing a sound value or meaning for this sign

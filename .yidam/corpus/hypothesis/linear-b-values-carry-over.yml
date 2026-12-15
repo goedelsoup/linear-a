@@ -1,0 +1,22 @@
+class: hypothesis
+label: Linear B sound values carry over to Linear A
+description: |
+  The proposal that a sign shared by Linear A and Linear B had about the same sound in both.
+  The conventional transliteration of Linear A is built on it. [inference]
+  How far it holds, and for which signs, is [open]; every phonetic reading of a Linear A word
+  inherits that uncertainty. [inference]
+properties:
+  kind: sound-value
+  standing: "[open]"
+links:
+  - target: ../sign/ab-81.yml
+    relationship: assigns-value-to
+    claim_tag: inference
+  - target: ../sign/ab-02.yml
+    relationship: assigns-value-to
+    claim_tag: inference
+  - target: ../sign/ab-08.yml
+    relationship: assigns-value-to
+    claim_tag: inference
+  - target: ../hypothesis.ont.yml
+    relationship: instance-of

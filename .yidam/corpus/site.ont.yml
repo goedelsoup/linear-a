@@ -1,0 +1,20 @@
+class: site
+label: Site
+description: |
+  A findspot where Linear A inscriptions were recovered. Sites fix where and in what setting
+  the script was used.
+properties:
+  - name: site_code
+    type: string
+    description: The prefix the site contributes to sigla, such as HT or KH
+  - name: region
+    type: string
+    description: The part of Crete or the Aegean where the site lies
+  - name: setting
+    type: string
+    description: The kind of place, such as villa, palace or peak sanctuary
+edges:
+  - relationship: found-at
+    target: inscription
+    direction: in
+    description: An inscription recovered here

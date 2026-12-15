@@ -1,0 +1,23 @@
+id: proposals
+summary: Two implied edges, one connector stub, two source packs and two unbuilt calculators approved
+context: |
+  Implied edges proposed: sign-sequence varies-with sign-sequence; inscription bears sign;
+  hypothesis contradicted-by inscription.
+  Connectors proposed: sigla, a crate for the SigLA sign and inscription database; papers by
+  DOI through the scholarly pack; archived pages and pinned revisions through the archive pack.
+  Calculators proposed: sign-frequency; positional-entropy, drawing on the information-theory
+  domain; hypothesis-standing.
+decision: |
+  Approved: varies-with; bears; the sigla connector as a stub; the scholarly and archive
+  packs; sign-frequency and positional-entropy, both declared and not built.
+  Discarded: contradicted-by, until a case needs it; hypothesis-standing, because a typed
+  query already answers it.
+prelude_domains: [information-theory]
+prelude_sources: ["scholarly@^0.1", "archive@^0.2"]
+rationale: |
+  The user approved the recommended items as presented. varies-with records the internal
+  evidence for morphology, and bears reaches logograms, numerals and fractions that occur
+  outside any sequence. positional-entropy would call the entropy function of the
+  information-theory domain. The scholarly pack replaces a connector for journal articles and
+  the archive pack one for web-published transcriptions and reference pages. The SigLA
+  address and access terms were not checked before genesis.

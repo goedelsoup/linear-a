@@ -1,0 +1,10 @@
+id: kuten
+summary: The inquiry profile adopted at revision 2
+kuten: inquiry
+revision: 2
+decision: |
+  This corpus adopts the inquiry profile, whose gloss reads: "the corpus grows through
+  sustained inquiry — questions opened, and settled".
+rationale: |
+  The profile was stated as the only one the template ships and the user accepted it with
+  the other bootstrap defaults. No other profile was listed, so none was declined.

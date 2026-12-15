@@ -1,0 +1,13 @@
+class: site
+label: Haghia Triada
+description: |
+  A Neopalatial villa complex in the Mesara, a few kilometres from Phaistos. It has yielded
+  the largest single group of Linear A tablets. [inference]
+  The tablets come from destruction deposits dated to LM IB. [inference]
+properties:
+  site_code: HT
+  region: south-central Crete
+  setting: villa
+links:
+  - target: ../site.ont.yml
+    relationship: instance-of

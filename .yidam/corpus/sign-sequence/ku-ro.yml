@@ -1,0 +1,19 @@
+class: sign-sequence
+label: KU-RO
+description: |
+  A two-sign sequence that stands at the end of lists on administrative tablets, followed by a
+  number. [inference]
+  Where the entries survive, that number equals their sum. [inference]
+properties:
+  transliteration: KU-RO
+  sign_count: 2
+  register: administrative
+links:
+  - target: ../sign/ab-81.yml
+    relationship: composed-of
+    claim_tag: inference
+  - target: ../sign/ab-02.yml
+    relationship: composed-of
+    claim_tag: inference
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

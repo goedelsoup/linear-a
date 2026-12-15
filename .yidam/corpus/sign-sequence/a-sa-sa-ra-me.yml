@@ -1,0 +1,16 @@
+class: sign-sequence
+label: A-SA-SA-RA-ME
+description: |
+  A five-sign sequence that recurs on stone libation tables from several sanctuaries, as part
+  of a longer repeated formula. [inference]
+  Whether it is a divine name, a title or an ordinary word of the formula is [open].
+properties:
+  transliteration: A-SA-SA-RA-ME
+  sign_count: 5
+  register: religious
+links:
+  - target: ../sign/ab-08.yml
+    relationship: composed-of
+    claim_tag: inference
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

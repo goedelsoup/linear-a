@@ -1,0 +1,20 @@
+class: hypothesis
+label: KU-RO means "total"
+description: |
+  The proposal that KU-RO marks the sum of the entries listed before it. It rests on position
+  and arithmetic alone: the number after KU-RO matches the sum of the preceding quantities, as
+  on HT 13. [inference]
+  It does not depend on any sound value or language, so it says what the word does and not what
+  language it belongs to. [inference]
+properties:
+  kind: lexical-reading
+  standing: "[inference]"
+links:
+  - target: ../sign-sequence/ku-ro.yml
+    relationship: interprets
+    claim_tag: inference
+  - target: ../inscription/ht-13.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../hypothesis.ont.yml
+    relationship: instance-of

@@ -1,0 +1,12 @@
+class: support
+label: Libation table
+description: |
+  A stone vessel or offering table, often found at peak sanctuaries, sometimes carrying an
+  inscription along its rim or sides. The inscribed examples carry the "Za" class in their
+  sigla. [inference]
+properties:
+  material: stone
+  function: "Taken to be a ritual offering vessel. [inference]"
+links:
+  - target: ../support.ont.yml
+    relationship: instance-of

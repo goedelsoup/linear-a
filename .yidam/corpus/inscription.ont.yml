@@ -1,0 +1,37 @@
+class: inscription
+label: Inscription
+description: |
+  One inscribed object, named by its standard siglum. It is the unit of evidence: every
+  reading rests on particular inscriptions.
+properties:
+  - name: siglum
+    type: string
+    required: true
+    description: The standard siglum, such as HT 13 or PK Za 11
+  - name: period
+    type: string
+    description: The archaeological period assigned to the object, such as LM IB
+  - name: condition
+    type: string
+    values: [complete, fragmentary]
+    description: Whether the text survives whole
+  - name: content
+    type: text
+    description: What the text holds, in conventional transliteration or summary
+edges:
+  - relationship: found-at
+    target: site
+    direction: out
+    description: The site where the object was recovered
+  - relationship: inscribed-on
+    target: support
+    direction: out
+    description: The type of object that carries the text
+  - relationship: attests
+    target: sign-sequence
+    direction: out
+    description: A sign-sequence that occurs in this text
+  - relationship: rests-on
+    target: hypothesis
+    direction: in
+    description: A hypothesis that cites this inscription as evidence

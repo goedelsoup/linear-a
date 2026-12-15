@@ -1,0 +1,30 @@
+class: sign-sequence
+label: Sign-sequence
+description: |
+  A recurring group of signs, written in conventional transliteration. It is the nearest
+  thing to a word that the undeciphered text offers.
+properties:
+  - name: transliteration
+    type: string
+    required: true
+    description: The sequence in conventional transliteration, such as KU-RO
+  - name: sign_count
+    type: number
+    description: How many signs the sequence holds
+  - name: register
+    type: string
+    values: [administrative, religious, both]
+    description: The kind of text the sequence occurs in
+edges:
+  - relationship: composed-of
+    target: sign
+    direction: out
+    description: A sign the sequence contains
+  - relationship: attests
+    target: inscription
+    direction: in
+    description: An inscription in which the sequence occurs
+  - relationship: interprets
+    target: hypothesis
+    direction: in
+    description: A hypothesis proposing what the sequence means

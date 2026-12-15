@@ -1,0 +1,30 @@
+id: ontology
+summary: Linear A decipherment; six classes; no foundational alignment; single-elector
+corpus_depth: 13
+governance: single-elector
+electors: [goedelsoup]
+context: |
+  The user gave the domain as Linear A and chose decipherment as the central question: what
+  language the script records, and which proposed readings and affiliations survive the
+  evidence. Corpus structure, administration and historiography were offered as alternative
+  framings and not chosen. Six candidate concepts were offered and all six were kept.
+  The alignment options were explained with inscription and site (BFO continuants, UFO Kinds),
+  support (a UFO Subkind-like type) and hypothesis (a possible UFO Relator binding a sign or
+  sign-sequence to a proposed value).
+decision: |
+  Classes: sign, inscription, site, sign-sequence, hypothesis, support.
+  Edges: inscription found-at site; inscription inscribed-on support; inscription attests
+  sign-sequence; sign-sequence composed-of sign; hypothesis assigns-value-to sign; hypothesis
+  interprets sign-sequence; hypothesis rests-on inscription; hypothesis depends-on hypothesis;
+  hypothesis competes-with hypothesis.
+  Foundational ontology: none.
+  Governance: single-elector. The user accepted the single-elector default and named the
+  elector goedelsoup.
+rationale: |
+  Hypothesis stays one class, with sound-value assignments, lexical readings and language
+  affiliations told apart by a kind property; candidate languages are a property of an
+  affiliation hypothesis and not a seventh class. Support is an object type (tablet, roundel,
+  libation table) and the individual object is the inscription. Scholars and publications are
+  catalog sources and not corpus classes. No alignment was chosen because the sketch holds no
+  processes and no role-switching, so neither BFO nor UFO would yet earn its cost; an
+  alignment can be adopted later by a decide commit.

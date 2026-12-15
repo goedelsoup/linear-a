@@ -1,0 +1,318 @@
+# Release — publish this corpus as a `.yiz` bundle another repository can depend on.
+#
+# `yidam tonpa add <org>/<repo>` fetches
+# `https://github.com/<org>/<repo>/releases/latest/download/bundle.yiz`. Nothing
+# produced that asset, so the consumer side of sharing was implemented and the
+# producer side was a URL somebody had to reverse-engineer and upload by hand.
+# This is that side.
+#
+# ── Publishing a corpus is not like publishing a binary ──────────────────────
+#
+# A bundle TRAVELS. It leaves this repository as a single file and is copied,
+# unpacked, and read somewhere else, by someone whose access to this repository
+# is not what governs it any more. That is the whole point of the format and it
+# is also its whole hazard, so this workflow fails CLOSED at every step: a check
+# that cannot establish that publishing is safe refuses to publish.
+#
+# The `privacy` job in ci.yml protects material that sits IN this repository. It
+# permits declared-private material as long as the repository is private, which
+# is the right rule for a checkout and the wrong one for an artifact — private
+# material inside a bundle is one download away from anywhere.
+
+name: Release bundle
+
+on:
+  push:
+    tags:
+      - 'v*'
+  # Runs the guard and builds the bundle without publishing. This is the
+  # rehearsal: a publishing workflow nobody has ever run is a workflow that gets
+  # debugged for the first time on the day it matters.
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  guard:
+    name: guard (may this corpus be published?)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # Publishing is a deliberate act, so it takes a deliberate signal. Without
+      # this file a stray `git tag v1 && git push --tags` publishes the entire
+      # corpus, and "I did not know that tag did that" is not a thing anyone can
+      # take back once the bundle is downloaded.
+      #
+      # The marker is not a security control — anyone who can push a tag can add
+      # a file. It is a statement of intent, in the repository, that survives the
+      # person who made it.
+      - name: This repository must have opted in to publishing
+        run: |
+          set -euo pipefail
+          if [ ! -f .yidam/publishable ]; then
+            echo "::error::.yidam/publishable is absent, so this corpus is not published."
+            echo
+            echo "A bundle leaves this repository and is read elsewhere. Nothing about a"
+            echo "tag says whether that is intended, so the intent is recorded separately."
+            echo
+            echo "To publish this corpus, create .yidam/publishable and say in it who may"
+            echo "read this corpus and why that is acceptable. Then tag again."
+            exit 1
+          fi
+          echo "opted in:"
+          sed 's/^/  /' .yidam/publishable
+
+      # Does anything need asking about at all?
+      #
+      # The cheap half stays shell, deliberately. A repository that has declared
+      # nothing private pays one runner-second and stops here — which is what this
+      # job was built for: the rule is one file away rather than a workflow edit
+      # nobody remembers to make. Only a repository with something to protect pays
+      # for the binary.
+      - name: Is anything declared private?
+        id: declared
+        run: |
+          set -euo pipefail
+          if [ -f .yidam/private-paths ]; then
+            echo "any=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "no .yidam/private-paths; nothing declared private."
+            echo "any=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Read the pinned yidam commit
+        id: pin
+        if: steps.declared.outputs.any == 'true'
+        run: |
+          set -euo pipefail
+          if [ ! -f .yidam.toml ]; then
+            echo "::error::.yidam.toml is missing — this repo has no recorded yidam provenance."
+            exit 1
+          fi
+          commit=$(sed -n 's/^ *commit *= *"\(.*\)"/\1/p' .yidam.toml)
+          origin=$(sed -n 's/^ *origin *= *"\(.*\)"/\1/p' .yidam.toml)
+          if [ -z "$commit" ] || [ "$commit" = "unknown" ]; then
+            echo "::error::.yidam.toml records no resolvable commit."
+            exit 1
+          fi
+          origin=$(echo "$origin" | sed 's|^git@github.com:|https://github.com/|')
+          { echo "source=$origin"; echo "commit=$commit"; } >> "$GITHUB_OUTPUT"
+
+      # Download, then cache, then compile: the corpus job's sequence in ci.yml,
+      # where each step's reasoning is written out. A pin with a release never
+      # provisions a toolchain here (#1308). The scripts are the corpus job's byte
+      # for byte, and `derived_ci_binary.rs` holds every job that installs yidam to them.
+      - name: Resolve the pin to a release tag
+        id: release
+        if: steps.declared.outputs.any == 'true'
+        run: |
+          set -eu
+          resolve_tag='
+            { ref = $2; sub(/^refs\/tags\//, "", ref)
+              if (ref ~ /\^\{\}$/) { sub(/\^\{\}$/, "", ref); sha[ref] = $1 }
+              else if (!(ref in sha)) sha[ref] = $1 }
+            END { for (t in sha) if (sha[t] == c) { print t; exit } }'
+          tag=$(git ls-remote --tags "${{ steps.pin.outputs.source }}" 'cli/v*' 2>/dev/null \
+                | awk -v c='${{ steps.pin.outputs.commit }}' "$resolve_tag" || true)
+          if [ -n "$tag" ]; then
+            echo "the pinned commit was released as $tag"
+          else
+            echo "no release is tagged at this pin; the source build will run"
+          fi
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+
+      - name: Download the released binary
+        id: download
+        if: steps.declared.outputs.any == 'true' && steps.release.outputs.tag != ''
+        continue-on-error: true
+        run: |
+          set -eu
+          tag='${{ steps.release.outputs.tag }}'
+          repo=$(echo '${{ steps.pin.outputs.source }}' | sed -e 's|\.git$||')
+          name="yidam-${tag#cli/v}-x86_64-unknown-linux-gnu"
+          url="$repo/releases/download/$tag/$name.tar.gz"
+          dl=$(mktemp -d)
+          curl -fsSL "$url"        -o "$dl/$name.tar.gz"
+          curl -fsSL "$url.sha256" -o "$dl/$name.tar.gz.sha256"
+          ( cd "$dl" && sha256sum -c "$name.tar.gz.sha256" )
+          tar -xzf "$dl/$name.tar.gz" -C "$dl"
+          mkdir -p "$HOME/.local/bin"
+          install -m 0755 "$dl/$name/yidam" "$HOME/.local/bin/yidam"
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+          echo "ok=true" >> "$GITHUB_OUTPUT"
+
+      - name: Cache the compiled binary
+        id: yidam-cache
+        if: steps.declared.outputs.any == 'true' && steps.download.outputs.ok != 'true'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cargo/bin/yidam
+          key: yidam-cli-${{ runner.os }}-${{ steps.pin.outputs.commit }}
+
+      - uses: dtolnay/rust-toolchain@stable
+        if: steps.declared.outputs.any == 'true' && steps.download.outputs.ok != 'true' && steps.yidam-cache.outputs.cache-hit != 'true'
+
+      - name: Compile the yidam CLI (light build)
+        if: steps.declared.outputs.any == 'true' && steps.download.outputs.ok != 'true' && steps.yidam-cache.outputs.cache-hit != 'true'
+        run: |
+          git clone --filter=blob:none --no-checkout "${{ steps.pin.outputs.source }}" /tmp/yidam
+          git -C /tmp/yidam checkout --quiet "${{ steps.pin.outputs.commit }}"
+          cargo install --path /tmp/yidam/yidam/cli --locked
+
+      - name: Say which yidam is answering
+        if: steps.declared.outputs.any == 'true'
+        run: yidam --version
+
+      # The stricter half, and the reason this job exists rather than reusing
+      # ci.yml's. A bundle carries corpus/, catalog/, skills/ and decisions/ —
+      # and unlike ci.yml, being a private repository does not make publishing
+      # declared material acceptable, because the artifact outlives the access.
+      #
+      # RFC-0024: this asks the rule rather than reimplementing it. What a bundle
+      # is built from comes from `vault::derived_sources`, inside the binary that
+      # packs it, so the list cannot drift out of step with the archive — which is
+      # exactly how #443 happened. A repository may state its own rule in
+      # `.yidam/policy/`; `yidam policy check` names it if it has.
+      - name: Declared-private material may not enter a bundle
+        if: steps.declared.outputs.any == 'true'
+        run: yidam policy gate disclose/derived --kind bundle
+
+      # The weaker half, kept because a public repository holding declared
+      # material is worth failing on even when none of it would be bundled.
+      - name: Declared-private material may not sit in a public repository
+        if: steps.declared.outputs.any == 'true'
+        env:
+          IS_PRIVATE: ${{ github.event.repository.private }}
+        run: |
+          set -euo pipefail
+          # `github.event.repository.private` comes from the payload the runner
+          # already has. No `gh api`, no network: this stays hermetic, and so does
+          # the policy — the engine has no `http` builtin compiled in.
+          if [ "$IS_PRIVATE" = "true" ]; then
+            yidam policy gate disclose/at_rest
+          else
+            yidam policy gate disclose/at_rest --public
+          fi
+
+  bundle:
+    name: bundle
+    needs: guard
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # `yidam status` and the bundle manifest read the genesis commit, and a
+          # shallow checkout does not have one.
+          fetch-depth: 0
+
+      - name: Read the pinned yidam commit
+        id: pin
+        run: |
+          set -euo pipefail
+          if [ ! -f .yidam.toml ]; then
+            echo "::error::.yidam.toml is missing — this repo has no recorded yidam provenance."
+            exit 1
+          fi
+          commit=$(sed -n 's/^ *commit *= *"\(.*\)"/\1/p' .yidam.toml)
+          origin=$(sed -n 's/^ *origin *= *"\(.*\)"/\1/p' .yidam.toml)
+          if [ -z "$commit" ] || [ "$commit" = "unknown" ]; then
+            echo "::error::.yidam.toml records no resolvable commit."
+            exit 1
+          fi
+          origin=$(echo "$origin" | sed 's|^git@github.com:|https://github.com/|')
+          { echo "source=$origin"; echo "commit=$commit"; } >> "$GITHUB_OUTPUT"
+
+      # Download, then cache, then compile: the corpus job's sequence in ci.yml,
+      # where each step's reasoning is written out. A pin with a release never
+      # provisions a toolchain here (#1308). The scripts are the corpus job's byte
+      # for byte, and `derived_ci_binary.rs` holds every job that installs yidam to them.
+      - name: Resolve the pin to a release tag
+        id: release
+        run: |
+          set -eu
+          resolve_tag='
+            { ref = $2; sub(/^refs\/tags\//, "", ref)
+              if (ref ~ /\^\{\}$/) { sub(/\^\{\}$/, "", ref); sha[ref] = $1 }
+              else if (!(ref in sha)) sha[ref] = $1 }
+            END { for (t in sha) if (sha[t] == c) { print t; exit } }'
+          tag=$(git ls-remote --tags "${{ steps.pin.outputs.source }}" 'cli/v*' 2>/dev/null \
+                | awk -v c='${{ steps.pin.outputs.commit }}' "$resolve_tag" || true)
+          if [ -n "$tag" ]; then
+            echo "the pinned commit was released as $tag"
+          else
+            echo "no release is tagged at this pin; the source build will run"
+          fi
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+
+      - name: Download the released binary
+        id: download
+        if: steps.release.outputs.tag != ''
+        continue-on-error: true
+        run: |
+          set -eu
+          tag='${{ steps.release.outputs.tag }}'
+          repo=$(echo '${{ steps.pin.outputs.source }}' | sed -e 's|\.git$||')
+          name="yidam-${tag#cli/v}-x86_64-unknown-linux-gnu"
+          url="$repo/releases/download/$tag/$name.tar.gz"
+          dl=$(mktemp -d)
+          curl -fsSL "$url"        -o "$dl/$name.tar.gz"
+          curl -fsSL "$url.sha256" -o "$dl/$name.tar.gz.sha256"
+          ( cd "$dl" && sha256sum -c "$name.tar.gz.sha256" )
+          tar -xzf "$dl/$name.tar.gz" -C "$dl"
+          mkdir -p "$HOME/.local/bin"
+          install -m 0755 "$dl/$name/yidam" "$HOME/.local/bin/yidam"
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+          echo "ok=true" >> "$GITHUB_OUTPUT"
+
+      - name: Cache the compiled binary
+        id: yidam-cache
+        if: steps.download.outputs.ok != 'true'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cargo/bin/yidam
+          key: yidam-cli-${{ runner.os }}-${{ steps.pin.outputs.commit }}
+
+      - uses: dtolnay/rust-toolchain@stable
+        if: steps.download.outputs.ok != 'true' && steps.yidam-cache.outputs.cache-hit != 'true'
+
+      # The light `reports` build, and the released binary is a superset of it.
+      # `export --format bundle` is in both: the bundle carries an index only when
+      # one is already built and committed, so publishing never needs an ONNX runtime.
+      - name: Compile the yidam CLI (light build)
+        if: steps.download.outputs.ok != 'true' && steps.yidam-cache.outputs.cache-hit != 'true'
+        run: |
+          git clone --filter=blob:none --no-checkout "${{ steps.pin.outputs.source }}" /tmp/yidam
+          git -C /tmp/yidam checkout --quiet "${{ steps.pin.outputs.commit }}"
+          cargo install --path /tmp/yidam/yidam/cli --locked
+
+      - name: Say which yidam is answering
+        run: yidam --version
+
+      # The gate before the artifact. Publishing a corpus that does not pass its
+      # own graph check would ship broken edges to every consumer, and they would
+      # read as the producer's claims.
+      - name: The corpus must pass its own gate
+        run: yidam graph-check
+
+      - name: Build the bundle
+        run: |
+          set -euo pipefail
+          yidam export --format bundle
+          ls -l .yidam/bundle.yiz
+          sha256sum .yidam/bundle.yiz > bundle.yiz.sha256
+
+      - name: Publish
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          # `bundle.yiz` and not `bundle-$VERSION.yiz`: the consumer resolves
+          # releases/latest/download/bundle.yiz by that exact name.
+          cp .yidam/bundle.yiz bundle.yiz
+          gh release create "$GITHUB_REF_NAME" \
+            --title "$GITHUB_REF_NAME" \
+            --generate-notes \
+            bundle.yiz bundle.yiz.sha256

@@ -1,0 +1,14 @@
+class: sign
+label: AB 02
+description: |
+  A syllabogram shared with Linear B, where it has the value ro. That value is used here
+  as a conventional transliteration. [inference]
+  Whether the sign had the same sound in Linear A is [open].
+properties:
+  designation: AB 02
+  series: AB
+  kind: syllabogram
+  conventional_value: RO
+links:
+  - target: ../sign.ont.yml
+    relationship: instance-of

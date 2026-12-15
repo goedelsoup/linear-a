@@ -1,0 +1,41 @@
+class: hypothesis
+label: Hypothesis
+description: |
+  A proposed sound value, reading or language affiliation, together with its standing. It is
+  the unit of decipherment: a claim that can be supported, weakened or displaced.
+properties:
+  - name: kind
+    type: string
+    required: true
+    values: [sound-value, lexical-reading, language-affiliation, structural]
+    description: What sort of proposal this is
+  - name: candidate_language
+    type: string
+    description: The language or family proposed, for an affiliation or a reading that depends on one
+  - name: proponent
+    type: string
+    description: Who the proposal is chiefly associated with
+  - name: standing
+    type: claim
+    description: The grade this corpus gives the hypothesis as a whole
+edges:
+  - relationship: assigns-value-to
+    target: sign
+    direction: out
+    description: A sign the hypothesis proposes a value for
+  - relationship: interprets
+    target: sign-sequence
+    direction: out
+    description: A sign-sequence the hypothesis proposes a meaning for
+  - relationship: rests-on
+    target: inscription
+    direction: out
+    description: An inscription the hypothesis cites as evidence
+  - relationship: depends-on
+    target: hypothesis
+    direction: out
+    description: A hypothesis that must hold for this one to hold
+  - relationship: competes-with
+    target: hypothesis
+    direction: out
+    description: A hypothesis that cannot hold together with this one

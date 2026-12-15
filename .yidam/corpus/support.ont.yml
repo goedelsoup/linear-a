@@ -1,0 +1,18 @@
+class: support
+label: Support
+description: |
+  A type of object that carries Linear A text, such as a tablet, roundel or libation table.
+  The type indicates what a text was for before any of it is read.
+properties:
+  - name: material
+    type: string
+    values: [clay, stone, metal, other]
+    description: What objects of this type are usually made of
+  - name: function
+    type: text
+    description: What objects of this type are taken to have been used for
+edges:
+  - relationship: inscribed-on
+    target: inscription
+    direction: in
+    description: An inscription carried by an object of this type

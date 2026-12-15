@@ -1,0 +1,12 @@
+class: support
+label: Tablet
+description: |
+  A small page-shaped clay tablet, the main carrier of Linear A administrative text. The
+  tablets were not deliberately fired and survive where a destruction fire baked them.
+  [inference]
+properties:
+  material: clay
+  function: "Recording accounts: commodities, quantities and totals. [inference]"
+links:
+  - target: ../support.ont.yml
+    relationship: instance-of

@@ -1,0 +1,22 @@
+class: inscription
+label: HT 13
+description: |
+  A clay tablet from Haghia Triada recording wine. It holds a heading, a list of entries each
+  followed by a quantity, and a closing KU-RO followed by a total. [inference]
+properties:
+  siglum: HT 13
+  period: LM IB
+  condition: complete
+  content: "A wine account ending in KU-RO and a total. [inference]"
+links:
+  - target: ../site/haghia-triada.yml
+    relationship: found-at
+    claim_tag: inference
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: inference
+  - target: ../sign-sequence/ku-ro.yml
+    relationship: attests
+    claim_tag: inference
+  - target: ../inscription.ont.yml
+    relationship: instance-of
