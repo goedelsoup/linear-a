@@ -1,9 +1,13 @@
 class: site
 label: Haghia Triada
 description: |
-  A Neopalatial villa complex in the Mesara, a few kilometres from Phaistos. It has yielded
-  the largest single group of Linear A tablets. [inference]
-  The tablets come from destruction deposits dated to LM IB. [inference]
+  A site in the Mesara, a few kilometres from Phaistos, with a Villa and a separate building
+  called the Casa del Lebete. [inference]
+  Tablets come from both: by one account HT 1 to 50 and 58 to 84 from the Villa and HT 85 to
+  154A from the Casa del Lebete, though joins between the groups cast doubt on the recorded
+  findspots. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  The documents come from an LM IB context. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  It has yielded the largest single group of Linear A tablets. [inference]
 properties:
   site_code: HT
   region: south-central Crete
