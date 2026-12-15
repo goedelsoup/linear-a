@@ -16,6 +16,7 @@ Fields per entry: entry, type, description, whether it was obtained, its artifac
 |---|---|---|---|---|---|---|
 | [athenaeum-1958-index.md](athenaeum-1958-index.md) | document | The journal's own contents list for its 1958 volume, read to confirm that Palmer printed a note called Luvian and Linear A there. It holds no text of the note. | yes | 1 | 1 | 0 |
 | [ferrara-archanes-formula.md](ferrara-archanes-formula.md) | document | A 2021 article on the Archanes seal formula, with a table of every attestation of a-sa-sa-ra-me and its variants. | yes | 1 | 4 | 0 |
+| [pope-language-of-linear-a.md](pope-language-of-linear-a.md) | document | A 1958 article in Minos testing whether Linear A could record a Semitic language, by word length, initial sounds, inflection and a short list of word comparisons. It finds a first case and no proof. | yes | 1 | 3 | 0 |
 | [ridderstad-minoan-astronomy.md](ridderstad-minoan-astronomy.md) | document | A 2009 preprint on Minoan astronomy that reports the reading of a-sa-sa-ra as a goddess's name and ties it to Astarte. | yes | 1 | 1 | 0 |
 | [sigla-browse-corpus.md](sigla-browse-corpus.md) | database | The SigLA page listing every document in the database, grouped by site. | yes | 1 | 1 | 0 |
 | [sigla-home.md](sigla-home.md) | database | The front page of the SigLA database, recording its address, authors and licence. | yes | 1 | 0 | 0 |
