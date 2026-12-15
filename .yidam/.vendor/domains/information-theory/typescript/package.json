@@ -1,0 +1,12 @@
+{
+  "name": "@yidam/domain-information-theory",
+  "version": "0.1.0",
+  "description": "Yidam information theory domain — pure information-theoretic functions",
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "test": "vitest run" },
+  "devDependencies": {
+    "vitest": "^5.1.1",
+    "smol-toml": "^1.9.1"
+  }
+}
