@@ -11,11 +11,21 @@ description: |
   a-sa-sa-ra-me" according to Palmer 1958 and Platon 1958. [verified] [Thomas 2020](../../catalog/thomas-libation-formula-morphology.md)
   Thomas argues against it. The reading needs the prefix I-, "to", and the word stands
   without it in the same slot on PK Za 11 and PR Za 1. [verified] [Thomas 2020](../../catalog/thomas-libation-formula-morphology.md)
-  Palmer, Platon and Owens 1996 have not been read, so the case for the reading is in this
-  corpus only as others report it. Palmer 1958 is behind the publisher's paywall, DOI
-  10.1111/j.1467-968x.1958.tb01273.x, and its archived page shows no abstract. Platon 1958
-  is in the Sundwall Festschrift Minoica, a print volume with no copy found online. Owens 1996 is in Cretan Studies 5, a print journal with
-  no copy found online. [inference]
+  Woudhuizen reports what each proposed. Platon 1958, page 313 note 22, compared the root
+  a-sa-sa-ra to the Phoenician divine name Asherat. [verified] [Woudhuizen 2016](../../catalog/woudhuizen-minoan-luwian-semitic.md)
+  Palmer compared the word to Hittite "my lady", supposing a Luwian form of the Hittite
+  word. Woudhuizen cites this to a 1958 note in Athenaeum, pages 137 to 139, and not to
+  the Philological Society paper Thomas cites. [verified] [Woudhuizen 2016](../../catalog/woudhuizen-minoan-luwian-semitic.md)
+  Woudhuizen rejects Palmer's comparison because Anatolian h is written with k or q in the
+  Cretan linear scripts, and himself reads the word as Semitic "oh Asherah!", with JA- and
+  -ME as vocative particles. [verified] [Woudhuizen 2016](../../catalog/woudhuizen-minoan-luwian-semitic.md)
+  So the goddess reading has come in at least three forms that exclude one another, an
+  Anatolian title, Asherah and Astarte. Woudhuizen is a party to the dispute, and his
+  reports of Platon and Palmer are a sentence each. [inference]
+  Palmer, Platon and Owens 1996 have still not been read. The Philological Society paper
+  is behind the publisher's paywall, DOI 10.1111/j.1467-968x.1958.tb01273.x. Platon 1958
+  is in the Sundwall Festschrift Minoica and Owens 1996 in Cretan Studies 5, both print
+  with no copy found online. [inference]
   The version of Younger's pages read here does not hold the reading. It takes the word as
   the gift. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
   Ferrara, Montecchi and Valério list Pope 1961, "The Minoan Goddess Asasara - an
@@ -27,12 +37,12 @@ description: |
   offering, without saying which word that is, and that the word standing alone on two
   objects "might support" reading it as the thing offered. [verified] [Ferrara, Montecchi and Valério 2021](../../catalog/ferrara-archanes-formula.md)
   The reading needs the Linear B sound values to hold, since it rests on the sound of the
-  word, and the Astarte comparison would make it evidence for a Semitic connection. [inference]
+  word, and each form of it would be evidence for the language it draws the name from. [inference]
   Whether the word is a name is [open].
 properties:
   kind: lexical-reading
-  candidate_language: Semitic, in the form that compares Astarte
-  proponent: Palmer 1958 and Platon 1958, as reported by Thomas; tied to Astarte by Owens 1996, as reported by Ridderstad
+  candidate_language: Semitic where the name is Asherah or Astarte; Anatolian where it is a title meaning my lady
+  proponent: Platon 1958 and Palmer 1958, as reported by Woudhuizen and Thomas; Owens 1996, as reported by Ridderstad; Woudhuizen 2016
   standing: "[open]"
 links:
   - target: ../sign-sequence/a-sa-sa-ra-me.yml

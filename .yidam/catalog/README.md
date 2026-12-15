@@ -25,6 +25,7 @@ Fields per entry: entry, type, description, whether it was obtained, its artifac
 | [wikipedia-linear-a.md](wikipedia-linear-a.md) | document | The English Wikipedia article on Linear A, at one pinned revision. | yes | 1 | 3 | 0 |
 | [wikipedia-linear-b.md](wikipedia-linear-b.md) | document | The English Wikipedia article on Linear B, at one pinned revision, with its tables of sign numbers and values. | yes | 1 | 7 | 0 |
 | [wikipedia-petsofas.md](wikipedia-petsofas.md) | document | The English Wikipedia article on the Petsofas peak sanctuary, at one pinned revision. | yes | 1 | 1 | 0 |
+| [woudhuizen-minoan-luwian-semitic.md](woudhuizen-minoan-luwian-semitic.md) | document | A 2016 monograph offering its own decipherment of the Cretan scripts, read here for what it reports Platon and Palmer to have said of the libation word. | yes | 1 | 1 | 0 |
 | [younger-ht-texts.md](younger-ht-texts.md) | document | John Younger's transcription of the Linear A documents from Haghia Triada, with findspots and commentary. | yes | 1 | 8 | 0 |
 | [younger-linear-a-index.md](younger-linear-a-index.md) | document | The introduction to John Younger's Linear A website, covering chronology, sign values, vocabulary, the libation formula and grammar. | yes | 1 | 20 | 0 |
 | [younger-other-texts.md](younger-other-texts.md) | document | John Younger's transcription of the Linear A documents from every site but Haghia Triada, with object types, findspots and commentary. | yes | 1 | 6 | 0 |
