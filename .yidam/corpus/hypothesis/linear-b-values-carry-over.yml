@@ -31,6 +31,28 @@ description: |
   That leaves most signs outside both lists, KU, PO and TO among them. How far the proposal
   holds for those is [open]; every phonetic reading of a Linear A word inherits that
   uncertainty. [inference]
+  Chadwick in 1959 states the assumption and puts a size on its risk. Linear B derives from
+  Linear A or a close relative, not by direct descent, so values of signs that match in
+  form are probably similar. He compares the Latin and Greek alphabets, where fifteen
+  letters agree in form and sound and three agree in form with quite different values, and
+  reckons that perhaps one transferred value in eight is wrong, "a faint shadow of doubt"
+  on anything deduced this way. [verified] [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md)
+  He lists three checks that do not depend on a proposed language. Furumark's grid for
+  Linear A confirms some values. Names known from Linear B recur in Linear A in slightly
+  different endings, among them the place names of Kydonia and Dikte. Where a Linear B sign
+  and its Cypriot counterpart agree in form and sound, the value probably held in Linear A
+  too. [verified] [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md)
+  He marks the weak places. The d series is in doubt because Cypriot does not separate d
+  from t, the z series is conjecture, signs with o are rare where signs with u are common
+  and often final, and e and i waver. [verified] [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md)
+  He sets Georgiev's Greek reading aside because it gets its results by changing the
+  values, which he calls no complete bar but a reason to ask for a much higher standard. [verified] [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md)
+  Chadwick's weak places are where Gordon had moved the values in December 1957, o toward
+  u and e toward i. The rarity of o and the wavering of e and i are observations about
+  where signs fall, made without a Semitic reading in view, so that part of Gordon's change
+  has support his revaluation of single signs to fit single words does not. [inference]
+  This is the earliest source read here to give the assumption a stated error rate, and the
+  rate is an analogy from two alphabets, not a count made on the scripts. [inference]
 properties:
   kind: sound-value
   standing: "[open]"
