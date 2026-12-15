@@ -10,8 +10,9 @@ description: |
   The model text, TL Za 1, is a ladle and not a table, so the formula goes with more than
   one kind of vessel. [inference]
   It is a reading of syntax and needs no sound values. [inference]
-  It excludes the older reading of the word as a divine name, for which no catalogued source
-  has yet been read. Which of the two holds is [open].
+  Ferrara, Montecchi and Valério note that the word also stands alone on two objects, PL Zf 1
+  and POR Zg 1, and say this "might support" the reading. [verified] [Ferrara, Montecchi and Valério 2021](../../catalog/ferrara-archanes-formula.md)
+  It excludes the reading of the word as a goddess's name. Which of the two holds is [open].
 properties:
   kind: lexical-reading
   proponent: Brent Davis, as summarized by Younger
@@ -23,5 +24,7 @@ links:
     relationship: interprets
   - target: ../inscription/tl-za-1.yml
     relationship: rests-on
+  - target: ../hypothesis/libation-word-is-a-divine-name.yml
+    relationship: competes-with
   - target: ../hypothesis.ont.yml
     relationship: instance-of

@@ -1,0 +1,40 @@
+class: hypothesis
+label: A-SA-SA-RA-ME names a goddess
+description: |
+  The proposal that the recurring word of the libation formula is the name of the deity
+  the offering is made to. Ridderstad states it as what "is generally assumed", gives
+  Younger's website as her reference, and adds that Asasara is "probably related" to the
+  Semitic Astarte, on the authority of Owens 1996. [verified] [Ridderstad 2009](../../catalog/ridderstad-minoan-astronomy.md)
+  She is an astronomer reporting the reading, and the paper argues nothing from the
+  inscriptions. Owens 1996 has not been read, so the argument for the reading is not in
+  this corpus. [inference]
+  The version of Younger's pages read here does not hold the reading. It takes the word as
+  the gift. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  Ferrara, Montecchi and Valério list Pope 1961, "The Minoan Goddess Asasara - an
+  obituary", in their bibliography. [verified] [Ferrara, Montecchi and Valério 2021](../../catalog/ferrara-archanes-formula.md)
+  The title suggests the reading was already being argued against by 1961. Pope has not
+  been read. [inference]
+  The same authors say the formula possibly holds the names of the deities receiving the
+  offering, without saying which word that is, and that the word standing alone on two
+  objects "might support" reading it as the thing offered. [verified] [Ferrara, Montecchi and Valério 2021](../../catalog/ferrara-archanes-formula.md)
+  The reading needs the Linear B sound values to hold, since it rests on the sound of the
+  word, and the Astarte comparison would make it evidence for a Semitic connection. [inference]
+  Whether the word is a name is [open].
+properties:
+  kind: lexical-reading
+  candidate_language: Semitic, in the form that compares Astarte
+  proponent: Reported by Ridderstad as the general view; tied to Astarte by Owens 1996, unread
+  standing: "[open]"
+links:
+  - target: ../sign-sequence/a-sa-sa-ra-me.yml
+    relationship: interprets
+  - target: ../sign-sequence/ja-sa-sa-ra-me.yml
+    relationship: interprets
+  - target: ../inscription/pk-za-11.yml
+    relationship: rests-on
+  - target: ../hypothesis/linear-b-values-carry-over.yml
+    relationship: depends-on
+  - target: ../hypothesis/libation-word-is-the-offering.yml
+    relationship: competes-with
+  - target: ../hypothesis.ont.yml
+    relationship: instance-of

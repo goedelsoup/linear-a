@@ -14,6 +14,8 @@ Fields per entry: entry, type, description, whether it was obtained, its artifac
 -->
 | Entry | Type | Description | Obtained | Artifacts | Nodes | Elsewhere |
 |---|---|---|---|---|---|---|
+| [ferrara-archanes-formula.md](ferrara-archanes-formula.md) | document | A 2021 article on the Archanes seal formula, with a table of every attestation of a-sa-sa-ra-me and its variants. | yes | 1 | 4 | 0 |
+| [ridderstad-minoan-astronomy.md](ridderstad-minoan-astronomy.md) | document | A 2009 preprint on Minoan astronomy that reports the reading of a-sa-sa-ra as a goddess's name and ties it to Astarte. | yes | 1 | 1 | 0 |
 | [sigla-browse-corpus.md](sigla-browse-corpus.md) | database | The SigLA page listing every document in the database, grouped by site. | yes | 1 | 1 | 0 |
 | [sigla-home.md](sigla-home.md) | database | The front page of the SigLA database, recording its address, authors and licence. | yes | 1 | 0 | 0 |
 | [sigla-ht-13.md](sigla-ht-13.md) | database | The SigLA record of tablet HT 13, with its dimensions, period and a sign-by-sign reading. | yes | 1 | 3 | 0 |
@@ -23,7 +25,7 @@ Fields per entry: entry, type, description, whether it was obtained, its artifac
 | [wikipedia-linear-b.md](wikipedia-linear-b.md) | document | The English Wikipedia article on Linear B, at one pinned revision, with its tables of sign numbers and values. | yes | 1 | 7 | 0 |
 | [wikipedia-petsofas.md](wikipedia-petsofas.md) | document | The English Wikipedia article on the Petsofas peak sanctuary, at one pinned revision. | yes | 1 | 1 | 0 |
 | [younger-ht-texts.md](younger-ht-texts.md) | document | John Younger's transcription of the Linear A documents from Haghia Triada, with findspots and commentary. | yes | 1 | 8 | 0 |
-| [younger-linear-a-index.md](younger-linear-a-index.md) | document | The introduction to John Younger's Linear A website, covering chronology, sign values, vocabulary, the libation formula and grammar. | yes | 1 | 19 | 0 |
+| [younger-linear-a-index.md](younger-linear-a-index.md) | document | The introduction to John Younger's Linear A website, covering chronology, sign values, vocabulary, the libation formula and grammar. | yes | 1 | 20 | 0 |
 | [younger-other-texts.md](younger-other-texts.md) | document | John Younger's transcription of the Linear A documents from every site but Haghia Triada, with object types, findspots and commentary. | yes | 1 | 6 | 0 |
 | [younger-religious-texts.md](younger-religious-texts.md) | document | John Younger's table of the Linear A inscriptions that carry the libation formula, aligned word by word. | yes | 1 | 3 | 0 |
 

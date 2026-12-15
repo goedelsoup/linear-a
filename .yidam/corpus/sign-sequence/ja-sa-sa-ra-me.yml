@@ -7,6 +7,8 @@ description: |
   Younger suggests the initial J- or I- is a prefix, perhaps marking a dative, and notes a
   longer form JA-SA-SA-RA-MA-NA on KN Za 10. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
   What the alternation means is [open].
+  Ferrara, Montecchi and Valério give it as signs 57-31-31-60-23, the commoner spelling,
+  with TL Za 1 among its texts. [verified] [Ferrara, Montecchi and Valério 2021](../../catalog/ferrara-archanes-formula.md)
 properties:
   transliteration: JA-SA-SA-RA-ME
   sign_count: 5
@@ -18,6 +20,7 @@ links:
     source: younger-religious-texts
   - target: ../sign/ab-57.yml
     relationship: composed-of
-    claim_tag: inference
+    claim_tag: verified
+    source: ferrara-archanes-formula
   - target: ../sign-sequence.ont.yml
     relationship: instance-of
