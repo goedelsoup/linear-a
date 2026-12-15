@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wikipedia:en/Linear_A_(Unicode_block)@1310305945
     description: the identifier this entry was added by, pinned to what `wikipedia:en/Linear_A_(Unicode_block)` named when https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids&format=json&formatversion=2&titles=Linear_A_%28Unicode_block%29 was read
+artifacts:
+  - sha256: 04e84732b53c0556af30476cfd029f97c57ca704e54619d04be4a32f6b1dfc7d
+    bytes: 4883
+    media_type: text/x-wiki
+    retrieved: 2026-12-15
+    from: 0
 ---
 
 # wikipedia:en/Linear_A_(Unicode_block)
