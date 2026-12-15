@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260918001639/https://www.finnishsyntax.co.uk/wp-content/uploads/sites/3/2022/01/Reflections_on_Morphology_in_the_Language_of_the_Linear_A_Libation_Formula.pdf
     description: the identifier this entry was added by, pinned to what `wayback:https://www.finnishsyntax.co.uk/wp-content/uploads/sites/3/2022/01/Reflections_on_Morphology_in_the_Language_of_the_Linear_A_Libation_Formula.pdf` named when https://archive.org/wayback/available?url=https%3A%2F%2Fwww.finnishsyntax.co.uk%2Fwp-content%2Fuploads%2Fsites%2F3%2F2022%2F01%2FReflections_on_Morphology_in_the_Language_of_the_Linear_A_Libation_Formula.pdf was read
+artifacts:
+  - sha256: 3538dfb5b5fd5f2f1f864107bf6d12c60e020136e334a6385ef969fcd52a3de8
+    bytes: 12253
+    media_type: text/html
+    retrieved: 2026-12-15
+    from: 0
 ---
 
 # wayback:https://www.finnishsyntax.co.uk/wp-content/uploads/sites/3/2022/01/Reflections_on_Morphology_in_the_Language_of_the_Linear_A_Libation_Formula.pdf
