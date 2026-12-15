@@ -1,0 +1,38 @@
+class: hypothesis
+label: The libation word is an Akkadian verb, "sets aright"
+description: |
+  The proposal that the recurring word of the religious inscriptions is a verb. Gordon, in
+  December 1957, cites it as "ya-sa-sa-ra, var. a-sa-sa-ra" on five inscribed religious
+  objects, and says it is "hard to dissociate" from the Babylonian verb for "I set aright,
+  he sets aright". [verified] [Gordon 1957b](../../catalog/gordon-akkadian-tablets.md)
+  He takes the two spellings as two persons of the verb, "he" and "I". [verified] [Gordon 1957b](../../catalog/gordon-akkadian-tablets.md)
+  He cites the word without its final sign ME and does not account for it. [inference]
+  It is the earliest reading of the word found in this corpus's sources, a year before
+  Palmer's goddess. [inference]
+  It keeps the Linear B values for these signs, in a paper that changes the values of
+  others to reach Akkadian words. [inference]
+  It needs the language of the religious texts to be Akkadian, which Gordon himself
+  presents as a common written language and not the speech of Crete. [inference]
+  A verb here also conflicts with the positional reading, which puts the verb first in the
+  formula and this word third. [inference]
+  Whether the likeness to the Akkadian verb is more than chance is [open].
+properties:
+  kind: lexical-reading
+  candidate_language: Akkadian
+  proponent: Gordon 1957
+  standing: "[open]"
+links:
+  - target: ../sign-sequence/a-sa-sa-ra-me.yml
+    relationship: interprets
+  - target: ../sign-sequence/ja-sa-sa-ra-me.yml
+    relationship: interprets
+  - target: affiliation-semitic.yml
+    relationship: depends-on
+  - target: linear-b-values-carry-over.yml
+    relationship: depends-on
+  - target: libation-word-is-a-divine-name.yml
+    relationship: competes-with
+  - target: libation-word-is-the-offering.yml
+    relationship: competes-with
+  - target: ../hypothesis.ont.yml
+    relationship: instance-of

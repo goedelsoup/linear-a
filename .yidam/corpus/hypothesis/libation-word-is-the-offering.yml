@@ -26,5 +26,7 @@ links:
     relationship: rests-on
   - target: ../hypothesis/libation-word-is-a-divine-name.yml
     relationship: competes-with
+  - target: ../hypothesis/libation-word-is-a-verb.yml
+    relationship: competes-with
   - target: ../hypothesis.ont.yml
     relationship: instance-of
