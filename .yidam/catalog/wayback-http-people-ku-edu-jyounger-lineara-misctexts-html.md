@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20231103092052/http://people.ku.edu/~jyounger/LinearA/misctexts.html
     description: the identifier this entry was added by, pinned to what `wayback:http://people.ku.edu/~jyounger/LinearA/misctexts.html` named when https://archive.org/wayback/available?url=http%3A%2F%2Fpeople.ku.edu%2F~jyounger%2FLinearA%2Fmisctexts.html was read
+artifacts:
+  - sha256: aa07209ba7ab2a9c00548df44ebb1e1128fa0ceb973dee65b90891e4ae50340d
+    bytes: 466653
+    media_type: text/html
+    retrieved: 2026-12-15
+    from: 0
 ---
 
 # wayback:http://people.ku.edu/~jyounger/LinearA/misctexts.html
