@@ -26,21 +26,21 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [linear-b-values-carry-over.yml](hypothesis/linear-b-values-carry-over.yml) | hypothesis | Linear B sound values carry over to Linear A | 7 | 2v / 2i / 2o | — | 31 |
 | [po-to-ku-ro-grand-total.yml](hypothesis/po-to-ku-ro-grand-total.yml) | hypothesis | PO-TO-KU-RO means "grand total" | 4 | 2v / 2i / 0o | — | 21 |
 | [ht-122.yml](inscription/ht-122.yml) | inscription | HT 122 | 5 | 4v / 0i / 1o | 4v / 0i / 0o | 32 |
-| [ht-13.yml](inscription/ht-13.yml) | inscription | HT 13 | 5 | 4v / 0i / 1o | 3v / 1i / 0o | 32 |
+| [ht-13.yml](inscription/ht-13.yml) | inscription | HT 13 | 5 | 5v / 0i / 1o | 4v / 0i / 0o | 35 |
 | [pk-za-11.yml](inscription/pk-za-11.yml) | inscription | PK Za 11 | 4 | 4v / 0i / 0o | 2v / 1i / 0o | 28 |
 | [tl-za-1.yml](inscription/tl-za-1.yml) | inscription | TL Za 1 | 4 | 4v / 1i / 0o | 3v / 0i / 0o | 29 |
-| [ab-02.yml](sign/ab-02.yml) | sign | AB 02 | 1 | 3v / 1i / 1o | — | 18 |
-| [ab-05.yml](sign/ab-05.yml) | sign | AB 05 | 1 | 3v / 1i / 1o | — | 18 |
-| [ab-08.yml](sign/ab-08.yml) | sign | AB 08 | 1 | 3v / 1i / 1o | — | 19 |
-| [ab-11.yml](sign/ab-11.yml) | sign | AB 11 | 1 | 3v / 1i / 1o | — | 18 |
-| [ab-131a.yml](sign/ab-131a.yml) | sign | AB 131a | 1 | 2v / 2i / 0o | — | 19 |
-| [ab-57.yml](sign/ab-57.yml) | sign | AB 57 | 1 | 3v / 1i / 1o | — | 18 |
-| [ab-81.yml](sign/ab-81.yml) | sign | AB 81 | 1 | 3v / 1i / 1o | — | 19 |
+| [ab-02.yml](sign/ab-02.yml) | sign | AB 02 | 1 | 5v / 0i / 1o | — | 19 |
+| [ab-05.yml](sign/ab-05.yml) | sign | AB 05 | 1 | 5v / 0i / 1o | — | 19 |
+| [ab-08.yml](sign/ab-08.yml) | sign | AB 08 | 1 | 5v / 0i / 1o | — | 20 |
+| [ab-11.yml](sign/ab-11.yml) | sign | AB 11 | 1 | 5v / 0i / 1o | — | 19 |
+| [ab-131a.yml](sign/ab-131a.yml) | sign | AB 131a | 1 | 4v / 1i / 0o | — | 20 |
+| [ab-57.yml](sign/ab-57.yml) | sign | AB 57 | 1 | 5v / 0i / 1o | — | 19 |
+| [ab-81.yml](sign/ab-81.yml) | sign | AB 81 | 1 | 5v / 0i / 1o | — | 20 |
 | [a-sa-sa-ra-me.yml](sign-sequence/a-sa-sa-ra-me.yml) | sign-sequence | A-SA-SA-RA-ME | 2 | 1v / 1i / 1o | 0v / 1i / 0o | 18 |
 | [ja-sa-sa-ra-me.yml](sign-sequence/ja-sa-sa-ra-me.yml) | sign-sequence | JA-SA-SA-RA-ME | 3 | 2v / 0i / 1o | 1v / 1i / 0o | 23 |
-| [ku-ro.yml](sign-sequence/ku-ro.yml) | sign-sequence | KU-RO | 3 | 3v / 0i / 0o | 0v / 2i / 0o | 22 |
+| [ku-ro.yml](sign-sequence/ku-ro.yml) | sign-sequence | KU-RO | 3 | 4v / 0i / 0o | 2v / 0i / 0o | 26 |
 | [po-to-ku-ro.yml](sign-sequence/po-to-ku-ro.yml) | sign-sequence | PO-TO-KU-RO | 6 | 2v / 0i / 1o | 1v / 4i / 0o | 30 |
-| [haghia-triada.yml](site/haghia-triada.yml) | site | Haghia Triada | 1 | 2v / 2i / 0o | — | 17 |
+| [haghia-triada.yml](site/haghia-triada.yml) | site | Haghia Triada | 1 | 3v / 2i / 0o | — | 19 |
 | [petsofas.yml](site/petsofas.yml) | site | Petsofas | 1 | 2v / 0i / 0o | — | 15 |
 | [troullos.yml](site/troullos.yml) | site | Troullos | 1 | 2v / 0i / 0o | — | 12 |
 | [ladle.yml](support/ladle.yml) | support | Ladle | 1 | 1v / 2i / 0o | — | 13 |
