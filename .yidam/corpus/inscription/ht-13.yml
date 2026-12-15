@@ -7,6 +7,8 @@ description: |
   transaction sign TE, then six entries with quantities of 5 and a damaged fraction, 56,
   27 and a half, 18, 19 and 5, then KU-RO and 130 and a half. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
   The entries as read add to 131, half a unit more than the stated total. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  SigLA gives the tablet as 6.1 by 10.5 by 0.8 cm, period LM IB, with 27 signs in 8 words.
+  [verified] [SigLA, HT 13](../../catalog/sigla-ht-13.md)
   Whether the half-unit gap is a scribal slip or a misread damaged entry is [open].
 properties:
   siglum: HT 13
@@ -27,6 +29,7 @@ links:
     source: younger-ht-texts
   - target: ../sign/ab-131a.yml
     relationship: bears
-    claim_tag: inference
+    claim_tag: verified
+    source: sigla-ht-13
   - target: ../inscription.ont.yml
     relationship: instance-of

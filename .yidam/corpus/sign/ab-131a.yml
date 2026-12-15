@@ -7,8 +7,9 @@ description: |
   [inference]
   Younger lists the wine logogram as AB 131, and Linear B ideogram 131 is VIN, wine.
   [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md) [Wikipedia, Linear B](../../catalog/wikipedia-linear-b.md)
-  That the form transcribed VINa is the variant numbered 131a is held without a sign chart
-  to check it against. [inference]
+  The Unicode names list has three forms, AB131A, AB131B and A131C, each glossed "wine", and
+  SigLA lists the same three as VIN. [verified] [Unicode proposal N3973](../../catalog/unicode-n3973-linear-a-proposal.md) [SigLA, sign list](../../catalog/sigla-sign-list.md)
+  SigLA reads the fifth sign of HT 13 as AB131, VIN a, a logogram. [verified] [SigLA, HT 13](../../catalog/sigla-ht-13.md)
 properties:
   designation: AB 131a
   series: AB

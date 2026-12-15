@@ -4,8 +4,9 @@ description: |
   Linear B sign *81 has the value ku. [verified] [Wikipedia, Linear B](../../catalog/wikipedia-linear-b.md)
   The Linear A sign is transliterated KU on the strength of its likeness to that sign, the
   convention Younger describes for his whole transcription. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
-  That the Linear A sign list gives it the same number, AB 81, is the meaning of the AB prefix
-  and has not been checked against a Linear A sign chart. [inference]
+  The Unicode names list has it as LINEAR A SIGN AB081, the GORILA number with the AB prefix
+  of a sign shared with Linear B. [verified] [Unicode proposal N3973](../../catalog/unicode-n3973-linear-a-proposal.md)
+  SigLA lists it as AB81/ku. [verified] [SigLA, sign list](../../catalog/sigla-sign-list.md)
   KU is on neither of the two lists Younger reports from Godart 1984, the values that are
   certain and the values that are possible. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
   Whether the sign had the same sound in Linear A is [open].

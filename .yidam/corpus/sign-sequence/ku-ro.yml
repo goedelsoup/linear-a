@@ -7,6 +7,8 @@ description: |
   and Younger notes other tablets where the figure is restored or rounded. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
   It does not occur in Linear B, which writes "total" with the Greek word to-so. [verified]
   [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  SigLA reads the last two syllabograms of HT 13 as ku and ro, which its sign list numbers
+  AB81 and AB02. [verified] [SigLA, HT 13](../../catalog/sigla-ht-13.md) [SigLA, sign list](../../catalog/sigla-sign-list.md)
 properties:
   transliteration: KU-RO
   sign_count: 2
@@ -14,9 +16,11 @@ properties:
 links:
   - target: ../sign/ab-81.yml
     relationship: composed-of
-    claim_tag: inference
+    claim_tag: verified
+    source: sigla-sign-list
   - target: ../sign/ab-02.yml
     relationship: composed-of
-    claim_tag: inference
+    claim_tag: verified
+    source: sigla-sign-list
   - target: ../sign-sequence.ont.yml
     relationship: instance-of
