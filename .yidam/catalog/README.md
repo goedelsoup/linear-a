@@ -14,6 +14,7 @@ Fields per entry: entry, type, description, whether it was obtained, its artifac
 -->
 | Entry | Type | Description | Obtained | Artifacts | Nodes | Elsewhere |
 |---|---|---|---|---|---|---|
+| [athenaeum-1958-index.md](athenaeum-1958-index.md) | document | The journal's own contents list for its 1958 volume, read to confirm that Palmer printed a note called Luvian and Linear A there. It holds no text of the note. | yes | 1 | 1 | 0 |
 | [ferrara-archanes-formula.md](ferrara-archanes-formula.md) | document | A 2021 article on the Archanes seal formula, with a table of every attestation of a-sa-sa-ra-me and its variants. | yes | 1 | 4 | 0 |
 | [ridderstad-minoan-astronomy.md](ridderstad-minoan-astronomy.md) | document | A 2009 preprint on Minoan astronomy that reports the reading of a-sa-sa-ra as a goddess's name and ties it to Astarte. | yes | 1 | 1 | 0 |
 | [sigla-browse-corpus.md](sigla-browse-corpus.md) | database | The SigLA page listing every document in the database, grouped by site. | yes | 1 | 1 | 0 |
