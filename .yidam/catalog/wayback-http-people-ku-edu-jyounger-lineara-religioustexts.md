@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20230609165708/http://people.ku.edu/~jyounger/LinearA/religioustexts.html
     description: the identifier this entry was added by, pinned to what `wayback:http://people.ku.edu/~jyounger/LinearA/religioustexts.html` named when https://archive.org/wayback/available?url=http%3A%2F%2Fpeople.ku.edu%2F~jyounger%2FLinearA%2Freligioustexts.html was read
+artifacts:
+  - sha256: 8fbc9cc744d662512edd8bccbe5abcf856dab7bcd2daeb1921375af3fb743744
+    bytes: 18838
+    media_type: text/html
+    retrieved: 2026-12-15
+    from: 0
 ---
 
 # wayback:http://people.ku.edu/~jyounger/LinearA/religioustexts.html
