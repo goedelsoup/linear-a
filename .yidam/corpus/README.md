@@ -18,7 +18,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
 | [affiliation-anatolian.yml](hypothesis/affiliation-anatolian.yml) | hypothesis | Minoan is an Anatolian language | 3 | 3v / 0i / 2o | — | 24 |
-| [affiliation-semitic.yml](hypothesis/affiliation-semitic.yml) | hypothesis | Minoan is a Semitic language | 3 | 14v / 4i / 2o | — | 59 |
+| [affiliation-semitic.yml](hypothesis/affiliation-semitic.yml) | hypothesis | Minoan is a Semitic language | 3 | 14v / 5i / 2o | — | 60 |
 | [affiliation-unclassified.yml](hypothesis/affiliation-unclassified.yml) | hypothesis | Minoan belongs to no known language family | 2 | 2v / 2i / 2o | — | 22 |
 | [ku-ro-semitic-cognate.yml](hypothesis/ku-ro-semitic-cognate.yml) | hypothesis | KU-RO is cognate with Semitic kl, "whole" | 4 | 5v / 1i / 2o | — | 34 |
 | [ku-ro-total.yml](hypothesis/ku-ro-total.yml) | hypothesis | KU-RO means "total" | 4 | 3v / 3i / 0o | 0v / 3i / 0o | 28 |
