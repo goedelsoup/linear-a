@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wikipedia:en/Linear_B@1381263317
     description: the identifier this entry was added by, pinned to what `wikipedia:en/Linear_B` named when https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids&format=json&formatversion=2&titles=Linear_B was read
+artifacts:
+  - sha256: 136a8f1b2beff6a4ba6181f22256365b4bf4e521afe99cef7745f25dd0239de4
+    bytes: 104529
+    media_type: text/x-wiki
+    retrieved: 2026-12-15
+    from: 0
 ---
 
 # wikipedia:en/Linear_B
