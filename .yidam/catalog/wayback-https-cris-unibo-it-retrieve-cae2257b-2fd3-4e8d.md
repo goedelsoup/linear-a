@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20240427092256/https://cris.unibo.it/retrieve/cae2257b-2fd3-4e8d-880f-0a58776a0187/Postprint_Ferrara_What%20is%20the%20Archanes.pdf
     description: the identifier this entry was added by, pinned to what `wayback:https://cris.unibo.it/retrieve/cae2257b-2fd3-4e8d-880f-0a58776a0187/Postprint_Ferrara_What%20is%20the%20Archanes.pdf` named when https://archive.org/wayback/available?url=https%3A%2F%2Fcris.unibo.it%2Fretrieve%2Fcae2257b-2fd3-4e8d-880f-0a58776a0187%2FPostprint_Ferrara_What%2520is%2520the%2520Archanes.pdf was read
+artifacts:
+  - sha256: 28fd2b49b7b72a2c2a3a9599aaf871ae83c7e3a76b0b609fb937d75494e6b363
+    bytes: 2075432
+    media_type: application/pdf
+    retrieved: 2026-12-15
+    from: 0
 ---
 
 # wayback:https://cris.unibo.it/retrieve/cae2257b-2fd3-4e8d-880f-0a58776a0187/Postprint_Ferrara_What%20is%20the%20Archanes.pdf
