@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20220303061544/https://www.talanta.nl/wp-content/uploads/2014/08/2016_Documents_in_Minoan_Luwian_Semitic_and_Pelasgian.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 0ac8a328f2bb8b44154559995d7cb37114a58f9af6fec3671f9a8e2b5dcf7a32
+    bytes: 8814876
+    media_type: application/pdf
+    retrieved: 2026-12-15
+    from: 0
 ---
 
 # wayback:20220303061544/https://www.talanta.nl/wp-content/uploads/2014/08/2016_Documents_in_Minoan_Luwian_Semitic_and_Pelasgian.pdf
