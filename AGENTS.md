@@ -170,7 +170,15 @@ Reads: `.yidam/decisions/kuten.yml` and the profile it names under
        `.yidam/.vendor/prelude/kuten/`. Holding no kuten is a supported state and is
        reported as one.
 -->
-_Run `yidam kuten` to populate._
+**This corpus's practice is `inquiry`, at revision 2:** the corpus grows through sustained inquiry — questions opened, and settled.
+
+- **Phases** — Investigation, Extraction, Synthesis, Assessment. Between 12% and 27% of commits settle one.
+- **Vocabulary** — 30 verbs, and between 0% and 2% of commits outside them.
+- **Object** — the corpus is authored in git, so its history is the record.
+- **Questions** — this practice presses toward epistemic ones. It creates the pressure and authors nothing.
+- **Contribution** — a session's work is read against `register` (of the commits whose verb the vocabulary recognizes, how many carry testimony rather than housekeeping), `landing` (of the nodes this range added and left standing, how many something points at) and `questions` (how many of those nodes are open questions — a number, never a threshold). `yidam score <range>` reports one row each, with the evidence, and no overall number.
+
+It narrows the loop and may not widen the model, and it binds nobody: divergence from it is a question for a person, not a defect. Ask `yidam kuten check`.
 <!-- /REGEN -->
 
 The declaration narrows the loop and may not widen the model, and **it binds nobody**:

@@ -18,5 +18,5 @@ Holds: a pointer, and deliberately. The bundle is a build artifact in no commit,
        committed and gated by `yidam regen --check`. Run `yidam bundle-status` for this
        machine's answer.
 -->
-_Run `yidam regen` to populate._
+_The bundle is a build artifact and is in no commit — whether one exists, and what it holds, is a fact about a working tree rather than about this revision. Run `yidam bundle-status` for this machine's answer._
 <!-- /REGEN -->

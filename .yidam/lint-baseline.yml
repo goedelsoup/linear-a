@@ -1,0 +1,31 @@
+# Known error-severity lint violations — this corpus's inherited debt.
+#
+# GENERATED. Rewritten by `yidam lint --bless`. A person writes four things here, and each
+# is kept: `expire_after`, `expire_record`, each entry's `note`, and the argument block
+# below this header's last line. Everything else is generated.
+#
+# `yidam lint` fails on any error-severity violation NOT listed here, and also when
+# something listed here no longer occurs — an exact baseline is the only kind that keeps
+# its meaning. Neither failure means the corpus got worse on its own; both mean this file
+# and the corpus disagree.
+#
+# Listing a violation here is not absolution. It records that the corpus was already in
+# this state when the ratchet was installed, so that the next one is attributable to the
+# commit that introduced it.
+#
+# `since` is the corpus commit at which an entry was first recorded, and it is CARRIED
+# FORWARD by later blessings rather than restamped — otherwise re-blessing would forgive
+# the debt again and the clock below would never run out.
+#
+# `expire_after` is how many corpus-touching commits an entry may survive before it stops
+# forgiving and the violation gates again. Absent means never, which is where a repository
+# starts. `expire_record` names the decision record that argues the number, and the record
+# states the same `expire_after`: a raise changes the record too, so the argument lands in
+# a file somebody reviews rather than in a commit message.
+#
+# `detail` is informational. Violations are identified by check id and node, so rewording
+# a message does not make the baseline stale. `note` is a person's, matched to its entry by
+# check and node, and never compared.
+#
+# ── this repository's argument: kept by --bless, written by people ──
+violations: {}
