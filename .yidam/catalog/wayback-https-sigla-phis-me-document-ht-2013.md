@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260817202436/https://sigla.phis.me/document/HT%2013/
     description: the identifier this entry was added by, pinned to what `wayback:https://sigla.phis.me/document/HT%2013/` named when https://archive.org/wayback/available?url=https%3A%2F%2Fsigla.phis.me%2Fdocument%2FHT%252013%2F was read
+artifacts:
+  - sha256: ca26e3ecfd93038cc792312c135389ddd6f52b0108f60b92049bd8cda02f6455
+    bytes: 28050
+    media_type: text/html
+    retrieved: 2026-12-15
+    from: 0
 ---
 
 # wayback:https://sigla.phis.me/document/HT%2013/
