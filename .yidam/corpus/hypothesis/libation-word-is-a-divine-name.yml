@@ -62,5 +62,7 @@ links:
     relationship: depends-on
   - target: ../hypothesis/libation-word-is-the-offering.yml
     relationship: competes-with
+  - target: ../hypothesis/libation-word-is-a-verb.yml
+    relationship: competes-with
   - target: ../hypothesis.ont.yml
     relationship: instance-of
