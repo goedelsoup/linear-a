@@ -6,14 +6,21 @@ description: |
   Younger's website as her reference, and adds that Asasara is "probably related" to the
   Semitic Astarte, on the authority of Owens 1996. [verified] [Ridderstad 2009](../../catalog/ridderstad-minoan-astronomy.md)
   She is an astronomer reporting the reading, and the paper argues nothing from the
-  inscriptions. Owens 1996 has not been read, so the argument for the reading is not in
-  this corpus. [inference]
+  inscriptions. [inference]
+  Thomas names the proposers: the word "contains the name of a deity" and means "to
+  a-sa-sa-ra-me" according to Palmer 1958 and Platon 1958. [verified] [Thomas 2020](../../catalog/thomas-libation-formula-morphology.md)
+  Thomas argues against it. The reading needs the prefix I-, "to", and the word stands
+  without it in the same slot on PK Za 11 and PR Za 1. [verified] [Thomas 2020](../../catalog/thomas-libation-formula-morphology.md)
+  Palmer, Platon and Owens 1996 have not been read, so the case for the reading is in this
+  corpus only as others report it. Owens 1996 is in Cretan Studies 5, a print journal with
+  no copy found online. [inference]
   The version of Younger's pages read here does not hold the reading. It takes the word as
   the gift. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
   Ferrara, Montecchi and Valério list Pope 1961, "The Minoan Goddess Asasara - an
   obituary", in their bibliography. [verified] [Ferrara, Montecchi and Valério 2021](../../catalog/ferrara-archanes-formula.md)
-  The title suggests the reading was already being argued against by 1961. Pope has not
-  been read. [inference]
+  Thomas says the reading "has been questioned" by Pope 1961. [verified] [Thomas 2020](../../catalog/thomas-libation-formula-morphology.md)
+  Pope's argument itself has not been read. The article is behind the publisher's paywall,
+  DOI 10.1111/j.2041-5370.1961.tb00644.x, and no archived copy was found. [inference]
   The same authors say the formula possibly holds the names of the deities receiving the
   offering, without saying which word that is, and that the word standing alone on two
   objects "might support" reading it as the thing offered. [verified] [Ferrara, Montecchi and Valério 2021](../../catalog/ferrara-archanes-formula.md)
@@ -23,7 +30,7 @@ description: |
 properties:
   kind: lexical-reading
   candidate_language: Semitic, in the form that compares Astarte
-  proponent: Reported by Ridderstad as the general view; tied to Astarte by Owens 1996, unread
+  proponent: Palmer 1958 and Platon 1958, as reported by Thomas; tied to Astarte by Owens 1996, as reported by Ridderstad
   standing: "[open]"
 links:
   - target: ../sign-sequence/a-sa-sa-ra-me.yml
