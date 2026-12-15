@@ -11,12 +11,9 @@ properties:
 links:
   - target: ../sign/ab-81.yml
     relationship: assigns-value-to
-    claim_tag: inference
   - target: ../sign/ab-02.yml
     relationship: assigns-value-to
-    claim_tag: inference
   - target: ../sign/ab-08.yml
     relationship: assigns-value-to
-    claim_tag: inference
   - target: ../hypothesis.ont.yml
     relationship: instance-of
