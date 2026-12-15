@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260708175216/https://arxiv.org/pdf/0910.4801
     description: the identifier this entry was added by, pinned to what `wayback:https://arxiv.org/pdf/0910.4801` named when https://archive.org/wayback/available?url=https%3A%2F%2Farxiv.org%2Fpdf%2F0910.4801 was read
+artifacts:
+  - sha256: 9acce1804440615282814d43388fa0e9991f07de999633c30820c37d91a418eb
+    bytes: 1262580
+    media_type: application/pdf
+    retrieved: 2026-12-15
+    from: 0
 ---
 
 # wayback:https://arxiv.org/pdf/0910.4801
