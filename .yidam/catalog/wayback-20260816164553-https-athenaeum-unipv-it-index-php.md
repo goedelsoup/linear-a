@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260816164553/https://athenaeum.unipv.it/index.php/ath46-1958/
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 7d901b271e136f0ef171e55e2f9dbc8cf3e5600bd01bfc28d034644612c7cadf
+    bytes: 845792
+    media_type: text/html
+    retrieved: 2026-12-15
+    from: 0
 ---
 
 # wayback:20260816164553/https://athenaeum.unipv.it/index.php/ath46-1958/
