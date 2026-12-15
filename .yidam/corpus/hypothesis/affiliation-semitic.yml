@@ -1,0 +1,25 @@
+class: hypothesis
+label: Minoan is a Semitic language
+description: |
+  The proposal that the language of Linear A is Semitic. Chadwick names Gordon and Best as
+  its proponents. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  Chadwick 1975, as quoted by Younger, objects to both the Anatolian and the Semitic
+  comparisons that no inflexional forms typical of either family can be shown, so each rests
+  on vocabulary, which is easily borrowed. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  Chadwick adds that the Semitic comparisons match consonants and ignore vowels, which
+  discards half of what a syllabic script records. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  Younger gives one test case: KU-NI-SU, read as Semitic "emmer wheat", behaves on HT 10,
+  HT 86 and HT 95 as a name in a list and not as a commodity. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  Whether any Semitic reading survives those objections is [open].
+properties:
+  kind: language-affiliation
+  candidate_language: Semitic
+  proponent: Gordon, Best, as named by Chadwick 1975
+  standing: "[open]"
+links:
+  - target: linear-b-values-carry-over.yml
+    relationship: depends-on
+  - target: affiliation-unclassified.yml
+    relationship: competes-with
+  - target: ../hypothesis.ont.yml
+    relationship: instance-of

@@ -1,0 +1,25 @@
+class: hypothesis
+label: JA-SA-SA-RA-ME names the thing dedicated
+description: |
+  The proposal that the third word of the libation formula is the object of its verb, the
+  gift or dedication itself. Younger gives it as a summary of Brent Davis's work on the
+  word order of the formula. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  The argument is positional: the first word varies by affix and is taken as a verb, the
+  second differs on every text and is taken as the dedicant's name, so the third, which
+  stays the same, is taken as the object. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  It is a reading of syntax and needs no sound values. [inference]
+  It excludes the older reading of the word as a divine name, for which no catalogued source
+  has yet been read. Which of the two holds is [open].
+properties:
+  kind: lexical-reading
+  proponent: Brent Davis, as summarized by Younger
+  standing: "[open]"
+links:
+  - target: ../sign-sequence/ja-sa-sa-ra-me.yml
+    relationship: interprets
+  - target: ../sign-sequence/a-sa-sa-ra-me.yml
+    relationship: interprets
+  - target: ../inscription/tl-za-1.yml
+    relationship: rests-on
+  - target: ../hypothesis.ont.yml
+    relationship: instance-of

@@ -1,0 +1,30 @@
+class: sign-sequence
+label: PO-TO-KU-RO
+description: |
+  KU-RO with two signs before it. It occurs on HT 122 and HT 131, each time after ordinary
+  KU-RO totals and before a larger number. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  On HT 122 that number is the sum of the two KU-RO subtotals plus one. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Whether PO-TO is a prefix, a separate word or a borrowed element is [open].
+properties:
+  transliteration: PO-TO-KU-RO
+  sign_count: 4
+  register: administrative
+links:
+  - target: ../sign-sequence/ku-ro.yml
+    relationship: varies-with
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../sign/ab-11.yml
+    relationship: composed-of
+    claim_tag: inference
+  - target: ../sign/ab-05.yml
+    relationship: composed-of
+    claim_tag: inference
+  - target: ../sign/ab-81.yml
+    relationship: composed-of
+    claim_tag: inference
+  - target: ../sign/ab-02.yml
+    relationship: composed-of
+    claim_tag: inference
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

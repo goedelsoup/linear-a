@@ -1,13 +1,16 @@
 class: inscription
 label: PK Za 11
 description: |
-  An inscribed stone libation table from the Petsofas peak sanctuary. Its text is one of the
-  longer examples of the formula found on libation tables and includes A-SA-SA-RA-ME.
-  [inference]
+  One of the longer texts of the libation formula. Younger reads it as A-TA-I-*301-WA-E,
+  A-DI-KI-TE-TE and a damaged ending, PI-TE-RI, A-KO-A-NE, A-SA-SA-RA-ME,
+  U-NA-RU-KA-NA-TI, I-PI-NA-MI-NA, a damaged SI-RU word and I-NA-JA-PA-QA. [verified] [Younger, religious texts](../../catalog/younger-religious-texts.md)
+  The class letters Za mark a stone vessel. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  That the vessel is a libation table and that PK stands for the Petsofas peak sanctuary are
+  held from general knowledge and no catalogued source has been checked for them. [inference]
 properties:
   siglum: PK Za 11
   condition: fragmentary
-  content: "A libation formula that includes A-SA-SA-RA-ME. [inference]"
+  content: "A libation formula that includes A-SA-SA-RA-ME. [verified]"
 links:
   - target: ../site/petsofas.yml
     relationship: found-at
@@ -17,6 +20,7 @@ links:
     claim_tag: inference
   - target: ../sign-sequence/a-sa-sa-ra-me.yml
     relationship: attests
-    claim_tag: inference
+    claim_tag: verified
+    source: younger-religious-texts
   - target: ../inscription.ont.yml
     relationship: instance-of

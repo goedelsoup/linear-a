@@ -1,0 +1,24 @@
+class: hypothesis
+label: Minoan is an Anatolian language
+description: |
+  The proposal that the language of Linear A belongs to the Anatolian branch of
+  Indo-European, Luwian being the usual candidate. Chadwick names Palmer and Meriggi as its
+  proponents. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  Chadwick 1975, as quoted by Younger, objects to both the Anatolian and the Semitic
+  comparisons that no inflexional forms typical of either family can be shown, so each rests
+  on vocabulary, which is easily borrowed. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  Younger adds that Linear A is heavily prefixed, 59 percent of the words Duhoux singled out
+  against 12 percent in Linear B, which is unlike Indo-European languages. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  Whether any Anatolian reading survives those objections is [open].
+properties:
+  kind: language-affiliation
+  candidate_language: Luwian
+  proponent: Palmer, Meriggi, as named by Chadwick 1975
+  standing: "[open]"
+links:
+  - target: linear-b-values-carry-over.yml
+    relationship: depends-on
+  - target: affiliation-semitic.yml
+    relationship: competes-with
+  - target: ../hypothesis.ont.yml
+    relationship: instance-of

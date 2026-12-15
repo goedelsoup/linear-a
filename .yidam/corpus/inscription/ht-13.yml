@@ -1,22 +1,32 @@
 class: inscription
 label: HT 13
 description: |
-  A clay tablet from Haghia Triada recording wine. It holds a heading, a list of entries each
-  followed by a quantity, and a closing KU-RO followed by a total. [inference]
+  A clay page tablet from magazine 59 of the Villa at Haghia Triada, Heraklion Museum 7,
+  published in GORILA I, pages 26 to 27. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  It records wine. The heading KA-U-DE-TA is followed by the wine logogram and the
+  transaction sign TE, then six entries with quantities of 5 and a damaged fraction, 56,
+  27 and a half, 18, 19 and 5, then KU-RO and 130 and a half. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  The entries as read add to 131, half a unit more than the stated total. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Whether the half-unit gap is a scribal slip or a misread damaged entry is [open].
 properties:
   siglum: HT 13
   period: LM IB
-  condition: complete
-  content: "A wine account ending in KU-RO and a total. [inference]"
+  content: "A wine account of six entries ending in KU-RO 130 1/2. [verified]"
 links:
   - target: ../site/haghia-triada.yml
     relationship: found-at
-    claim_tag: inference
+    claim_tag: verified
+    source: younger-ht-texts
   - target: ../support/tablet.yml
     relationship: inscribed-on
-    claim_tag: inference
+    claim_tag: verified
+    source: younger-ht-texts
   - target: ../sign-sequence/ku-ro.yml
     relationship: attests
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../sign/ab-131a.yml
+    relationship: bears
     claim_tag: inference
   - target: ../inscription.ont.yml
     relationship: instance-of

@@ -1,0 +1,63 @@
+---
+name: Younger, Linear A texts — introduction and commentary
+description: The introduction to John Younger's Linear A website, covering chronology, sign values, vocabulary, the libation formula and grammar.
+type: document
+obtained: true
+retrieved: 2026-12-15
+ttl_days: 3650
+location:
+  - kind: identifier
+    value: wayback:20231222205430/http://people.ku.edu/~jyounger/LinearA/
+    description: the identifier this entry was added by, pinned to what `wayback:http://people.ku.edu/~jyounger/LinearA/` named when https://archive.org/wayback/available?url=http%3A%2F%2Fpeople.ku.edu%2F~jyounger%2FLinearA%2F was read
+artifacts:
+  - sha256: 4fc646614a37909fe7d50844fa76d4b0c9dc3eec0792c8fabcc069527715ada4
+    bytes: 155975
+    media_type: text/html
+    retrieved: 2026-12-15
+    from: 0
+---
+
+# Younger, Linear A texts & inscriptions in phonetic transcription & commentary
+
+## What it is
+
+The home page of John Younger's Linear A website. Eighteen numbered sections cover
+chronology, the script, decipherment attempts, the language, transaction words, place names,
+the libation formula, grammar, numerals and layout. The page says it was last updated on
+3 July 2023.
+
+## What was read
+
+The Wayback Machine capture of 22 December 2023, as HTML. Sections 8 (decipherments),
+9 (language), 10b (transaction words) and 12 (the libation formula) were read, and the
+opening of 7a (chronology).
+
+## What it establishes
+
+Younger's own positions, and his reports of others: Godart 1984 on which Linear B values
+are secure, Chadwick 1975 on the Luwian and Semitic comparisons, Schoep 2002 and Palmer 1995
+on KU-RO and PO-TO-KU-RO, and Brent Davis on the word order of the libation formula. Each of
+those is reported at second hand here.
+
+## What it does not establish
+
+That the cited works say what Younger says they say. None of them has been catalogued or read.
+
+## What else it holds, unread
+
+Sections 1 to 7, 10a, 10c, 10d, 11, 13 to 18, including the vocabulary lists, the logogram
+list, numerals, fractions and metrology.
+
+## Defects
+
+Some passages are notes in progress, with unbalanced brackets and unfinished sentences.
+
+## Access constraints
+
+A personal academic website by John Younger, University of Kansas. No licence statement was
+looked for, so the copy is kept in the local cache and not redistributed.
+
+## Currency
+
+The snapshot never changes. The live address no longer answered reliably when this was added,
+which is why a Wayback Machine capture is the pinned form.

@@ -17,16 +17,30 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 -->
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
-| [ku-ro-total.yml](hypothesis/ku-ro-total.yml) | hypothesis | KU-RO means "total" | 3 | 0v / 3i / 0o | 0v / 2i / 0o | 20 |
-| [linear-b-values-carry-over.yml](hypothesis/linear-b-values-carry-over.yml) | hypothesis | Linear B sound values carry over to Linear A | 4 | 0v / 2i / 2o | — | 19 |
-| [ht-13.yml](inscription/ht-13.yml) | inscription | HT 13 | 4 | 0v / 2i / 0o | 0v / 3i / 0o | 22 |
-| [pk-za-11.yml](inscription/pk-za-11.yml) | inscription | PK Za 11 | 4 | 0v / 2i / 0o | 0v / 3i / 0o | 22 |
-| [ab-02.yml](sign/ab-02.yml) | sign | AB 02 | 1 | 0v / 1i / 1o | — | 14 |
-| [ab-08.yml](sign/ab-08.yml) | sign | AB 08 | 1 | 0v / 1i / 1o | — | 14 |
-| [ab-81.yml](sign/ab-81.yml) | sign | AB 81 | 1 | 0v / 1i / 1o | — | 14 |
-| [a-sa-sa-ra-me.yml](sign-sequence/a-sa-sa-ra-me.yml) | sign-sequence | A-SA-SA-RA-ME | 2 | 0v / 1i / 1o | 0v / 1i / 0o | 16 |
-| [ku-ro.yml](sign-sequence/ku-ro.yml) | sign-sequence | KU-RO | 3 | 0v / 2i / 0o | 0v / 2i / 0o | 19 |
-| [haghia-triada.yml](site/haghia-triada.yml) | site | Haghia Triada | 1 | 0v / 2i / 0o | — | 13 |
+| [affiliation-anatolian.yml](hypothesis/affiliation-anatolian.yml) | hypothesis | Minoan is an Anatolian language | 3 | 3v / 0i / 2o | — | 24 |
+| [affiliation-semitic.yml](hypothesis/affiliation-semitic.yml) | hypothesis | Minoan is a Semitic language | 3 | 4v / 0i / 2o | — | 25 |
+| [affiliation-unclassified.yml](hypothesis/affiliation-unclassified.yml) | hypothesis | Minoan belongs to no known language family | 2 | 2v / 2i / 2o | — | 22 |
+| [ku-ro-semitic-cognate.yml](hypothesis/ku-ro-semitic-cognate.yml) | hypothesis | KU-RO is cognate with Semitic kl, "whole" | 4 | 1v / 1i / 2o | — | 24 |
+| [ku-ro-total.yml](hypothesis/ku-ro-total.yml) | hypothesis | KU-RO means "total" | 4 | 3v / 3i / 0o | 0v / 3i / 0o | 28 |
+| [libation-word-is-the-offering.yml](hypothesis/libation-word-is-the-offering.yml) | hypothesis | JA-SA-SA-RA-ME names the thing dedicated | 4 | 2v / 1i / 2o | — | 25 |
+| [linear-b-values-carry-over.yml](hypothesis/linear-b-values-carry-over.yml) | hypothesis | Linear B sound values carry over to Linear A | 7 | 2v / 2i / 2o | — | 31 |
+| [po-to-ku-ro-grand-total.yml](hypothesis/po-to-ku-ro-grand-total.yml) | hypothesis | PO-TO-KU-RO means "grand total" | 4 | 2v / 2i / 0o | — | 21 |
+| [ht-122.yml](inscription/ht-122.yml) | inscription | HT 122 | 5 | 4v / 0i / 1o | 4v / 0i / 0o | 32 |
+| [ht-13.yml](inscription/ht-13.yml) | inscription | HT 13 | 5 | 4v / 0i / 1o | 3v / 1i / 0o | 32 |
+| [pk-za-11.yml](inscription/pk-za-11.yml) | inscription | PK Za 11 | 4 | 3v / 1i / 0o | 1v / 2i / 0o | 26 |
+| [tl-za-1.yml](inscription/tl-za-1.yml) | inscription | TL Za 1 | 3 | 3v / 1i / 0o | 1v / 1i / 0o | 22 |
+| [ab-02.yml](sign/ab-02.yml) | sign | AB 02 | 1 | 1v / 1i / 1o | — | 16 |
+| [ab-05.yml](sign/ab-05.yml) | sign | AB 05 | 1 | 1v / 1i / 1o | — | 16 |
+| [ab-08.yml](sign/ab-08.yml) | sign | AB 08 | 1 | 1v / 1i / 1o | — | 17 |
+| [ab-11.yml](sign/ab-11.yml) | sign | AB 11 | 1 | 1v / 1i / 1o | — | 16 |
+| [ab-131a.yml](sign/ab-131a.yml) | sign | AB 131a | 1 | 1v / 2i / 0o | — | 17 |
+| [ab-57.yml](sign/ab-57.yml) | sign | AB 57 | 1 | 1v / 1i / 1o | — | 16 |
+| [ab-81.yml](sign/ab-81.yml) | sign | AB 81 | 1 | 1v / 1i / 1o | — | 17 |
+| [a-sa-sa-ra-me.yml](sign-sequence/a-sa-sa-ra-me.yml) | sign-sequence | A-SA-SA-RA-ME | 2 | 1v / 1i / 1o | 0v / 1i / 0o | 18 |
+| [ja-sa-sa-ra-me.yml](sign-sequence/ja-sa-sa-ra-me.yml) | sign-sequence | JA-SA-SA-RA-ME | 3 | 2v / 0i / 1o | 1v / 1i / 0o | 23 |
+| [ku-ro.yml](sign-sequence/ku-ro.yml) | sign-sequence | KU-RO | 3 | 3v / 0i / 0o | 0v / 2i / 0o | 22 |
+| [po-to-ku-ro.yml](sign-sequence/po-to-ku-ro.yml) | sign-sequence | PO-TO-KU-RO | 6 | 2v / 0i / 1o | 1v / 4i / 0o | 30 |
+| [haghia-triada.yml](site/haghia-triada.yml) | site | Haghia Triada | 1 | 2v / 2i / 0o | — | 17 |
 | [petsofas.yml](site/petsofas.yml) | site | Petsofas | 1 | 0v / 1i / 0o | — | 12 |
 | [libation-table.yml](support/libation-table.yml) | support | Libation table | 1 | 0v / 2i / 0o | — | 12 |
 | [tablet.yml](support/tablet.yml) | support | Tablet | 1 | 0v / 2i / 0o | — | 12 |

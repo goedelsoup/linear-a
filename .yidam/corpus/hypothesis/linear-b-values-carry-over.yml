@@ -3,8 +3,14 @@ label: Linear B sound values carry over to Linear A
 description: |
   The proposal that a sign shared by Linear A and Linear B had about the same sound in both.
   The conventional transliteration of Linear A is built on it. [inference]
-  How far it holds, and for which signs, is [open]; every phonetic reading of a Linear A word
-  inherits that uncertainty. [inference]
+  A general reference reports the carried-over values as widely accepted but not beyond
+  dispute, and gives the argument: signs of like shape have like sounds in Linear B and the
+  Cypriot syllabary, which both descend from Linear A. [verified] [Wikipedia, Linear A](../../catalog/wikipedia-linear-a.md)
+  Younger, reporting Godart 1984, counts twelve values as certain (DA, I, JA, KI, PA, PI, RO,
+  RI, SE, SU, TA, O) and four as possible (TE, A, KO, RA). [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  That leaves most signs outside both lists, KU, PO and TO among them. How far the proposal
+  holds for those is [open]; every phonetic reading of a Linear A word inherits that
+  uncertainty. [inference]
 properties:
   kind: sound-value
   standing: "[open]"
@@ -14,6 +20,12 @@ links:
   - target: ../sign/ab-02.yml
     relationship: assigns-value-to
   - target: ../sign/ab-08.yml
+    relationship: assigns-value-to
+  - target: ../sign/ab-11.yml
+    relationship: assigns-value-to
+  - target: ../sign/ab-05.yml
+    relationship: assigns-value-to
+  - target: ../sign/ab-57.yml
     relationship: assigns-value-to
   - target: ../hypothesis.ont.yml
     relationship: instance-of

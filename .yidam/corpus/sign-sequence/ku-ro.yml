@@ -1,9 +1,12 @@
 class: sign-sequence
 label: KU-RO
 description: |
-  A two-sign sequence that stands at the end of lists on administrative tablets, followed by a
-  number. [inference]
-  Where the entries survive, that number equals their sum. [inference]
+  A two-sign sequence that stands at the end of lists on administrative tablets, followed by
+  a number. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  That number equals the sum of the entries or comes close to it: HT 13 is half a unit short
+  and Younger notes other tablets where the figure is restored or rounded. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  It does not occur in Linear B, which writes "total" with the Greek word to-so. [verified]
+  [Younger, introduction](../../catalog/younger-linear-a-index.md)
 properties:
   transliteration: KU-RO
   sign_count: 2

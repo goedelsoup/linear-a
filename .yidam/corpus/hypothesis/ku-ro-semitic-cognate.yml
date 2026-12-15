@@ -1,0 +1,24 @@
+class: hypothesis
+label: KU-RO is cognate with Semitic kl, "whole"
+description: |
+  The proposal that KU-RO is the same word as the Semitic root kl, "whole, all". Younger
+  mentions it as a possibility, beside a comparison with Greek kolon, and points to Hooker
+  1975. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  It needs two things the function of the word does not: that KU-RO means "total", and that
+  the two signs sounded roughly as their Linear B counterparts did. KU is not among the values
+  counted as certain or possible. [inference]
+  A match of two consonants in one short word is weak evidence of kinship, since a word for
+  a total can be borrowed. Whether the likeness is more than chance is [open].
+properties:
+  kind: lexical-reading
+  candidate_language: Semitic
+  standing: "[open]"
+links:
+  - target: ../sign-sequence/ku-ro.yml
+    relationship: interprets
+  - target: ku-ro-total.yml
+    relationship: depends-on
+  - target: linear-b-values-carry-over.yml
+    relationship: depends-on
+  - target: ../hypothesis.ont.yml
+    relationship: instance-of

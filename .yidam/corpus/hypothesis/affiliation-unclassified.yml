@@ -1,0 +1,22 @@
+class: hypothesis
+label: Minoan belongs to no known language family
+description: |
+  The proposal that the language of Linear A is not Indo-European and not Semitic, and has no
+  demonstrated relative. Younger holds it on internal grounds: heavy prefixing, signs of
+  agglutination, and perhaps verb-subject-object order. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  A general reference gives it as the current view, and notes that Anatolian and Semitic
+  parallels, if real, could come from contact. [verified] [Wikipedia, Linear A](../../catalog/wikipedia-linear-a.md)
+  It is a negative claim, so it stands only for as long as no affiliation is shown, and it
+  cannot be confirmed by the inscriptions alone. [inference]
+  Its structural grounds do not need sound values, but the prefix counts behind them do
+  depend on how sign-sequences are divided into words. [inference]
+  Whether it is the right reading or only the default is [open].
+properties:
+  kind: language-affiliation
+  proponent: Younger; Chadwick 1975
+  standing: "[open]"
+links:
+  - target: affiliation-anatolian.yml
+    relationship: competes-with
+  - target: ../hypothesis.ont.yml
+    relationship: instance-of

@@ -1,8 +1,10 @@
 class: sign-sequence
 label: A-SA-SA-RA-ME
 description: |
-  A five-sign sequence that recurs on stone libation tables from several sanctuaries, as part
-  of a longer repeated formula. [inference]
+  A five-sign sequence in the third position of the libation formula. Younger's table has
+  it with initial A on PK Za 11 and PR Za 1, and with initial JA on most other formula texts.
+  [verified] [Younger, religious texts](../../catalog/younger-religious-texts.md)
+  It recurs on stone libation tables from several sanctuaries. [inference]
   Whether it is a divine name, a title or an ordinary word of the formula is [open].
 properties:
   transliteration: A-SA-SA-RA-ME

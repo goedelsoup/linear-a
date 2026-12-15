@@ -1,0 +1,22 @@
+class: inscription
+label: TL Za 1
+description: |
+  A stone vessel carrying the fullest plain statement of the libation formula:
+  A-TA-I-*301-WA-JA, O-SU-QA-RE, JA-SA-SA-RA-ME, U-NA-KA-NA-SI, I-PI-NA-MA, SI-RU-TE, with
+  the last two partly restored. [verified] [Younger, religious texts](../../catalog/younger-religious-texts.md)
+  Younger uses it as the model text for the word order of the formula. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  Its findspot is not recorded here, because no catalogued source read so far names the site
+  behind the letters TL. That the vessel is a libation table is an [inference].
+properties:
+  siglum: TL Za 1
+  content: "The six-word libation formula, with JA-SA-SA-RA-ME third. [verified]"
+links:
+  - target: ../support/libation-table.yml
+    relationship: inscribed-on
+    claim_tag: inference
+  - target: ../sign-sequence/ja-sa-sa-ra-me.yml
+    relationship: attests
+    claim_tag: verified
+    source: younger-religious-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of
