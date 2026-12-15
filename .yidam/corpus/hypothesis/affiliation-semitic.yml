@@ -10,11 +10,30 @@ description: |
   discards half of what a syllabic script records. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
   Younger gives one test case: KU-NI-SU, read as Semitic "emmer wheat", behaves on HT 10,
   HT 86 and HT 95 as a name in a list and not as a commodity. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  Gordon's first paper, in 1957, starts from the vessel names written over pictures on
+  HT 31 and compares three of five with Ugaritic words. It reaches nineteen identifications,
+  of which he counts eleven as Semitic, and the rest as names or words shared around the
+  East Mediterranean. [verified] [Gordon 1957](../../catalog/gordon-notes-on-minoan-linear-a.md)
+  He calls the result a "working hypothesis", that the language is "a Semitic dialect from
+  the shores of the East Mediterranean", and says no definitive conclusion is possible
+  yet. [verified] [Gordon 1957](../../catalog/gordon-notes-on-minoan-linear-a.md)
+  He states the weakness of the method himself. Each sign covers a range of sounds, so a
+  reading alone allows several Semitic words, and "etymology without contextual support is
+  of scant value". [verified] [Gordon 1957](../../catalog/gordon-notes-on-minoan-linear-a.md)
+  He also holds that the script fits a Semitic language badly and was designed for an
+  earlier, non-Semitic one. [verified] [Gordon 1957](../../catalog/gordon-notes-on-minoan-linear-a.md)
+  All but one of the nineteen are words or names. The exception is KU-PA3-NA-TU, which he
+  reads as a feminine plural, "harness", and keeps apart from KU-PA3-NU, a personal
+  name. [verified] [Gordon 1957](../../catalog/gordon-notes-on-minoan-linear-a.md)
+  So the paper is open to both of Chadwick's objections, and its author had granted the
+  second in advance. [inference]
   Pope answered Gordon's first paper in 1958. He corrects four of Gordon's readings and
   still holds that Gordon "may be right in general conclusion". [verified] [Pope 1958](../../catalog/pope-language-of-linear-a.md)
   He looks for the grammar Chadwick later said was missing. He finds a possible plural in
   -t-, KU-PA3-NU before a single unit and KU-PA3-NA-TU before several, and a possible word
   for "and" in an initial U on HT 117 and HT 122. [verified] [Pope 1958](../../catalog/pope-language-of-linear-a.md)
+  Pope's plural joins as one word the two forms Gordon had read as a name and an unrelated
+  noun, so the two disagree about the best piece of grammar either offers. [inference]
   He weakens both himself. Three other word families he cannot explain by Semitic grammar,
   and a word for "and" of the same shape exists in Turkish and Old Iranian. [verified] [Pope 1958](../../catalog/pope-language-of-linear-a.md)
   He compares KU-NI-SU with Babylonian kunasu, a kind of wheat, on Furumark's argument from
@@ -29,7 +48,7 @@ description: |
 properties:
   kind: language-affiliation
   candidate_language: Semitic
-  proponent: Gordon, Best, as named by Chadwick 1975; Gordon 1957, as answered by Pope 1958
+  proponent: Gordon 1957; Gordon and Best, as named by Chadwick 1975
   standing: "[open]"
 links:
   - target: linear-b-values-carry-over.yml
