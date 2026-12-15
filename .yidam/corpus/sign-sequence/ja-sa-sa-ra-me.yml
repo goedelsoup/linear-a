@@ -1,0 +1,23 @@
+class: sign-sequence
+label: JA-SA-SA-RA-ME
+description: |
+  The commoner spelling of the third word of the libation formula, on IO Za 6, PS Za 2,
+  TL Za 1 and PL Zf 1 among others. It differs from A-SA-SA-RA-ME in its first sign only.
+  [verified] [Younger, religious texts](../../catalog/younger-religious-texts.md)
+  Younger suggests the initial J- or I- is a prefix, perhaps marking a dative, and notes a
+  longer form JA-SA-SA-RA-MA-NA on KN Za 10. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  What the alternation means is [open].
+properties:
+  transliteration: JA-SA-SA-RA-ME
+  sign_count: 5
+  register: religious
+links:
+  - target: ../sign-sequence/a-sa-sa-ra-me.yml
+    relationship: varies-with
+    claim_tag: verified
+    source: younger-religious-texts
+  - target: ../sign/ab-57.yml
+    relationship: composed-of
+    claim_tag: inference
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

@@ -1,0 +1,16 @@
+class: sign
+label: AB 05
+description: |
+  A syllabogram shared with Linear B, where it has the value to. That value is used here
+  as a conventional transliteration, and the sign number is held from the standard sign list
+  without a catalogued chart to check it against. [inference]
+  TO is on neither of the lists Younger reports from Godart 1984. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  Whether the sign had the same sound in Linear A is [open].
+properties:
+  designation: AB 05
+  series: AB
+  kind: syllabogram
+  conventional_value: TO
+links:
+  - target: ../sign.ont.yml
+    relationship: instance-of
