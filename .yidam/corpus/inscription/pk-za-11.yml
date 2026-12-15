@@ -4,9 +4,10 @@ description: |
   One of the longer texts of the libation formula. Younger reads it as A-TA-I-*301-WA-E,
   A-DI-KI-TE-TE and a damaged ending, PI-TE-RI, A-KO-A-NE, A-SA-SA-RA-ME,
   U-NA-RU-KA-NA-TI, I-PI-NA-MI-NA, a damaged SI-RU word and I-NA-JA-PA-QA. [verified] [Younger, religious texts](../../catalog/younger-religious-texts.md)
-  The class letters Za mark a stone vessel. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
-  That the vessel is a libation table and that PK stands for the Petsofas peak sanctuary are
-  held from general knowledge and no catalogued source has been checked for them. [inference]
+  It is a tall square libation table of serpentine, inscribed at the top on all four sides,
+  Heraklion Museum 1341, published in GORILA IV, pages 32 to 34. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger gives the findspot as "probably Petsophas", so the place is likely and not
+  certain. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
 properties:
   siglum: PK Za 11
   condition: fragmentary
@@ -17,7 +18,8 @@ links:
     claim_tag: inference
   - target: ../support/libation-table.yml
     relationship: inscribed-on
-    claim_tag: inference
+    claim_tag: verified
+    source: younger-other-texts
   - target: ../sign-sequence/a-sa-sa-ra-me.yml
     relationship: attests
     claim_tag: verified

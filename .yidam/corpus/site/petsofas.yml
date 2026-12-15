@@ -1,8 +1,11 @@
 class: site
 label: Petsofas
 description: |
-  A peak sanctuary above Palaikastro in eastern Crete. Inscribed stone libation tables from it
-  carry the PK prefix of Palaikastro in their sigla. [inference]
+  A Minoan peak sanctuary in eastern Crete, associated with the nearby town of Palaikastro.
+  The 1971 excavation found two libation tables inscribed in Linear A, dated to the
+  Neopalatial period. [verified] [Wikipedia, Petsofas](../../catalog/wikipedia-petsofas.md)
+  Inscriptions from it carry the PK prefix of Palaikastro in their sigla; Younger lists
+  PK Za 11 under Palaikastro with the findspot "probably Petsophas". [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
 properties:
   site_code: PK
   region: eastern Crete

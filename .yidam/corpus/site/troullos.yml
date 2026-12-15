@@ -1,0 +1,12 @@
+class: site
+label: Troullos
+description: |
+  The easternmost part of Minoan Archanes, in north-central Crete. It gives the prefix TL to
+  the sigla of its inscriptions. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It lies a short walk from the findspot of the Archanes tablets. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  site_code: TL
+  region: north-central Crete
+links:
+  - target: ../site.ont.yml
+    relationship: instance-of

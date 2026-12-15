@@ -1,0 +1,13 @@
+class: support
+label: Ladle
+description: |
+  A small stone ladle or scoop. TL Za 1 is one in marble, inscribed on its top and rim, and
+  Younger compares KY Za 2 for the layout of the text. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Like the libation tables it is a stone vessel, and its sigla carry the same class letters
+  Za. [inference]
+properties:
+  material: stone
+  function: "Taken to be a ritual vessel, since it carries the libation formula. [inference]"
+links:
+  - target: ../support.ont.yml
+    relationship: instance-of
