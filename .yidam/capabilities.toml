@@ -1,0 +1,15 @@
+# How often each sign occurs across attested sign-sequences, by position. Returns a table of
+# counts per sign: initial, medial and final.
+[capability.sign-frequency]
+kind   = "calculator"
+reads  = [".yidam/corpus/sign-sequence/*.yml", ".yidam/corpus/sign/*.yml"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# How evenly signs are distributed at each position in a sign-sequence. Returns entropy in
+# bits per position, using the vendored information-theory domain.
+[capability.positional-entropy]
+kind   = "calculator"
+reads  = [".yidam/corpus/sign-sequence/*.yml", ".yidam/corpus/sign/*.yml"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
