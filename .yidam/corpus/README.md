@@ -22,7 +22,8 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [affiliation-unclassified.yml](hypothesis/affiliation-unclassified.yml) | hypothesis | Minoan belongs to no known language family | 2 | 2v / 2i / 2o | — | 22 |
 | [ku-ro-semitic-cognate.yml](hypothesis/ku-ro-semitic-cognate.yml) | hypothesis | KU-RO is cognate with Semitic kl, "whole" | 4 | 1v / 1i / 2o | — | 24 |
 | [ku-ro-total.yml](hypothesis/ku-ro-total.yml) | hypothesis | KU-RO means "total" | 4 | 3v / 3i / 0o | 0v / 3i / 0o | 28 |
-| [libation-word-is-the-offering.yml](hypothesis/libation-word-is-the-offering.yml) | hypothesis | JA-SA-SA-RA-ME names the thing dedicated | 4 | 2v / 2i / 2o | — | 27 |
+| [libation-word-is-a-divine-name.yml](hypothesis/libation-word-is-a-divine-name.yml) | hypothesis | A-SA-SA-RA-ME names a goddess | 6 | 4v / 3i / 2o | — | 40 |
+| [libation-word-is-the-offering.yml](hypothesis/libation-word-is-the-offering.yml) | hypothesis | JA-SA-SA-RA-ME names the thing dedicated | 5 | 3v / 2i / 2o | — | 30 |
 | [linear-b-values-carry-over.yml](hypothesis/linear-b-values-carry-over.yml) | hypothesis | Linear B sound values carry over to Linear A | 7 | 2v / 2i / 2o | — | 31 |
 | [po-to-ku-ro-grand-total.yml](hypothesis/po-to-ku-ro-grand-total.yml) | hypothesis | PO-TO-KU-RO means "grand total" | 4 | 2v / 2i / 0o | — | 21 |
 | [ht-122.yml](inscription/ht-122.yml) | inscription | HT 122 | 5 | 4v / 0i / 1o | 4v / 0i / 0o | 32 |
@@ -36,8 +37,8 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ab-131a.yml](sign/ab-131a.yml) | sign | AB 131a | 1 | 4v / 1i / 0o | — | 20 |
 | [ab-57.yml](sign/ab-57.yml) | sign | AB 57 | 1 | 5v / 0i / 1o | — | 19 |
 | [ab-81.yml](sign/ab-81.yml) | sign | AB 81 | 1 | 5v / 0i / 1o | — | 20 |
-| [a-sa-sa-ra-me.yml](sign-sequence/a-sa-sa-ra-me.yml) | sign-sequence | A-SA-SA-RA-ME | 2 | 1v / 1i / 1o | 0v / 1i / 0o | 18 |
-| [ja-sa-sa-ra-me.yml](sign-sequence/ja-sa-sa-ra-me.yml) | sign-sequence | JA-SA-SA-RA-ME | 3 | 2v / 0i / 1o | 1v / 1i / 0o | 23 |
+| [a-sa-sa-ra-me.yml](sign-sequence/a-sa-sa-ra-me.yml) | sign-sequence | A-SA-SA-RA-ME | 2 | 2v / 0i / 1o | 1v / 0i / 0o | 20 |
+| [ja-sa-sa-ra-me.yml](sign-sequence/ja-sa-sa-ra-me.yml) | sign-sequence | JA-SA-SA-RA-ME | 3 | 3v / 0i / 1o | 2v / 0i / 0o | 26 |
 | [ku-ro.yml](sign-sequence/ku-ro.yml) | sign-sequence | KU-RO | 3 | 4v / 0i / 0o | 2v / 0i / 0o | 26 |
 | [po-to-ku-ro.yml](sign-sequence/po-to-ku-ro.yml) | sign-sequence | PO-TO-KU-RO | 6 | 2v / 0i / 1o | 1v / 4i / 0o | 30 |
 | [haghia-triada.yml](site/haghia-triada.yml) | site | Haghia Triada | 1 | 3v / 2i / 0o | — | 19 |
