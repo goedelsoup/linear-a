@@ -59,6 +59,20 @@ What Soldani argues. He transfers the Linear B sound values and admits the risk 
   sufficient. Of Finkelberg's thirteen features he accepts one, the third person ending -ti,
   and says it would show no more than an Indo-European language (note 156).
 
+- **Citations of older work**, read again on 22 December 2026 for their details.
+  - Owens 1996 is "Evidence for the Minoan Language: the Minoan Libation Formula", *Cretan
+    Studies* 5 (1996), with the page range printed as "163-20" (note 13).
+  - Facchetti 1999 is "Non-Onomastic Elements in Linear A", *Kadmos* 38 (1999). Pages 130 to 131
+    support, on combinatory grounds, the word as a dedication or offering (note 14). Pages 129 to
+    130 take a-ta-i-301-(wa-) as the god's name from its first place (note 66). Page 130 is cited
+    for i-pi-na-ma as the thing offered (note 106), and its note 59 for an earlier comparison
+    of the first word with "father" (note 77).
+  - Consani 1999 is "A/JA-SA-SA-RA-ME", in *Simposio italiano di studi egei dedicato a Luigi
+    Bernabò Brea e Giovanni Pugliese Carratelli*, edited by La Rosa, Palermo and Vagnetti, Rome
+    1999, cited at page 247 for the endings -me and -ma-na (note 121).
+  - Consani 1998, the article this corpus holds, is cited as weakening the goddess reading on
+    combinatory grounds (note 12).
+
 ## What it does not establish
 
 That the recurring word is Lycian, or that the language is Anatolian. He says neither is
