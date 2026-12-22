@@ -70,10 +70,31 @@ description: |
   Duhoux's own review of the book, in 2016, praises its caution about the language. [verified] [Duhoux 2016](../../catalog/duhoux-review-of-davis.md)
   Neither review mentions the word order or this word, so neither supports nor answers the
   positional argument. [inference]
-  It excludes the reading of the word as a goddess's name. Which of the two holds is [open].
+  Rosen's thesis of 2026 reports Davis's article of 2013 with page numbers. As she gives it,
+  several complete texts hold only the first three words. The first is a verb on the root I-*301,
+  "give", the second may be a name, and so the third is the direct object, most likely a word for
+  offering (pages 38 to 40). [verified] [Rosen 2026](../../catalog/rosen-cups-jars-and-cult.md)
+  She reports that he also argues from SY Za 2, where he reads the sign for olives in the place
+  where the word would stand (pages 40 to 41). [verified] [Rosen 2026](../../catalog/rosen-cups-jars-and-cult.md)
+  So Davis's case is not position alone. It also leans on the disputed sign on SY Za 2, the text
+  Consani uses. This is her report of him, and his article has still not been read. [inference]
+  She answers that no other text puts a commodity in the word's place, that the sign may be RE as
+  Witczak and Zawiasa read it, and that the tables from Kato Syme are early and unlike the
+  rest. [verified] [Rosen 2026](../../catalog/rosen-cups-jars-and-cult.md)
+  Following Thomas, she says the direct object may be an affix on the verb. The three words could
+  then mean "X gives this to (J)asasarame", and she calls verb-first order and a deity's name not
+  mutually exclusive. [verified] [Rosen 2026](../../catalog/rosen-cups-jars-and-cult.md)
+  If that holds, position shows only that the word goes with the verb, as the thing given or as
+  the one given to. Davis's choice between them then rests on SY Za 2. [inference]
+  She does not test this. She names no mark of the recipient on the word, and her thesis is a
+  master's thesis that takes its texts from Younger's website. [inference]
+  She cites Facchetti 1999 as "Non-onomastic Elements in Linear A", Kadmos 38, page 130, for the
+  meaning "sacred boon or homage". [verified] [Rosen 2026](../../catalog/rosen-cups-jars-and-cult.md)
+  That paper has not been read, and the citation is hers. [inference]
+  This reading excludes a goddess's name. The word order behind it may not. Which of the two holds is [open].
 properties:
   kind: lexical-reading
-  proponent: Brent Davis, as summarized by Younger; Finkelberg 1990, as altar; Soldani 2012, as gift or offering; Consani 2021, as a mark of belonging
+  proponent: Brent Davis, as summarized by Younger; Finkelberg 1990, as altar; Soldani 2012, as gift or offering; Consani 2021, as a mark of belonging; Facchetti 1999, as sacred boon or homage, as reported by Rosen
   standing: "[open]"
 links:
   - target: ../sign-sequence/ja-sa-sa-ra-me.yml
