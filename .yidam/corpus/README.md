@@ -19,12 +19,12 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 |---|---|---|---|---|---|---|
 | [affiliation-anatolian.yml](hypothesis/affiliation-anatolian.yml) | hypothesis | Minoan is an Anatolian language | 5 | 12v / 6i / 2o | — | 78 |
 | [affiliation-semitic.yml](hypothesis/affiliation-semitic.yml) | hypothesis | Minoan is a Semitic language | 3 | 30v / 10i / 2o | — | 126 |
-| [affiliation-unclassified.yml](hypothesis/affiliation-unclassified.yml) | hypothesis | Minoan belongs to no known language family | 2 | 11v / 6i / 2o | — | 57 |
+| [affiliation-unclassified.yml](hypothesis/affiliation-unclassified.yml) | hypothesis | Minoan belongs to no known language family | 8 | 13v / 8i / 2o | — | 80 |
 | [ku-ro-semitic-cognate.yml](hypothesis/ku-ro-semitic-cognate.yml) | hypothesis | KU-RO is cognate with Semitic kl, "whole" | 4 | 12v / 4i / 2o | — | 62 |
 | [ku-ro-total.yml](hypothesis/ku-ro-total.yml) | hypothesis | KU-RO means "total" | 4 | 8v / 5i / 0o | 0v / 3i / 0o | 45 |
-| [libation-word-is-a-divine-name.yml](hypothesis/libation-word-is-a-divine-name.yml) | hypothesis | A-SA-SA-RA-ME names a goddess | 7 | 32v / 21i / 2o | — | 157 |
-| [libation-word-is-a-verb.yml](hypothesis/libation-word-is-a-verb.yml) | hypothesis | The libation word is an Akkadian verb, "sets aright" | 7 | 8v / 8i / 2o | — | 57 |
-| [libation-word-is-the-offering.yml](hypothesis/libation-word-is-the-offering.yml) | hypothesis | JA-SA-SA-RA-ME names the thing dedicated | 6 | 25v / 16i / 2o | — | 111 |
+| [libation-word-is-a-divine-name.yml](hypothesis/libation-word-is-a-divine-name.yml) | hypothesis | A-SA-SA-RA-ME names a goddess | 11 | 33v / 24i / 2o | — | 174 |
+| [libation-word-is-a-verb.yml](hypothesis/libation-word-is-a-verb.yml) | hypothesis | The libation word is an Akkadian verb, "sets aright" | 9 | 9v / 9i / 2o | — | 66 |
+| [libation-word-is-the-offering.yml](hypothesis/libation-word-is-the-offering.yml) | hypothesis | JA-SA-SA-RA-ME names the thing dedicated | 20 | 31v / 24i / 2o | — | 179 |
 | [linear-b-values-carry-over.yml](hypothesis/linear-b-values-carry-over.yml) | hypothesis | Linear B sound values carry over to Linear A | 7 | 14v / 9i / 2o | — | 85 |
 | [po-to-ku-ro-grand-total.yml](hypothesis/po-to-ku-ro-grand-total.yml) | hypothesis | PO-TO-KU-RO means "grand total" | 4 | 5v / 4i / 0o | — | 33 |
 | [ap-za-2.yml](inscription/ap-za-2.yml) | inscription | AP Za 2 | 4 | 4v / 1i / 0o | 3v / 0i / 0o | 30 |

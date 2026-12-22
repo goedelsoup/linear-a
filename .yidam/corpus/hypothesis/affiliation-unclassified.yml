@@ -45,6 +45,17 @@ description: |
   So the order is argued from the formula alone, which Consani doubts can show basic word order,
   and Davis's own count of texts is still unread. A second verb in the same place is a small
   point in favour of a real pattern, on one damaged text. [inference]
+  A count on the 26 libation texts held here finds the order of the formula regular. The I-*301
+  word is first on all 10 texts where it stands with no break before it, and the JA-SA-SA-RA
+  word always follows it, usually third. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  That shows a fixed order of slots. It does not show that the first slot is a verb, which still
+  rests on the affixes, and a formula's order need not be the language's basic order, as Consani
+  says. [inference]
+  A word with the same opening signs, A-TA-I-*301-DE-KA, begins the second line of the wine
+  pithos ZA Zb 3, after two other words and a number. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  If that is the same root, it is the one sight of it outside the formula, and there it is not
+  the first word of the text as the later page reads it. Younger's older page gives that line
+  first, so the pithos does not settle the order either way. [inference]
   Whether it is the right reading or only the default is [open].
 properties:
   kind: language-affiliation
@@ -53,5 +64,17 @@ properties:
 links:
   - target: affiliation-anatolian.yml
     relationship: competes-with
+  - target: ../inscription/za-zb-3.yml
+    relationship: rests-on
+  - target: ../inscription/sy-za-1.yml
+    relationship: rests-on
+  - target: ../inscription/sy-za-3.yml
+    relationship: rests-on
+  - target: ../inscription/sy-za-8.yml
+    relationship: rests-on
+  - target: ../inscription/io-za-7.yml
+    relationship: rests-on
+  - target: ../inscription/pk-za-12.yml
+    relationship: rests-on
   - target: ../hypothesis.ont.yml
     relationship: instance-of
