@@ -41,8 +41,8 @@ description: |
   Pope's argument itself has not been read. The article is behind the publisher's paywall,
   DOI 10.1111/j.2041-5370.1961.tb00644.x, and no archived copy was found. [inference]
   The same authors say the formula possibly holds the names of the deities receiving the
-  offering, without saying which word that is, and that the word standing alone on two
-  objects "might support" reading it as the thing offered. [verified] [Ferrara, Montecchi and Valério 2021](../../catalog/ferrara-archanes-formula.md)
+  offering, without saying which word that is, and that the word standing on two
+  objects without the rest of the formula "might support" reading it as the thing offered. [verified] [Ferrara, Montecchi and Valério 2021](../../catalog/ferrara-archanes-formula.md)
   The reading needs the Linear B sound values to hold, since it rests on the sound of the
   word, and each form of it would be evidence for the language it draws the name from. [inference]
   Chadwick's survey of 1959 gives Palmer's argument at one remove, citing the Philological
@@ -55,7 +55,7 @@ description: |
   the dedication or the name of the deity, and says that its standing alone once strongly
   supports the name. [verified] [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md)
   He counts it as a single piece of evidence and asks for five or six like it. [verified] [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md)
-  So the word standing alone has been read both ways. Chadwick takes it as support for a
+  So the word standing apart from the formula has been read both ways. Chadwick takes it as support for a
   name, and Ferrara, Montecchi and Valério as possible support for the thing offered. The
   observation does not decide between them. [inference]
   Palmer's paper is still unread here, and what is known of its argument is Chadwick's
@@ -78,7 +78,17 @@ description: |
   word, and Ferrara, Montecchi and Valério conclude that the match is weak. [verified] [Ferrara, Montecchi and Valério 2021](../../catalog/ferrara-archanes-formula.md)
   Two words could also be a name with an epithet, so the division alone would not exclude a
   deity. [inference]
-  Grumach 1968 has not been read, and Pope's argument is still known here only by report. [inference]
+  They confirm the division itself on the seals. The two groups stand on separate faces or are
+  parted by a line, and the first is also found without the second. In Linear A the signs always
+  form one group. [verified] [Ferrara, Montecchi and Valério 2021](../../catalog/ferrara-archanes-formula.md)
+  So Grumach's premise holds for the seals. It reaches the vessels only through an equation in
+  which, on their account, the last two of the five signs do not match. [inference]
+  They also stress that the Linear A word is never found on its own on an intact inscription. [verified] [Ferrara, Montecchi and Valério 2021](../../catalog/ferrara-archanes-formula.md)
+  That bears on Chadwick, who prefers a name because the word once stands alone. Which text he
+  had in mind is not recorded here. [inference]
+  Grumach 1968 has not been read. It is Kadmos 7, pages 7 to 26, DOI 10.1515/kadmos-1968-0103,
+  sold by the publisher, and no open copy was found. Pope's argument is still known here only by
+  report. [inference]
   Whether the word is a name is [open].
 properties:
   kind: lexical-reading
