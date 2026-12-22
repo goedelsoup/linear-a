@@ -60,11 +60,11 @@ links:
     relationship: depends-on
   - target: ../inscription/tl-za-1.yml
     relationship: rests-on
-    claim_tag: verified
+    claim_tag: inference
     source: finkelberg-libation-vessels
   - target: ../inscription/pk-za-11.yml
     relationship: rests-on
-    claim_tag: verified
+    claim_tag: inference
     source: finkelberg-libation-vessels
   - target: affiliation-semitic.yml
     relationship: competes-with
