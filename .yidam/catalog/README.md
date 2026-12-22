@@ -28,6 +28,7 @@ Fields per entry: entry, type, description, whether it was obtained, its artifac
 | [sigla-home.md](sigla-home.md) | database | The front page of the SigLA database, recording its address, authors and licence. | yes | 1 | 0 | 0 |
 | [sigla-ht-13.md](sigla-ht-13.md) | database | The SigLA record of tablet HT 13, with its dimensions, period and a sign-by-sign reading. | yes | 1 | 3 | 0 |
 | [sigla-sign-list.md](sigla-sign-list.md) | database | The sign list of the SigLA palaeographical database, giving each Linear A sign its number and conventional reading. | yes | 1 | 8 | 0 |
+| [soldani-libation-formula.md](soldani-libation-formula.md) | document | A 2012 article in Italian in Pasiphae VI that reads the libation formula as a prayer to a male sky god. It takes the recurring word as gift or offering, compares it with Lycian, and rejects the goddess reading. | yes | 1 | 3 | 0 |
 | [thomas-libation-formula-morphology.md](thomas-libation-formula-morphology.md) | document | A 2020 Kadmos article on the grammar of the libation formula, which names who proposed the deity reading of its third word and argues against it. | yes | 1 | 2 | 0 |
 | [unicode-n3973-linear-a-proposal.md](unicode-n3973-linear-a-proposal.md) | standard | The 2010 proposal that defined the Linear A Unicode block, with a code chart naming every sign by its GORILA number. | yes | 1 | 7 | 0 |
 | [wikipedia-linear-a.md](wikipedia-linear-a.md) | document | The English Wikipedia article on Linear A, at one pinned revision. | yes | 1 | 3 | 0 |

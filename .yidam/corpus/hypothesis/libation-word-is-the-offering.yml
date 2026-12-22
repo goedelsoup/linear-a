@@ -32,10 +32,21 @@ description: |
   Finkelberg reads that sign as the syllable RE, the end of a word, against the editors of
   GORILA. [verified] [Finkelberg 1990](../../catalog/finkelberg-libation-vessels.md)
   So that support depends on a disputed sign. [inference]
+  Soldani takes the word as "gift, offering", said of the thing's status and not as a name for
+  the vessel. He rejects "altar", because the word stands on objects that are not altars and
+  the seals divide it into two words. [verified] [Soldani 2012](../../catalog/soldani-libation-formula.md)
+  He compares slâma-, "gift, offering", in Lycian B, by way of a form *slamen that would fit
+  both sa-ra-me on the vessels and his own reading sa-me-ne on a seal impression. He calls
+  that line hypothetical and allows that the two may be different words. [verified] [Soldani 2012](../../catalog/soldani-libation-formula.md)
+  Ferrara, Montecchi and Valério conclude that the match between the seal word and the Linear
+  A word is weak. [verified] [Ferrara, Montecchi and Valério 2021](../../catalog/ferrara-archanes-formula.md)
+  So the Lycian comparison stands on a link that is itself in doubt. The meaning "offering"
+  does not need it, since the positional argument reaches that meaning without sounds. [inference]
+  He too reads the disputed sign on SY Za 2 as RE and not as olives. [verified] [Soldani 2012](../../catalog/soldani-libation-formula.md)
   It excludes the reading of the word as a goddess's name. Which of the two holds is [open].
 properties:
   kind: lexical-reading
-  proponent: Brent Davis, as summarized by Younger; Finkelberg 1990, as altar
+  proponent: Brent Davis, as summarized by Younger; Finkelberg 1990, as altar; Soldani 2012, as gift or offering
   standing: "[open]"
 links:
   - target: ../sign-sequence/ja-sa-sa-ra-me.yml
