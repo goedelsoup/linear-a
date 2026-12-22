@@ -1,6 +1,6 @@
 ---
 name: Woudhuizen, Documents in Minoan Luwian, Semitic, and Pelasgian
-description: A 2016 monograph offering its own decipherment of the Cretan scripts, read here for what it reports Platon and Palmer to have said of the libation word.
+description: A 2016 monograph offering its own decipherment of the Cretan scripts, read here for what it reports Platon and Palmer to have said of the libation word, and for its rejection of Finkelberg's Lycian reading.
 type: document
 obtained: true
 retrieved: 2026-12-15
@@ -30,7 +30,8 @@ Semitic "oh Asherah!".
 
 The Wayback Machine capture of 3 March 2022, 8,814,876 bytes, converted to text with
 pdftotext. The passages on the libation word in sections I and II, the table of divine
-names, and the bibliography entries for Palmer, Platon, Pope and Owens were read. The
+names, the bibliography entries for Palmer, Platon, Pope and Owens, and the criticism of
+Finkelberg on page 229 were read. The
 2026 capture is cut off at 5 MB and cannot be opened.
 
 ## What it establishes
@@ -41,6 +42,12 @@ Athenaeum 36, pages 137 to 139, and again in 1968, compared the word to Hittite
 "my lady", supposing a Luwian form of the Hittite word. It also gives Woudhuizen's
 objection to Palmer, that Anatolian h is written with k or q in the Cretan linear
 scripts, and his list of where the word occurs.
+
+On page 229 he gives his reasons for rejecting Finkelberg's reading of the formula through
+Lycian. The first person reflexive in Luwian is -mi and not -ti. No Luwian dialect has an
+enclitic conjunction of the shape -tV. Punctuation shows that the final -me of the libation
+word is a suffix, so it cannot be compared to Lycian hrmmâ. "Altar" makes no sense on the
+earlier seals from graves. She offers no parallels for the names she supposes.
 
 ## What it does not establish
 

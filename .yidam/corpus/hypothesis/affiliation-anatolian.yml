@@ -25,15 +25,47 @@ description: |
   So in 1959, as Chadwick reports it, the Anatolian case for the language rested on one
   word of the libation formula, and it was no stronger than the divine-name reading of
   that word. [inference]
+  Finkelberg in 1990 widens the case from one word to a grammar. She compares the string of
+  short elements after the first word of the libation formula to the chain of particles that
+  opens an Anatolian sentence, and finds verb endings in -ti and -ka and a verb adi, "makes".
+  She lists thirteen features and sets them beside six Anatolian languages. [verified] [Finkelberg 1990](../../catalog/finkelberg-libation-vessels.md)
+  She concludes that the language is the direct ancestor of Lycian or a close relative of it.
+  Luwian proper is excluded, chiefly because it has no vowel e and Linear A does. This
+  would bear out Palmer in outline, though she calls his Luwian reading of KN Za 10
+  untenable. [verified] [Finkelberg 1990](../../catalog/finkelberg-libation-vessels.md)
+  So the statement that the case rests on one word holds for 1959 and not for 1990. Her
+  argument is also an answer in kind to Chadwick's demand for inflexional forms, though she
+  does not say it is addressed to him. [inference]
+  The answer is weaker than the count of thirteen suggests. She identifies the verb endings
+  "following the tentative assumption" that the language is Anatolian. [verified] [Finkelberg 1990](../../catalog/finkelberg-libation-vessels.md)
+  Most of the features are one syllable long, the conjunction is a sign whose sound is
+  unknown, and Lycian is attested about a millennium later. The features also share texts and
+  word divisions, so they are not thirteen independent pieces. No rate is given for how often
+  an unrelated language would match as well. [inference]
+  Woudhuizen, who also reads some Linear A as Luwian, says her approach "fails". Among his
+  reasons, the Luwian first person reflexive is -mi and not -ti, and no Luwian dialect has an
+  enclitic conjunction of the shape -tV. [verified] [Woudhuizen 2016](../../catalog/woudhuizen-minoan-luwian-semitic.md)
+  The first objection bears on IO Za 6, where she takes -ti as "for myself" beside a first
+  person verb. The second assumes a value for sign *301 that she does not give it. [inference]
+  So two supporters of an Anatolian reading do not agree on the analysis of the same
+  formula. [inference]
   Whether any Anatolian reading survives those objections is [open].
 properties:
   kind: language-affiliation
-  candidate_language: Luwian
-  proponent: Palmer, Meriggi, as named by Chadwick 1975
+  candidate_language: Luwian; Lycian or a close relative of it in Finkelberg 1990
+  proponent: Palmer, Meriggi, as named by Chadwick 1975; Finkelberg 1990
   standing: "[open]"
 links:
   - target: linear-b-values-carry-over.yml
     relationship: depends-on
+  - target: ../inscription/tl-za-1.yml
+    relationship: rests-on
+    claim_tag: inference
+    source: finkelberg-libation-vessels
+  - target: ../inscription/pk-za-11.yml
+    relationship: rests-on
+    claim_tag: inference
+    source: finkelberg-libation-vessels
   - target: affiliation-semitic.yml
     relationship: competes-with
   - target: ../hypothesis.ont.yml
