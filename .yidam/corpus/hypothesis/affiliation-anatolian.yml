@@ -49,11 +49,21 @@ description: |
   person verb. The second assumes a value for sign *301 that she does not give it. [inference]
   So two supporters of an Anatolian reading do not agree on the analysis of the same
   formula. [inference]
+  Soldani in 2012 also favours Lycian, and accepts only one of Finkelberg's thirteen features,
+  the third person ending -ti. He says it would show no more than an Indo-European
+  language. [verified] [Soldani 2012](../../catalog/soldani-libation-formula.md)
+  His own case is the likeness of the recurring word to a Lycian word for "gift", a neuter
+  noun i-pi-na-ma, and a verb with endings -mi, -si and -ti. He leans mostly on the ancient
+  tradition that the Lycians came from Crete, and calls the linguistic evidence scarce and
+  not sufficient. [verified] [Soldani 2012](../../catalog/soldani-libation-formula.md)
+  So most of Finkelberg's grammar did not persuade even a writer who favours her conclusion.
+  The two agree on Lycian while disagreeing on the first word, on the recurring word and on
+  most of the grammar, so the later article does not confirm the earlier one. [inference]
   Whether any Anatolian reading survives those objections is [open].
 properties:
   kind: language-affiliation
-  candidate_language: Luwian; Lycian or a close relative of it in Finkelberg 1990
-  proponent: Palmer, Meriggi, as named by Chadwick 1975; Finkelberg 1990
+  candidate_language: Luwian; Lycian or a close relative of it in Finkelberg 1990; Lycian in Soldani 2012
+  proponent: Palmer, Meriggi, as named by Chadwick 1975; Finkelberg 1990; Soldani 2012
   standing: "[open]"
 links:
   - target: linear-b-values-carry-over.yml
