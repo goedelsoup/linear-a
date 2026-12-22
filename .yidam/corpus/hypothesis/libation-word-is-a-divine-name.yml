@@ -116,11 +116,29 @@ description: |
   Grumach 1968 has not been read. It is Kadmos 7, pages 7 to 26, DOI 10.1515/kadmos-1968-0103,
   sold by the publisher, and no open copy was found. Pope's argument is still known here only by
   report. [inference]
+  Rosen's thesis of 2026 argues for a deity from the objects and not from the sound of the word.
+  It is the only word of the formula found apart from the rest, on the conical cup PK Za 4 and the
+  cup KH Zc 106. It stands on a clay figurine, PO Zc 1, and on the silver pin PL Zf 1, and she
+  compares Hittite texts that name a "cup of the god". [verified] [Rosen 2026](../../catalog/rosen-cups-jars-and-cult.md)
+  She gives the two cups as A-SA-SA-RA-[ and ]SA-SA-RA-ME, and reports that Pope in 1961 called
+  the restoration of PK Za 4 not certain. [verified] [Rosen 2026](../../catalog/rosen-cups-jars-and-cult.md)
+  Both are broken, so they do not answer Ferrara, Montecchi and Valério, who say the word never
+  stands alone on an intact inscription. PK Za 4 may be the text Chadwick meant. [inference]
+  Her verdict is that neither reading can be ruled out. PK Za 4 seems to her to favour the deity,
+  and her conclusions say the evidence supports the goddess. [verified] [Rosen 2026](../../catalog/rosen-cups-jars-and-cult.md)
+  She meets the word-order argument by making the word the one given to, with the thing given as
+  an affix on the verb. [verified] [Rosen 2026](../../catalog/rosen-cups-jars-and-cult.md)
+  That does not meet Thomas's objection that the word lacks the prefix "to" on PK Za 11 and
+  PR Za 1. In the pages read she does not say how the recipient is marked. [inference]
+  She says Xanthoudides first proposed the goddess, before the script was transliterated, and
+  cites him through Zadka's survey. [verified] [Rosen 2026](../../catalog/rosen-cups-jars-and-cult.md)
+  That puts the reading decades before Palmer and Platon, at third hand. Neither Xanthoudides nor
+  Zadka has been read, and the year is not recorded here. [inference]
   Whether the word is a name is [open].
 properties:
   kind: lexical-reading
   candidate_language: Semitic where the name is Asherah or Astarte; Anatolian where it is a title meaning my lady
-  proponent: Platon 1958 and Palmer 1958, as reported by Woudhuizen and Thomas; Owens 1996, as reported by Ridderstad; Woudhuizen 2016
+  proponent: Platon 1958 and Palmer 1958, as reported by Woudhuizen and Thomas; Owens 1996, as reported by Ridderstad; Woudhuizen 2016; Rosen 2026, from the objects that carry the word; Xanthoudides, as reported by Rosen
   standing: "[open]"
 links:
   - target: ../sign-sequence/a-sa-sa-ra-me.yml
