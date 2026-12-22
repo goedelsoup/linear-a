@@ -1,0 +1,29 @@
+class: inscription
+label: PR Za 1
+description: |
+  A box of poros limestone from House B at Prassa, Heraklion Museum 2444, published in GORILA IV,
+  pages 46 to 49. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It reads TA-NA-SU-TE[ ]-KE on side a, SE-TO-I-JA on side b and A-SA-SA-RA-ME on side c.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  The text has three words, one to a side, with A-SA-SA-RA-ME last and none of the closing
+  words. [inference]
+properties:
+  siglum: PR Za 1
+  period: MM IIIB-LM IA
+  condition: fragmentary
+  content: "TA-NA-SU-TE[ ]-KE / SE-TO-I-JA / A-SA-SA-RA-ME. [verified]"
+links:
+  - target: ../site/prassa.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/box.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/a-sa-sa-ra-me.yml
+    relationship: attests
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

@@ -1,0 +1,27 @@
+class: inscription
+label: IO Za 16
+description: |
+  A square libation table of red-orange serpentine, Heraklion Museum 5317. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Side a reads sign *123, a divider and JA-SA-SA-RA-. Side b reads -ME, a divider and
+  U-NA-RU-KA[-NA-SI. Younger identifies *123 as the logogram AROM. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  A logogram stands directly before JA-SA-SA-RA-ME here, where other texts have a name.
+  [inference]
+properties:
+  siglum: IO Za 16
+  condition: fragmentary
+  content: "] *123 • JA-SA-SA-RA- / -ME • U-NA-RU-KA[-NA-SI. [verified]"
+links:
+  - target: ../site/iouktas.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/libation-table.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/ja-sa-sa-ra-me.yml
+    relationship: attests
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

@@ -28,17 +28,23 @@ findspot and reading. The page says it was last updated on 1 August 2023.
 ## What was read
 
 The Wayback Machine capture of 3 November 2023, as HTML. The entries for PK Za 11 and
-TL Za 1 were read. The rest was searched and not read through.
+TL Za 1 were read first. On 22 December 2026 the entries for the other texts in Younger's
+libation-formula table were read: AP Za 1 and 2, IO Za 2 to 16 and IO Zb 10, KN Za 10, KO Za 1,
+MA Zb 8, PK Za 4, 8, 12, 14, 15, 17 and 18, PL Zf 1, POR Zc 1, PR Za 1, PS Za 2, SY Za 1 to 12,
+VRY Za 1 and ZA Zb 3. The rest was searched and not read through.
 
 ## What it establishes
 
 Younger's statement of what each object is and where it was found, and his reading of it.
-For PK Za 11 the findspot is hedged: "probably Petsophas".
+For PK Za 11 the findspot is hedged: "probably Petsophas". Each text is given line by line,
+or side by side, in the order it is written on the object, with word dividers marked. That
+makes it the source for word order.
 
 ## What it does not establish
 
-The findspots at first hand. They come from GORILA and the excavation reports, which have
-not been catalogued.
+The findspots or the readings at first hand. They come from GORILA and the excavation
+reports, which have not been catalogued. For the Syme texts after SY Za 3 Younger says the
+transliteration is his own, made from Olivier's drawings and sign numbers.
 
 ## What else it holds, unread
 
@@ -48,6 +54,9 @@ them.
 ## Defects
 
 The transcription is laid out in HTML tables, and column alignment is lost in plain text.
+The entry for PS Za 2 is cut about in the capture's markup, so the first line of that text
+reads only as "]-RE-I-KE" after a gap. The entry for SY Za 4 prints its date as "IIIB-LM IA",
+with the "MM" missing.
 
 ## Access constraints
 

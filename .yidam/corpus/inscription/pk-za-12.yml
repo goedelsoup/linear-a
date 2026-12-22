@@ -1,0 +1,29 @@
+class: inscription
+label: PK Za 12
+description: |
+  A round libation table of serpentine, Heraklion Museum 942, published in GORILA IV, pages 35
+  to 38. Younger gives the findspot as "probably Petsophas". [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Side a reads A-TA-I-*301-WA-JA and A-DI-KI-TE-[. Side b has ]SI-[ and ]RA-ME[ among gaps.
+  Side c reads ]A-[ ]-NE and U-NA-RU-KA[ ]JA-SI. Side d reads A-PA-DU-PA-[ and a last word
+  ending JA-PA-QA that turns the corner back onto side a. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger's table restores ]RA-ME[ as JA-SA-SA-RA-ME. [verified] [Younger, religious texts](../../catalog/younger-religious-texts.md)
+  The first sign of that word is lost, so the text does not show whether it began with JA or
+  with A. [inference]
+properties:
+  siglum: PK Za 12
+  condition: fragmentary
+  content: "A-TA-I-*301-WA-JA • A-DI-KI-TE-[ / ]SI-[ ]RA-ME[ / ]A-[ ]-NE • U-NA-RU-KA[ ]JA-SI • / A-PA-DU-PA-[ ]JA[ ]JA-PA-QA. [verified]"
+links:
+  - target: ../site/petsofas.yml
+    relationship: found-at
+    claim_tag: inference
+  - target: ../support/libation-table.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/a-ta-i-301-wa-ja.yml
+    relationship: attests
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

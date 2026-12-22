@@ -1,0 +1,30 @@
+class: inscription
+label: VRY Za 1
+description: |
+  A square libation table of serpentine, Rethymnon Museum 685, published in GORILA IV, page 61.
+  It is written right to left on the top of the rim. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Side a reads ]I-PI-NA-MA and side b reads SI-RU-TE, a divider and a break. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  A divider follows SI-RU-TE, so something may have come after it. [inference]
+properties:
+  siglum: VRY Za 1
+  condition: fragmentary
+  content: "]I-PI-NA-MA / SI-RU-TE • [. [verified]"
+links:
+  - target: ../site/vrysinas.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/libation-table.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/i-pi-na-ma.yml
+    relationship: attests
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/si-ru-te.yml
+    relationship: attests
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

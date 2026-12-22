@@ -1,0 +1,15 @@
+class: sign-sequence
+label: SI-RU-TE
+description: |
+  The sixth word of the libation formula in Younger's table. [verified] [Younger, religious texts](../../catalog/younger-religious-texts.md)
+  It is not always the last word. On IO Za 2 two more words follow it, and on PK Za 11
+  I-NA-JA-PA-QA follows the damaged SI-RU word. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  An edge to this word is tagged inference where part of it is restored.
+  What it means is [open].
+properties:
+  transliteration: "SI-RU-TE"
+  sign_count: 3
+  register: religious
+links:
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

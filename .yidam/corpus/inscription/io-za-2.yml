@@ -1,0 +1,44 @@
+class: inscription
+label: IO Za 2
+description: |
+  A square libation table of serpentine, Heraklion Museum 3557, published in GORILA V, pages 18
+  to 19. Its rim has 24 facets, and line 1 runs all the way round with one sign in each.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Line 1 reads A-TA-I-*301-WA-JA, JA-DI-KI-TU, JA-SA-SA-RA[-ME, U-NA-KA-NA-]SI, I-PI-NA-MA.
+  Line 2 reads SI-RU-TE, TA-NA-RA-TE-U-TI-NU and a word beginning I-DA. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  The count of facets fixes how many signs are lost, so the restored words are close to
+  certain. [inference]
+  Two words follow SI-RU-TE, so the formula does not end there on this table. [inference]
+properties:
+  siglum: IO Za 2
+  condition: fragmentary
+  content: "A-TA-I-*301-WA-JA • JA-DI-KI-TU • JA-SA-SA-RA[-ME • U-NA-KA-NA-]SI • I-PI-NA-MA / SI-RU-TE • TA-NA-RA-TE-U-TI-NU • I-DA-[. [verified]"
+links:
+  - target: ../site/iouktas.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/libation-table.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/a-ta-i-301-wa-ja.yml
+    relationship: attests
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/ja-sa-sa-ra-me.yml
+    relationship: attests
+    claim_tag: inference
+  - target: ../sign-sequence/u-na-ka-na-si.yml
+    relationship: attests
+    claim_tag: inference
+  - target: ../sign-sequence/i-pi-na-ma.yml
+    relationship: attests
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/si-ru-te.yml
+    relationship: attests
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

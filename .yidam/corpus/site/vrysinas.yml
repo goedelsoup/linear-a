@@ -1,0 +1,9 @@
+class: site
+label: Vrysinas
+description: |
+  Younger lists VRY Za 1 under Vrysinas and gives no findspot within the site. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  site_code: VRY
+links:
+  - target: ../site.ont.yml
+    relationship: instance-of

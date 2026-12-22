@@ -1,0 +1,10 @@
+class: support
+label: Jar
+description: |
+  A stone jar. AP Za 2 is a cylindrical one in serpentine. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  material: stone
+  function: "Taken to be a ritual vessel, since AP Za 2 carries words of the libation formula. [inference]"
+links:
+  - target: ../support.ont.yml
+    relationship: instance-of

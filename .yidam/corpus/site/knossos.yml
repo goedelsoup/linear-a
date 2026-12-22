@@ -1,0 +1,10 @@
+class: site
+label: Knossos
+description: |
+  Younger lists the texts with the prefix KN under Knossos. KN Za 10 comes from the House of the
+  Frescoes there. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  site_code: KN
+links:
+  - target: ../site.ont.yml
+    relationship: instance-of

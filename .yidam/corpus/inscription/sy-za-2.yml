@@ -1,0 +1,35 @@
+class: inscription
+label: SY Za 2
+description: |
+  A square libation table from room 8 of Building U, Heraklion Museum 3429, published in GORILA
+  V, pages 64 to 65. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Side a reads A-TA-I-*301-WA-JA, JA-SU-MA-TU and the olive logogram. Side b reads U-NA-KA-NA-SI
+  and the oil logogram. Side c is blank and side d reads A-JA. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger calls the formula curtailed: it leaves out JA-SA-SA-RA-ME, perhaps replaced by A-JA,
+  and the last three words. He takes the text as a blend of a record and the formula.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger marks no break, so the text is taken as whole. [inference]
+properties:
+  siglum: SY Za 2
+  period: MM IIIB-LM I
+  condition: complete
+  content: "A-TA-I-*301-WA-JA • JA-SU-MA-TU OLIV • / U-NA-KA-NA-SI OLE / vacat / A-JA. [verified]"
+links:
+  - target: ../site/syme.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/libation-table.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/a-ta-i-301-wa-ja.yml
+    relationship: attests
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/u-na-ka-na-si.yml
+    relationship: attests
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

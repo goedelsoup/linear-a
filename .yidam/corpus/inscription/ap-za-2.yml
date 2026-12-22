@@ -1,0 +1,30 @@
+class: inscription
+label: AP Za 2
+description: |
+  A cylindrical jar of serpentine from the villa at Apodoulou, Heraklion Museum 2479+2480,
+  published in GORILA IV, pages 4 to 5. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Line 1 reads ]NA-SI, I-PI-NA-MA, a gap of about six signs, then ]I-KU-PA3-NA-TU-NA-TE. Line 2
+  reads ]PI-MI-NA-TE, I-NA-JA-RE-TA[ and a word ending in -QA. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger's table takes ]NA-SI as the end of U-NA-KA-NA-SI. [verified] [Younger, religious texts](../../catalog/younger-religious-texts.md)
+  The text runs on after I-PI-NA-MA with words the formula does not have elsewhere, and no
+  SI-RU-TE is read. [inference]
+properties:
+  siglum: AP Za 2
+  period: MM III-LM I
+  condition: fragmentary
+  content: "]NA-SI • I-PI-NA-MA [gap] ]I-KU-PA3-NA-TU-NA-TE / ]PI-MI-NA-TE • I-NA-JA-RE-TA[ ]-QA. [verified]"
+links:
+  - target: ../site/apodoulou.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/jar.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/i-pi-na-ma.yml
+    relationship: attests
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

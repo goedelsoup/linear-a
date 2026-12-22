@@ -1,0 +1,16 @@
+class: sign-sequence
+label: I-PI-NA-MA
+description: |
+  The fifth word of the libation formula in Younger's table, with the longer form I-PI-NA-MI-NA
+  on PK Za 11. [verified] [Younger, religious texts](../../catalog/younger-religious-texts.md)
+  It is followed by SI-RU-TE wherever the next word survives: on IO Za 2, IO Za 15, KO Za 1,
+  TL Za 1 and VRY Za 1. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  An edge to this word is tagged inference where part of it is restored.
+  What it means is [open].
+properties:
+  transliteration: "I-PI-NA-MA"
+  sign_count: 4
+  register: religious
+links:
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

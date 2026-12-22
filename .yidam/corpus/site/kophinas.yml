@@ -1,0 +1,10 @@
+class: site
+label: Kophinas
+description: |
+  Younger lists KO Za 1 under Kophinas and calls it a chance find, so nothing is recorded about
+  where on the site it lay. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  site_code: KO
+links:
+  - target: ../site.ont.yml
+    relationship: instance-of

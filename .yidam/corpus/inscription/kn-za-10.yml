@@ -1,0 +1,25 @@
+class: inscription
+label: KN Za 10
+description: |
+  A square libation table of limestone from room D of the House of the Frescoes, Heraklion Museum
+  2100, published in GORILA IV, pages 8 to 9. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It reads ]-TA-NU-MU-TI, JA-SA-SA-RA-MA-NA, DA-WA-[.]-DU-WA-TO and a word beginning I-JA. The
+  second word runs across two sides. Younger suggests the last was I-JA-PA-QE. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  The JA-SA-SA-RA word has a longer ending here, and none of the usual closing words follows
+  it. [inference]
+properties:
+  siglum: KN Za 10
+  period: LM IA
+  condition: fragmentary
+  content: "]-TA-NU-MU-TI • JA-SA-SA-RA-MA-NA • DA-WA-[.]-DU-WA-TO • I-JA[. [verified]"
+links:
+  - target: ../site/knossos.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/libation-table.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

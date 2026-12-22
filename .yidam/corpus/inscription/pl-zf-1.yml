@@ -1,0 +1,30 @@
+class: inscription
+label: PL Zf 1
+description: |
+  A silver pin from Tholos A, Heraklion Museum 498, published in GORILA IV, pages 161 and 162.
+  Younger reports Palaima's claim, after Duhoux, that it is written right to left.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It reads ]TA, WI-TE-JA-MU, U-QE-TI, JA-SA-SA-RA-ME, TA-NU-NI-KI-NA, NI-NU-NI and a damaged
+  word. Only a vertical stroke is left of the last sign of JA-SA-SA-RA-, which could be ME or
+  NE. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger's older table ends the text with I-[PI-NA-MA] and leaves out NI-NU-NI. [verified] [Younger, religious texts](../../catalog/younger-religious-texts.md)
+  The word stands fourth here and none of the usual formula words surrounds it. [inference]
+properties:
+  siglum: PL Zf 1
+  period: LM I
+  condition: fragmentary
+  content: "]TA • WI-TE-JA-MU • U-QE-TI • JA-SA-SA-RA-ME • TA-NU-NI-KI-NA • NI-NU-NI • [.]-I-[.]. [verified]"
+links:
+  - target: ../site/platanos.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/pin.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/ja-sa-sa-ra-me.yml
+    relationship: attests
+    claim_tag: inference
+  - target: ../inscription.ont.yml
+    relationship: instance-of

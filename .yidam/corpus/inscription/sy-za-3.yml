@@ -1,0 +1,31 @@
+class: inscription
+label: SY Za 3
+description: |
+  A circular libation table of serpentine, Heraklion Museum 3757, published in GORILA V, pages 66
+  to 67. The inscription takes up about three quarters of the rim. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It reads A-TA-I-*301-WA-[JA, a gap of about eight signs, ]SE-KA-NA-SI[.]TE[, a gap of about
+  ten signs, and SI-RU-TE. The SE and the TE after it are doubtful. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  The text opens with the first word of the formula and closes with SI-RU-TE. [inference]
+properties:
+  siglum: SY Za 3
+  period: MM IIIB-LM IA
+  condition: fragmentary
+  content: "A-TA-I-*301-WA-[JA [ca. 8] ]SE-KA-NA-SI[.]TE[ [ca. 10] ]SI-RU-TE. [verified]"
+links:
+  - target: ../site/syme.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/libation-table.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/a-ta-i-301-wa-ja.yml
+    relationship: attests
+    claim_tag: inference
+  - target: ../sign-sequence/si-ru-te.yml
+    relationship: attests
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

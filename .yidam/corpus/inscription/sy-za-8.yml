@@ -1,0 +1,25 @@
+class: inscription
+label: SY Za 8
+description: |
+  A circular libation table of serpentine in three joined fragments, Heraklion Museum
+  3825+3833+5589, published by Muhly and Olivier in 2008. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It reads A-TA-]I-*301-WA-JA and a word beginning JA-JA. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  siglum: SY Za 8
+  period: MM IIIB-LM IA
+  condition: fragmentary
+  content: "A-TA-]I-*301-WA-JA • JA-JA[-.-].-.[. [verified]"
+links:
+  - target: ../site/syme.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/libation-table.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/a-ta-i-301-wa-ja.yml
+    relationship: attests
+    claim_tag: inference
+  - target: ../inscription.ont.yml
+    relationship: instance-of

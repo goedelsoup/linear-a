@@ -1,0 +1,44 @@
+class: inscription
+label: KO Za 1
+description: |
+  A stone base, a chance find, Heraklion Museum 2627, published in GORILA IV, pages 18 to 20.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It reads A-TA-I-*301-WA-JA on side a, then TU-RU-SA, DU-PU3-RE, I-DA-A, U-NA-KA-NA-SI,
+  I-PI-NA-MA and SI-RU-TE across sides b to d. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger reports Davis's remark that the sign read RE looks like the olive logogram on SY Za 2.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger's older table reads the third word DU-314-RE. [verified] [Younger, religious texts](../../catalog/younger-religious-texts.md)
+  Younger marks no break, so the text is taken as whole. [inference]
+  The formula is otherwise full but has no JA-SA-SA-RA word. I-DA-A stands where that word
+  would. [inference]
+properties:
+  siglum: KO Za 1
+  condition: complete
+  content: "A-TA-I-*301-WA-JA / TU-RU-SA • DU-PU3-RE • I-DA-A • U-NA-KA-NA-SI • I-PI-NA-MA • SI-RU-TE. [verified]"
+links:
+  - target: ../site/kophinas.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/base.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/a-ta-i-301-wa-ja.yml
+    relationship: attests
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/u-na-ka-na-si.yml
+    relationship: attests
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/i-pi-na-ma.yml
+    relationship: attests
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/si-ru-te.yml
+    relationship: attests
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

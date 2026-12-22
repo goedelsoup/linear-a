@@ -1,0 +1,11 @@
+class: site
+label: Apodoulou
+description: |
+  Younger lists the texts with the prefix AP under Apodoulou and gives the findspot of AP Za 2
+  as the villa there. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  site_code: AP
+  setting: villa
+links:
+  - target: ../site.ont.yml
+    relationship: instance-of
