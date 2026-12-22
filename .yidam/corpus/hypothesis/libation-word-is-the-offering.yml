@@ -12,10 +12,30 @@ description: |
   It is a reading of syntax and needs no sound values. [inference]
   Ferrara, Montecchi and Valério note that the word also stands alone on two objects, PL Zf 1
   and POR Zg 1, and say this "might support" the reading. [verified] [Ferrara, Montecchi and Valério 2021](../../catalog/ferrara-archanes-formula.md)
+  Finkelberg reached the same place in the sentence in 1990 by another road. In four texts
+  the word follows a form she takes as a verb, so she makes it the direct object, a word for
+  the votive object that bears the inscription. She renders it "altar", a small one for
+  bloodless offerings, and compares Lycian hrmmâ. [verified] [Finkelberg 1990](../../catalog/finkelberg-libation-vessels.md)
+  The four are IO Za 6, KN Za 10, PS Za 2 and PL Zf 1. The last is a silver pin, the only
+  object with the word that she does not count as a libation vessel. [verified] [Finkelberg 1990](../../catalog/finkelberg-libation-vessels.md)
+  Thomas counts her as agreeing "for different reasons" that the word is a direct object. [verified] [Thomas 2020](../../catalog/thomas-libation-formula-morphology.md)
+  The agreement is on the word's role only. Finkelberg's verb is the word just before it, and
+  the first word of the formula, taken as the verb in the positional argument, is for her a
+  noun of place. Her version uses Linear B sound values and assumes an Anatolian language,
+  and the positional argument does neither. [inference]
+  A pin is hard to call an altar, so PL Zf 1 fits "offering" better than it fits "altar". [inference]
+  Woudhuizen rejects the Lycian comparison because punctuation in some texts marks -ME as a
+  suffix, and rejects "altar" because the word stands on earlier seals from graves. [verified] [Woudhuizen 2016](../../catalog/woudhuizen-minoan-luwian-semitic.md)
+  Those objections touch her translation and not the word's role in the sentence. [inference]
+  Thomas finds further support in SY Za 2, where the sign for olives possibly stands in the
+  slot of this word. [verified] [Thomas 2020](../../catalog/thomas-libation-formula-morphology.md)
+  Finkelberg reads that sign as the syllable RE, the end of a word, against the editors of
+  GORILA. [verified] [Finkelberg 1990](../../catalog/finkelberg-libation-vessels.md)
+  So that support depends on a disputed sign. [inference]
   It excludes the reading of the word as a goddess's name. Which of the two holds is [open].
 properties:
   kind: lexical-reading
-  proponent: Brent Davis, as summarized by Younger
+  proponent: Brent Davis, as summarized by Younger; Finkelberg 1990, as altar
   standing: "[open]"
 links:
   - target: ../sign-sequence/ja-sa-sa-ra-me.yml
