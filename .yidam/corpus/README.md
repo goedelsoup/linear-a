@@ -27,10 +27,34 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [libation-word-is-the-offering.yml](hypothesis/libation-word-is-the-offering.yml) | hypothesis | JA-SA-SA-RA-ME names the thing dedicated | 6 | 25v / 16i / 2o | — | 111 |
 | [linear-b-values-carry-over.yml](hypothesis/linear-b-values-carry-over.yml) | hypothesis | Linear B sound values carry over to Linear A | 7 | 14v / 9i / 2o | — | 85 |
 | [po-to-ku-ro-grand-total.yml](hypothesis/po-to-ku-ro-grand-total.yml) | hypothesis | PO-TO-KU-RO means "grand total" | 4 | 5v / 4i / 0o | — | 33 |
+| [ap-za-2.yml](inscription/ap-za-2.yml) | inscription | AP Za 2 | 4 | 4v / 1i / 0o | 3v / 0i / 0o | 30 |
 | [ht-122.yml](inscription/ht-122.yml) | inscription | HT 122 | 5 | 4v / 0i / 1o | 4v / 0i / 0o | 32 |
 | [ht-13.yml](inscription/ht-13.yml) | inscription | HT 13 | 5 | 5v / 0i / 1o | 4v / 0i / 0o | 35 |
+| [io-za-12.yml](inscription/io-za-12.yml) | inscription | IO Za 12 | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 27 |
+| [io-za-15.yml](inscription/io-za-15.yml) | inscription | IO Za 15 | 5 | 2v / 0i / 0o | 3v / 1i / 0o | 27 |
+| [io-za-16.yml](inscription/io-za-16.yml) | inscription | IO Za 16 | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 27 |
+| [io-za-2.yml](inscription/io-za-2.yml) | inscription | IO Za 2 | 8 | 3v / 2i / 0o | 5v / 2i / 0o | 44 |
+| [io-za-6.yml](inscription/io-za-6.yml) | inscription | IO Za 6 | 4 | 4v / 2i / 0o | 3v / 0i / 0o | 32 |
+| [io-za-7.yml](inscription/io-za-7.yml) | inscription | IO Za 7 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 26 |
+| [io-za-9.yml](inscription/io-za-9.yml) | inscription | IO Za 9 | 5 | 3v / 1i / 0o | 2v / 2i / 0o | 30 |
+| [kn-za-10.yml](inscription/kn-za-10.yml) | inscription | KN Za 10 | 3 | 3v / 1i / 0o | 2v / 0i / 0o | 25 |
+| [ko-za-1.yml](inscription/ko-za-1.yml) | inscription | KO Za 1 | 7 | 5v / 2i / 0o | 6v / 0i / 0o | 44 |
 | [pk-za-11.yml](inscription/pk-za-11.yml) | inscription | PK Za 11 | 4 | 4v / 0i / 0o | 2v / 1i / 0o | 28 |
-| [tl-za-1.yml](inscription/tl-za-1.yml) | inscription | TL Za 1 | 4 | 4v / 1i / 0o | 3v / 0i / 0o | 29 |
+| [pk-za-12.yml](inscription/pk-za-12.yml) | inscription | PK Za 12 | 4 | 4v / 1i / 0o | 2v / 1i / 0o | 29 |
+| [pk-za-14.yml](inscription/pk-za-14.yml) | inscription | PK Za 14 | 4 | 3v / 0i / 0o | 2v / 1i / 0o | 25 |
+| [pk-za-18.yml](inscription/pk-za-18.yml) | inscription | PK Za 18 | 3 | 4v / 0i / 0o | 2v / 0i / 0o | 23 |
+| [pk-za-8.yml](inscription/pk-za-8.yml) | inscription | PK Za 8 | 6 | 4v / 2i / 0o | 2v / 3i / 0o | 36 |
+| [pl-zf-1.yml](inscription/pl-zf-1.yml) | inscription | PL Zf 1 | 4 | 4v / 1i / 0o | 2v / 1i / 0o | 30 |
+| [pr-za-1.yml](inscription/pr-za-1.yml) | inscription | PR Za 1 | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 29 |
+| [ps-za-2.yml](inscription/ps-za-2.yml) | inscription | PS Za 2 | 4 | 3v / 2i / 0o | 2v / 1i / 0o | 30 |
+| [sy-za-1.yml](inscription/sy-za-1.yml) | inscription | SY Za 1 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 26 |
+| [sy-za-2.yml](inscription/sy-za-2.yml) | inscription | SY Za 2 | 5 | 4v / 1i / 0o | 4v / 0i / 0o | 35 |
+| [sy-za-3.yml](inscription/sy-za-3.yml) | inscription | SY Za 3 | 5 | 3v / 1i / 0o | 3v / 1i / 0o | 31 |
+| [sy-za-4.yml](inscription/sy-za-4.yml) | inscription | SY Za 4 | 4 | 3v / 3i / 0o | 3v / 0i / 0o | 32 |
+| [sy-za-8.yml](inscription/sy-za-8.yml) | inscription | SY Za 8 | 4 | 3v / 0i / 0o | 2v / 1i / 0o | 25 |
+| [tl-za-1.yml](inscription/tl-za-1.yml) | inscription | TL Za 1 | 8 | 4v / 2i / 0o | 4v / 3i / 0o | 44 |
+| [vry-za-1.yml](inscription/vry-za-1.yml) | inscription | VRY Za 1 | 5 | 3v / 1i / 0o | 4v / 0i / 0o | 30 |
+| [za-zb-3.yml](inscription/za-zb-3.yml) | inscription | ZA Zb 3 | 3 | 4v / 2i / 0o | 2v / 0i / 0o | 28 |
 | [ab-02.yml](sign/ab-02.yml) | sign | AB 02 | 1 | 5v / 0i / 1o | — | 19 |
 | [ab-05.yml](sign/ab-05.yml) | sign | AB 05 | 1 | 5v / 0i / 1o | — | 19 |
 | [ab-08.yml](sign/ab-08.yml) | sign | AB 08 | 1 | 5v / 0i / 1o | — | 20 |
@@ -39,14 +63,34 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ab-57.yml](sign/ab-57.yml) | sign | AB 57 | 1 | 5v / 0i / 1o | — | 19 |
 | [ab-81.yml](sign/ab-81.yml) | sign | AB 81 | 1 | 5v / 0i / 1o | — | 20 |
 | [a-sa-sa-ra-me.yml](sign-sequence/a-sa-sa-ra-me.yml) | sign-sequence | A-SA-SA-RA-ME | 2 | 4v / 0i / 1o | 1v / 0i / 0o | 23 |
+| [a-ta-i-301-wa-ja.yml](sign-sequence/a-ta-i-301-wa-ja.yml) | sign-sequence | A-TA-I-*301-WA-JA | 3 | 3v / 0i / 1o | 0v / 2i / 0o | 25 |
+| [i-pi-na-ma.yml](sign-sequence/i-pi-na-ma.yml) | sign-sequence | I-PI-NA-MA | 1 | 2v / 0i / 1o | — | 16 |
 | [ja-sa-sa-ra-me.yml](sign-sequence/ja-sa-sa-ra-me.yml) | sign-sequence | JA-SA-SA-RA-ME | 3 | 3v / 0i / 1o | 2v / 0i / 0o | 26 |
 | [ku-ro.yml](sign-sequence/ku-ro.yml) | sign-sequence | KU-RO | 3 | 4v / 0i / 0o | 2v / 0i / 0o | 26 |
 | [po-to-ku-ro.yml](sign-sequence/po-to-ku-ro.yml) | sign-sequence | PO-TO-KU-RO | 6 | 2v / 0i / 1o | 1v / 4i / 0o | 30 |
+| [si-ru-te.yml](sign-sequence/si-ru-te.yml) | sign-sequence | SI-RU-TE | 1 | 2v / 0i / 1o | — | 15 |
+| [u-na-ka-na-si.yml](sign-sequence/u-na-ka-na-si.yml) | sign-sequence | U-NA-KA-NA-SI | 1 | 2v / 0i / 1o | — | 17 |
+| [apodoulou.yml](site/apodoulou.yml) | site | Apodoulou | 1 | 1v / 0i / 0o | — | 11 |
 | [haghia-triada.yml](site/haghia-triada.yml) | site | Haghia Triada | 1 | 3v / 2i / 0o | — | 19 |
+| [iouktas.yml](site/iouktas.yml) | site | Iouktas | 1 | 1v / 0i / 0o | — | 10 |
+| [knossos.yml](site/knossos.yml) | site | Knossos | 1 | 1v / 0i / 0o | — | 10 |
+| [kophinas.yml](site/kophinas.yml) | site | Kophinas | 1 | 1v / 0i / 0o | — | 10 |
 | [petsofas.yml](site/petsofas.yml) | site | Petsofas | 1 | 2v / 0i / 0o | — | 15 |
+| [platanos.yml](site/platanos.yml) | site | Platanos | 1 | 1v / 0i / 0o | — | 10 |
+| [prassa.yml](site/prassa.yml) | site | Prassa | 1 | 1v / 0i / 0o | — | 12 |
+| [psykhro.yml](site/psykhro.yml) | site | Psykhro | 1 | 1v / 0i / 0o | — | 12 |
+| [syme.yml](site/syme.yml) | site | Syme | 1 | 1v / 0i / 0o | — | 13 |
 | [troullos.yml](site/troullos.yml) | site | Troullos | 1 | 2v / 0i / 0o | — | 12 |
+| [vrysinas.yml](site/vrysinas.yml) | site | Vrysinas | 1 | 1v / 0i / 0o | — | 9 |
+| [zakros.yml](site/zakros.yml) | site | Zakros | 1 | 1v / 0i / 0o | — | 10 |
+| [base.yml](support/base.yml) | support | Base | 1 | 1v / 0i / 1o | — | 11 |
+| [box.yml](support/box.yml) | support | Box | 1 | 1v / 0i / 1o | — | 10 |
+| [cup.yml](support/cup.yml) | support | Cup | 1 | 1v / 1i / 0o | — | 11 |
+| [jar.yml](support/jar.yml) | support | Jar | 1 | 1v / 1i / 0o | — | 10 |
 | [ladle.yml](support/ladle.yml) | support | Ladle | 1 | 3v / 3i / 0o | — | 19 |
 | [libation-table.yml](support/libation-table.yml) | support | Libation table | 1 | 5v / 2i / 0o | — | 23 |
+| [pin.yml](support/pin.yml) | support | Pin | 1 | 1v / 0i / 1o | — | 11 |
+| [pithos.yml](support/pithos.yml) | support | Pithos | 1 | 1v / 1i / 0o | — | 11 |
 | [tablet.yml](support/tablet.yml) | support | Tablet | 1 | 0v / 2i / 0o | — | 12 |
 <!-- /REGEN -->
 
