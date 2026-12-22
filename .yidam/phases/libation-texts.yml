@@ -1,0 +1,9 @@
+format_version: 1
+phase: libation-texts
+type: Extraction
+input:
+  commit: 692a093126e76e8ed14774d2f6bc19e883037b73
+  manifest_sha256: 91baf8e30c1a2af9dcb29003aece8192db301437ab5715624b5a8eb9bf102a29
+  config_sha256: 86fd3dc110491b975cefd5bf7ced591842a13ecfa2389f8dfaeb0ddefc8f40a8
+  kuten: inquiry
+  kuten_revision: 2
