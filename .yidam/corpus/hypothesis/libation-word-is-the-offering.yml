@@ -52,10 +52,22 @@ description: |
   texts leave the object out or name it otherwise, and the positional argument assumes a more
   regular order than he finds. [inference]
   He too reads the disputed sign on SY Za 2 as RE and not as olives. [verified] [Soldani 2012](../../catalog/soldani-libation-formula.md)
+  Consani in 2021 takes the word as an expression of the object's belonging, mostly to a god and
+  sometimes to a person. He accepts Soldani's "status of sacred offering" and calls his
+  etymology extremely artificial. [verified] [Consani 2021](../../catalog/consani-libation-tables-and-formulas.md)
+  That is close to this reading and not the same. "Belonging to" says whose the thing is, and
+  "offering" says what it is. The wider sense also covers the hairpin PL Zf 1. [inference]
+  He says a dedication is not a plain descriptive statement, and so doubts that the formula can
+  show a basic verb, subject, object order, as Davis argues from it. [verified] [Consani 2021](../../catalog/consani-libation-tables-and-formulas.md)
+  If he is right, the positional argument loses its footing, and what is left for this reading is
+  the word's exchange with other terms, i-da-a on KO Za 1 and perhaps olives on SY Za 2. [inference]
+  He says i-da-a and the word never occur in one inscription. [verified] [Consani 2021](../../catalog/consani-libation-tables-and-formulas.md)
+  That is thin support, since he lists i-da-a on one text only, and his 1998 table has the word
+  beside a broken i-da-[ on IO Za 2. [inference]
   It excludes the reading of the word as a goddess's name. Which of the two holds is [open].
 properties:
   kind: lexical-reading
-  proponent: Brent Davis, as summarized by Younger; Finkelberg 1990, as altar; Soldani 2012, as gift or offering
+  proponent: Brent Davis, as summarized by Younger; Finkelberg 1990, as altar; Soldani 2012, as gift or offering; Consani 2021, as a mark of belonging
   standing: "[open]"
 links:
   - target: ../sign-sequence/ja-sa-sa-ra-me.yml
