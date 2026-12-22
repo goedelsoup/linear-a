@@ -27,24 +27,33 @@ page says it was last updated on 12 October 2013.
 
 ## What was read
 
-The Wayback Machine capture, as HTML. Part I, the formula table, was read whole.
+The Wayback Machine capture, as HTML. The page was read whole on 22 December 2026: Part I, the
+formula table, Part II, texts on presumably religious objects, and Part III, contributions.
 
 ## What it establishes
 
 Younger's reading of each formula text, including PK Za 11 and TL Za 1, and which texts
-write the third word with initial A and which with initial JA.
+write the third word with initial A and which with initial JA. The table sorts each text's
+words into seven columns: an opening word, names, the J/A-SA-SA-RA word, U-NA-(RU-)KA-NA-SI,
+I-PI-NA-MA, SI-RU-TE and I-NA-JA-PA-QA. Part III sets out SY Za 2, ZA Zb 3 and AP Za 1 as
+texts that record a contribution.
 
 ## What it does not establish
 
-The findspot, object type or date of any inscription. The page gives sigla only.
+The findspot, object type or date of most inscriptions. Part I gives sigla only. The written
+order of the words on the object is also not safe to take from the table, because the columns
+are Younger's own alignment. The other-texts page gives each text line by line.
 
 ## What else it holds, unread
 
-Part II, texts on presumably religious objects, and Part III, contributions.
+Nothing. The page is short.
 
 ## Defects
 
-The capture is short, about 19 kB, and Parts II and III may be cut off. This was not checked.
+The capture is short, about 19 kB, but it is whole: Parts II and III are present and the page
+ends with its closing matter. The page is ten years older than the other-texts page and the
+two differ in places. It reads DU-314-RE on KO Za 1 where the later page has DU-PU3-RE, and
+DI-SI-KA as the second word of IO Za 6 where the later page has I-NA-TA-I-ZU-DI-SI-KA.
 
 ## Access constraints
 
