@@ -70,8 +70,8 @@ with Mario Negri, then in press. The counts of tables are Muhly's and Schoep's, 
 
 Nothing in the article is unread. The paper with Negri, in the proceedings of the 1998 Rome
 symposium for Pugliese Carratelli and Bernabò Brea, has not been sought. Consani's 2021 article
-on the same formulas, in AIΩN-Linguistica, is open access, but the server did not answer on
-22 December 2026.
+on the same formulas, in AIΩN-Linguistica, has since been read and has
+[its own entry](consani-libation-tables-and-formulas.md).
 
 ## Defects
 
