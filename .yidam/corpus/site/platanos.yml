@@ -1,0 +1,10 @@
+class: site
+label: Platanos
+description: |
+  Younger lists PL Zf 1 under Platanos and gives its findspot as Tholos A. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  site_code: PL
+  setting: tomb
+links:
+  - target: ../site.ont.yml
+    relationship: instance-of

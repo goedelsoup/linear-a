@@ -1,0 +1,23 @@
+class: inscription
+label: PK Za 18
+description: |
+  A libation table of serpentine from Petsophas, perhaps square, Ayios Nikolaos Museum 7233,
+  published in GORILA IV, page 44. The inscription reads from the interior. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It reads ]-TE, I-DA and a word beginning JA-JA. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger's table puts I-DA among the names and JA-JA-[ in the column of the JA-SA-SA-RA word.
+  [verified] [Younger, religious texts](../../catalog/younger-religious-texts.md)
+properties:
+  siglum: PK Za 18
+  condition: fragmentary
+  content: "]-TE • I-DA • JA-JA-[. [verified]"
+links:
+  - target: ../site/petsofas.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/libation-table.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

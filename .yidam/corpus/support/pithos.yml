@@ -1,0 +1,11 @@
+class: support
+label: Pithos
+description: |
+  A large clay storage jar. ZA Zb 3 is one about 170 cm high, inscribed below the rim.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  material: clay
+  function: "Storage. The text on ZA Zb 3 has a wine sign and the number 32, which Younger takes as the volume held. [inference]"
+links:
+  - target: ../support.ont.yml
+    relationship: instance-of

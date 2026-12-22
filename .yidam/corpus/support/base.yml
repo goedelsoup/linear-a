@@ -1,0 +1,11 @@
+class: support
+label: Base
+description: |
+  A stone base. Younger describes KO Za 1 as one and says nothing of what stood on it.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  material: stone
+  function: "What it supported is [open]."
+links:
+  - target: ../support.ont.yml
+    relationship: instance-of

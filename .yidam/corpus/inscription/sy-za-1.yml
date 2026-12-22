@@ -1,0 +1,26 @@
+class: inscription
+label: SY Za 1
+description: |
+  A circular libation table on a pedestal from room 5 of Building U, Heraklion Museum 3459,
+  published in GORILA V, pages 62 to 63. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It reads ]A-TA-I-*301-WA-JA, I-DA-MI and a word beginning JA. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  siglum: SY Za 1
+  period: MM IIIB
+  condition: fragmentary
+  content: "]A-TA-I-*301-WA-JA • I-DA-MI • JA-.-[. [verified]"
+links:
+  - target: ../site/syme.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/libation-table.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/a-ta-i-301-wa-ja.yml
+    relationship: attests
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

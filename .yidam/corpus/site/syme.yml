@@ -1,0 +1,13 @@
+class: site
+label: Syme
+description: |
+  Younger lists the texts with the prefix SY under Syme, from Muhly and Olivier's 2008
+  publication of the inscriptions of the Syme sanctuary. SY Za 6, from a context of MM IIIA, is
+  quoted there as the earliest securely dated inscribed libation table from a place of cult.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  site_code: SY
+  setting: sanctuary
+links:
+  - target: ../site.ont.yml
+    relationship: instance-of

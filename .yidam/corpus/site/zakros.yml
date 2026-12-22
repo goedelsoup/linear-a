@@ -1,0 +1,10 @@
+class: site
+label: Zakros
+description: |
+  Younger lists the texts with the prefix ZA under Zakros. The pithos ZA Zb 3 comes from
+  Magazine Theta at Epano Zakros. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  site_code: ZA
+links:
+  - target: ../site.ont.yml
+    relationship: instance-of

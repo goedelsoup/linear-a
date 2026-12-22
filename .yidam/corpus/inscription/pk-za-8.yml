@@ -1,0 +1,36 @@
+class: inscription
+label: PK Za 8
+description: |
+  A stone libation table from a cave on the lower slope of the Petsofas hill, Heraklion Museum
+  618, published in GORILA IV, pages 24 to 27. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  The cave is on the hill and is not the peak sanctuary itself. [inference]
+  Side a reads ]-NU, PA3-E, JA-DI-KI-TE-TE-*307-PU2-RE, TU-ME-I. Side b reads JA-SA-[ and
+  U-NA-KA-NA-SI[. Side c reads I-PI-[. Younger's reading of the long word departs from
+  GORILA's. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  His older table reads the second word 56-E and the third JA-NA-KI-TE-TE-DU-PU2-RE.
+  [verified] [Younger, religious texts](../../catalog/younger-religious-texts.md)
+  Four words stand before the JA-SA-SA-RA word, more than on any other text here. [inference]
+properties:
+  siglum: PK Za 8
+  condition: fragmentary
+  content: "]-NU • PA3-E • JA-DI-KI-TE-TE-*307-PU2-RE • TU-ME-I / JA-SA-[ ] U-NA-KA-NA-SI[ / I-PI-[. [verified]"
+links:
+  - target: ../site/petsofas.yml
+    relationship: found-at
+    claim_tag: inference
+  - target: ../support/libation-table.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/ja-sa-sa-ra-me.yml
+    relationship: attests
+    claim_tag: inference
+  - target: ../sign-sequence/u-na-ka-na-si.yml
+    relationship: attests
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/i-pi-na-ma.yml
+    relationship: attests
+    claim_tag: inference
+  - target: ../inscription.ont.yml
+    relationship: instance-of

@@ -1,0 +1,17 @@
+class: sign-sequence
+label: U-NA-KA-NA-SI
+description: |
+  The word that follows the JA-SA-SA-RA word in the libation formula. Younger's table gives it
+  a column of its own, with the longer forms U-NA-RU-KA-NA-TI on PK Za 11 and U-NA-RU-KA[ ]JA-SI
+  on PK Za 12. [verified] [Younger, religious texts](../../catalog/younger-religious-texts.md)
+  On SY Za 2 it is followed by an oil sign, and on KO Za 1 it stands in a formula that has no
+  JA-SA-SA-RA word. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  An edge to this word is tagged inference where part of it is restored.
+  What it means is [open].
+properties:
+  transliteration: "U-NA-KA-NA-SI"
+  sign_count: 5
+  register: religious
+links:
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

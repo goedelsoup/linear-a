@@ -1,0 +1,32 @@
+class: inscription
+label: IO Za 6
+description: |
+  A stone cup with a petal-shaped rim, of orange-yellow alabaster, from room I, Heraklion Museum
+  3785, published in GORILA V, pages 24 to 27. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Its three words are written in a single line: TA-NA-I-*301-U-TI-NU, I-NA-TA-I-ZU-DI-SI-KA,
+  JA-SA-SA-RA-ME. Younger thinks the second may be two words, a place name and a personal name.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  His older table gives the second word as DI-SI-KA alone. [verified] [Younger, religious texts](../../catalog/younger-religious-texts.md)
+  Younger marks no break, so the text is taken as whole. [inference]
+  The text ends with JA-SA-SA-RA-ME and has none of the three words that close the full
+  formula. [inference]
+properties:
+  siglum: IO Za 6
+  period: MM IIIB-LM IA
+  condition: complete
+  content: "TA-NA-I-*301-U-TI-NU • I-NA-TA-I-ZU-DI-SI-KA • JA-SA-SA-RA-ME •. [verified]"
+links:
+  - target: ../site/iouktas.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/cup.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/ja-sa-sa-ra-me.yml
+    relationship: attests
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

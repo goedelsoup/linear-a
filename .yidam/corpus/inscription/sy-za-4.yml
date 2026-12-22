@@ -1,0 +1,32 @@
+class: inscription
+label: SY Za 4
+description: |
+  A circular libation table of serpentine from the north area of the Enclosure, Heraklion Museum
+  5586, published by Muhly and Olivier in 2008. The inscription is on the outside of the rim.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It reads A-TA-I-*301-WA-JA, JA-I-NWA-ZA, PA3-NI-WI. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  The capture prints the date as "IIIB-LM IA", and MM is supplied here from the other Syme
+  entries. [inference]
+  Younger marks no break, so the text is taken as whole. [inference]
+  After the opening word the text has two words found nowhere else in the formula, and no
+  JA-SA-SA-RA word. [inference]
+properties:
+  siglum: SY Za 4
+  period: MM IIIB-LM IA
+  condition: complete
+  content: "A-TA-I-*301-WA-JA • JA-I-NWA-ZA • PA3-NI-WI. [verified]"
+links:
+  - target: ../site/syme.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/libation-table.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/a-ta-i-301-wa-ja.yml
+    relationship: attests
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

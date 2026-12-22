@@ -1,0 +1,11 @@
+class: support
+label: Pin
+description: |
+  A metal pin. PL Zf 1 is one in silver. Zf is the class for inscribed metal objects, as its
+  use for this pin and for the axes AR Zf 1 and 2 shows. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  material: metal
+  function: "An ornament. Why PL Zf 1 carries a word of the libation formula is [open]."
+links:
+  - target: ../support.ont.yml
+    relationship: instance-of

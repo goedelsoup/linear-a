@@ -1,0 +1,25 @@
+class: inscription
+label: PK Za 14
+description: |
+  A square libation table of serpentine from Petsophas, Ayios Nikolaos Museum 2470, published in
+  GORILA IV, pages 39 to 40. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It reads ]TU-ME-I across two sides, then JA-SA-SA-[. The same TU-ME-I stands before the
+  JA-SA-SA-RA word on PK Za 8. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  siglum: PK Za 14
+  condition: fragmentary
+  content: "]-TU-ME-I • JA-SA-SA-[. [verified]"
+links:
+  - target: ../site/petsofas.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/libation-table.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/ja-sa-sa-ra-me.yml
+    relationship: attests
+    claim_tag: inference
+  - target: ../inscription.ont.yml
+    relationship: instance-of

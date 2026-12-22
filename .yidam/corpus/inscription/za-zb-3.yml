@@ -1,0 +1,28 @@
+class: inscription
+label: ZA Zb 3
+description: |
+  A pithos from Magazine Theta at Epano Zakros, inscribed below the rim, published in GORILA IV,
+  pages 112 to 113. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Line 1 reads the wine logogram with the number 32, then DI-DI-KA-SE, A-SA-MU-NE, A-SE. Line 2
+  reads A-TA-I-*301-DE-KA, A-RE-PI-RE-NA, TI-TI-KU. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger's religious page sets it beside SY Za 2 as a text that records a contribution, and
+  gives the A-TA-I line first. [verified] [Younger, religious texts](../../catalog/younger-religious-texts.md)
+  It is not a libation text. It is kept here because its line 2 opens with a word that shares
+  four signs with the opening word of the formula. [inference]
+  Younger marks no break, so the text is taken as whole. [inference]
+properties:
+  siglum: ZA Zb 3
+  period: LM IB
+  condition: complete
+  content: "VINa 32 DI-DI-KA-SE • A-SA-MU-NE • A-SE / A-TA-I-*301-DE-KA • A-RE-PI-RE-NA • TI-TI-KU. [verified]"
+links:
+  - target: ../site/zakros.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/pithos.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

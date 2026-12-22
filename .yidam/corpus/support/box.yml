@@ -1,0 +1,10 @@
+class: support
+label: Box
+description: |
+  A stone box. PR Za 1 is one in poros limestone, inscribed on three sides. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  material: stone
+  function: "What it held is [open]."
+links:
+  - target: ../support.ont.yml
+    relationship: instance-of

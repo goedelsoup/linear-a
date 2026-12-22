@@ -1,0 +1,25 @@
+class: sign-sequence
+label: A-TA-I-*301-WA-JA
+description: |
+  The word that opens the libation formula where the opening survives. Younger's table puts it
+  in the first column, with the variants A-TA-I-*301-WA-E on PK Za 11, TA-NA-I-*301-U-TI-NU on
+  IO Za 6 and TA-NA-I-*301-TI on PS Za 2. [verified] [Younger, religious texts](../../catalog/younger-religious-texts.md)
+  In Younger's line-by-line readings it is the first word of the text on IO Za 2, IO Za 7,
+  KO Za 1, PK Za 12, SY Za 2, SY Za 4 and TL Za 1. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  A word with the same first four signs, A-TA-I-*301-DE-KA, stands on the wine pithos ZA Zb 3,
+  which is not a libation text. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  An edge to this word is tagged inference where part of it is restored.
+  Whether it is a verb is [open].
+properties:
+  transliteration: "A-TA-I-*301-WA-JA"
+  sign_count: 6
+  register: religious
+links:
+  - target: ../sign/ab-08.yml
+    relationship: composed-of
+    claim_tag: inference
+  - target: ../sign/ab-57.yml
+    relationship: composed-of
+    claim_tag: inference
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of
