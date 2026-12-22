@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20240909161550/https://revistas.usal.es/dos/index.php/0544-3733/article/download/2633/2673/7436
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 767e77790c92eb15b05973d8089c3595a1045e6c7a703074c38f92482cdde98e
+    bytes: 33827977
+    media_type: application/pdf
+    retrieved: 2026-12-22
+    from: 0
 ---
 
 # wayback:20240909161550/https://revistas.usal.es/dos/index.php/0544-3733/article/download/2633/2673/7436
