@@ -8,6 +8,8 @@ description: |
   restored. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
   Younger uses it as the model text for the word order of the formula. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
   The formula is therefore not confined to libation tables. [inference]
+  The first word is whole. The last three are each restored in part, so their edges here are
+  tagged inference. [inference]
 properties:
   siglum: TL Za 1
   condition: fragmentary
@@ -25,5 +27,18 @@ links:
     relationship: attests
     claim_tag: verified
     source: younger-other-texts
+  - target: ../sign-sequence/a-ta-i-301-wa-ja.yml
+    relationship: attests
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/u-na-ka-na-si.yml
+    relationship: attests
+    claim_tag: inference
+  - target: ../sign-sequence/i-pi-na-ma.yml
+    relationship: attests
+    claim_tag: inference
+  - target: ../sign-sequence/si-ru-te.yml
+    relationship: attests
+    claim_tag: inference
   - target: ../inscription.ont.yml
     relationship: instance-of
