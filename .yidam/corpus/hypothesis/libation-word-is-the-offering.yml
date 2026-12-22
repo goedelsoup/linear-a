@@ -91,6 +91,46 @@ description: |
   She cites Facchetti 1999 as "Non-onomastic Elements in Linear A", Kadmos 38, page 130, for the
   meaning "sacred boon or homage". [verified] [Rosen 2026](../../catalog/rosen-cups-jars-and-cult.md)
   That paper has not been read, and the citation is hers. [inference]
+  A count of word positions was made on the 26 texts this corpus holds, in the order Younger's
+  line-by-line readings give. It covers texts with at least two legible words, and it is a count
+  of his readings, which follow GORILA. Davis's own count is still unread. [inference]
+  A word on the root I-*301 stands on 13 of the libation texts. On 10 it is the first word and
+  Younger marks no break before it: IO Za 2, 6 and 7, KO Za 1, PK Za 11 and 12, SY Za 2, 3 and
+  4, and TL Za 1. On SY Za 1 and SY Za 8 it is the first word left, with its own start broken or
+  restored. On PS Za 2 it opens the second line, after a first line in another hand. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  PR Za 1 is the one text whose opening survives with another word first, TA-NA-SU-TE[ ]-KE.
+  So the first slot is as regular as Davis says. [inference]
+  The JA-SA-SA-RA word, in either spelling or in part, stands on 13 texts, and PK Za 12 may
+  hold a fourteenth, read ]SI-[ ]RA-ME[. Its place can be counted from the start on six. It is
+  third on TL Za 1, IO Za 2, IO Za 6 and PR Za 1, and third in its line on PS Za 2.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  On PK Za 11 it is fifth if the ]-RE that opens side b ends the second word, and sixth if
+  not. [inference]
+  Two of the five have a doubt. The second word of IO Za 6 may be two words. On PS Za 2 the
+  second word lies across a gap of about six signs, and the word is fourth if the first line
+  belongs to the same text. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Two more texts have lost their start and still put it late: at least fifth on PK Za 8 and at
+  least fourth on PL Zf 1. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  So third is the usual place and not a fixed one. Between the opening word and this word there
+  are from one to four words, and the slot Davis calls the dedicant's name is not always one
+  word. [inference]
+  What does not vary is the sequence. The word never stands before the opening word, and never
+  after U-NA-KA-NA-SI. IO Za 9 has both words on two lines read out from a corner, and their
+  order there is not shown. [inference]
+  Three texts end with it: IO Za 6, PR Za 1 and PS Za 2. That agrees with Davis's remark, as
+  Rosen reports it, that several complete texts hold only the first three words. On five it is
+  followed by U-NA-KA-NA-SI or its longer form, and on three by some other word: IO Za 12,
+  KN Za 10 and PL Zf 1. [inference]
+  Three texts open with the I-*301 word, are read without a break and have no such word at all:
+  KO Za 1, SY Za 2 and SY Za 4. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  The word just before it differs from text to text, with two exceptions. TU-ME-I stands there
+  on both PK Za 8 and PK Za 14, and on IO Za 16 the sign before it is a logogram, *123, which
+  Younger calls AROM. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  A commodity sign directly before the word fits a text that names the thing given and then
+  this word. That would make this word something other than the thing given, but one damaged
+  text cannot carry the point. [inference]
+  The count bears out the order Davis describes and loosens his third slot. It cannot tell an
+  object from a recipient, since either would follow the verb and the name. [inference]
   This reading excludes a goddess's name. The word order behind it may not. Which of the two holds is [open].
 properties:
   kind: lexical-reading
@@ -107,5 +147,33 @@ links:
     relationship: competes-with
   - target: ../hypothesis/libation-word-is-a-verb.yml
     relationship: competes-with
+  - target: ../inscription/io-za-2.yml
+    relationship: rests-on
+  - target: ../inscription/io-za-6.yml
+    relationship: rests-on
+  - target: ../inscription/io-za-12.yml
+    relationship: rests-on
+  - target: ../inscription/io-za-16.yml
+    relationship: rests-on
+  - target: ../inscription/kn-za-10.yml
+    relationship: rests-on
+  - target: ../inscription/ko-za-1.yml
+    relationship: rests-on
+  - target: ../inscription/pk-za-8.yml
+    relationship: rests-on
+  - target: ../inscription/pk-za-11.yml
+    relationship: rests-on
+  - target: ../inscription/pk-za-14.yml
+    relationship: rests-on
+  - target: ../inscription/pl-zf-1.yml
+    relationship: rests-on
+  - target: ../inscription/pr-za-1.yml
+    relationship: rests-on
+  - target: ../inscription/ps-za-2.yml
+    relationship: rests-on
+  - target: ../inscription/sy-za-2.yml
+    relationship: rests-on
+  - target: ../inscription/sy-za-4.yml
+    relationship: rests-on
   - target: ../hypothesis.ont.yml
     relationship: instance-of

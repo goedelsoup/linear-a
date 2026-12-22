@@ -34,6 +34,11 @@ description: |
   She says Xanthoudides proposed the goddess before the script was transliterated. If so, Gordon's
   is not the earliest reading of the word, as the line above has it. This is known only from her,
   through Zadka. [inference]
+  On the 26 texts held here the word is never first. Where the opening survives, the first word
+  is on the root I-*301 on 10 texts and on SU-TE on one, and this word comes third or later.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  A verb in third or fifth place after another verb-like word is not excluded by a count, but
+  nothing in the order asks for one. [inference]
   Whether the likeness to the Akkadian verb is more than chance is [open].
 properties:
   kind: lexical-reading
@@ -53,5 +58,9 @@ links:
     relationship: competes-with
   - target: libation-word-is-the-offering.yml
     relationship: competes-with
+  - target: ../inscription/pr-za-1.yml
+    relationship: rests-on
+  - target: ../inscription/io-za-2.yml
+    relationship: rests-on
   - target: ../hypothesis.ont.yml
     relationship: instance-of
