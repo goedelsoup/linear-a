@@ -1,0 +1,9 @@
+format_version: 1
+phase: finkelberg-1990
+type: Investigation
+input:
+  commit: f39452da5aabd75826b7226f607770eeaec1507e
+  manifest_sha256: 91baf8e30c1a2af9dcb29003aece8192db301437ab5715624b5a8eb9bf102a29
+  config_sha256: 86fd3dc110491b975cefd5bf7ced591842a13ecfa2389f8dfaeb0ddefc8f40a8
+  kuten: inquiry
+  kuten_revision: 2
