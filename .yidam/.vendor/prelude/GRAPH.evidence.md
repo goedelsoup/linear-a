@@ -339,7 +339,7 @@ saying something, and nothing that read prose could see it.
 **What changes when you flag one.** On one public corpus, flagging 14 property declarations took
 `node-too-long` from 58 findings to 94 — which is the length the nodes always were. On that same
 corpus the flag adds 10.4% more prose and changes the text of 380 nodes of 694, which is why
-`yidam index-build` must be re-run.
+`yidam index build` must be re-run.
 
 ## retrievable-not-prose
 
@@ -559,11 +559,13 @@ anywhere but its commit bodies.
 `adopt` is the routine follow-on, which happens once per elector per resolution and is the single
 most repeated act in a collective repository.
 
-## a-tool-writes-three-verbs
+## a-tool-writes-four-verbs
 
 `yidam propose` is the only tool that writes an epistemic commit. A proposal records a question a
 finding already phrased, withdraws a node this corpus declared over-collected in its own
-`.yidam/config.toml`, or retires a question `propose` itself opened once the finding is gone.
+`.yidam/config.toml`, retires a question `propose` itself opened once the finding is gone, or
+adds the declaration a class's own instances already show, past the number the corpus declared
+(RFC-0096).
 
 The boundary is worth stating because it is easy to cross by accident. RFC-0020 carries the
 argument, including why three of the four acts originally proposed for the surface are not there.

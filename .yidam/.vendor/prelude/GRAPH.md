@@ -104,6 +104,7 @@ against it:
 | `undeclared-property` | a property the class never declared | yes |
 | `property-type` | a value contradicting the declared `type` | yes |
 | `unlicensed-edge` | a relationship the class does not declare | only under `edge_policy: exhaustive` |
+| `edge-key-undeclared` | an edge key beyond `target`, `relationship`, `note`, `claim_tag` and `source`, which no tool reads | no |
 | `edge-target-class` | an edge resolving to a node of the wrong class | yes |
 | `interval-overlap` | more instances holding one target at once than it seats, or an end before its start | only where the class declares `interval:` |
 | `interval-gap` | a span inside a finished line of holders that fewer hold than it seats | no, and only on a target marking its line finished |
@@ -118,6 +119,7 @@ against it:
 | `edge-target-not-a-string` | an edge `target:` that is a number, a boolean, a list or a mapping, which names no class | yes |
 | `edge-cardinality-exceeded` | an instance reaching multiple nodes through a `one` or `zero-or-one` edge | yes |
 | `edge-cardinality-unmet` | an instance reaching no node through a `one` or `one-or-more` edge | no |
+| `edge-cycle` | nodes reaching one another through an edge declared `acyclic: true` | yes |
 
 A standing in an undeclared property is counted by nothing. `claim-property-undeclared` never
 gates, because the repair is sometimes to rename the property rather than declare it.
@@ -339,7 +341,7 @@ property, because a property belongs to the class that declared it.
 `method` and `identifier` are both strings. A `type: prose` would also change the compiled
 class schema, which three SDKs are held to.
 
-**Flagging one changes what reports measure, so re-run `yidam index-build`.** `node-too-long`
+**Flagging one changes what reports measure, so re-run `yidam index build`.** `node-too-long`
 counts those lines, `missing-description` stops reporting a node whose whole substance is a
 transcription in a property, and `yidam embed` composes it.
 [why](GRAPH.evidence.md#prose-in-a-property)
@@ -366,7 +368,7 @@ a query**, and `prose: true` is the wrong way to reach them.
 runs one way only: a retrievable identifier is not thereby prose.
 
 **`embed` is the only reader.** Flagging a property changes what is retrievable and changes no
-report — so **re-run `yidam index-build`**. **Absent means false**, so a class that flags
+report — so **re-run `yidam index build`**. **Absent means false**, so a class that flags
 nothing emits byte-identical embeddings to a corpus written before the field existed.
 
 **A node's other names are embedded after its label**, as `(also <names>)`: its `aliases:` and
@@ -519,8 +521,15 @@ edge is licensed depends on where its target resolves and no schema can see that
 
 ### Changing a class
 
+Revisit a class when several instances author the same undeclared relationship, when its
+description lists a set `values:` does not, or when the `ontology` clock is due. A coinage is
+no reason by itself.
+
 Read `yidam fit` first: it lists, per class, what the instances author and the class does not
-declare, and what the class declares and no instance uses.
+declare, and what the class declares and no instance uses. Where the corpus sets
+`[propose] revise_class_after`, `yidam propose` drafts the missing declarations and a person
+takes or declines each. A decline goes in a decision record under `declines:`, and is not
+drafted again. Declare a relationship before migrating it.
 
 `yidam migrate` does both halves of a class change as one event:
 
@@ -531,6 +540,10 @@ declare, and what the class declares and no instance uses.
 | `migrate retype <class> <prop> <type>` | the declaration, plus any instance value it can requote — and **refuses** the rest |
 | `migrate value <class> <prop> <from> <to>` | one item of the declaration's `values:` list, and the value on every instance holding it |
 | `migrate edge <class> <rel> <target>` | the declaration at both ends, plus a report of the instances now in violation |
+| `migrate promote <class> <prop> <new>` | each entry of a list property becomes a `<new>` node linked to its owner, and the list goes |
+| `migrate move-property <class> <prop> <to>`, `migrate move-edge <class> <rel> <to>` | the declaration moves to `<to>`, and each value or link to the `<to>` instance its owner is linked with |
+| `migrate remove-property <class> <prop>`, `migrate remove-edge <class> <rel>` | the declaration, and every value or link under it, each kept in the migration record |
+| `migrate split <class> <new> <instance>…`, `migrate merge <class> <into>`, `migrate retire <class>…` | the class file, the instances that change class, every link to them, and every edge declared at the class |
 
 `--dry-run` prints the plan and writes nothing.
 
@@ -546,7 +559,7 @@ it does not repoint them. [why](GRAPH.evidence.md#changing-a-class)
 Each applied migration writes a record to `.yidam/migrations/` naming the operation, the files
 it rewrote, and any violations it left behind. That is the *mechanical* half of the event. The
 **argument** — why the class was wrong — belongs in `.yidam/decisions/`, and the two are meant
-to be read together.
+to be read together. `--decision <id>` names it; otherwise one is drafted, its rationale `[open]`.
 
 ## Residence time
 
@@ -757,20 +770,21 @@ which means one thing only: a transient bootstrap layer consumed at genesis.
 | `vendor` | The prelude re-vendored |
 | `consume` | A transient bootstrap layer consumed |
 
-### A tool may write three of these verbs
+### A tool may write four of these verbs
 
-`yidam propose` drafts `open`, `withdraw` and `close` commits onto a `propose/<head>` branch,
-and nothing else in this list. What licenses it is `transport`'s licence: **carriage is not
+`yidam propose` drafts `open`, `withdraw`, `close` and `revise` commits onto a `propose/<head>`
+branch, and nothing else in this list. Its `revise` adds a declaration to a class and never
+touches a node. What licenses it is `transport`'s licence: **carriage is not
 synthesis.** Each asserts only what was already asserted.
 
 What it may never do follows from the same rule: **no `establish`** (authoring a node), **no
-`revise`** (retagging a claim, or splitting one node into two), **no `synthesize`**, **no
-`resolve`**. Drawing an edge asserts a relationship; retagging asserts a standing; splitting
+`revise` of a node** (retagging a claim, or splitting one into two), **no `synthesize`**, **no
+`resolve`**. Linking two nodes asserts a relationship; retagging asserts a standing; splitting
 asserts two nodes and a partition of claims. None of those is in any finding.
 
 **Nothing merges itself.** The branch is reviewed as commits and rejected by deleting it. See
 [RFC-0020](https://github.com/goedelsoup/yidam/blob/main/docs/rfcs/0020-proposal-surface.md)
-for the argument. [why](GRAPH.evidence.md#a-tool-writes-three-verbs)
+for the argument. [why](GRAPH.evidence.md#a-tool-writes-four-verbs)
 
 **Why closed.** A verb outside this list is not a richer description, it is an unclassifiable
 one. [why](GRAPH.evidence.md#why-the-vocabulary-is-closed)

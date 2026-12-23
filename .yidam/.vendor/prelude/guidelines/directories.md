@@ -139,7 +139,7 @@ It sits in a table looking exactly like a number that is still true.
 Two mechanisms, in order of preference:
 
 - **A REGEN block**, where the figure is one the CLI already computes. It is regenerated rather
-  than checked, so it cannot drift at all. See `yidam status`, `corpus-index`, `catalog-audit`.
+  than checked, so it cannot drift at all. See `yidam status`, `corpus-index`, `catalog audit`.
 - **A test**, where the prose is narrative and a REGEN block would flatten it. Read the
   document, parse the figures it publishes, and assert them against the corpus — along with the
   existence of every repo-relative path it links.
@@ -244,7 +244,7 @@ artifacts:                     # optional; what was actually obtained
     resource: eo_oh.csv        # optional; which file or query at that location
     vault: sources             # optional; overrides the route its kind takes. `none` = local only
     redistributable: false     # whether they may leave this machine at all
-    readings:                  # optional; written by `yidam catalog-extract`
+    readings:                  # optional; written by `yidam catalog extract`
       - sha256: 41d0a7…
         media_type: text/plain
         by: pdf-extract 0.12.1 # or <pack>@<version>/<transform>@sha256:<hash>
@@ -283,7 +283,7 @@ artifacts:                     # optional; what was actually obtained
   lint` says which of the two it used, every time. **Expiry is reported, never enforced**, and it
   does not claim the source changed: it claims nobody has looked.
   [why](directories.evidence.md#ttl-days-days-not-commits)
-- **An entry does not list what cites it**; `yidam catalog-audit` reports that from the citations.
+- **An entry does not list what cites it**; `yidam catalog audit` reports that from the citations.
 
 - **`artifacts`** is what makes `obtained: true` *demonstrable*: the flag says a source was
   fetched, and a digest is what makes the claim checkable.
@@ -466,7 +466,8 @@ Authored, committed, never a corpus node. The format is in
 A rule corpus's norms, written in a vocabulary of the role's own, one directory per role.
 
 **What belongs here:** `<role>/role.toml` naming the norm class, the property holding each
-norm's query, and the role's classes, properties and relationships; `<role>/fixtures/*.toml`,
+norm's query, the parameters a norm may hold, and the role's classes, properties and
+relationships; `<role>/fixtures/*.toml`,
 small subjects in the role's terms; and each norm's `.rego` judge, `_test.rego` and `.glu`
 measure. `yidam intersect check` runs every norm against every fixture.
 
@@ -479,6 +480,9 @@ or here, and which of the subject's classes, properties and relationships each r
 `yidam intersect run <name>` reports which subject nodes each norm applies to, and every term
 the binding leaves unbound as a gap. `yidam intersect check` fails on a gap. With `--land`, and
 every seat pinned or local at `HEAD`, the run commits its rows under `.yidam/runs/intersect/`.
+
+A file with `[template]` and `[[seats]]` is a collation: `yidam intersect collate <name>` reads
+one role against each seat's corpus and prints one table.
 
 ---
 
@@ -507,6 +511,10 @@ rationale: |
 **Lifecycle:** Written during bootstrap for genesis-level choices; written by agents or the
 sangha for subsequent choices. Decision files are permanent records — they are not updated when
 a decision is superseded; the new one names the prior one by `id` in `supersedes:`.
+
+A record of reading the ontology is marked `reviews: ontology`, whether or not a class changed.
+A class change put to a person and refused is named under `declines:`, as `class:` with `edge:`,
+`values:` or `edge_policy:`, and `yidam propose` does not draft it again.
 
 ---
 
@@ -857,7 +865,8 @@ lives.
 
 Since `format_version: 2` it can also record what produced the output: `model`, `version`,
 `config` and `image_digest`, each only where it applies. They are not part of the input state, so
-upgrading yidam does not make a step stale. An `image_digest` comes only from an image reference
+upgrading yidam does not make a step stale. Format 3 hashes the input state over JSON, not YAML,
+so a format-2 receipt is reported as recorded under the old format and re-recorded once. An `image_digest` comes only from an image reference
 pinned by `@sha256:`, never from a tag.
 
 **A receipt carries no timestamp.** The commit it lands in has a committer date, which is the
