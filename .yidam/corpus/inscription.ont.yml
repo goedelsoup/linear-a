@@ -18,14 +18,17 @@ properties:
   - name: content
     type: text
     description: What the text holds, in conventional transliteration or summary
+edge_policy: exhaustive
 edges:
   - relationship: found-at
     target: site
     direction: out
+    cardinality: one
     description: The site where the object was recovered
   - relationship: inscribed-on
     target: support
     direction: out
+    cardinality: one
     description: The type of object that carries the text
   - relationship: attests
     target: sign-sequence

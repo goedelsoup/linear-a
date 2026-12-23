@@ -11,6 +11,7 @@ properties:
   - name: function
     type: text
     description: What objects of this type are taken to have been used for
+edge_policy: exhaustive
 edges:
   - relationship: inscribed-on
     target: inscription

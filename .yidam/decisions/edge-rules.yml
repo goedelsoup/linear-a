@@ -1,0 +1,23 @@
+id: edge-rules
+summary: Every class closes its relationships, depends-on may not loop, and an inscription has one site and one support
+context: |
+  The re-vendor to cli/v0.34.0 brought `acyclic:` on an edge. `edge_policy:` and
+  `cardinality:` were available before it and no class had declared either, so an undeclared
+  relationship was a warning, and nothing reported a circular argument or an inscription with
+  two findspots.
+decision: |
+  All six classes declare `edge_policy: exhaustive`. hypothesis depends-on hypothesis is
+  `acyclic: true`. inscription found-at site and inscription inscribed-on support are
+  `cardinality: one`.
+rationale: |
+  depends-on means that one hypothesis must hold for another to hold, so a loop is a circular
+  argument, in which each reading is assumed by the evidence for the other. competes-with and
+  varies-with are left alone, because each may be written from both ends. An inscription is one
+  object, recovered in one place and of one type. A second link is an error, and a missing one
+  is only reported, so an object of unknown findspot can still be entered.
+  exhaustive was chosen over characteristic, which would stop reporting undeclared relationships
+  altogether. `yidam fit` found none in use, so closing the set costs nothing today. A new
+  relationship, such as the contradicted-by set aside in the proposals record, must now be
+  declared before a node can use it.
+  The 75 instances satisfied every rule on the day they were adopted. In a scratch copy, a
+  seeded loop, an undeclared relationship and a second findspot each failed `yidam lint`.

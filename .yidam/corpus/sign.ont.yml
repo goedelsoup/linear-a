@@ -19,6 +19,7 @@ properties:
   - name: conventional_value
     type: string
     description: The transliteration carried over from the Linear B counterpart, used by convention and not as a proven sound
+edge_policy: exhaustive
 edges:
   - relationship: composed-of
     target: sign-sequence

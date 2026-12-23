@@ -15,6 +15,7 @@ properties:
     type: string
     values: [administrative, religious, both]
     description: The kind of text the sequence occurs in
+edge_policy: exhaustive
 edges:
   - relationship: composed-of
     target: sign

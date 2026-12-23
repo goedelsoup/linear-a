@@ -13,6 +13,7 @@ properties:
   - name: setting
     type: string
     description: The kind of place, such as villa, palace or peak sanctuary
+edge_policy: exhaustive
 edges:
   - relationship: found-at
     target: inscription
