@@ -1,0 +1,11 @@
+{
+  "yidam": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "cd .. && PATH=\".yidam/bin:$PATH\" yidam hook session-start --harness antigravity 2>/dev/null || echo '{}'; exit 0",
+        "timeout": 30
+      }
+    ]
+  }
+}
