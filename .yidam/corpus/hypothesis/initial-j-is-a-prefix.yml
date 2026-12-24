@@ -1,0 +1,66 @@
+class: hypothesis
+label: An initial J- is a prefix
+description: |
+  The proposal that Linear A has a prefix written J- before a vowel and I- before a consonant, so
+  that JA-SA-SA-RA-ME is A-SA-SA-RA-ME with the prefix. Younger takes it from Duhoux 1997, who gives
+  its meaning as "to" or "at". [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  If the prefix was in general use, Linear A should have more pairs of words alike but for an initial J-
+  than chance gives. That was counted, with the pairs defined before counting. The figures are in
+  [j-prefix.yml](../../computed/j-prefix.yml), and `python3 .yidam/capabilities/j-prefix.py` from the
+  repository root writes them again. [verified]
+  Among 395 whole words of three or more signs there is one such pair, the libation word itself.
+  Chance gives 0.21, and one or more about 19 times in 100. Without the libation word there is no
+  pair. [verified] [j-prefix.yml](../../computed/j-prefix.yml)
+  So whole words do not show the prefix in general use. They do not count against it either: only 19
+  of the 395 begin with J-, and few Linear A words are found twice in any form. [inference]
+  A looser count asks only that the first four signs match but for the J-, whatever the ending. It
+  finds two pairs where chance gives 0.1, and as many about 2 times in 1,000. [verified] [j-prefix.yml](../../computed/j-prefix.yml)
+  The two are the libation word and the opening word of the formula, A-TA-I-*301- and
+  JA-TA-I-*301-U-JA on AP Za 1. Without the libation word, which raised the question, one pair is
+  left, and chance gives one or more about 6 times in 100. [verified] [j-prefix.yml](../../computed/j-prefix.yml)
+  The opening word's pair was also known before the count, so the looser figure is weaker than it
+  looks. [inference]
+  A third pair is not in the count, because its words are broken: A-DI-KI-TE- on PK Za 11 and PK Za 12
+  beside JA-DI-KI-TE-TE- on PK Za 8 and PK Za 15. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  All three belong to the libation texts, and no pair of three signs or more was found on the
+  tablets. So the change from A- to JA- is real in the language of the formula, and nothing here shows
+  it outside. [inference]
+  Within the words, A and JA never change places, but chance would give only 0.05 such pairs, so that
+  does not tell a prefix from a habit of spelling. [verified] [j-prefix.yml](../../computed/j-prefix.yml)
+  Two rules were tightened after a trial run. Words broken in the clay had been counted as whole, because
+  Younger's notes name them without the break, and that had made a second pair out of the libation
+  word. The shuffle for the looser count had split words of one family. [verified]
+  The other half of the proposal, I- before a consonant, as in I-DA-MA-TE beside DA-MA-TE, was not
+  tested. [verified]
+  Whether the J- is a prefix, and what it means, is [open].
+properties:
+  kind: structural
+  proponent: Duhoux 1997, as cited by Younger
+  standing: "[open]"
+links:
+  - target: ../inscription/ap-za-1.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/io-za-6.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/pk-za-8.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/pk-za-11.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/pk-za-12.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/pk-za-15.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/pr-za-1.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/tl-za-1.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../hypothesis.ont.yml
+    relationship: instance-of
