@@ -64,6 +64,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ht-28.yml](inscription/ht-28.yml) | inscription | HT 28 | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 29 |
 | [ht-29.yml](inscription/ht-29.yml) | inscription | HT 29 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
 | [ht-30-77.yml](inscription/ht-30-77.yml) | inscription | HT 30+77 | 4 | 5v / 2i / 0o | 3v / 0i / 0o | 36 |
+| [ht-31.yml](inscription/ht-31.yml) | inscription | HT 31 | 3 | 4v / 2i / 0o | 2v / 0i / 0o | 29 |
 | [ht-34.yml](inscription/ht-34.yml) | inscription | HT 34 | 4 | 5v / 2i / 0o | 3v / 0i / 0o | 35 |
 | [ht-37.yml](inscription/ht-37.yml) | inscription | HT 37 | 4 | 4v / 1i / 0o | 3v / 0i / 0o | 32 |
 | [ht-39.yml](inscription/ht-39.yml) | inscription | HT 39 | 4 | 4v / 0i / 0o | 3v / 0i / 0o | 31 |

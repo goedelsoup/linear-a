@@ -1,0 +1,258 @@
+# Written by .yidam/capabilities/vessel-names.py, which states the rules. Do not edit.
+linear_a_words: 466
+akkadian_nouns: 4334
+vessel_words:
+  words: 145
+  words_that_can_be_written: 113
+  consonants:
+    names_matching: 3
+    matches:
+      - "QA-PA3: agubbû, kupputtu"
+      - "SU-PU: sappu, šappu"
+      - "KA-RO-PA3: karpatu"
+      - "SU-PA3-RA: none"
+      - "PA-TA-QE: none"
+    odds_for_a_made_up_word: {signs_2: 0.463, signs_3: 0.17}
+    odds_for_another_real_word: {signs_2: 0.439, signs_3: 0.182}
+    made_up_words: {expected: 1.44, p: 0.132}
+    other_words: {expected: 1.42, p: 0.132}
+    other_akkadian: {observed: 3, chance_mean: 3.17, chance_most: 5, p: 0.7721, shuffles: 2000}
+  first_vowel:
+    names_matching: 1
+    matches:
+      - "QA-PA3: none"
+      - "SU-PU: none"
+      - "KA-RO-PA3: karpatu"
+      - "SU-PA3-RA: none"
+      - "PA-TA-QE: none"
+    odds_for_a_made_up_word: {signs_2: 0.161, signs_3: 0.071}
+    odds_for_another_real_word: {signs_2: 0.22, signs_3: 0.106}
+    made_up_words: {expected: 0.54, p: 0.436}
+    other_words: {expected: 0.76, p: 0.565}
+    other_akkadian: {observed: 1, chance_mean: 1.55, chance_most: 5, p: 0.8621, shuffles: 2000}
+wide:
+  words: 166
+  words_that_can_be_written: 131
+  consonants:
+    names_matching: 3
+    matches:
+      - "QA-PA3: agubbû, kupputtu"
+      - "SU-PU: sappu, šappu"
+      - "KA-RO-PA3: karpatu"
+      - "SU-PA3-RA: none"
+      - "PA-TA-QE: none"
+    odds_for_a_made_up_word: {signs_2: 0.485, signs_3: 0.185}
+    odds_for_another_real_word: {signs_2: 0.472, signs_3: 0.187}
+    made_up_words: {expected: 1.52, p: 0.154}
+    other_words: {expected: 1.5, p: 0.15}
+    other_akkadian: {observed: 3, chance_mean: 3.36, chance_most: 5, p: 0.8441, shuffles: 2000}
+  first_vowel:
+    names_matching: 1
+    matches:
+      - "QA-PA3: none"
+      - "SU-PU: none"
+      - "KA-RO-PA3: karpatu"
+      - "SU-PA3-RA: none"
+      - "PA-TA-QE: none"
+    odds_for_a_made_up_word: {signs_2: 0.192, signs_3: 0.081}
+    odds_for_another_real_word: {signs_2: 0.244, signs_3: 0.111}
+    made_up_words: {expected: 0.63, p: 0.493}
+    other_words: {expected: 0.82, p: 0.598}
+    other_akkadian: {observed: 1, chance_mean: 1.74, chance_most: 5, p: 0.8996, shuffles: 2000}
+with_theirs:
+  words: 147
+  words_that_can_be_written: 115
+  consonants:
+    names_matching: 4
+    matches:
+      - "QA-PA3: agubbû, kappu, kupputtu"
+      - "SU-PU: sappu, šappu"
+      - "KA-RO-PA3: karpatu"
+      - "SU-PA3-RA: saplu"
+      - "PA-TA-QE: none"
+    odds_for_a_made_up_word: {signs_2: 0.463, signs_3: 0.171}
+    odds_for_another_real_word: {signs_2: 0.439, signs_3: 0.182}
+    made_up_words: {expected: 1.44, p: 0.019}
+    other_words: {expected: 1.42, p: 0.02}
+    other_akkadian: {observed: 4, chance_mean: 3.2, chance_most: 5, p: 0.3843, shuffles: 2000}
+  first_vowel:
+    names_matching: 2
+    matches:
+      - "QA-PA3: kappu"
+      - "SU-PU: none"
+      - "KA-RO-PA3: karpatu"
+      - "SU-PA3-RA: none"
+      - "PA-TA-QE: none"
+    odds_for_a_made_up_word: {signs_2: 0.164, signs_3: 0.072}
+    odds_for_another_real_word: {signs_2: 0.228, signs_3: 0.106}
+    made_up_words: {expected: 0.54, p: 0.093}
+    other_words: {expected: 0.77, p: 0.171}
+    other_akkadian: {observed: 2, chance_mean: 1.57, chance_most: 5, p: 0.5022, shuffles: 2000}
+if_twice_as_many_vessel_words: {words: 290, expected: 2.23, p_three_or_more: 0.392, p_four_or_more: 0.11}
+sumerian:
+  words: 134
+  words_that_can_be_written: 94
+  consonants:
+    names_matching: 1
+    expected_of_made_up_words: 1.05
+    matches:
+      - "QA-PA3: none"
+      - "SU-PU: sab"
+      - "KA-RO-PA3: none"
+      - "SU-PA3-RA: none"
+      - "PA-TA-QE: none"
+  first_vowel:
+    names_matching: 0
+    expected_of_made_up_words: 0.48
+    matches:
+      - "QA-PA3: none"
+      - "SU-PU: none"
+      - "KA-RO-PA3: none"
+      - "SU-PA3-RA: none"
+      - "PA-TA-QE: none"
+the_vessel_words:
+  - "adagurru"
+  - "agubbû"
+  - "ammammu"
+  - "anagmahhu"
+  - "anaqqu"
+  - "arabû"
+  - "assammu"
+  - "biʾiltu"
+  - "buginnu"
+  - "bursallû"
+  - "burzaggû"
+  - "burzigallu"
+  - "buršašillu"
+  - "buršuzaggû"
+  - "dannu"
+  - "diqāru"
+  - "diqārūtu"
+  - "dugsigakku"
+  - "dunsānu"
+  - "garanu"
+  - "garunnu"
+  - "gugguru"
+  - "gullu"
+  - "gurguššû"
+  - "hallu"
+  - "haltikku"
+  - "halziqqu"
+  - "harû"
+  - "hubunnu"
+  - "hubšašû"
+  - "hubūnu"
+  - "hubūru"
+  - "huphuppu"
+  - "hurhuppu"
+  - "huttu"
+  - "inunnakku"
+  - "išhilṣu"
+  - "kabkūru"
+  - "kakkultu"
+  - "kakkulu"
+  - "kalkallû"
+  - "kallu"
+  - "kandu"
+  - "kaptukkû"
+  - "karpatu"
+  - "kirgunnu"
+  - "kirlammu"
+  - "kirru"
+  - "kubarinnu"
+  - "kuddu"
+  - "kukkubu"
+  - "kuninnu"
+  - "kunninu"
+  - "kupputtu"
+  - "kurkurratu"
+  - "kāsu"
+  - "kūtu"
+  - "lahangiddû"
+  - "lahannu"
+  - "lahtangiddû"
+  - "lahtanu"
+  - "lamsīsu"
+  - "lullakku"
+  - "lummu"
+  - "luṭṭu"
+  - "mallatu"
+  - "maltu"
+  - "maqqû"
+  - "maslahtu"
+  - "maslaqtu"
+  - "mazzālu"
+  - "mašqûtu"
+  - "maštû"
+  - "maṣarru"
+  - "maṣādu"
+  - "mehsû"
+  - "mušappiktu"
+  - "muṣarrirtu"
+  - "mākaltu"
+  - "nablaltu"
+  - "nabrû"
+  - "nagubinakku"
+  - "nahbu"
+  - "nahbû"
+  - "namaddu"
+  - "namharturrû"
+  - "namhāru"
+  - "namzītu"
+  - "namṣartu"
+  - "naprahtu"
+  - "napšaštu"
+  - "narmaktu"
+  - "narṭabu"
+  - "narṭapu"
+  - "nasbû"
+  - "nassapu"
+  - "nazaginnakku"
+  - "našpaku"
+  - "nemsû"
+  - "nemsētu"
+  - "niglulû"
+  - "niglussû"
+  - "nushu"
+  - "nussu"
+  - "nātiktu"
+  - "nēlepu"
+  - "nēseptu"
+  - "pursītu"
+  - "pūru"
+  - "ruqqu"
+  - "rību"
+  - "sahharru"
+  - "sahharu"
+  - "sappu"
+  - "tallu"
+  - "talmāhu"
+  - "tangussu"
+  - "tannu"
+  - "taṣītu"
+  - "terhu"
+  - "tilimatu"
+  - "tirimtu"
+  - "ukurbalû"
+  - "ukurigû"
+  - "urû"
+  - "urṣuppu"
+  - "uššu"
+  - "zarbābu"
+  - "šagubbu"
+  - "šagunnu"
+  - "šaguṣṣu"
+  - "šandalu"
+  - "šannu"
+  - "šappu"
+  - "šatiqtu"
+  - "šengallu"
+  - "šikinnu"
+  - "šikkatu"
+  - "širmu"
+  - "šuhurru"
+  - "šušmarû"
+  - "šāhu"
+  - "šīhu"
+  - "ṣimdu"
+  - "ṣurṣuppu"
