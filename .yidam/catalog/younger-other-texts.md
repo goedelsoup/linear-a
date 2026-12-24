@@ -35,6 +35,11 @@ VRY Za 1 and ZA Zb 3. On 24 December 2026 the page was searched for KU-RO, and t
 ZA 15 and PH(?) 31, the two tablets that have it, were read. The entries for the texts with words
 shared with Linear B were read next: ZA 8, ZA 10, ZA Wc 2, PH Wa 32, PH Zb 4, KY Za 2 and CR Zg 4,
 and then ZA 4, which has A-TI-RU.
+The formula texts of the table not yet held were then extracted: AP Za 1, AR Zf 1 and 2, IO Za 3,
+4 and 8, IO Zb 10, KN Zc 7, MA Zb 8 and PK Za 4, 15 and 17. The page was searched for the words
+of the formula, and the four libation tables that have one and are not in the table were extracted
+too: IO Za 14 and PK Za 10, 20 and 27. KN Ze 44, the last text in the table, was left out.
+Younger takes it for a mason's mark, and the block is lost.
 Every word on the page was then extracted by script with its marks for doubt and breakage. The
 rest was not read through.
 

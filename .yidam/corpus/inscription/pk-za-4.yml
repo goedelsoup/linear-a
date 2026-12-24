@@ -1,0 +1,27 @@
+class: inscription
+label: PK Za 4
+description: |
+  A conical cup of steatite from house epsilon 33, Heraklion Museum 504, published in GORILA IV,
+  page 23. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It reads A-SA-SA-RA and breaks off. Younger marks no break before the word. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  So the text opens with the libation word. No other text held here does, unless MA Zb 8 has the
+  same word. What followed it is lost, and the cup does not show that the word stood alone. [inference]
+properties:
+  siglum: PK Za 4
+  condition: fragmentary
+  content: "A-SA-SA-RA[. [verified]"
+links:
+  - target: ../site/palaikastro.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/cup.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/a-sa-sa-ra-me.yml
+    relationship: attests
+    preservation: part-lost
+    claim_tag: inference
+  - target: ../inscription.ont.yml
+    relationship: instance-of

@@ -1,0 +1,25 @@
+class: inscription
+label: IO Za 14
+description: |
+  A square libation table of orange-yellow serpentine, Heraklion Museum 4743. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It reads SI-RU-TE, with the first sign restored, and a word beginning I-DI. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger's older table does not list it. A word follows SI-RU-TE here, as on IO Za 2. [inference]
+properties:
+  siglum: IO Za 14
+  condition: fragmentary
+  content: "SI-]RU-TE • I-DI-[. [verified]"
+links:
+  - target: ../site/iouktas.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/libation-table.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/si-ru-te.yml
+    relationship: attests
+    preservation: part-lost
+    claim_tag: inference
+  - target: ../inscription.ont.yml
+    relationship: instance-of

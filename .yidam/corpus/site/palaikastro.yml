@@ -1,0 +1,12 @@
+class: site
+label: Palaikastro
+description: |
+  Younger lists the texts with the prefix PK under Palaikastro, those from the peak sanctuary of
+  [Petsofas](petsofas.yml) included. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  The cup PK Za 4 comes from house epsilon 33, in the town and not the sanctuary. [inference]
+properties:
+  site_code: PK
+  setting: town
+links:
+  - target: ../site.ont.yml
+    relationship: instance-of

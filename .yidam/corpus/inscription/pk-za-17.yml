@@ -1,0 +1,22 @@
+class: inscription
+label: PK Za 17
+description: |
+  A square libation table of serpentine from Petsophas, Ayios Nikolaos Museum 7232, published in
+  GORILA IV, page 43. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It reads I-DA after a break, and a lost sign. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  PK Za 18 has I-DA as well. Younger's older table puts it in the column of names. [verified] [Younger, religious texts](../../catalog/younger-religious-texts.md)
+properties:
+  siglum: PK Za 17
+  condition: fragmentary
+  content: "]I-DA • [.][. [verified]"
+links:
+  - target: ../site/petsofas.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/libation-table.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

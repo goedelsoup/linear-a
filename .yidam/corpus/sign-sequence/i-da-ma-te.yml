@@ -1,0 +1,31 @@
+class: sign-sequence
+label: I-DA-MA-TE
+description: |
+  The one word on the gold axe AR Zf 1 and the silver axe AR Zf 2. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger takes the I- as a prefix, probably meaning "to", on the base word
+  [DA-MA-TE](da-ma-te.yml). He says that looks like the name of a deity, but would not expect
+  a Minoan one in the Greek name Demeter. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  His older table marks it as a possible place name. [verified] [Younger, religious texts](../../catalog/younger-religious-texts.md)
+  What it means is [open].
+properties:
+  transliteration: I-DA-MA-TE
+  sign_count: 4
+links:
+  - target: ../sign/ab-28.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-01.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-80.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-04.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

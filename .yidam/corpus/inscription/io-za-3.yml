@@ -1,0 +1,29 @@
+class: inscription
+label: IO Za 3
+description: |
+  A circular libation table of marble, Heraklion Museum 3556, published in GORILA V, pages 20 to
+  21. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It reads A-TA-I-*301-WA-JA and a word beginning AU. Lightly cut lines stand before the first
+  divider, and Younger thinks they may be positioning marks. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  The opening word is whole and first, and the word after it differs from the one on every other
+  text held here. [inference]
+properties:
+  siglum: IO Za 3
+  condition: fragmentary
+  content: "• A-TA-I-*301-WA-JA • AU-[. [verified]"
+links:
+  - target: ../site/iouktas.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/libation-table.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/a-ta-i-301-wa-ja.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

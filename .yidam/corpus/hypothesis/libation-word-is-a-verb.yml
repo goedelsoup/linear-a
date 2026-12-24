@@ -34,12 +34,15 @@ description: |
   She says Xanthoudides proposed the goddess before the script was transliterated. If so, Gordon's
   is not the earliest reading of the word, as the line above has it. This is known only from her,
   through Zadka. [inference]
-  On the 26 texts held here the word is never first. Where the opening survives, the first word
+  On the 26 texts counted first the word is never first. Where the opening survives, the first word
   is on the root I-*301 on 10 texts and on SU-TE on one, and this word comes third or later.
   [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  On the cup PK Za 4, added later, it is first: the text opens A-SA-SA-RA and breaks off. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  That removes the claim that it never opens a text. It is one broken cup outside the full formula,
+  so it is weak support for a verb. [inference]
   A verb in third or fifth place after another verb-like word is not excluded by a count, but
   nothing in the order asks for one. [inference]
-  With whole words only, the opening word is still first on seven texts with no break before it.
+  With whole words only, the opening word is still first on nine texts with no break before it.
   This word follows it on two, IO Za 6 and PS Za 2, and never comes before it. The case against a
   verb here is the same, on fewer texts. [inference] [formula-order.yml](../../computed/formula-order.yml)
   Whether the likeness to the Akkadian verb is more than chance is [open].

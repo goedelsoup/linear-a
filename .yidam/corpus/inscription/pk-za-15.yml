@@ -1,0 +1,24 @@
+class: inscription
+label: PK Za 15
+description: |
+  A circular libation table of serpentine from Petsophas, Ayios Nikolaos Museum 2469, published in
+  GORILA IV, page 41. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It reads the last sign of a word, perhaps JA, and then JA-DI-KI-TE-TE-DU-PU2-RE before a break.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  PK Za 8 has nearly the same long word. Younger's older table puts this one in the column of
+  names, after the opening word. [verified] [Younger, religious texts](../../catalog/younger-religious-texts.md)
+properties:
+  siglum: PK Za 15
+  condition: fragmentary
+  content: "]-. JA-DI-KI-TE-TE-DU?-PU2-RE[. [verified]"
+links:
+  - target: ../site/petsofas.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/libation-table.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

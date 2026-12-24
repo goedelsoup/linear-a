@@ -1,0 +1,25 @@
+class: inscription
+label: AP Za 1
+description: |
+  A libation table of serpentine from the Villa, Heraklion Museum 2478, published in GORILA IV,
+  pages 2 to 3. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It reads JA-TA-I-*301-U-JA, then a doubtful divider and a break. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger's older table files the word with the opening words of the libation formula. [verified] [Younger, religious texts](../../catalog/younger-religious-texts.md)
+  It begins with JA where the usual opening word begins with A, and no sign is marked lost before
+  it, so it is the first word. [inference]
+properties:
+  siglum: AP Za 1
+  period: MM III-LM I
+  condition: fragmentary
+  content: "JA-TA-I-*301-U-JA •[. [verified]"
+links:
+  - target: ../site/apodoulou.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/libation-table.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

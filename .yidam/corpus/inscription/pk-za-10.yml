@@ -1,0 +1,24 @@
+class: inscription
+label: PK Za 10
+description: |
+  A round libation table of serpentine from Petsophas, Heraklion Museum 1586, published in GORILA
+  IV, pages 30 to 31. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It reads the end of a word in SI, then I-PI-NA-MI-NA and a word beginning SI. Younger thinks
+  SI-RU is possible. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger's older table does not list it. I-PI-NA-MI-NA is the longer form found on PK Za 11, and
+  the words around it fit U-NA-KA-NA-SI and SI-RU-TE. [inference]
+properties:
+  siglum: PK Za 10
+  condition: fragmentary
+  content: "]-SI • I-PI-NA-MI-NA • SI-[. [verified]"
+links:
+  - target: ../site/petsofas.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/libation-table.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

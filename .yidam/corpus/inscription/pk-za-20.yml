@@ -1,0 +1,26 @@
+class: inscription
+label: PK Za 20
+description: |
+  A round libation table of serpentine from the lower slope of Petsophas, published by Driessen in
+  1994. The text is read from the inside. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It reads U-NA-KA between two breaks. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger's older table does not list it. [inference]
+properties:
+  siglum: PK Za 20
+  condition: fragmentary
+  content: "] U-NA-KA-[. [verified]"
+links:
+  - target: ../site/petsofas.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/libation-table.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/u-na-ka-na-si.yml
+    relationship: attests
+    preservation: part-lost
+    claim_tag: inference
+  - target: ../inscription.ont.yml
+    relationship: instance-of

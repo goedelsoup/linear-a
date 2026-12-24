@@ -134,12 +134,14 @@ description: |
   cites him through Zadka's survey. [verified] [Rosen 2026](../../catalog/rosen-cups-jars-and-cult.md)
   That puts the reading decades before Palmer and Platon, at third hand. Neither Xanthoudides nor
   Zadka has been read, and the year is not recorded here. [inference]
-  A count of word positions on the 26 texts held here is set out under the offering reading. The
+  A count of word positions on 26 texts is set out under the offering reading. The
   word is third on five of the six texts where its place can be counted and fifth on the other,
   and it always follows the opening word and the words that vary. [inference]
   Counted again with whole words only, the word follows a whole opening word on two texts, and its
   place can be counted without a gap on one, IO Za 6, where it is third. The other places rest on
   damaged or doubtful words. [verified] [formula-order.yml](../../computed/formula-order.yml)
+  PK Za 4 is not among the 26. On that cup the word opens the text, with no opening word before
+  it. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
   That order suits a name of the one given to as well as it suits the thing given, so the count
   does not answer Rosen and does not confirm her. [inference]
   Three texts read without a break open in the usual way and leave the word out: KO Za 1,
@@ -171,6 +173,8 @@ links:
   - target: ../sign-sequence/ja-sa-sa-ra-me.yml
     relationship: interprets
   - target: ../inscription/pk-za-11.yml
+    relationship: rests-on
+  - target: ../inscription/pk-za-4.yml
     relationship: rests-on
   - target: ../hypothesis/linear-b-values-carry-over.yml
     relationship: depends-on
