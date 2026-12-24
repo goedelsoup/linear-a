@@ -12,7 +12,7 @@ description: |
 properties:
   siglum: PK Za 12
   condition: fragmentary
-  content: "A-TA-I-*301-WA-JA • A-DI-KI-TE-[ / ]SI-[ ]RA-ME[ / ]A-[ ]-NE • U-NA-RU-KA[ ]JA-SI • / A-PA-DU-PA-[ ]JA[ ]JA-PA-QA. [verified]"
+  content: "A?-TA-I-*301-WA-JA • A-DI-KI-TE?-[ / ]SI-[ ]RA-ME[ / ]A-[ ]-NE • U-NA-RU-KA[ ]JA-SI • / A-PA-DU-PA?-[ ]JA[ ]JA-PA-QA. [verified]"
 links:
   - target: ../site/petsofas.yml
     relationship: found-at

@@ -12,7 +12,7 @@ properties:
   siglum: AP Za 2
   period: MM III-LM I
   condition: fragmentary
-  content: "]NA-SI • I-PI-NA-MA [gap] ]I-KU-PA3-NA-TU-NA-TE / ]PI-MI-NA-TE • I-NA-JA-RE-TA[ ]-QA. [verified]"
+  content: "]NA-SI • I-PI-NA-MA [gap] ]I?-KU-PA3-NA-TU-NA-TE / ]PI-MI-NA-TE • I-NA-JA-RE-TA?[ ]-QA. [verified]"
 links:
   - target: ../site/apodoulou.yml
     relationship: found-at

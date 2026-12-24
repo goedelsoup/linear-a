@@ -8,7 +8,7 @@ description: |
 properties:
   siglum: VRY Za 1
   condition: fragmentary
-  content: "]I-PI-NA-MA / SI-RU-TE • [. [verified]"
+  content: "]I?-PI-NA-MA / SI-RU-TE • [. [verified]"
 links:
   - target: ../site/vrysinas.yml
     relationship: found-at

@@ -10,7 +10,7 @@ description: |
 properties:
   siglum: IO Za 9
   condition: fragmentary
-  content: "JA-SA-SA[-RA-ME (retrograde) / • U-NA-KA[-NA-SI. [verified]"
+  content: "JA-SA-SA[-RA-ME (retrograde) / • U?-NA-KA[-NA-SI. [verified]"
 links:
   - target: ../site/iouktas.yml
     relationship: found-at

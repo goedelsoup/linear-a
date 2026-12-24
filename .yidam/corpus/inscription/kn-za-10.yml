@@ -11,7 +11,7 @@ properties:
   siglum: KN Za 10
   period: LM IA
   condition: fragmentary
-  content: "]-TA-NU-MU-TI • JA-SA-SA-RA-MA-NA • DA-WA-[.]-DU-WA-TO • I-JA[. [verified]"
+  content: "]-TA-NU-MU?-TI • JA-SA-SA-RA-MA-NA • DA-WA-[.]-DU?-WA-TO? • I-JA[. [verified]"
 links:
   - target: ../site/knossos.yml
     relationship: found-at

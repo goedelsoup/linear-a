@@ -14,7 +14,7 @@ properties:
   siglum: SY Za 4
   period: MM IIIB-LM IA
   condition: complete
-  content: "A-TA-I-*301-WA-JA • JA-I-NWA-ZA • PA3-NI-WI. [verified]"
+  content: "A-TA-I-*301-WA-JA • JA-I-NWA-ZA? • PA3-NI-WI. [verified]"
 links:
   - target: ../site/syme.yml
     relationship: found-at

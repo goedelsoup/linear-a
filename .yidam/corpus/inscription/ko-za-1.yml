@@ -14,7 +14,7 @@ description: |
 properties:
   siglum: KO Za 1
   condition: complete
-  content: "A-TA-I-*301-WA-JA / TU-RU-SA • DU-PU3-RE • I-DA-A • U-NA-KA-NA-SI • I-PI-NA-MA • SI-RU-TE. [verified]"
+  content: "A-TA-I-*301-WA-JA / TU-RU-SA • DU?-PU3-RE? • I-DA-A • U-NA-KA-NA-SI • I-PI-NA-MA • SI-RU-TE. [verified]"
 links:
   - target: ../site/kophinas.yml
     relationship: found-at

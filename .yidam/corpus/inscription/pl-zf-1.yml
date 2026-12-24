@@ -13,7 +13,7 @@ properties:
   siglum: PL Zf 1
   period: LM I
   condition: fragmentary
-  content: "]TA • WI-TE-JA-MU • U-QE-TI • JA-SA-SA-RA-ME • TA-NU-NI-KI-NA • NI-NU-NI • [.]-I-[.]. [verified]"
+  content: "]TA • WI?-TE-JA-MU? • U-QE-TI • JA-SA-SA-RA-ME? • TA-NU-NI-KI-NA • NI-NU-NI? • [.]-I-[.]. [verified]"
 links:
   - target: ../site/platanos.yml
     relationship: found-at

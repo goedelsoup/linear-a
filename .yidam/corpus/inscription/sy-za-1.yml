@@ -8,7 +8,7 @@ properties:
   siglum: SY Za 1
   period: MM IIIB
   condition: fragmentary
-  content: "]A-TA-I-*301-WA-JA • I-DA-MI • JA-.-[. [verified]"
+  content: "]A?-TA-I-*301-WA-JA • I-DA-MI • JA-.-[. [verified]"
 links:
   - target: ../site/syme.yml
     relationship: found-at

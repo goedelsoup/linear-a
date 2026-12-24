@@ -9,7 +9,7 @@ properties:
   siglum: IO Za 12
   period: MM III-LM I
   condition: fragmentary
-  content: "][..] • JA-SA- / -SA-RA-ME • I-TI-[. [verified]"
+  content: "][..] • JA-SA- / -SA?-RA-ME? • I-TI-[. [verified]"
 links:
   - target: ../site/iouktas.yml
     relationship: found-at

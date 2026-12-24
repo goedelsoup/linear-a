@@ -8,7 +8,7 @@ description: |
 properties:
   siglum: PK Za 14
   condition: fragmentary
-  content: "]-TU-ME-I • JA-SA-SA-[. [verified]"
+  content: "]-TU-ME?-I • JA-SA-SA-[. [verified]"
 links:
   - target: ../site/petsofas.yml
     relationship: found-at

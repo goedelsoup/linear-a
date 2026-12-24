@@ -10,7 +10,7 @@ properties:
   siglum: SY Za 3
   period: MM IIIB-LM IA
   condition: fragmentary
-  content: "A-TA-I-*301-WA-[JA [ca. 8] ]SE-KA-NA-SI[.]TE[ [ca. 10] ]SI-RU-TE. [verified]"
+  content: "A-TA?-I?-*301?-WA-[JA [ca. 8] ]SE?-KA-NA-SI?[.]TE?[ [ca. 10] ]SI-RU-TE. [verified]"
 links:
   - target: ../site/syme.yml
     relationship: found-at

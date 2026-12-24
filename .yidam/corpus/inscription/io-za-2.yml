@@ -12,7 +12,7 @@ description: |
 properties:
   siglum: IO Za 2
   condition: fragmentary
-  content: "A-TA-I-*301-WA-JA • JA-DI-KI-TU • JA-SA-SA-RA[-ME • U-NA-KA-NA-]SI • I-PI-NA-MA / SI-RU-TE • TA-NA-RA-TE-U-TI-NU • I-DA-[. [verified]"
+  content: "A-TA-I-*301-WA-JA • JA-DI-KI-TU • JA-SA-SA-RA[-ME • U-NA-KA-NA-]SI • I-PI-NA-MA / SI-RU-TE • TA-NA-RA-TE-U-TI-NU • I-DA?-[. [verified]"
 links:
   - target: ../site/iouktas.yml
     relationship: found-at

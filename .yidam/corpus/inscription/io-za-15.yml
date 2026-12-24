@@ -6,7 +6,7 @@ description: |
 properties:
   siglum: IO Za 15
   condition: fragmentary
-  content: "]I-PI-NA-MA • SI-RU-[TE. [verified]"
+  content: "]I-PI-NA-MA • SI-RU?-[TE. [verified]"
 links:
   - target: ../site/iouktas.yml
     relationship: found-at

@@ -11,7 +11,7 @@ properties:
   siglum: PR Za 1
   period: MM IIIB-LM IA
   condition: fragmentary
-  content: "TA-NA-SU-TE[ ]-KE / SE-TO-I-JA / A-SA-SA-RA-ME. [verified]"
+  content: "TA-NA-SU-TE?[ ]-KE / SE-TO?-I-JA? / A-SA-SA-RA-ME. [verified]"
 links:
   - target: ../site/prassa.yml
     relationship: found-at

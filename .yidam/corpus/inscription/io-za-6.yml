@@ -14,7 +14,7 @@ properties:
   siglum: IO Za 6
   period: MM IIIB-LM IA
   condition: complete
-  content: "TA-NA-I-*301-U-TI-NU • I-NA-TA-I-ZU-DI-SI-KA • JA-SA-SA-RA-ME •. [verified]"
+  content: "TA-NA-I-*301-U-TI-NU • I-NA-TA-I-ZU?-DI-SI-KA • JA-SA-SA-RA-ME •. [verified]"
 links:
   - target: ../site/iouktas.yml
     relationship: found-at

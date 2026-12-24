@@ -14,7 +14,7 @@ properties:
   siglum: ZA Zb 3
   period: LM IB
   condition: complete
-  content: "VINa 32 DI-DI-KA-SE • A-SA-MU-NE • A-SE / A-TA-I-*301-DE-KA • A-RE-PI-RE-NA • TI-TI-KU. [verified]"
+  content: "VINa 32 DI-DI-KA-SE • A-SA-MU-NE • A-SE / A-TA?-I-*301-DE-KA • A-RE-PI-RE-NA • TI-TI-KU. [verified]"
 links:
   - target: ../site/zakros.yml
     relationship: found-at

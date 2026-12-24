@@ -13,7 +13,7 @@ description: |
 properties:
   siglum: PK Za 8
   condition: fragmentary
-  content: "]-NU • PA3-E • JA-DI-KI-TE-TE-*307-PU2-RE • TU-ME-I / JA-SA-[ ] U-NA-KA-NA-SI[ / I-PI-[. [verified]"
+  content: "]-NU • PA3-E? • JA-DI?-KI-TE-TE-*307?-PU2?-RE • TU-ME?-I? / JA-SA-[ ] U-NA-KA-NA-SI?[ / I-PI?-[. [verified]"
 links:
   - target: ../site/petsofas.yml
     relationship: found-at

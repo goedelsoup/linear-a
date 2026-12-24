@@ -13,7 +13,7 @@ description: |
 properties:
   siglum: PS Za 2
   condition: fragmentary
-  content: "]-RE-I-KE / TA-NA-I-*301-TI • [ 6? ]-JA-TI • JA-SA-SA-RA-ME •. [verified]"
+  content: "]-RE-I-KE / TA-NA-I-*301-TI • [ 6? ]-JA-TI? • JA-SA-SA-RA-ME •. [verified]"
 links:
   - target: ../site/psykhro.yml
     relationship: found-at
