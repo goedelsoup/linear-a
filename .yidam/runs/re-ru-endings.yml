@@ -1,0 +1,35 @@
+format_version: 3
+step: re-ru-endings
+kind: calculator
+verb: compute
+run:
+- python3
+- .yidam/capabilities/re-ru-endings.py
+input_state: 7b1837adadf26781ab2d9132b61d058c3e6a3b8469f087062d52b4533765c4ea
+input:
+  commit: 3e1f5bdf307536338ff4ec6939e88f617bd7d9e4
+  manifest_sha256: bb2b11d118f58fca8d84049ef0866240c463fd4b18edee29386b9f5c429c96f0
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  reads:
+  - .yidam/capabilities/re-ru-endings.py
+  - .yidam/capabilities/word_lists.py
+  - .yidam/catalog/damos-linear-b-corpus.md
+  - .yidam/catalog/pyaegean-linear-a-inscriptions.md
+  - .yidam/catalog/younger-ht-texts.md
+  - .yidam/catalog/younger-other-texts.md
+  files:
+  - path: .yidam/capabilities/re-ru-endings.py
+    sha256: ac8d3811fe9905d0824f71f1075edac56a099619edac03ee86001091fa9d4b2f
+  - path: .yidam/capabilities/word_lists.py
+    sha256: 8b5dc361872decd1a5fc348b9f0d67accdfe812392e6361402ba4af03447ca4e
+  - path: .yidam/catalog/damos-linear-b-corpus.md
+    sha256: 30db93159fc63acc456a046e30c566878c97f68d690350f911b18be957765298
+  - path: .yidam/catalog/pyaegean-linear-a-inscriptions.md
+    sha256: 4df590b6bff0d96b1103753894b9fe0d2cb29b6ec28a1140962ed812addd49bb
+  - path: .yidam/catalog/younger-ht-texts.md
+    sha256: d85d760bf780a9bcd74f490d01592e45e50b564c47b6f7708b29739e6c123a2b
+  - path: .yidam/catalog/younger-other-texts.md
+    sha256: c108f1cc36db1a3b7c28e2247eb07574da5feeaeda6ab15b108046463a40c064
+writes:
+- .yidam/computed/re-ru-endings.yml
+outputs: []
