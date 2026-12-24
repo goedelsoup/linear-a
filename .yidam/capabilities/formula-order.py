@@ -21,7 +21,7 @@ sys.dont_write_bytecode = True  # a calculator may write only what it declares
 import word_lists as wl
 
 FORMS = {
-    "I-*301 word": r"T?A-(TA|NA)-I-\*301(-[A-Z]+)+",
+    "I-*301 word": r"[TJ]?A-(TA|NA)-I-\*301(-[A-Z]+)+",
     "JA-SA-SA-RA word": r"J?A-SA-SA-RA-(ME|MA-NA)",
     "U-NA-KA-NA-SI": r"U-NA-(RU-)?KA-NA-(SI|TI)",
     "I-PI-NA-MA": r"I-PI-NA-(MA|MI-NA)",
