@@ -10,7 +10,7 @@ properties:
   siglum: HT 95+113bis
   period: LM IB
   condition: complete
-  content: "DA-DU-MA-TA GRA; DA-ME 10; MI-NU?-TE 10; SA-RU 20; KU-NI-SU? 10; DI-DE-RU 10; QE-RA2-U 7 // A-DU; SA-RU 10; [.]; DA-ME 10; MI-NU-TE 10; KU-NI-SU 10; DI-DE-RU 10 [verified]"
+  content: "DA-DU-MA-TA GRA; DA-ME 10; MI-NU?-TE 10; SA-RU 20; KU-NI-SU? 10; DI-DE-RU 10; QE-RA2-U 7 // A-DU; SA-RU 10; [.]; DA-ME 10; MI-NU?-TE 10; KU-NI-SU 10; DI-DE-RU 10; QE-RA2-U 10 [verified]"
 links:
   - target: ../site/haghia-triada.yml
     relationship: found-at
