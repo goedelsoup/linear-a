@@ -31,6 +31,11 @@ def printed_whole(tables_only=False):
 TABLETS = {"Tablet", "Lames (short thin tablet)", "3-sided bar", "4-sided bar"}
 
 
+def on_tablet(record):
+    """The word-split file calls some sealings tablets, so the W in an object's name decides that."""
+    return record["support"] in TABLETS and not re.search(r"W[a-z]\d", record["name"])
+
+
 def _entries():
     """object -> what Younger's running text says under its own heading, underlines dropped."""
     text = re.sub(r"\{/?u\}", "", " | ".join(wl._younger_texts()[1]))
@@ -45,8 +50,7 @@ def _entries():
 def linear_a():
     """Every whole word, from the word-split file as far as Younger's texts bear it out.
 
-    A word on a tablet must be whole in his tables. The file calls some sealings tablets, so the W
-    in an object's name decides that. A word the file finds on a text held here, whose
+    A word on a tablet must be whole in his tables. A word the file finds on a text held here, whose
     transcription does not have it whole, is a piece of a word: SA-SA-RA-ME on PK Za 11 is
     A-SA-SA-RA-ME, carried over from one side to the next. It is then taken from another object
     only if Younger prints it whole in his tables or under that object.
@@ -66,8 +70,7 @@ def linear_a():
         if name in held:
             pieces |= words - here
             continue
-        tablet = record["support"] in TABLETS and not re.search(r"W[a-z]\d", name)
-        for w in words & (in_tables if tablet else anywhere):
+        for w in words & (in_tables if on_tablet(record) else anywhere):
             found.setdefault(w, set()).add(name)
 
     def under_its_object(w):

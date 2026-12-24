@@ -4,7 +4,7 @@ The slot is the stretch between the opening word on the root I-*301 and the next
 formula. Davis takes the word directly after the opening word as the name of the one who dedicates.
 The rules, fixed before any match was looked at:
   - a slot word has three or more signs and none lost; a doubtful sign is allowed;
-  - a tablet word is on a tablet or bar, and Younger prints it whole at least once;
+  - a tablet word is on a tablet or bar, and is whole in the tables where Younger sets those out;
   - a list entry is a tablet word that stands directly before a number;
   - an exact match has the same signs; a near match has one sign changed, added or dropped, and at
     least three signs the same.
@@ -23,14 +23,14 @@ import sys
 sys.dont_write_bytecode = True  # a calculator may write only what it declares
 import word_lists as wl
 from formula_words import FORMS, words
-from printed_words import TABLETS, printed_whole, signs
+from printed_words import on_tablet, printed_whole, signs
 
 
 def tablet_words():
     """word -> {"sites", "entry"} for whole words on tablets and bars."""
-    whole, found = printed_whole(), {}
+    whole, found = printed_whole(tables_only=True), {}
     for record in json.loads(wl.source("pyaegean-linear-a-inscriptions")):
-        if record["support"] not in TABLETS:
+        if not on_tablet(record):
             continue
         line = record["words"]
         for i, token in enumerate(line):
