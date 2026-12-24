@@ -32,8 +32,9 @@ entry has a word, an English guide word and the senses found in the texts.
 
 ## What it establishes
 
-- Which vessel words the scribes listed, chosen with no thought of Linear A. About 170 Akkadian
-  words have a vessel as their guide word.
+- Which vessel words the scribes listed, chosen with no thought of Linear A. By the
+  rules of `vessel-names`, 145 Akkadian words have a vessel as their guide word, and 166 if other
+  senses count.
 - *sappu*, "(a bowl)", and *karpatu*, "(clay) pot", are among them.
 - *saplu* is not among them. Neither is *karpu*, the form Chadwick quotes, nor *kappu* as a vessel;
   the glossary has *kappu* as "wing" and "hand".
