@@ -1,0 +1,21 @@
+id: chance-test-calculators
+summary: The chance tests are calculators, and their reports stay in `.yidam/computed/`
+context: |
+  Two hypotheses rest on counts set against shuffled words: whether the Linear B sound values
+  carry over, and whether words in -RE and -RU answer to Linear B -ro. The scripts that made
+  the counts were kept outside the repository, so nobody could check the figures by running them.
+decision: |
+  Both tests are declared in `.yidam/capabilities.toml` with a `run`, as `shared-words` and
+  `re-ru-endings`. They share the word rules in `.yidam/capabilities/word_lists.py`.
+  Each writes one report to `.yidam/computed/`. A report has no `format_version`, so it is not
+  read as signals about nodes, and no figure is written onto a node by a run.
+  The hypotheses quote the figures they rest on and name the report.
+rationale: |
+  The figures describe two whole word lists and not one node, so a signal on a node would say
+  something the test does not.
+  The sources are licensed texts that this repository does not redistribute. The tests take them
+  from the local cache by the sha256 in the catalog entry, and stop if a file is missing or
+  altered. A clone has to fetch them with `yidam catalog fetch` before it can run the tests, and
+  `mise run ci` does not run them.
+  The seeds are fixed, so a run on the same sources gives the same report. The first official
+  runs gave the figures already recorded on both hypotheses.
