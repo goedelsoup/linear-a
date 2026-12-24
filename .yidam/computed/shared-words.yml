@@ -1,5 +1,5 @@
 # Linear A words spelled like Linear B words, against chance. Written by `yidam run shared-words`.
-# The method is in .yidam/capabilities/shared-words.py and the word rules in word_lists.py there.
+# The method is in .yidam/capabilities/shared-words.py and the word rules in word_lists.py and printed_words.py there.
 shared_words:
   - "A-RO-TE: Linear A undoubted; Linear B 1 whole, Pylos"
   - "A-TI-KA: Linear A undoubted; Linear B 1 whole, Knossos"
@@ -14,105 +14,105 @@ shared_words:
   - "SU-KI-RI-TA: Linear A undoubted; Linear B 5 whole, Knossos"
 tests:
   three_or_more_signs:
-    linear_a_words: 343
+    linear_a_words: 340
     linear_b_words: 3228
     spelled_the_same:
-      similar_values: {observed: 11, chance_mean: 1.27, chance_most: 8, p: 0.0001, shuffles: 10000}
-      any_values: {observed: 11, chance_mean: 0.52, chance_most: 4, p: 0.0005, shuffles: 2000}
-      redealt: {observed: 11, chance_mean: 2.43, chance_most: 11, p: 0.0002, shuffles: 10000}
+      similar_values: {observed: 11, chance_mean: 1.26, chance_most: 8, p: 0.0001, shuffles: 10000}
+      any_values: {observed: 11, chance_mean: 0.52, chance_most: 5, p: 0.0005, shuffles: 2000}
+      redealt: {observed: 11, chance_mean: 2.41, chance_most: 9, p: 0.0001, shuffles: 10000}
     same_but_last_vowel:
-      similar_values: {observed: 21, chance_mean: 6.59, chance_most: 18, p: 0.0001, shuffles: 10000}
-      any_values: {observed: 21, chance_mean: 1.73, chance_most: 10, p: 0.0005, shuffles: 2000}
-      redealt: {observed: 21, chance_mean: 10.86, chance_most: 23, p: 0.0023, shuffles: 10000}
+      similar_values: {observed: 21, chance_mean: 6.72, chance_most: 19, p: 0.0001, shuffles: 10000}
+      any_values: {observed: 21, chance_mean: 1.69, chance_most: 8, p: 0.0005, shuffles: 2000}
+      redealt: {observed: 21, chance_mean: 10.76, chance_most: 25, p: 0.0022, shuffles: 10000}
   without_doubtful_signs:
-    linear_a_words: 280
+    linear_a_words: 278
     linear_b_words: 3024
     spelled_the_same:
-      similar_values: {observed: 9, chance_mean: 0.99, chance_most: 7, p: 0.0002, shuffles: 4000}
-      any_values: {observed: 9, chance_mean: 0.43, chance_most: 4, p: 0.0012, shuffles: 800}
-      redealt: {observed: 9, chance_mean: 1.93, chance_most: 8, p: 0.0002, shuffles: 4000}
+      similar_values: {observed: 9, chance_mean: 0.98, chance_most: 7, p: 0.0002, shuffles: 4000}
+      any_values: {observed: 9, chance_mean: 0.41, chance_most: 5, p: 0.0012, shuffles: 800}
+      redealt: {observed: 9, chance_mean: 1.89, chance_most: 10, p: 0.0007, shuffles: 4000}
     same_but_last_vowel:
-      similar_values: {observed: 17, chance_mean: 5.52, chance_most: 15, p: 0.0002, shuffles: 4000}
-      any_values: {observed: 17, chance_mean: 1.39, chance_most: 8, p: 0.0012, shuffles: 800}
-      redealt: {observed: 17, chance_mean: 8.79, chance_most: 20, p: 0.007, shuffles: 4000}
+      similar_values: {observed: 17, chance_mean: 5.55, chance_most: 16, p: 0.0002, shuffles: 4000}
+      any_values: {observed: 17, chance_mean: 1.37, chance_most: 7, p: 0.0012, shuffles: 800}
+      redealt: {observed: 17, chance_mean: 8.91, chance_most: 21, p: 0.0072, shuffles: 4000}
   without_place_names:
-    linear_a_words: 340
+    linear_a_words: 337
     linear_b_words: 3228
     spelled_the_same:
-      similar_values: {observed: 8, chance_mean: 1.28, chance_most: 7, p: 0.0002, shuffles: 4000}
-      any_values: {observed: 8, chance_mean: 0.48, chance_most: 5, p: 0.0012, shuffles: 800}
-      redealt: {observed: 8, chance_mean: 2.4, chance_most: 10, p: 0.0035, shuffles: 4000}
+      similar_values: {observed: 8, chance_mean: 1.28, chance_most: 8, p: 0.0007, shuffles: 4000}
+      any_values: {observed: 8, chance_mean: 0.48, chance_most: 4, p: 0.0012, shuffles: 800}
+      redealt: {observed: 8, chance_mean: 2.32, chance_most: 9, p: 0.0027, shuffles: 4000}
     same_but_last_vowel:
-      similar_values: {observed: 21, chance_mean: 6.66, chance_most: 17, p: 0.0002, shuffles: 4000}
-      any_values: {observed: 21, chance_mean: 1.69, chance_most: 7, p: 0.0012, shuffles: 800}
-      redealt: {observed: 21, chance_mean: 10.83, chance_most: 23, p: 0.0012, shuffles: 4000}
+      similar_values: {observed: 21, chance_mean: 6.66, chance_most: 18, p: 0.0002, shuffles: 4000}
+      any_values: {observed: 21, chance_mean: 1.79, chance_most: 9, p: 0.0012, shuffles: 800}
+      redealt: {observed: 21, chance_mean: 10.83, chance_most: 22, p: 0.003, shuffles: 4000}
   linear_b_words_written_more_than_once_without_place_names:
-    linear_a_words: 340
+    linear_a_words: 337
     linear_b_words: 1035
     spelled_the_same:
       similar_values: {observed: 0, chance_mean: 0.36, chance_most: 4, p: 1.0, shuffles: 4000}
-      any_values: {observed: 0, chance_mean: 0.18, chance_most: 3, p: 1.0, shuffles: 800}
-      redealt: {observed: 0, chance_mean: 0.64, chance_most: 6, p: 1.0, shuffles: 4000}
+      any_values: {observed: 0, chance_mean: 0.17, chance_most: 4, p: 1.0, shuffles: 800}
+      redealt: {observed: 0, chance_mean: 0.64, chance_most: 5, p: 1.0, shuffles: 4000}
     same_but_last_vowel:
-      similar_values: {observed: 7, chance_mean: 2.41, chance_most: 9, p: 0.0137, shuffles: 4000}
-      any_values: {observed: 7, chance_mean: 0.67, chance_most: 5, p: 0.0012, shuffles: 800}
-      redealt: {observed: 7, chance_mean: 4.36, chance_most: 12, p: 0.1502, shuffles: 4000}
+      similar_values: {observed: 7, chance_mean: 2.41, chance_most: 10, p: 0.0137, shuffles: 4000}
+      any_values: {observed: 7, chance_mean: 0.63, chance_most: 4, p: 0.0012, shuffles: 800}
+      redealt: {observed: 7, chance_mean: 4.35, chance_most: 14, p: 0.1497, shuffles: 4000}
   linear_b_words_at_knossos:
-    linear_a_words: 343
+    linear_a_words: 340
     linear_b_words: 1302
     spelled_the_same:
-      similar_values: {observed: 8, chance_mean: 0.62, chance_most: 5, p: 0.0002, shuffles: 4000}
-      any_values: {observed: 8, chance_mean: 0.26, chance_most: 2, p: 0.0012, shuffles: 800}
-      redealt: {observed: 8, chance_mean: 1.19, chance_most: 7, p: 0.0002, shuffles: 4000}
+      similar_values: {observed: 8, chance_mean: 0.63, chance_most: 5, p: 0.0002, shuffles: 4000}
+      any_values: {observed: 8, chance_mean: 0.24, chance_most: 3, p: 0.0012, shuffles: 800}
+      redealt: {observed: 8, chance_mean: 1.21, chance_most: 7, p: 0.0002, shuffles: 4000}
     same_but_last_vowel:
-      similar_values: {observed: 15, chance_mean: 3.98, chance_most: 13, p: 0.0002, shuffles: 4000}
-      any_values: {observed: 15, chance_mean: 0.9, chance_most: 6, p: 0.0012, shuffles: 800}
-      redealt: {observed: 15, chance_mean: 6.77, chance_most: 19, p: 0.0057, shuffles: 4000}
+      similar_values: {observed: 15, chance_mean: 4.03, chance_most: 13, p: 0.0002, shuffles: 4000}
+      any_values: {observed: 15, chance_mean: 0.92, chance_most: 6, p: 0.0012, shuffles: 800}
+      redealt: {observed: 15, chance_mean: 6.76, chance_most: 19, p: 0.0022, shuffles: 4000}
   linear_b_words_not_at_knossos:
-    linear_a_words: 343
+    linear_a_words: 340
     linear_b_words: 1926
     spelled_the_same:
-      similar_values: {observed: 3, chance_mean: 0.66, chance_most: 6, p: 0.0335, shuffles: 4000}
-      any_values: {observed: 3, chance_mean: 0.25, chance_most: 3, p: 0.0025, shuffles: 800}
-      redealt: {observed: 3, chance_mean: 1.2, chance_most: 6, p: 0.1142, shuffles: 4000}
+      similar_values: {observed: 3, chance_mean: 0.66, chance_most: 5, p: 0.0335, shuffles: 4000}
+      any_values: {observed: 3, chance_mean: 0.27, chance_most: 3, p: 0.005, shuffles: 800}
+      redealt: {observed: 3, chance_mean: 1.21, chance_most: 6, p: 0.12, shuffles: 4000}
     same_but_last_vowel:
-      similar_values: {observed: 6, chance_mean: 2.75, chance_most: 10, p: 0.0602, shuffles: 4000}
-      any_values: {observed: 6, chance_mean: 0.92, chance_most: 6, p: 0.0025, shuffles: 800}
-      redealt: {observed: 6, chance_mean: 4.24, chance_most: 12, p: 0.2584, shuffles: 4000}
+      similar_values: {observed: 6, chance_mean: 2.76, chance_most: 10, p: 0.0687, shuffles: 4000}
+      any_values: {observed: 6, chance_mean: 0.94, chance_most: 5, p: 0.0012, shuffles: 800}
+      redealt: {observed: 6, chance_mean: 4.3, chance_most: 13, p: 0.2567, shuffles: 4000}
   two_signs:
-    linear_a_words: 123
+    linear_a_words: 121
     linear_b_words: 360
     spelled_the_same:
-      similar_values: {observed: 14, chance_mean: 13.91, chance_most: 25, p: 0.5384, shuffles: 4000}
-      any_values: {observed: 14, chance_mean: 7.5, chance_most: 20, p: 0.0262, shuffles: 800}
-      redealt: {observed: 14, chance_mean: 14.76, chance_most: 26, p: 0.6481, shuffles: 4000}
+      similar_values: {observed: 14, chance_mean: 13.62, chance_most: 26, p: 0.5124, shuffles: 4000}
+      any_values: {observed: 14, chance_mean: 7.31, chance_most: 17, p: 0.0312, shuffles: 800}
+      redealt: {observed: 14, chance_mean: 14.27, chance_most: 25, p: 0.5826, shuffles: 4000}
     same_but_last_vowel:
-      similar_values: {observed: 40, chance_mean: 33.73, chance_most: 51, p: 0.1137, shuffles: 4000}
-      any_values: {observed: 40, chance_mean: 18.67, chance_most: 35, p: 0.0012, shuffles: 800}
-      redealt: {observed: 40, chance_mean: 38.33, chance_most: 57, p: 0.4009, shuffles: 4000}
+      similar_values: {observed: 38, chance_mean: 33.33, chance_most: 49, p: 0.1855, shuffles: 4000}
+      any_values: {observed: 38, chance_mean: 18.29, chance_most: 32, p: 0.0012, shuffles: 800}
+      redealt: {observed: 38, chance_mean: 37.63, chance_most: 53, p: 0.5024, shuffles: 4000}
 signs:
   all_words:
     signs: 55
     best_with_own_value:
-      - "A: 62 words, 2 match as a, 1 at most as another"
+      - "A: 60 words, 2 match as a, 1 at most as another"
       - "I: 45 words, 5 match as i, 2 at most as another"
       - "JA: 43 words, 3 match as ja, 2 at most as another"
       - "PA: 27 words, 2 match as pa, 1 at most as another"
       - "TA: 57 words, 3 match as ta, 2 at most as another"
-      - "TE: 39 words, 3 match as te, 2 at most as another"
+      - "TE: 38 words, 3 match as te, 2 at most as another"
       - "TO: 7 words, 2 match as to, 0 at most as another"
     matched_but_no_better_than_another:
       - "DA: 55 words, 3 match as da, 3 at most as another"
       - "KA: 34 words, 1 match as ka, 2 at most as another"
-      - "KI: 35 words, 2 match as ki, 2 at most as another"
-      - "MA: 42 words, 1 match as ma, 1 at most as another"
+      - "KI: 34 words, 2 match as ki, 2 at most as another"
+      - "MA: 44 words, 1 match as ma, 1 at most as another"
       - "NE: 18 words, 1 match as ne, 2 at most as another"
-      - "PI: 18 words, 1 match as pi, 1 at most as another"
-      - "RA: 40 words, 1 match as ra, 1 at most as another"
+      - "PI: 17 words, 1 match as pi, 1 at most as another"
+      - "RA: 38 words, 1 match as ra, 1 at most as another"
       - "RI: 28 words, 1 match as ri, 2 at most as another"
       - "RO: 17 words, 2 match as ro, 2 at most as another"
       - "SE: 28 words, 1 match as se, 1 at most as another"
-      - "SU: 17 words, 1 match as su, 1 at most as another"
+      - "SU: 18 words, 1 match as su, 1 at most as another"
       - "TI: 44 words, 1 match as ti, 1 at most as another"
     three_or_more_matches_only_as_another:
       - "RE: 37 words, 0 match as re, 4 at most as another"
@@ -120,25 +120,25 @@ signs:
   without_doubtful_signs:
     signs: 54
     best_with_own_value:
-      - "A: 49 words, 2 match as a, 1 at most as another"
+      - "A: 48 words, 2 match as a, 1 at most as another"
       - "DA: 45 words, 3 match as da, 2 at most as another"
       - "I: 35 words, 3 match as i, 2 at most as another"
       - "RO: 11 words, 2 match as ro, 1 at most as another"
       - "TA: 47 words, 3 match as ta, 1 at most as another"
-      - "TE: 32 words, 3 match as te, 2 at most as another"
+      - "TE: 31 words, 3 match as te, 2 at most as another"
     matched_but_no_better_than_another:
       - "JA: 34 words, 2 match as ja, 2 at most as another"
       - "KA: 30 words, 1 match as ka, 1 at most as another"
-      - "KI: 33 words, 2 match as ki, 2 at most as another"
-      - "MA: 36 words, 1 match as ma, 1 at most as another"
+      - "KI: 32 words, 2 match as ki, 2 at most as another"
+      - "MA: 38 words, 1 match as ma, 1 at most as another"
       - "NE: 13 words, 1 match as ne, 2 at most as another"
       - "PA: 22 words, 1 match as pa, 1 at most as another"
-      - "PI: 15 words, 1 match as pi, 1 at most as another"
-      - "RA: 30 words, 1 match as ra, 1 at most as another"
+      - "PI: 14 words, 1 match as pi, 1 at most as another"
+      - "RA: 29 words, 1 match as ra, 1 at most as another"
       - "RI: 24 words, 1 match as ri, 2 at most as another"
-      - "SU: 13 words, 1 match as su, 1 at most as another"
+      - "SU: 14 words, 1 match as su, 1 at most as another"
       - "TI: 30 words, 1 match as ti, 1 at most as another"
     three_or_more_matches_only_as_another:
       - "RE: 33 words, 0 match as re, 3 at most as another"
       - "RU: 25 words, 0 match as ru, 4 at most as another"
-  best_with_own_value_by_chance: {observed: 7, chance_mean: 0.39, chance_most: 5, p: 0.0025, shuffles: 400}
+  best_with_own_value_by_chance: {observed: 7, chance_mean: 0.45, chance_most: 5, p: 0.0025, shuffles: 400}
