@@ -1,0 +1,31 @@
+class: inscription
+label: HT 119
+description: |
+  A clay page tablet from room 9 of the Casa del Lebete at Haghia Triada, Heraklion Museum 1362,
+  published in GORILA I, pages 202 to 203. [verified]
+  [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  It lists people and one other commodity. [verified]
+  [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  The nine entries, 34, 68, 13, 10, 7, 7, 10, 2 and 8, add to 159, and KU-RO is followed by 160.
+  [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+properties:
+  siglum: HT 119
+  period: LM IB
+  condition: complete
+  content: "*327 34; VIR 68; RI-MI-SI 13; KO-JA 10; KU-PA3-NA-TU 7; TI 7; JA-*345 10; *306-TU 2; *327-JU 8; KU-RO 160 [verified]"
+links:
+  - target: ../site/haghia-triada.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../sign-sequence/ku-ro.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

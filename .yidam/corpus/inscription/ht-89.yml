@@ -1,0 +1,32 @@
+class: inscription
+label: HT 89
+description: |
+  A clay page tablet from room 7 of the Casa del Lebete at Haghia Triada, Heraklion Museum 1313,
+  published in GORILA I, pages 140 to 141. [verified]
+  [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  It lists groups of people, with amounts of figs, wine and another commodity after the total.
+  [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  The five entries, 23, 22, 24, 13 and 5, add to 87, and KU-RO is followed by 87. Both signs of
+  the word and the 80 are marked doubtful. [verified]
+  [Younger, HT texts](../../catalog/younger-ht-texts.md)
+properties:
+  siglum: HT 89
+  period: LM IB
+  condition: fragmentary
+  content: "A-SA-RA2 *307 *305 23; JU?+*317-QE 22; MA-I-MI 24; VIR+*313a 13; TA-RA 5; KU?-RO? 87?; *303 2? 3/4?; FIC 2 1/4; VINa 6?[ ] [verified]"
+links:
+  - target: ../site/haghia-triada.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../sign-sequence/ku-ro.yml
+    relationship: attests
+    preservation: doubtful
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

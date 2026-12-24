@@ -1,0 +1,34 @@
+class: inscription
+label: ZA 15
+description: |
+  A clay page tablet from Palace XVI B at Zakros, in an LM IB context, Heraklion Museum 1627,
+  published in GORILA III, pages 182 to 185. [verified]
+  [Younger, other texts](../../catalog/younger-other-texts.md)
+  It lists wine by name. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  The nine entries add to 95 and a half. KU-RO is followed by 78 of wine, and the next line has
+  17 of wine with the added sign RA, together 95. [verified]
+  [Younger, other texts](../../catalog/younger-other-texts.md)
+  The first five amounts add to 78 and a half and the last four to 17, which Younger matches to
+  the two lines. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  So the totals are half a unit short of the entries. [inference]
+properties:
+  siglum: ZA 15
+  period: LM IB
+  condition: complete
+  content: "*47-KU-NA SA VINa; QE-SI-ZU-E 57; I-TI-NI-SA 10; ME VINa; MI-ZA-SE 3; Ib-NU-MA-RE 6; SI-PI?-KI 2 1/2; JA-SA-MU? 5; SA-MI-DA-E 4; SO-KE-MA-SE 5 // KA-DI VINa 3; KU-RO VINa 78; VINa+RA 17 [verified]"
+links:
+  - target: ../site/zakros.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/ku-ro.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

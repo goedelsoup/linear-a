@@ -1,0 +1,31 @@
+class: inscription
+label: HT 67
+description: |
+  A clay page tablet from magazine 59 of the Villa at Haghia Triada, no museum number given,
+  published in GORILA I, pages 120 to 121. [verified]
+  [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  The one commodity left is read, with doubt, as figs. [verified]
+  [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  KU-RO is followed by 420, the twenty doubtful and the end broken. The list above it is lost,
+  so the sum cannot be tested. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+properties:
+  siglum: HT 67
+  period: LM IB
+  condition: fragmentary
+  content: "[lost above]; ]vest.[; ]KU-RO 420?[; ]FIC? TE 400[ [verified]"
+links:
+  - target: ../site/haghia-triada.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../sign-sequence/ku-ro.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

@@ -1,0 +1,32 @@
+class: inscription
+label: HT 85
+description: |
+  A clay page tablet from room 7 of the Casa del Lebete at Haghia Triada, Heraklion Museum 1311,
+  published in GORILA I, pages 130 to 133. [verified]
+  [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Side a lists groups of people under A-DU, and side b lists eleven single entries under
+  KI-KI-RA-JA. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  The seven entries on side a, 12, 12, 6, 24, 5, 3 and 4, add to 66, and 66 follows KU-RO. The
+  clay is broken between the word and the number, so a larger figure is not ruled out by the
+  text alone. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+properties:
+  siglum: HT 85
+  period: LM IB
+  condition: fragmentary
+  content: "A-DU *307+*307 VIR; DA-RI-DA 12; PA3-NI 12; U-*325-ZA 6; DA-SI-*118 24; KU-ZU-NI 5; TE-KE 3; DA?-RE 4; KU-RO[ ]66 // KI-KI-RA-JA; KI-RE-TA2 1; QE-KA 1; PA 1; TE-TU[ ] 1?; KA 1; DI 1; ME-ZA 1; RE-DI-SE 1; WA-DU-NI-MI 1; MA-DI 1; QA-*310-I 1 [verified]"
+links:
+  - target: ../site/haghia-triada.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../sign-sequence/ku-ro.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of
