@@ -22,10 +22,12 @@ links:
     source: younger-ht-texts
   - target: ../sign-sequence/ku-ro.yml
     relationship: attests
+    preservation: whole
     claim_tag: verified
     source: younger-ht-texts
   - target: ../sign-sequence/po-to-ku-ro.yml
     relationship: attests
+    preservation: whole
     claim_tag: verified
     source: younger-ht-texts
   - target: ../inscription.ont.yml

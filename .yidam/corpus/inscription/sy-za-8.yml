@@ -20,6 +20,7 @@ links:
     source: younger-other-texts
   - target: ../sign-sequence/a-ta-i-301-wa-ja.yml
     relationship: attests
+    preservation: part-lost
     claim_tag: inference
   - target: ../inscription.ont.yml
     relationship: instance-of

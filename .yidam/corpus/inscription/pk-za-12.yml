@@ -23,6 +23,7 @@ links:
     source: younger-other-texts
   - target: ../sign-sequence/a-ta-i-301-wa-ja.yml
     relationship: attests
+    preservation: doubtful
     claim_tag: verified
     source: younger-other-texts
   - target: ../inscription.ont.yml

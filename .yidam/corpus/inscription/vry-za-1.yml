@@ -20,10 +20,12 @@ links:
     source: younger-other-texts
   - target: ../sign-sequence/i-pi-na-ma.yml
     relationship: attests
+    preservation: doubtful
     claim_tag: verified
     source: younger-other-texts
   - target: ../sign-sequence/si-ru-te.yml
     relationship: attests
+    preservation: whole
     claim_tag: verified
     source: younger-other-texts
   - target: ../inscription.ont.yml

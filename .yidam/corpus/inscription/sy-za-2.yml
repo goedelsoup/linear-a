@@ -25,10 +25,12 @@ links:
     source: younger-other-texts
   - target: ../sign-sequence/a-ta-i-301-wa-ja.yml
     relationship: attests
+    preservation: whole
     claim_tag: verified
     source: younger-other-texts
   - target: ../sign-sequence/u-na-ka-na-si.yml
     relationship: attests
+    preservation: whole
     claim_tag: verified
     source: younger-other-texts
   - target: ../inscription.ont.yml

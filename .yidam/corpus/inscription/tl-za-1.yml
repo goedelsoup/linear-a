@@ -25,20 +25,25 @@ links:
     source: younger-other-texts
   - target: ../sign-sequence/ja-sa-sa-ra-me.yml
     relationship: attests
+    preservation: doubtful
     claim_tag: verified
     source: younger-other-texts
   - target: ../sign-sequence/a-ta-i-301-wa-ja.yml
     relationship: attests
+    preservation: whole
     claim_tag: verified
     source: younger-other-texts
   - target: ../sign-sequence/u-na-ka-na-si.yml
     relationship: attests
+    preservation: part-lost
     claim_tag: inference
   - target: ../sign-sequence/i-pi-na-ma.yml
     relationship: attests
+    preservation: part-lost
     claim_tag: inference
   - target: ../sign-sequence/si-ru-te.yml
     relationship: attests
+    preservation: part-lost
     claim_tag: inference
   - target: ../inscription.ont.yml
     relationship: instance-of

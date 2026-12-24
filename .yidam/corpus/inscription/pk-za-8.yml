@@ -24,13 +24,16 @@ links:
     source: younger-other-texts
   - target: ../sign-sequence/ja-sa-sa-ra-me.yml
     relationship: attests
+    preservation: part-lost
     claim_tag: inference
   - target: ../sign-sequence/u-na-ka-na-si.yml
     relationship: attests
+    preservation: doubtful
     claim_tag: verified
     source: younger-other-texts
   - target: ../sign-sequence/i-pi-na-ma.yml
     relationship: attests
+    preservation: part-lost
     claim_tag: inference
   - target: ../inscription.ont.yml
     relationship: instance-of

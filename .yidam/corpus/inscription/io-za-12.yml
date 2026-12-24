@@ -21,6 +21,7 @@ links:
     source: younger-other-texts
   - target: ../sign-sequence/ja-sa-sa-ra-me.yml
     relationship: attests
+    preservation: doubtful
     claim_tag: verified
     source: younger-other-texts
   - target: ../inscription.ont.yml

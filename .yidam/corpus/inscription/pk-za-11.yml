@@ -22,6 +22,7 @@ links:
     source: younger-other-texts
   - target: ../sign-sequence/a-sa-sa-ra-me.yml
     relationship: attests
+    preservation: doubtful
     claim_tag: verified
     source: younger-religious-texts
   - target: ../inscription.ont.yml

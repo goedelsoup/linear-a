@@ -24,6 +24,7 @@ links:
     claim_tag: inference
   - target: ../sign-sequence/ja-sa-sa-ra-me.yml
     relationship: attests
+    preservation: whole
     claim_tag: verified
     source: younger-other-texts
   - target: ../inscription.ont.yml
