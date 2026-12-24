@@ -26,12 +26,26 @@ description: |
   and A-DI-KI-TE-[ on PK Za 12 all follow the opening word, and JA-DI-KI-TE-TE-DU-PU2-RE or nearly
   the same stands on PK Za 8 and PK Za 15, where the start is lost. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
   This was noticed while the matches were checked and was not one of the test's rules. [inference]
-  So the second word is not always different, which is the ground given for a name. A dedicant
-  could offer more than once, but five texts from Iouktas and Petsofas fit a place, a title or a
-  god more easily than one person. [inference]
-  That ground is narrower than it looks. Four of the five are from one sanctuary and share one word,
-  and JA-DI-KI-TU at Iouktas ends differently and may be another word. Several gifts by one person or
-  family at Petsofas are not ruled out. [inference]
+  The earlier count treated the five as evidence against a different name on each text. That
+  assumed a common word. Even if the four Petsofas texts share one, several gifts by one person
+  or family there remain possible. [inference]
+  The [endings test](../../computed/di-ki-endings.yml) separates a repeated opening from a
+  repeated whole word. Of the eight whole words, JA-DI-KI-TU and JA-SU-MA-TU end in TU and
+  none ends in TE. Five have at least four signs, leaving a sign after the first three. No two
+  of those five start alike for three signs. [verified] [slot inventory](../../computed/name-slot.yml)
+  PK Za 11 gives A-DI-KI after the opener, where IO Za 2 gives JA-DI-KI. PK Za 15 gives the
+  exact JA-DI-KI but lacks the opener. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Count the Petsofas family once as JA-DI-KI-TE-TE in that position and one pair shares three
+  initial signs. Among sets of six drawn without replacement from 170 distinct spellings of at
+  least four signs, 1.14% have any such pair. Four of the proposed six start with JA. Drawing
+  four from the 13 JA spellings gives a repeat in 109 of 715 sets (15.2%). Leaving the two
+  JA-DI-KI spellings out of the reference list gives 36 of 330 (10.9%). Matching the four JA
+  lengths as well gives no repeat in 60 sets from the full list. [verified] [endings count](../../computed/di-ki-endings.yml)
+  The last comparison has little room for variation. The reference list keeps the long Petsofas
+  word intact while the proposed cut makes it five signs. These are comparisons chosen after
+  seeing the pair, and the reference words include other formula variants. None gives the
+  probability that the two are the same name. The exact match depends on assigning a position
+  or treating A and JA as equivalent. [inference]
   Younger himself lists DI-KI-TE among place names, as Mount Dikte in eastern Crete, after Owens, and
   TU-RU-SA of KO Za 1, which he spells TU-RI-SA there, as Tylissos. He gives DU-PU2-RE as "lord" or
   "master", after Valério 2007. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
