@@ -1,0 +1,17 @@
+# Positional Shannon entropy (bits) across attested sign-sequence nodes. Written by `yidam run positional-entropy`.
+# Uses the vendored information-theory domain (entropy and kl_divergence).
+# Reflects only the curated nodes in .yidam/corpus/sign-sequence/*.yml; small-sample slots are downward-biased.
+# The rules are in .yidam/capabilities/positional-entropy.py and sign_sequences.py.
+summary: {sequences: 33, total_tokens: 118, distinct_signs: 36, inventory_signs: 29, domain: "information-theory (vendored python)"}
+overall: {tokens: 118, distinct_signs: 36, entropy_bits: 4.7951, max_entropy_bits: 5.1699, evenness: 0.9275, kl_from_overall_bits: 0.0}
+by_position:
+  initial: {tokens: 33, distinct_signs: 17, entropy_bits: 3.6653, max_entropy_bits: 4.0875, evenness: 0.8967, kl_from_overall_bits: 1.1161}
+  medial: {tokens: 52, distinct_signs: 24, entropy_bits: 4.3567, max_entropy_bits: 4.585, evenness: 0.9502, kl_from_overall_bits: 0.5714}
+  final: {tokens: 33, distinct_signs: 13, entropy_bits: 3.3469, max_entropy_bits: 3.7004, evenness: 0.9045, kl_from_overall_bits: 1.2525}
+by_index_from_start:
+  pos_1: {tokens: 33, distinct_signs: 17, entropy_bits: 3.6653, max_entropy_bits: 4.0875, evenness: 0.8967, kl_from_overall_bits: 1.1161}
+  pos_2: {tokens: 33, distinct_signs: 18, entropy_bits: 4.0209, max_entropy_bits: 4.1699, evenness: 0.9643, kl_from_overall_bits: 0.8596}
+  pos_3: {tokens: 31, distinct_signs: 16, entropy_bits: 3.7686, max_entropy_bits: 4.0, evenness: 0.9421, kl_from_overall_bits: 0.9175}
+  pos_4: {tokens: 14, distinct_signs: 10, entropy_bits: 3.182, max_entropy_bits: 3.3219, evenness: 0.9579, kl_from_overall_bits: 1.5572}
+  pos_5: {tokens: 6, distinct_signs: 4, entropy_bits: 1.9183, max_entropy_bits: 2.0, evenness: 0.9591, kl_from_overall_bits: 3.357}
+  pos_6: {tokens: 1, distinct_signs: 1, entropy_bits: 0.0, max_entropy_bits: 0.0, evenness: null, kl_from_overall_bits: 3.7127}
