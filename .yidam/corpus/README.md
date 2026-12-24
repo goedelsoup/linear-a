@@ -26,9 +26,9 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [libation-word-is-a-verb.yml](hypothesis/libation-word-is-a-verb.yml) | hypothesis | The libation word is an Akkadian verb, "sets aright" | 9 | 9v / 9i / 2o | — | 66 |
 | [libation-word-is-the-offering.yml](hypothesis/libation-word-is-the-offering.yml) | hypothesis | JA-SA-SA-RA-ME names the thing dedicated | 20 | 34v / 26i / 2o | — | 196 |
 | [linear-b-values-carry-over.yml](hypothesis/linear-b-values-carry-over.yml) | hypothesis | Linear B sound values carry over to Linear A | 7 | 14v / 9i / 2o | — | 85 |
-| [po-to-ku-ro-grand-total.yml](hypothesis/po-to-ku-ro-grand-total.yml) | hypothesis | PO-TO-KU-RO means "grand total" | 4 | 5v / 4i / 0o | — | 33 |
+| [po-to-ku-ro-grand-total.yml](hypothesis/po-to-ku-ro-grand-total.yml) | hypothesis | PO-TO-KU-RO means "grand total" | 4 | 7v / 5i / 0o | — | 37 |
 | [ap-za-2.yml](inscription/ap-za-2.yml) | inscription | AP Za 2 | 4 | 4v / 1i / 0o | 3v / 0i / 0o | 31 |
-| [ht-122.yml](inscription/ht-122.yml) | inscription | HT 122 | 5 | 4v / 0i / 1o | 4v / 0i / 0o | 34 |
+| [ht-122.yml](inscription/ht-122.yml) | inscription | HT 122 | 5 | 5v / 1i / 1o | 4v / 0i / 0o | 36 |
 | [ht-13.yml](inscription/ht-13.yml) | inscription | HT 13 | 5 | 5v / 0i / 1o | 4v / 0i / 0o | 36 |
 | [io-za-12.yml](inscription/io-za-12.yml) | inscription | IO Za 12 | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 28 |
 | [io-za-15.yml](inscription/io-za-15.yml) | inscription | IO Za 15 | 5 | 2v / 0i / 0o | 3v / 1i / 0o | 29 |
