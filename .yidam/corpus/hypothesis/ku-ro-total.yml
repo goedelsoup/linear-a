@@ -8,6 +8,24 @@ description: |
   them, and cites Schoep 2002 and his own 2003 paper for it. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
   The arithmetic is not always exact. On HT 13 the entries add to 131 and KU-RO is followed
   by 130 and a half, with one entry damaged. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  The sums were tested on 24 December 2026 over every KU-RO on Younger's two text pages, 37
+  of them on 29 tablets. Of these, 16 cannot be tested, because an entry or the figure is
+  lost. On three more, HT 102, HT 127 and side b of HT 123+124, the sum is exact only under a
+  choice of which entries count. [inference]
+  The other 18 can be tested, and ten are exact: HT 9 side b, HT 11 side b, the last list of
+  HT 25, HT 85, HT 88, HT 89, HT 94 side b, HT 104, HT 117 and the olives of HT 123+124. Four
+  of the ten, HT 11, HT 89, HT 94 and HT 104, rest on a figure Younger marks doubtful. [inference]
+  Six miss by one unit or less: HT 9 side a, HT 13, HT 94 side a, HT 116, HT 119 and
+  ZA 15. [inference]
+  Two fail. HT 118 has 30 where the entries add to 35. HT 110 has at least 100 after entries
+  of 20 and 1, and Younger's list of KU-RO tablets leaves it out. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md) [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  Ordinary entries on the same pages were set against the sum of the entries before them, as
+  a control. Where that sum passes ten, 2 of 250 match it and 5 come within one unit. Of the
+  15 testable KU-RO lists whose entries pass ten, 7 match and 13 come within one. [inference]
+  So the fit is far beyond chance, and the misses are the size a counting slip would
+  leave, HT 110 and HT 118 apart. [inference]
+  The test has two limits. The lists were sorted into these groups after the figures had
+  been seen, and an editor who expects a total may read a damaged numeral to fit one. [inference]
   A general reference calls this the most secure word in Linear A. [verified] [Wikipedia, Linear A](../../catalog/wikipedia-linear-a.md)
   Gordon in 1957 credits his predecessors with deducing from the numerals that the word
   means "something like" a total of the items listed, and then reads it as Akkadian for
@@ -15,6 +33,10 @@ description: |
   That is a different sense fitted to the same position: an amount issued, where the usual
   reading has a sum. The arithmetic does not tell them apart where every entry is an
   issue. [inference]
+  Three lists do tell them apart. On HT 88, HT 94 side b and HT 117 KU-RO closes a list whose
+  heading is or includes KI-RO, the word Gordon reads as "withheld". On his own readings "paid
+  out" would there sum amounts withheld, which counts against "paid out" and not against
+  "total". [inference]
   It does not depend on any sound value or language, so it says what the word does and not
   what language it belongs to. [inference]
   Chadwick in 1959 calls this the one clear meaning that analysis of usage gives. The word
@@ -28,6 +50,9 @@ description: |
   Pope in June 1958 prefers "total" to Gordon's Akkadian reading, which he gives as
   "received", for the reason that the word ends lists of people as well as lists of goods. [verified] [Pope 1958b](../../catalog/pope-linear-a-question.md)
   Gordon had glossed his word "paid out", so Pope's gloss differs from Gordon's own. [inference]
+  The standing stays an inference after the test, on much wider evidence. That KU-RO marks a
+  sum is now shown list by list; that the word itself means "total" is still concluded from
+  its use. [inference]
 properties:
   kind: lexical-reading
   standing: "[inference]"
@@ -39,6 +64,51 @@ links:
     relationship: rests-on
     claim_tag: inference
   - target: ../inscription/ht-122.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-9.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-11.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-25.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-85.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-88.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-89.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-94.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-104.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-110.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-116.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-117.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-118.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-119.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-123-124.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/za-15.yml
     relationship: rests-on
     claim_tag: inference
   - target: ../hypothesis.ont.yml
