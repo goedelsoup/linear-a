@@ -17,7 +17,10 @@ properties:
     description: Whether the text survives whole
   - name: content
     type: text
-    description: What the text holds, in conventional transliteration or summary
+    description: |
+      What the text holds, in conventional transliteration or summary. A `?` directly after a
+      sign means that the cited edition marks the reading of that sign as doubtful. Quotations
+      in `description` leave the mark out.
 edge_policy: exhaustive
 edges:
   - relationship: found-at

@@ -1,0 +1,18 @@
+id: doubtful-sign-mark
+summary: In an inscription's transliteration, a question mark after a sign marks a doubtful reading
+context: |
+  Younger underlines a sign whose reading is doubtful. The transliterations held here were taken
+  as plain text and lost the underline. The preservation grades in attests-preservation cover
+  only the sequences an inscription is linked to, and say nothing of which sign is in doubt.
+decision: |
+  In the `content` of an inscription, `?` directly after a sign means that the cited edition
+  marks the reading of that sign as doubtful, as in JA-SA-SA-RA-ME? on TL Za 1. Only the
+  edition's own marks are carried. Quotations in `description` leave the mark out.
+rationale: |
+  An underdot is the usual epigraphic form. It was not used, because it changes the letters, and
+  a search for the plain sign would then miss a doubtful one. The question mark is plain text
+  and can be typed.
+  It does break a search for a whole word where the doubtful sign is not the last. The attests
+  links find those texts.
+  A number followed by `?` inside brackets, as in [ 6? ] on PS Za 2, is Younger's estimate of
+  how many signs are lost, and not this mark.
