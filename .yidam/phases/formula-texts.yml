@@ -1,0 +1,9 @@
+format_version: 1
+phase: formula-texts
+type: Extraction
+input:
+  commit: 2caf6ac653a99762f4b0c7bf17afa32eea8bced0
+  manifest_sha256: 74fcb6b5b76073e29bcd3b2241b0205108c7b9e4feb080bbc39af7b8dcb2b57e
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2
