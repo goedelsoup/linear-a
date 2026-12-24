@@ -23,25 +23,9 @@ import sys
 sys.dont_write_bytecode = True  # a calculator may write only what it declares
 import word_lists as wl
 from formula_words import FORMS, words
+from printed_words import printed_whole, signs
 
-SIGN = r"(?:[A-Z]{1,3}\d?|\*\d+)"
 TABLETS = {"Tablet", "Lames (short thin tablet)", "3-sided bar", "4-sided bar"}
-SAME = {"*56": "PA3", "*79": "ZU", "*29": "PU2", "*314": "PU3"}  # older and newer names for one sign
-
-
-def signs(word):
-    return tuple(SAME.get(s, s) for s in word.translate(wl.SUBSCRIPTS).split("-"))
-
-
-def printed_whole():
-    """Every word Younger prints at least once with no break, doubtful signs allowed."""
-    cells, prose = wl._younger_texts()
-    whole = set()
-    for text in cells + prose:
-        for token in re.split(r"[\s,;•()]+", re.sub(r"\{/?u\}", "", text)):
-            if re.fullmatch(rf"{SIGN}(?:-{SIGN})+[.:=]?", token):
-                whole.add(signs(token.rstrip(".:=")))
-    return whole
 
 
 def tablet_words():
