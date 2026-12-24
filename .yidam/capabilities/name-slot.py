@@ -23,9 +23,7 @@ import sys
 sys.dont_write_bytecode = True  # a calculator may write only what it declares
 import word_lists as wl
 from formula_words import FORMS, words
-from printed_words import printed_whole, signs
-
-TABLETS = {"Tablet", "Lames (short thin tablet)", "3-sided bar", "4-sided bar"}
+from printed_words import TABLETS, printed_whole, signs
 
 
 def tablet_words():

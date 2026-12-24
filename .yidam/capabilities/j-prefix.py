@@ -17,39 +17,15 @@ common A- and JA- are, and how often two words share everything after the first 
 Run with `yidam run j-prefix`. The seeds are fixed, so the same sources give the same figures.
 """
 import collections
-import glob
-import json
 import random
-import re
 import sys
 
 sys.dont_write_bytecode = True  # a calculator may write only what it declares
 import word_lists as wl
-from printed_words import SIGN, printed_whole, signs
+from printed_words import linear_a
 
 J = {"A": "JA", "E": "JE", "U": "JU", "O": "JO"}
 LIBATION = ("SA", "SA", "RA")
-TABLETS = {"Tablet", "Lames (short thin tablet)", "3-sided bar", "4-sided bar"}
-
-
-def linear_a():
-    """Every whole word, from the word-split file as far as Younger's texts bear it out."""
-    here, held = set(), set()
-    for path in glob.glob(".yidam/corpus/inscription/*-z?-*.yml"):
-        with open(path, encoding="utf-8") as f:
-            node = f.read()
-        content = re.search(r'^  content: "(.*)"$', node, re.M)
-        if content:
-            held.add(re.search(r"^label: (.*)$", node, re.M)[1].replace(" ", ""))
-            text = re.sub(r"-\s*/\s*-", "-", re.sub(r"\.? \[verified\]$", "", content[1])).replace("?", "")
-            here |= {signs(w) for w in re.split(r"[\s•/;]+", text) if re.fullmatch(rf"{SIGN}(?:-{SIGN})+", w)}
-    in_tables, anywhere, found = printed_whole(tables_only=True), printed_whole(), set()
-    for record in json.loads(wl.source("pyaegean-linear-a-inscriptions")):
-        if re.sub("[a-d]$", "", record["name"]) in held:
-            continue
-        whole = in_tables if record["support"] in TABLETS else anywhere
-        found |= {signs(t) for t in record["words"]} & whole
-    return sorted(w for w in found | here if len(w) > 1)
 
 
 def shuffled_at(group, place, rnd, trials):

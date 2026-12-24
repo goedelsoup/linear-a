@@ -92,3 +92,20 @@ reads  = [
 ]
 writes = [".yidam/computed/j-prefix.yml"]
 verb   = "compute"
+
+# Whether Linear A words are found with and without an added I- more than chance allows, beside
+# every other sign that could be added.
+[capability.i-prefix]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/i-prefix.py"]
+reads  = [
+  ".yidam/capabilities/i-prefix.py",
+  ".yidam/capabilities/printed_words.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/corpus/inscription/*.yml",
+  ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/i-prefix.yml"]
+verb   = "compute"

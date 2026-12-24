@@ -1,0 +1,87 @@
+# Linear A words with and without an added I-. Written by `yidam run i-prefix`.
+# The rules are in .yidam/capabilities/i-prefix.py.
+pairs:
+  - "I-DA-MA-TE / DA-MA-TE"
+pairs_on_two_signs:
+  - "I-QA-*118 / QA-*118"
+  - "I-RU-JA / RU-JA"
+  - "I-TA-JA / TA-JA"
+pairs_with_other_signs:
+  - "A-PA-RA-NE / PA-RA-NE"
+  - "A-SI-KI-RA / SI-KI-RA"
+  - "A-TA-NA-TE / TA-NA-TE"
+looser_pairs:
+  - "I-DA-MA-TE / DA-MA-TE"
+  - "I-TI-TI-KU-NI / TI-TI-KU"
+  - "I-ZU-RI-NI-TA / ZU-RI-NI-MA"
+tests:
+  on_three_or_more_signs:
+    words: 170
+    words_in_i: 13
+    words_that_add_a_sign_to_another: 4
+    i_pairs: {observed: 1, chance_mean: 0.27, chance_most: 3, p: 0.2514, shuffles: 10000}
+    pairs_needed_for_p_below_0.05: 2
+    p_that_some_sign_is_as_rare_as_i: 1.0
+    p_that_some_sign_is_as_rare_as_the_best: {best: "A-", p: 0.1073}
+    added_signs:
+      - "A-: 3, by chance 0.76, p 0.0225"
+      - "I-: 1, by chance 0.27, p 0.2513"
+  without_i_da_ma_te:
+    words: 169
+    words_in_i: 12
+    words_that_add_a_sign_to_another: 3
+    i_pairs: {observed: 0, chance_mean: 0.18, chance_most: 3, p: 1.0, shuffles: 10000}
+    pairs_needed_for_p_below_0.05: 2
+    p_that_some_sign_is_as_rare_as_i: 1.0
+    p_that_some_sign_is_as_rare_as_the_best: {best: "A-", p: 0.0317}
+    added_signs:
+      - "A-: 3, by chance 0.60, p 0.0061"
+  on_two_or_more_signs:
+    words: 394
+    words_in_i: 23
+    words_that_add_a_sign_to_another: 31
+    i_pairs: {observed: 4, chance_mean: 1.46, chance_most: 6, p: 0.0461, shuffles: 10000}
+    pairs_needed_for_p_below_0.05: 4
+    p_that_some_sign_is_as_rare_as_i: 0.5902
+    p_that_some_sign_is_as_rare_as_the_best: {best: "PI-", p: 0.325}
+    added_signs:
+      - "PI-: 3, by chance 0.72, p 0.0232"
+      - "I-: 4, by chance 1.46, p 0.0460"
+      - "TU-: 2, by chance 0.53, p 0.0868"
+      - "SI-: 3, by chance 1.21, p 0.1057"
+      - "KE-: 1, by chance 0.12, p 0.1155"
+      - "A-: 6, by chance 3.53, p 0.1195"
+      - "NA-: 1, by chance 0.13, p 0.1259"
+      - "KA-: 3, by chance 1.40, p 0.1528"
+      - "*86-: 1, by chance 0.16, p 0.1531"
+      - "O-: 1, by chance 0.19, p 0.1811"
+      - "TA-: 1, by chance 0.64, p 0.4923"
+      - "QE-: 1, by chance 0.84, p 0.5958"
+      - "U-: 1, by chance 1.06, p 0.6844"
+      - "KI-: 1, by chance 1.45, p 0.7942"
+      - "KU-: 1, by chance 1.77, p 0.8524"
+      - "DA-: 1, by chance 1.95, p 0.8826"
+  same_start:
+    words: 165
+    words_in_i: 13
+    words_that_add_a_sign_to_another: 8
+    i_pairs: {observed: 3, chance_mean: 0.63, chance_most: 5, p: 0.017, shuffles: 10000}
+    pairs_needed_for_p_below_0.05: 3
+    p_that_some_sign_is_as_rare_as_i: 0.1673
+    p_that_some_sign_is_as_rare_as_the_best: {best: "I-", p: 0.1673}
+    added_signs:
+      - "I-: 3, by chance 0.63, p 0.0169"
+      - "A-: 4, by chance 1.85, p 0.0824"
+      - "WI-: 1, by chance 0.19, p 0.1741"
+  same_start_without_i_da_ma_te:
+    words: 164
+    words_in_i: 12
+    words_that_add_a_sign_to_another: 7
+    i_pairs: {observed: 2, chance_mean: 0.51, chance_most: 5, p: 0.0831, shuffles: 10000}
+    pairs_needed_for_p_below_0.05: 3
+    p_that_some_sign_is_as_rare_as_i: 0.7216
+    p_that_some_sign_is_as_rare_as_the_best: {best: "A-", p: 0.5261}
+    added_signs:
+      - "A-: 4, by chance 1.61, p 0.0519"
+      - "I-: 2, by chance 0.51, p 0.0830"
+      - "WI-: 1, by chance 0.17, p 0.1626"

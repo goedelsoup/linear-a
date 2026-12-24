@@ -5,10 +5,10 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/j-prefix.py
-input_state: 7438aaaca189d11221751a44d1b4763ae887fa2cddf6827ad2ecd941b6f5490c
+input_state: 9cc767d326db56f26843dafc0063ac3f32bdc168103d857d140b53b534613eea
 input:
-  commit: d210a59f68b7f19520ce58cd0557e9d0e596302d
-  manifest_sha256: d0105c8da8142d98489cddebadbd4ea184536c6c62efc23a63badeaf1b250680
+  commit: a65b06e04d71796fef3098ed53aaa9b9306712dd
+  manifest_sha256: 0b8a58cccb7322cd5db2d1a2c39ab0cc960bff5accd1f553c1f4c658b5ea8437
   config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
   reads:
   - .yidam/capabilities/j-prefix.py
@@ -20,9 +20,9 @@ input:
   - .yidam/catalog/younger-other-texts.md
   files:
   - path: .yidam/capabilities/j-prefix.py
-    sha256: 7ea66fcaca923ffc7d4beea9124c1564a1b7b6d2cd97dd28b78a841b63e55586
+    sha256: fe9e0e59a0edbca719ad85dce80ba875710bfecb3f72ce6d9f71b641f1052d54
   - path: .yidam/capabilities/printed_words.py
-    sha256: cdc5f78d3c9d2d38905f4733cb773d4bd03bd6621548c9f5c889ab5478c3a3e8
+    sha256: d84d4addcdaf54f5779d23b460b29aa34b86f32632b04764a11d552afd9c2594
   - path: .yidam/capabilities/word_lists.py
     sha256: 8a202b8738dc747df4c99840f937869c0db2eceb2ff7c611e63f2665288842fd
   - path: .yidam/catalog/pyaegean-linear-a-inscriptions.md
@@ -230,4 +230,4 @@ writes:
 - .yidam/computed/j-prefix.yml
 outputs:
 - path: .yidam/computed/j-prefix.yml
-  sha256: d25e56edb4a6343971b50ca132f32dba8ae8e16aa9a805a45eab71b84a852142
+  sha256: 3d53290c2599d28b93178a5d691a14ac3216594d8cee48de3786639449f4caad
