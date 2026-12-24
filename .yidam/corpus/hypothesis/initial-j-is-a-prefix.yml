@@ -55,6 +55,31 @@ description: |
   100. [verified] [i-prefix.yml](../../computed/i-prefix.yml)
   All three are on tablets, and A-TA-NA-TE is on the same side of one, ZA 10, as TA-NA-TE. An added A-
   was not what the count set out to test. [inference]
+  A separate comparison asks how unusual the position of a sign is before calling it a prefix.
+  The [sign counts](../../computed/sign-frequency.yml) cover 121 signs in 34 selected sequences.
+  Their [entropy](../../computed/positional-entropy.yml) is 3.69 bits initially, 4.41 inside and
+  3.44 finally. Higher entropy means more uncertainty about which sign will occur. [verified]
+  The [whole-word comparison](../../computed/position-controls.yml) counts each of 544 distinct
+  spellings once, including doubtful signs. It gives 5.18 bits initially, 5.47 inside and 5.52
+  finally. Running `python3 .yidam/capabilities/position-controls.py` repeats the comparison.
+  [verified] [pyaegean](../../catalog/pyaegean-linear-a-inscriptions.md), [Younger, HT](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
+  The test shuffles signs within each word 5,000 times. A gap between first and last as large
+  in either direction occurs 1,327 times for the selected sequences, never for the whole list
+  and once for the 395 spellings of three or more signs. In the whole list, knowing the
+  position reduces uncertainty by 0.252 bits, against 0.082 on average after shuffling.
+  [verified] [position controls](../../computed/position-controls.yml)
+  Thus the selected sequences give a misleading impression of restricted endings. In the
+  larger list it is the beginnings that are less varied. The shuffles test order within words.
+  Related spellings may repeat the same pattern, and repeated inscriptions get no extra
+  weight. [inference]
+  A occurs 75 times first, five inside and four last. The counts for I are 30, 26 and ten,
+  and for JA they are 24, 15 and 31. Leaving out the 80 spellings containing A after seeing
+  its count reduces the gap from 0.347 to 0.154 bits. In that check 223 shuffles give as large
+  a gap, but none gives as much information about signs from position across all three places.
+  [verified] [position controls](../../computed/position-controls.yml)
+  A accounts for much of the difference. I also favours the beginning, while JA occurs more
+  often at the end. A common opening could reflect spelling or the sounds allowed there.
+  The counts alone cannot show that adding the sign changes a word's meaning. [inference]
   Whether J- and I- are one prefix, or prefixes at all, and what they mean is [open].
 properties:
   kind: structural
