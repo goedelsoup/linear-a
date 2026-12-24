@@ -44,3 +44,16 @@ reads  = [
 ]
 writes = [".yidam/computed/re-ru-endings.yml"]
 verb   = "compute"
+
+# How much of the libation formula's word order rests on words that survive whole. Reads only the
+# inscriptions held here, and stops if a word's grade differs from the one on its link.
+[capability.formula-order]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/formula-order.py"]
+reads  = [
+  ".yidam/capabilities/formula-order.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/corpus/inscription/*.yml",
+]
+writes = [".yidam/computed/formula-order.yml"]
+verb   = "compute"
