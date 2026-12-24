@@ -131,6 +131,29 @@ description: |
   text cannot carry the point. [inference]
   The count bears out the order Davis describes and loosens his third slot. It cannot tell an
   object from a recipient, since either would follow the verb and the name. [inference]
+  That count took in words that are partly lost or doubtful. It was made again with whole words
+  only, those that lose no sign and have none marked doubtful, in either spelling and with the
+  known endings. The figures are in [formula-order.yml](../../computed/formula-order.yml), and
+  `python3 .yidam/capabilities/formula-order.py` from the repository root writes them again. [verified]
+  The first slot holds. The I-*301 word is whole on eight texts. On seven it is the first word,
+  with no break before it, and on PS Za 2 it opens its line. [verified]
+  The third slot rests on much less. This word is whole on five texts, and follows a whole
+  I-*301 word on two, IO Za 6 and PS Za 2. Its place can be counted without a gap on IO Za 6
+  alone, where the word before it may be two words. Accepting the doubtful last sign on TL Za 1
+  adds a second text with it third. [verified]
+  No text has both this word and U-NA-KA-NA-SI whole. The order between them rests on PK Za 11,
+  where this word has a doubtful sign, and on IO Za 2, IO Za 16, PK Za 8 and TL Za 1, where one
+  of the two has lost signs. On IO Za 16 this word is whole and U-NA-RU-KA[ still shows after
+  it, so the order is likely though the second word is broken. [inference]
+  The closing words keep their order on whole words: I-PI-NA-MA then SI-RU-TE on IO Za 2 and
+  KO Za 1, and U-NA-KA-NA-SI before both on KO Za 1. [verified]
+  Only five texts keep two or more of the five words whole. One order fits all five. If the words of
+  each text were shuffled, that would happen about 4 times in 100. With doubtful words let in it is
+  eight texts, and about 9 times in 10,000. [verified]
+  So a fixed order is supported by the whole words, but only just, and most of that comes from
+  the opening and closing words. That this word comes third is the usual reading of damaged
+  texts more than a count of whole ones. [inference]
+  That three texts end with this word does stand on whole words. [verified]
   Soldani's notes were read again for the older works behind this reading. He cites Facchetti's
   "Non-Onomastic Elements in Linear A", Kadmos 38 (1999), pages 130 to 131, as supporting on
   combinatory grounds alone the view that the word is the formula of dedication itself or a

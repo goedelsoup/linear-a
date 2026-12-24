@@ -48,6 +48,9 @@ description: |
   A count on the 26 libation texts held here finds the order of the formula regular. The I-*301
   word is first on all 10 texts where it stands with no break before it, and the JA-SA-SA-RA
   word always follows it, usually third. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  With whole words only, the I-*301 word is first on seven such texts, and the JA-SA-SA-RA word
+  follows it on two. One order fits the five texts that keep two or more words whole, which
+  shuffling would give about 4 times in 100. [verified] [formula-order.yml](../../computed/formula-order.yml)
   That shows a fixed order of slots. It does not show that the first slot is a verb, which still
   rests on the affixes, and a formula's order need not be the language's basic order, as Consani
   says. [inference]
