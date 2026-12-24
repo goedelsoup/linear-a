@@ -1,0 +1,75 @@
+class: hypothesis
+label: KU-NI-SU means "emmer"
+description: |
+  The proposal that [KU-NI-SU](../sign-sequence/ku-ni-su.yml) is the Akkadian word for emmer, a kind
+  of wheat. Pope takes it from Furumark's argument that the word is a grain, and Chadwick calls the
+  match "very promising". [verified] [Pope 1958](../../catalog/pope-language-of-linear-a.md), [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md)
+  The likeness of sound is very good. The usual Akkadian form is kunāšu, which has the wrong middle
+  vowel. But the word also occurs as kunīšu, and the tablets of Nuzi regularly write it
+  ku-ni-šu. [verified] [Chicago Assyrian Dictionary](../../catalog/cad-k.md)
+  That agrees with KU-NI-SU sign for sign, allowing one Linear A series for s and š. [inference]
+  How often so good a match happens by accident was counted. The figures are in [grain-word.yml](../../computed/grain-word.yml), and
+  `python3 .yidam/capabilities/grain-word.py` from the repository root writes them again. [verified]
+  A made-up word of three signs matches one of fifteen Akkadian cereal words in every vowel about
+  1 time in 1,900. KU-NI-SU was picked out from 29 such words written beside a grain sign, and the
+  chance that one or more of them matches is 1.5 in 100. [verified] [grain-word.yml](../../computed/grain-word.yml), [ORACC](../../catalog/oracc-dcclt.md)
+  That is somewhat too good. The form kunīšu was added because it matches, no other cereal was given
+  its other forms, and other languages would have been welcome too. On the consonants alone some match
+  is nearly certain, 92 in 100, and with the first vowel 42 in 100. [verified] [grain-word.yml](../../computed/grain-word.yml)
+  So the sound deserves to be taken seriously, more than that of the vessel names. [inference]
+  The use of the word goes the other way. Chadwick's reason for "grain" was that the word is introduced
+  by the wheat sign, after a join to HT 95. [verified] [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md)
+  On [HT 95+113bis](../inscription/ht-95-113bis.yml) the grain sign is in the heading, and three other
+  entries come between it and KU-NI-SU. It covers the whole list. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  On [HT 86](../inscription/ht-86.yml) the sign does follow KU-NI-SU, but as the first entry of its list.
+  In the second list of the same tablet it follows DA-ME, the first entry there. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  So the sign seems to go with the first entry, whatever word that is. [inference]
+  The same compound grain sign follows KU-NI-SU on HT 86 and DA-ME on [HT 120](../inscription/ht-120.yml),
+  while DA-ME has another one on HT 86. A word that takes different grain signs does not name a kind of
+  grain. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  KU-NI-SU stands in a set of six words, with SA-RU, DI-DE-RU, DA-ME, MI-NU-TE and QE-RA2-U. All six are
+  on both faces of HT 95, with round amounts, mostly 10. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Four of the other five occur away from this set. SA-RU has olives on HT 123+124 and 1 in a list headed
+  KI-RO on HT 94, MI-NU-TE has *303 on HT 106, and QE-RA2-U has 197 on HT 1 with no grain sign. DA-ME is
+  on HT 120. DI-DE-RU is a word of the Knossos sheep records in Linear B. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md), [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  So the six look like people or places that give or receive grain, and KU-NI-SU is one of
+  them. [inference]
+  Younger holds the same, takes it for a place name, and cites Hooker, Duhoux and Schoep for
+  it. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  [HT 10](../inscription/ht-10.yml) is less clear. KU-NI-SU is its heading, and no sign says what the list
+  counts. A heading that names the goods would explain that, and so would the name of a place. Younger
+  prefers a name. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  Two of the words below it, DA-RE and TA-NA-TI, are counted under the sign for a man on HT 7. The amounts
+  on HT 10 have fractions, so they are of goods and not of people. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  The set of six could mix a grain with names, and KU-NI-SU itself is never beside any goods but
+  grain. So the use weakens the reading and does not refute it. [inference]
+  Even a true match would show little of the language, since a word for a crop travels with
+  it. [inference]
+  It stays [open], and leans against. KU-NI-SU with olives, wine or people would settle it as a name. The
+  same word before a grain sign that is not in a first entry would help it.
+properties:
+  kind: lexical-reading
+  candidate_language: Semitic
+  proponent: Furumark, for "grain"; Gordon 1975, as cited by Younger
+  standing: "[open]"
+links:
+  - target: ../sign-sequence/ku-ni-su.yml
+    relationship: interprets
+    claim_tag: open
+  - target: ../inscription/ht-86.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-95-113bis.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-10.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-120.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: linear-b-values-carry-over.yml
+    relationship: depends-on
+    claim_tag: open
+  - target: ../hypothesis.ont.yml
+    relationship: instance-of

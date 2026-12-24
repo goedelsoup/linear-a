@@ -1,0 +1,27 @@
+class: sign-sequence
+label: KU-NI-SU
+description: |
+  A word of three signs, on three tablets of Haghia Triada and nowhere else. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  On HT 10 it stands first, set off by a dot and without a number, over a list with no commodity
+  sign. On HT 86 it is the first entry under A-KA-RU, with a grain sign and 20. On HT 95+113bis it
+  is the fourth entry on side a, where the grain sign is in the heading, and an entry on side b.
+  It has 10 on each. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+properties:
+  transliteration: KU-NI-SU
+  sign_count: 3
+  register: administrative
+links:
+  - target: ../sign/ab-81.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-30.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-58.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

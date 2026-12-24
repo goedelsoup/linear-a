@@ -172,6 +172,7 @@ kind   = "calculator"
 run    = ["python3", ".yidam/capabilities/vessel-names.py"]
 reads  = [
   ".yidam/capabilities/vessel-names.py",
+  ".yidam/capabilities/akkadian.py",
   ".yidam/capabilities/printed_words.py",
   ".yidam/capabilities/word_lists.py",
   ".yidam/corpus/inscription/*.yml",
@@ -198,4 +199,23 @@ reads  = [
   ".yidam/catalog/younger-other-texts.md",
 ]
 writes = [".yidam/computed/d-series.yml"]
+verb   = "compute"
+
+# How easily a word written beside the grain sign matches an Akkadian cereal word by accident, as
+# KU-NI-SU matches kunashu, "emmer".
+[capability.grain-word]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/grain-word.py"]
+reads  = [
+  ".yidam/capabilities/grain-word.py",
+  ".yidam/capabilities/akkadian.py",
+  ".yidam/capabilities/printed_words.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/corpus/inscription/*.yml",
+  ".yidam/catalog/oracc-dcclt.md",
+  ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/grain-word.yml"]
 verb   = "compute"

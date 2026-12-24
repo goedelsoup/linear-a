@@ -139,6 +139,10 @@ description: |
   proposers allowed, the list of words is not complete, and five names are few, so that even true
   matches would be hard to tell from accidents. [inference]
   It does show that the vessel names cannot carry the weight Chadwick gave them. [inference] [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md)
+  Pope had matched QA-PA3 too, with quppu, "though this means rather a box". [verified] [Pope 1958](../../catalog/pope-language-of-linear-a.md)
+  The match of KU-NI-SU with the word for emmer was tested as well and is
+  [a node of its own](ku-ni-su-is-emmer.yml). Its sound is a much better fit than those of the vessel
+  names, and its use on the tablets is more that of a name than of a grain. [inference]
   Whether any Semitic reading survives those objections is [open].
 properties:
   kind: language-affiliation

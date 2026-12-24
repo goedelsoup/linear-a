@@ -1,0 +1,160 @@
+# Written by .yidam/capabilities/grain-word.py, which states the rules. Do not edit.
+words_beside_the_grain_sign: 40
+of_those_with_known_sounds: 29
+cereals:
+  words: 14
+  words_that_can_be_written: 10
+  consonants:
+    ku_ni_su: "kunāšu"
+    one_made_up_word_of_three_signs: 0.04684
+    other_real_words_of_three_signs: "4 of 197"
+    beside_the_grain_sign: {matching: 4, expected_by_chance: 2.375, p_one_or_more: 0.924, p_as_many: 0.205}
+    matches:
+      - "A-KI-PI-E-TE: kibtu"
+      - "A-SE: šeʾu"
+      - "KU-NI-SU: kunāšu"
+      - "KU-PA: kibtu"
+  first_vowel:
+    ku_ni_su: "kunāšu"
+    one_made_up_word_of_three_signs: 0.01504
+    other_real_words_of_three_signs: "3 of 197"
+    beside_the_grain_sign: {matching: 2, expected_by_chance: 0.531, p_one_or_more: 0.416, p_as_many: 0.097}
+    matches:
+      - "A-KI-PI-E-TE: kibtu"
+      - "KU-NI-SU: kunāšu"
+  every_vowel:
+    ku_ni_su: "none"
+    one_made_up_word_of_three_signs: 0.00047
+    other_real_words_of_three_signs: "0 of 197"
+    beside_the_grain_sign: {matching: 0, expected_by_chance: 0.015, p_one_or_more: 0.015, p_as_many: 1.0}
+    matches: []
+with_products:
+  words: 32
+  words_that_can_be_written: 26
+  consonants:
+    ku_ni_su: "kunāšu"
+    one_made_up_word_of_three_signs: 0.08597
+    other_real_words_of_three_signs: "6 of 197"
+    beside_the_grain_sign: {matching: 4, expected_by_chance: 3.531, p_one_or_more: 0.981, p_as_many: 0.482}
+    matches:
+      - "A-KI-PI-E-TE: kibtu"
+      - "A-SE: šeʾu"
+      - "KU-NI-SU: kunāšu"
+      - "KU-PA: kibtu"
+  first_vowel:
+    ku_ni_su: "kunāšu"
+    one_made_up_word_of_three_signs: 0.028
+    other_real_words_of_three_signs: "4 of 197"
+    beside_the_grain_sign: {matching: 2, expected_by_chance: 0.918, p_one_or_more: 0.61, p_as_many: 0.233}
+    matches:
+      - "A-KI-PI-E-TE: kibtu"
+      - "KU-NI-SU: kunāšu"
+  every_vowel:
+    ku_ni_su: "none"
+    one_made_up_word_of_three_signs: 0.00106
+    other_real_words_of_three_signs: "0 of 197"
+    beside_the_grain_sign: {matching: 0, expected_by_chance: 0.026, p_one_or_more: 0.026, p_as_many: 1.0}
+    matches: []
+with_kunishu:
+  words: 15
+  words_that_can_be_written: 11
+  consonants:
+    ku_ni_su: "kunāšu, kunīšu"
+    one_made_up_word_of_three_signs: 0.04684
+    other_real_words_of_three_signs: "4 of 197"
+    beside_the_grain_sign: {matching: 4, expected_by_chance: 2.375, p_one_or_more: 0.924, p_as_many: 0.205}
+    matches:
+      - "A-KI-PI-E-TE: kibtu"
+      - "A-SE: šeʾu"
+      - "KU-NI-SU: kunāšu, kunīšu"
+      - "KU-PA: kibtu"
+  first_vowel:
+    ku_ni_su: "kunāšu, kunīšu"
+    one_made_up_word_of_three_signs: 0.01504
+    other_real_words_of_three_signs: "3 of 197"
+    beside_the_grain_sign: {matching: 2, expected_by_chance: 0.531, p_one_or_more: 0.416, p_as_many: 0.097}
+    matches:
+      - "A-KI-PI-E-TE: kibtu"
+      - "KU-NI-SU: kunāšu, kunīšu"
+  every_vowel:
+    ku_ni_su: "kunīšu"
+    one_made_up_word_of_three_signs: 0.00053
+    other_real_words_of_three_signs: "0 of 197"
+    beside_the_grain_sign: {matching: 1, expected_by_chance: 0.015, p_one_or_more: 0.015, p_as_many: 0.015}
+    matches:
+      - "KU-NI-SU: kunīšu"
+the_words:
+  - "*312-TA2"
+  - "*47-NU-RA-JA"
+  - "A-DA-RO"
+  - "A-DU"
+  - "A-KI-PI-E-TE"
+  - "A-PU2-NA-DU"
+  - "A-RU-DA-RA"
+  - "A-SE"
+  - "DA-DU-MA-TA"
+  - "DA-ME"
+  - "DA-U-*49"
+  - "I-DA"
+  - "I-KA"
+  - "I-QA-*118"
+  - "JE-DI"
+  - "KI-DA-TA"
+  - "KI-RE-TA-NA"
+  - "KI-RE-TA2"
+  - "KU-*321"
+  - "KU-NI-SU"
+  - "KU-PA"
+  - "MA-SI-DU"
+  - "NU-DU-*331"
+  - "NU-WI"
+  - "PA-*342-I"
+  - "PA-SE"
+  - "PA3-NI"
+  - "PA3-NI-NA"
+  - "PI-TA-KA-SE"
+  - "QA-*118-RA-RE"
+  - "QA-QA-RU"
+  - "SA-*301-RI"
+  - "SA-RA2"
+  - "SI-MI-TA"
+  - "SI-RU-MA-RI-TA2"
+  - "TI-NU-JA"
+  - "TU-RU-NU-SE-ME"
+  - "U-*34-SI"
+  - "VIR-*329"
+  - "WA-TU-MA-RE"
+the_cereals:
+  - "arsikku"
+  - "ašnan"
+  - "duhnu"
+  - "ennēnu"
+  - "hublillu"
+  - "kibtu"
+  - "kiššatu"
+  - "kunāšu"
+  - "uʾu"
+  - "uṭṭatu"
+  - "yarahhu"
+  - "šeʾu"
+  - "šigūšu"
+  - "šipku"
+the_products:
+  - "diktu"
+  - "erēru"
+  - "gubibātu"
+  - "hamadīri"
+  - "isimmānu"
+  - "kukkušu"
+  - "laptu"
+  - "maṣhatu"
+  - "mundu"
+  - "qayyātu"
+  - "qēmu"
+  - "samīdu"
+  - "saskû"
+  - "tappinnu"
+  - "tumāgu"
+  - "upumtu"
+  - "šendētu"
+  - "šumamtu"

@@ -1,0 +1,21 @@
+class: sign
+label: AB 30
+description: |
+  Linear B sign *30 has the value ni.
+  [verified] [Wikipedia, Linear B](../../catalog/wikipedia-linear-b.md)
+  The Linear A sign is transliterated NI on the strength of its likeness to that sign, the
+  convention Younger describes for his whole transcription.
+  [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  SigLA lists it as AB30/ni/FIC, since the sign standing alone is also the sign for figs.
+  [verified] [SigLA, sign list](../../catalog/sigla-sign-list.md)
+  NI is on neither of the lists Younger reports from Godart 1984.
+  [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  How close the Linear A sound was to the Linear B one is [open].
+properties:
+  designation: AB 30
+  series: AB
+  kind: syllabogram
+  conventional_value: NI
+links:
+  - target: ../sign.ont.yml
+    relationship: instance-of
