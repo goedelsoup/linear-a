@@ -54,6 +54,9 @@ them.
 ## Defects
 
 The transcription is laid out in HTML tables, and column alignment is lost in plain text.
+Underlining is lost there too, and it marks the signs Younger reads with doubt. The
+transliterations in this corpus were taken without it. On 24 December 2026 the markup was read
+for the 23 texts here that attest a sequence and come from this page.
 The entry for PS Za 2 is cut about in the capture's markup, so the first line of that text
 reads only as "]-RE-I-KE" after a gap. The entry for SY Za 4 prints its date as "IIIB-LM IA",
 with the "MM" missing.

@@ -30,7 +30,7 @@ the libation formula, grammar, numerals and layout. The page says it was last up
 
 The Wayback Machine capture of 22 December 2023, as HTML. Sections 8 (decipherments),
 9 (language), 10b (transaction words) and 12 (the libation formula) were read, and the
-opening of 7a (chronology).
+opening of 7a (chronology). The list of epigraphical conventions was read on 24 December 2026.
 
 ## What it establishes
 
@@ -38,6 +38,10 @@ Younger's own positions, and his reports of others: Godart 1984 on which Linear 
 are secure, Chadwick 1975 on the Luwian and Semitic comparisons, Schoep 2002 and Palmer 1995
 on KU-RO and PO-TO-KU-RO, and Brent Davis on the word order of the libation formula. Each of
 those is reported at second hand here.
+
+The marks used across his pages. An underlined sign is one whose reading is doubtful. A square
+bracket marks where the text is broken off, and double square brackets hold an erased sign that
+can still be read.
 
 ## What it does not establish
 
