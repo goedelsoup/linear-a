@@ -1,0 +1,9 @@
+format_version: 1
+phase: ku-ni-su
+type: Assessment
+input:
+  commit: 33cd4a4061e55206ee71b6d74f469f0a1e91c455
+  manifest_sha256: d009741099cbf4edf1f2f15f91a48611f8a972120607e5bf0f601e1187ea0e86
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2
