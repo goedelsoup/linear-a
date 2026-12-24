@@ -1,0 +1,77 @@
+class: hypothesis
+label: The second word of the libation formula is the dedicant's name
+description: |
+  The proposal that the word after the opening word of the libation formula is the name of the
+  person who dedicates the object. Younger sets it out from Davis: the second word is always
+  different, so it should be the name of the one giving. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  Consani takes the second words as names or places, for the dedicant or the
+  spot. [verified] [Consani 2021](../../catalog/consani-libation-tables-and-formulas.md)
+  If they are names, some should be found on the tablets, where most words are taken for names.
+  That was tested, with the rules fixed before any match was looked at. The figures are in
+  [name-slot.yml](../../computed/name-slot.yml), and `python3 .yidam/capabilities/name-slot.py` from the
+  repository root writes them again. [verified]
+  Eight texts have a word of three or more signs directly after the opening word with no sign lost.
+  None of the eight is on a tablet, and none is one sign away from a tablet word. The same holds
+  for the five later words that stand before the next fixed word. [verified] [name-slot.yml](../../computed/name-slot.yml)
+  The test cannot count against names, because names would seldom be found either. On tablets
+  from places other than Haghia Triada, only 2 of 34 words of three signs recur at another place,
+  and none of 28 longer ones. At that rate eight names would give 0.2 exact matches, and none at
+  all 83 times in 100. With near matches it is 0.7, and none at all 49 times in 100. [verified] [name-slot.yml](../../computed/name-slot.yml)
+  It would take some 130 such words to expect three matches. The texts held here have
+  eight. [inference]
+  What does recur is on other libation texts. JA-DI-KI-TU on IO Za 2, A-DI-KI-TE-TE-[ on PK Za 11
+  and A-DI-KI-TE-[ on PK Za 12 all follow the opening word, and JA-DI-KI-TE-TE-DU-PU2-RE or nearly
+  the same stands on PK Za 8 and PK Za 15, where the start is lost. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  This was noticed while the matches were checked and was not one of the test's rules. [inference]
+  So the second word is not always different, which is the ground given for a name. A dedicant
+  could offer more than once, but five texts from Iouktas and Petsofas fit a place, a title or a
+  god more easily than one person. [inference]
+  Younger himself lists DI-KI-TE among place names, as Mount Dikte in eastern Crete, after Owens, and
+  TU-RU-SA of KO Za 1, which he spells TU-RI-SA there, as Tylissos. He gives DU-PU2-RE as "lord" or
+  "master", after Valério 2007. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  Those readings rest on the Linear B sound values, and the recurrence does not. [inference]
+  The other second words each stand on one text, so some of them may still be names. Whether the
+  slot holds a person, a place or either is [open].
+properties:
+  kind: structural
+  proponent: Brent Davis, as set out by Younger
+  standing: "[open]"
+links:
+  - target: ../inscription/io-za-2.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/io-za-6.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/io-za-7.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ko-za-1.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/pk-za-8.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/pk-za-11.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/pk-za-12.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/pk-za-15.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/sy-za-1.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/sy-za-2.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/sy-za-4.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/tl-za-1.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../hypothesis.ont.yml
+    relationship: instance-of
