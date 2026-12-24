@@ -20,9 +20,9 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [affiliation-anatolian.yml](hypothesis/affiliation-anatolian.yml) | hypothesis | Minoan is an Anatolian language | 5 | 12v / 6i / 2o | — | 78 |
 | [affiliation-semitic.yml](hypothesis/affiliation-semitic.yml) | hypothesis | Minoan is a Semitic language | 3 | 30v / 10i / 2o | — | 126 |
 | [affiliation-unclassified.yml](hypothesis/affiliation-unclassified.yml) | hypothesis | Minoan belongs to no known language family | 8 | 14v / 8i / 2o | — | 83 |
-| [di-ki-te-is-dikte.yml](hypothesis/di-ki-te-is-dikte.yml) | hypothesis | DI-KI-TE names Mount Dikte | 8 | 27v / 15i / 2o | 0v / 0i / 7o | 133 |
+| [di-ki-te-is-dikte.yml](hypothesis/di-ki-te-is-dikte.yml) | hypothesis | DI-KI-TE names Mount Dikte | 8 | 27v / 16i / 3o | 0v / 0i / 7o | 139 |
 | [du-pu2-re-is-master.yml](hypothesis/du-pu2-re-is-master.yml) | hypothesis | DU-PU2-RE means master or lord | 6 | 7v / 2i / 2o | 0v / 0i / 5o | 44 |
-| [formula-second-word-is-a-name.yml](hypothesis/formula-second-word-is-a-name.yml) | hypothesis | The second word of the libation formula is the dedicant's name | 13 | 9v / 5i / 2o | 0v / 0i / 12o | 85 |
+| [formula-second-word-is-a-name.yml](hypothesis/formula-second-word-is-a-name.yml) | hypothesis | The second word of the libation formula is the dedicant's name | 13 | 12v / 5i / 2o | 0v / 0i / 12o | 99 |
 | [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- or I- is a prefix | 11 | 14v / 5i / 2o | 0v / 0i / 10o | 95 |
 | [ki-ro-deficit.yml](hypothesis/ki-ro-deficit.yml) | hypothesis | KI-RO means "deficit" | 6 | 3v / 10i / 2o | 0v / 5i / 0o | 63 |
 | [ku-ro-semitic-cognate.yml](hypothesis/ku-ro-semitic-cognate.yml) | hypothesis | KU-RO is cognate with Semitic kl, "whole" | 4 | 12v / 5i / 2o | — | 65 |
@@ -176,7 +176,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [i-pi-na-ma.yml](sign-sequence/i-pi-na-ma.yml) | sign-sequence | I-PI-NA-MA | 1 | 3v / 0i / 1o | — | 17 |
 | [i-ta-ja.yml](sign-sequence/i-ta-ja.yml) | sign-sequence | I-TA-JA | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 29 |
 | [ja-di-ki-te-te.yml](sign-sequence/ja-di-ki-te-te.yml) | sign-sequence | JA-DI-KI-TE-TE | 6 | 3v / 2i / 1o | 4v / 1i / 0o | 39 |
-| [ja-di-ki-tu.yml](sign-sequence/ja-di-ki-tu.yml) | sign-sequence | JA-DI-KI-TU | 2 | 4v / 0i / 1o | 0v / 1i / 0o | 20 |
+| [ja-di-ki-tu.yml](sign-sequence/ja-di-ki-tu.yml) | sign-sequence | JA-DI-KI-TU | 2 | 7v / 3i / 2o | 0v / 1i / 0o | 38 |
 | [ja-sa-sa-ra-me.yml](sign-sequence/ja-sa-sa-ra-me.yml) | sign-sequence | JA-SA-SA-RA-ME | 3 | 3v / 0i / 1o | 2v / 0i / 0o | 27 |
 | [ka-sa-ru.yml](sign-sequence/ka-sa-ru.yml) | sign-sequence | KA-SA-RU | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 28 |
 | [ki-da-ro.yml](sign-sequence/ki-da-ro.yml) | sign-sequence | KI-DA-RO | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 28 |
