@@ -1,0 +1,36 @@
+class: inscription
+label: HT 30+77
+description: |
+  A clay page tablet from magazine 59 of the Villa at Haghia Triada, Heraklion Museum 14,
+  published in GORILA I, pages 56 to 57. [verified]
+  [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  It lists mixed commodities, then a second and shorter list after KI-RO. [verified]
+  [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  The KI-RO list has five commodities that the first list also has: *303, figs, wine, oxen and
+  OLE+TA. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Its amounts are smaller for four of them and the same, 1, for the oxen, where its figure is
+  broken. [inference]
+  Younger takes the first list as contributions or assessments and the second as deficits.
+  [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Capital letters after a number are fraction signs left unconverted. [inference]
+properties:
+  siglum: HT 30+77
+  period: LM IB
+  condition: fragmentary
+  content: "SI 4; SA-RA2 *303[; ]14 1/2; FIC 7 D; VINa 8 1/2; OLE+TA DD; QA?+[.]+PU D; SA-RA-RA 1/2; BOSm 1; KI-RO *303 8; FIC DD; VINa 1/2; BOSm 1[; ]D?; OLE+TA D [verified]"
+links:
+  - target: ../site/haghia-triada.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../sign-sequence/ki-ro.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

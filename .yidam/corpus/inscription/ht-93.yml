@@ -1,0 +1,32 @@
+class: inscription
+label: HT 93
+description: |
+  A clay page tablet from room 7 of the Casa del Lebete at Haghia Triada, Heraklion Museum 1307,
+  published in GORILA I, pages 146 to 149. [verified]
+  [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  It lists grain, vessels and people. [verified]
+  [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  KI-RO stands on side b after a broken figure of 165, its 100 doubtful, and its own number is
+  lost. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Capital letters after a number are fraction signs left unconverted. [inference]
+properties:
+  siglum: HT 93
+  period: LM IB
+  condition: fragmentary
+  content: "PA3-NI-NA GRA PA3 RE+SE 12; DI-RI-NA DA+RE+SE 43 1/2; KI-DI-NI 5 1/2 H; A-SE I GRA+PA 26? 3/4; SA-RA2 20; QA-QA-RU I GRA+PA 5; VIR-I 6; DE-JU-KU 1 1/2; O?-TI-[.] 3; DA-RI-DA *406VAS 2; *343 2; PA3-NI-NA[; ]PA?-SE-JA 20; VIR 10 F[; ]-KA 4 // ]165? H; KI-RO[; ]vacat [verified]"
+links:
+  - target: ../site/haghia-triada.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../sign-sequence/ki-ro.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

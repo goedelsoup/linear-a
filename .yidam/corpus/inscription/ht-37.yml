@@ -1,0 +1,32 @@
+class: inscription
+label: HT 37
+description: |
+  A clay page tablet from magazine 59 of the Villa at Haghia Triada, Heraklion Museum 31,
+  published in GORILA I, pages 70 to 71. [verified]
+  [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  What it counts is uncertain. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  KI-RO, its RO doubtful, stands before three amounts, 11, a doubtful 15 and 17. The list above
+  it has mostly lost its numbers. [verified]
+  [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Capital letters after a number are fraction signs left unconverted. [inference]
+properties:
+  siglum: HT 37
+  period: LM IB
+  condition: fragmentary
+  content: "MI?+JA?+I; KA-KI? SU[; ]RE-SU[; ]vest.[; ]6; ]vest.[; KI-*310-RE 1; KI-RO?; KA?-KI 11; A 15?; [.]-QE 17 [verified]"
+links:
+  - target: ../site/haghia-triada.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../sign-sequence/ki-ro.yml
+    relationship: attests
+    preservation: doubtful
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of
