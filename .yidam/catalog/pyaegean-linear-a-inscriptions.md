@@ -8,6 +8,12 @@ location:
   - kind: identifier
     value: github:ryanpavlicek/pyaegean@8b9d5769ebf87b3efdca3d423f6fe0b5cacfe8e5/src/aegean/data/bundled/lineara/inscriptions.json
     description: the file at one commit of the project's repository
+artifacts:
+  - sha256: 1b063579d67b5a15fa879c9084a093c8701a23ea17d59f4d7c06a8fdf1a4f714
+    bytes: 720651
+    media_type: text/plain
+    retrieved: 2026-12-24
+    from: 0
 ---
 
 # pyaegean, Linear A inscriptions
