@@ -1,0 +1,9 @@
+format_version: 1
+phase: greek-dikte
+type: Assessment
+input:
+  commit: aaa3f495aacc36099c5ee8868f30a258ea31a083
+  manifest_sha256: 3a23ac03f5c0ccfe91c137b4848260b0bb3130edd933e44cec73fc0b273f2705
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2
