@@ -14,6 +14,7 @@ import sys
 
 sys.dont_write_bytecode = True  # a calculator may write only what it declares
 import word_lists as wl
+from printed_words import linear_a_in_agreed_signs
 
 
 def redeal(words, rnd):
@@ -96,7 +97,7 @@ def best_by_chance(a_words, b_words, trials=400):
     return counts
 
 
-a, b = wl.linear_a(), wl.linear_b()
+a, b = linear_a_in_agreed_signs(), wl.linear_b()
 long_a, long_b = [w for w in a if len(w) > 2], [w for w in b if len(w) > 2]
 sure_a, sure_b = [w for w in long_a if a[w]["undoubted"]], [w for w in long_b if b[w]["undoubted"]]
 places = {("pa", "i", "to"), ("se", "to", "i", "ja"), ("su", "ki", "ri", "ta")}
@@ -108,7 +109,7 @@ shared = sorted(set(long_a) & set(long_b))
 own = sign_fits(long_a, set(long_b))
 wl.write(".yidam/computed/shared-words.yml", [
     "Linear A words spelled like Linear B words, against chance. Written by `yidam run shared-words`.",
-    "The method is in .yidam/capabilities/shared-words.py and the word rules in word_lists.py there.",
+    "The method is in .yidam/capabilities/shared-words.py and the word rules in word_lists.py and printed_words.py there.",
 ], {
     "shared_words": [
         "{}: Linear A {}; Linear B {} whole, {}".format(

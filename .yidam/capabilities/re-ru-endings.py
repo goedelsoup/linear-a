@@ -11,6 +11,7 @@ import sys
 
 sys.dont_write_bytecode = True  # a calculator may write only what it declares
 import word_lists as wl
+from printed_words import linear_a, linear_a_in_agreed_signs
 
 
 def shuffled_endings(words, rnd, trials):
@@ -108,7 +109,7 @@ def changing_vowels(words, trials=4000):
     return {k: wl.summary(seen[i], [s[i] for s in shuffles]) for i, k in enumerate(("r", "other_consonants"))}
 
 
-a, b = wl.linear_a(), wl.linear_b()
+a, b = linear_a_in_agreed_signs(), wl.linear_b()
 long_a, long_b = [w for w in a if len(w) > 2], {w for w in b if len(w) > 2}
 sure_a, sure_b = [w for w in long_a if a[w]["undoubted"]], {w for w in long_b if b[w]["undoubted"]}
 matched = sorted(w for w in long_a if w[-1] in ("re", "ru") and w[:-1] + ("ro",) in long_b)
@@ -119,11 +120,12 @@ as_ro = [w for w in inside if any(
     for sign in ("re", "ru") if sign in w[:-1])]
 # Signs written in both scripts whose value is not agreed. DAMOS numbers them; two have a name in Linear A.
 UNAGREED = {"pa3", "pi2", "zu", "ju", "swa", "*18", "*19", "*22", "*34", "*35", "*47", "*49", "*56", "*64", "*65", "*79", "*82", "*83", "*86"}
-left_out = [w for w in wl.candidates() if len(w) > 2 and set(w) <= wl.VALUES | UNAGREED and set(w) & (UNAGREED - wl.VALUES)]
+lowered = [tuple(s.lower() for s in w) for w in linear_a()]
+left_out = [w for w in lowered if len(w) > 2 and set(w) <= wl.VALUES | UNAGREED and set(w) & (UNAGREED - wl.VALUES)]
 
 wl.write(".yidam/computed/re-ru-endings.yml", [
     "Linear A -RE and -RU against Linear B -ro. Written by `yidam run re-ru-endings`.",
-    "The method is in .yidam/capabilities/re-ru-endings.py and the word rules in word_lists.py there.",
+    "The method is in .yidam/capabilities/re-ru-endings.py and the word rules in word_lists.py and printed_words.py there.",
 ], {
     "matched_words": [f"{wl.name(w).upper()}: Linear B {wl.name(w[:-1])}-ro, {', '.join(sorted(b[w[:-1] + ('ro',)]['sites']))}" for w in matched],
     "tests": {

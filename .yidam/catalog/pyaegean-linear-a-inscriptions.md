@@ -32,8 +32,9 @@ written only in signs with a Linear B value.
 ## What it establishes
 
 Where one word ends and the next begins, in a form a script can use. It was used only as a list
-of candidate words. A word was kept if Younger's pages also print it whole, which left 459 of
-the 740.
+of candidate words. A word was kept if Younger's pages also print it whole, which left 452 of
+the 740. The first count kept 459. Seven of those were broken words, pieces of words or readings
+Younger only mentions in his notes, and were taken out in a recheck the same day.
 
 ## What it does not establish
 

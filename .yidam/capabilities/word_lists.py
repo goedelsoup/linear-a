@@ -1,4 +1,6 @@
-"""The two word lists the chance tests compare, built from sources this corpus has catalogued.
+"""What the chance tests share: the sources, the Linear B words and the way a report is written.
+
+The Linear A words are in printed_words.py, by the same rules.
 
 Every source is found through its catalog entry: the entry records the sha256 of the bytes that
 were read, and those bytes are taken from the local yidam cache and checked against it. If one is
@@ -90,41 +92,6 @@ def _occurrences(texts):
             if re.fullmatch(r"[A-Z]{1,3}\d?(?:-[A-Z]{1,3}\d?)+", bare):
                 found[tuple(bare.lower().split("-"))].append((broken, doubtful))
     return found
-
-
-def candidates():
-    """word -> the inscriptions that have it, from the word-split file, every sign allowed.
-
-    The file marks neither breaks nor doubt, so nothing here is trusted until Younger prints it.
-    """
-    words = collections.defaultdict(set)
-    for record in json.loads(source("pyaegean-linear-a-inscriptions")):
-        for token in record["words"]:
-            signs = tuple(token.translate(SUBSCRIPTS).lower().split("-"))
-            if len(signs) > 1 and all(re.fullmatch(r"[a-z]{1,3}\d?|\*\d+[a-z]*", s) for s in signs):
-                words[signs].add(record["name"])
-    return words
-
-
-def linear_a():
-    """word -> {"undoubted", "inscriptions"}: the words Younger prints whole.
-
-    Candidates come from the word-split file. Words of three or more signs that Younger's tables
-    print whole and that file misses are added.
-    """
-    split = {w: names for w, names in candidates().items() if all(s in VALUES for s in w)}
-    cells, prose = _younger_texts()
-    in_cells, in_prose = _occurrences(cells), _occurrences(prose)
-    words = {}
-    for w in split:
-        doubts = [d for broken, d in in_cells.get(w) or in_prose.get(w) or [] if not broken]
-        if doubts:
-            words[w] = {"undoubted": not all(doubts), "inscriptions": sorted(split[w])}
-    for w, seen in in_cells.items():
-        doubts = [d for broken, d in seen if not broken]
-        if w not in split and len(w) > 2 and all(s in VALUES for s in w) and doubts:
-            words[w] = {"undoubted": not all(doubts), "inscriptions": []}
-    return words
 
 
 def consonant(sign):

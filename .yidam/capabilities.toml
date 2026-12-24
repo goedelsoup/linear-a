@@ -21,7 +21,9 @@ kind   = "calculator"
 run    = ["python3", ".yidam/capabilities/shared-words.py"]
 reads  = [
   ".yidam/capabilities/shared-words.py",
+  ".yidam/capabilities/printed_words.py",
   ".yidam/capabilities/word_lists.py",
+  ".yidam/corpus/inscription/*.yml",
   ".yidam/catalog/damos-linear-b-corpus.md",
   ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
   ".yidam/catalog/younger-ht-texts.md",
@@ -36,7 +38,9 @@ kind   = "calculator"
 run    = ["python3", ".yidam/capabilities/re-ru-endings.py"]
 reads  = [
   ".yidam/capabilities/re-ru-endings.py",
+  ".yidam/capabilities/printed_words.py",
   ".yidam/capabilities/word_lists.py",
+  ".yidam/corpus/inscription/*.yml",
   ".yidam/catalog/damos-linear-b-corpus.md",
   ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
   ".yidam/catalog/younger-ht-texts.md",

@@ -9,16 +9,16 @@ description: |
   [Younger, other texts](../../catalog/younger-other-texts.md) [DAMOS](../../catalog/damos-linear-b-corpus.md)
   All but A-TA-RE have their Linear B partner at Knossos, in lists of men, sheep records and
   one other list. [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
-  The same 343 Linear A and 3,228 Linear B words were used as in that count. The final signs were
+  The same 340 Linear A and 3,228 Linear B words were used as in that count. The final signs were
   dealt out again at random among the Linear A words of equal length, which keeps the number of
   words in -RE and -RU and the great number of Linear B words in -ro. [inference]
-  Together the two endings match 8 times where chance gives 2.2, and only about 3 shuffles in
+  Together the two endings match 8 times where chance gives 2.3, and only about 5 shuffles in
   10,000 do as well. Without doubtful signs it is 7 against 2.2. [inference]
   That figure flatters the pattern, because the two endings were picked after seeing them
   match. Asking how often the best two endings for any one Linear B sign do as well in a
   shuffle gives about 1 in 50. [inference]
   Neither ending is established alone. RU has 4 matches in 8 words where chance gives 0.9, and
-  RE has 4 in 20 where chance gives 1.3. Among all the pairs of endings that could be tried,
+  RE has 4 in 20 where chance gives 1.4. Among all the pairs of endings that could be tried,
   chance gives a pair as striking as RU in four shuffles out of five. [inference]
   RU has one point in its favour that does not come from this count. Chadwick observed in 1959
   that signs with o are rare in Linear A and signs with u common and often final. [verified] [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md)
@@ -26,7 +26,7 @@ description: |
   pattern is a Knossos pattern so far. [inference]
   Two explanations were tried, and neither passes its own test.
   The first is that Linear B gave Cretan names an ending in -o. Then words in -TE, -NU, -KU and
-  the like should answer to -to, -no and -ko. Of 106 Linear A words ending in e or u after a
+  the like should answer to -to, -no and -ko. Of 105 Linear A words ending in e or u after a
   consonant other than r, one does, TA-NA-TE, where chance gives 2.4. Of the 28 in -RE and
   -RU, eight do. [inference]
   The second is that RE and RU sounded like ro. Then they should match as ro inside words as
@@ -39,6 +39,8 @@ description: |
   one r sign at the end, such as SI-DA-RE and SI-DA-RO, where chance gives five. [inference]
   An attempt to test the pattern on words left out of the count found nothing to test. They are
   words with a sign whose value is not agreed, and only one ends in RE or RU. [inference]
+  The figures are from a recount on a cleaned word list, set out under the hypothesis on the sound
+  values. The same eight words fit, and no conclusion changed. [verified] [re-ru-endings.yml](../../computed/re-ru-endings.yml)
   The figures come from the calculator `re-ru-endings`, whose report is
   [re-ru-endings.yml](../../computed/re-ru-endings.yml). Running
   `python3 .yidam/capabilities/re-ru-endings.py` from the repository root writes it again. `yidam run`

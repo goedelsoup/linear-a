@@ -9,59 +9,62 @@ looser_pairs:
   - "A-TA-I-*301-DE-KA, A-TA-I-*301-WA-E, A-TA-I-*301-WA-JA / JA-TA-I-*301-U-JA"
 tests:
   three_or_more_signs:
-    words: 394
-    words_in_a_bare_vowel: 82
+    words: 395
+    words_in_a_bare_vowel: 83
     words_in_j: 19
-    j_pairs: {observed: 1, chance_mean: 0.2, chance_most: 3, p: 0.1812, shuffles: 10000}
+    j_pairs: {observed: 1, chance_mean: 0.2, chance_most: 3, p: 0.186, shuffles: 10000}
     pairs_needed_for_p_below_0.05: 2
-    all_pairs_of_first_signs: {observed: 27, chance_mean: 25.74, chance_most: 27, p: 0.3367, shuffles: 10000}
+    all_pairs_of_first_signs: {observed: 27, chance_mean: 25.73, chance_most: 27, p: 0.3336, shuffles: 10000}
     first_signs_that_swap_more_than_once:
-      - "A-/SI-: 2, by chance 0.28, p 0.028"
+      - "A-/SI-: 2, by chance 0.28, p 0.029"
   without_the_libation_word:
-    words: 391
-    words_in_a_bare_vowel: 81
+    words: 392
+    words_in_a_bare_vowel: 82
     words_in_j: 17
-    j_pairs: {observed: 0, chance_mean: 0.15, chance_most: 3, p: 1.0, shuffles: 10000}
+    j_pairs: {observed: 0, chance_mean: 0.14, chance_most: 3, p: 1.0, shuffles: 10000}
     pairs_needed_for_p_below_0.05: 2
-    all_pairs_of_first_signs: {observed: 26, chance_mean: 24.84, chance_most: 26, p: 0.3747, shuffles: 10000}
+    all_pairs_of_first_signs: {observed: 26, chance_mean: 24.83, chance_most: 26, p: 0.37, shuffles: 10000}
     first_signs_that_swap_more_than_once:
-      - "A-/SI-: 2, by chance 0.25, p 0.0225"
+      - "A-/SI-: 2, by chance 0.26, p 0.0242"
   every_length:
-    words: 542
-    words_in_a_bare_vowel: 100
+    words: 544
+    words_in_a_bare_vowel: 101
     words_in_j: 26
-    j_pairs: {observed: 2, chance_mean: 1.32, chance_most: 6, p: 0.3918, shuffles: 10000}
+    j_pairs: {observed: 2, chance_mean: 1.36, chance_most: 6, p: 0.4126, shuffles: 10000}
     pairs_needed_for_p_below_0.05: 4
-    all_pairs_of_first_signs: {observed: 228, chance_mean: 204.11, chance_most: 228, p: 0.0008, shuffles: 10000}
+    all_pairs_of_first_signs: {observed: 235, chance_mean: 209.35, chance_most: 235, p: 0.001, shuffles: 10000}
     first_signs_that_swap_more_than_once:
-      - "A-/PA-: 4, by chance 1.0, p 0.0082"
-      - "JA-/KA-: 4, by chance 1.07, p 0.0085"
-      - "KU-/NI-: 2, by chance 0.33, p 0.0313"
-      - "A-/SI-: 4, by chance 1.4, p 0.0342"
-      - "I-/QE-: 2, by chance 0.37, p 0.041"
-      - "PA-/TA-: 2, by chance 0.4, p 0.0481"
-      - "PA-/TE-: 2, by chance 0.42, p 0.0501"
-      - "KI-/SI-: 2, by chance 0.42, p 0.0588"
-      - "KI-/KU-: 2, by chance 0.44, p 0.064"
-      - "A-/KO-: 2, by chance 0.56, p 0.0828"
-      - "KU-/TA-: 2, by chance 0.57, p 0.1013"
-      - "MA-/SA-: 2, by chance 0.61, p 0.1109"
-      - "SA-/SI-: 2, by chance 0.67, p 0.1315"
-      - "DA-/TE-: 2, by chance 0.69, p 0.139"
-      - "DA-/SI-: 2, by chance 0.84, p 0.1954"
-      - "A-/KI-: 2, by chance 0.84, p 0.1975"
-      - "KA-/TA-: 2, by chance 0.92, p 0.2207"
-      - "KA-/U-: 2, by chance 0.94, p 0.2314"
-      - "KA-/MA-: 2, by chance 1.06, p 0.2885"
-      - "I-/KA-: 2, by chance 1.11, p 0.304"
-      - "KA-/SA-: 2, by chance 1.11, p 0.3042"
-      - "A-/TE-: 2, by chance 1.14, p 0.3152"
-      - "A-/U-: 2, by chance 1.15, p 0.3192"
-      - "A-/KA-: 3, by chance 2.13, p 0.3545"
-      - "A-/JA-: 2, by chance 1.3, p 0.3829"
-      - "DA-/KA-: 2, by chance 1.3, p 0.3864"
-      - "A-/SA-: 2, by chance 1.32, p 0.3886"
-      - "A-/KU-: 2, by chance 1.4, p 0.4166"
+      - "A-/PA-: 4, by chance 0.99, p 0.0074"
+      - "JA-/KA-: 4, by chance 1.09, p 0.0088"
+      - "KU-/NI-: 2, by chance 0.34, p 0.0318"
+      - "A-/SI-: 4, by chance 1.42, p 0.035"
+      - "I-/RU-: 2, by chance 0.4, p 0.0446"
+      - "PA-/TA-: 2, by chance 0.4, p 0.0474"
+      - "PA-/TE-: 2, by chance 0.42, p 0.05"
+      - "I-/QE-: 2, by chance 0.41, p 0.0535"
+      - "KI-/SI-: 2, by chance 0.43, p 0.0629"
+      - "KI-/KU-: 2, by chance 0.45, p 0.0651"
+      - "A-/KO-: 2, by chance 0.58, p 0.0922"
+      - "KU-/TA-: 2, by chance 0.57, p 0.0982"
+      - "MA-/SA-: 2, by chance 0.62, p 0.1146"
+      - "I-/TA-: 2, by chance 0.67, p 0.1261"
+      - "SA-/SI-: 2, by chance 0.68, p 0.1363"
+      - "DA-/TE-: 2, by chance 0.71, p 0.1445"
+      - "DA-/SI-: 2, by chance 0.84, p 0.1914"
+      - "A-/KI-: 2, by chance 0.85, p 0.2008"
+      - "KA-/TA-: 2, by chance 0.92, p 0.2253"
+      - "KA-/U-: 2, by chance 0.94, p 0.2362"
+      - "KA-/MA-: 2, by chance 1.06, p 0.2857"
+      - "KA-/SA-: 2, by chance 1.12, p 0.3058"
+      - "A-/U-: 2, by chance 1.13, p 0.3139"
+      - "A-/TE-: 2, by chance 1.15, p 0.3171"
+      - "A-/KA-: 3, by chance 2.16, p 0.362"
+      - "I-/KA-: 2, by chance 1.29, p 0.3802"
+      - "A-/SA-: 2, by chance 1.31, p 0.3901"
+      - "DA-/KA-: 2, by chance 1.34, p 0.402"
+      - "A-/JA-: 2, by chance 1.34, p 0.4046"
+      - "A-/KU-: 2, by chance 1.42, p 0.4318"
+      - "A-/I-: 2, by chance 1.66, p 0.5248"
   same_start:
     words: 165
     words_in_a_bare_vowel: 46
