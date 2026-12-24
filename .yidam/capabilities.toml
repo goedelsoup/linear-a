@@ -113,3 +113,22 @@ reads  = [
 ]
 writes = [".yidam/computed/i-prefix.yml"]
 verb   = "compute"
+
+# How often a Linear A word fits a Cretan place name by accident, as loosely as DI-KI-TE fits
+# Linear B di-ka-ta.
+[capability.place-names]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/place-names.py"]
+reads  = [
+  ".yidam/capabilities/place-names.py",
+  ".yidam/capabilities/printed_words.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/corpus/inscription/*.yml",
+  ".yidam/catalog/bennet-mycenaean-geography.md",
+  ".yidam/catalog/damos-linear-b-corpus.md",
+  ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/place-names.yml"]
+verb   = "compute"
