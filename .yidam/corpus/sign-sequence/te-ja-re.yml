@@ -1,0 +1,28 @@
+class: sign-sequence
+label: TE-JA-RE
+description: |
+  A word of three signs. Linear B has the same word with ro in place of its last sign.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  It is a name with 1 on HT 117. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Linear B has te-ja-ro on KN V 479, before 1, with its last sign dotted as doubtful, and broken
+  or doubtful on two other Knossos tablets.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+properties:
+  transliteration: TE-JA-RE
+  sign_count: 3
+  register: administrative
+links:
+  - target: ../sign/ab-04.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-57.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-27.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

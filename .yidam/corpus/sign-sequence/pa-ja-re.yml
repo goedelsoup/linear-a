@@ -1,0 +1,29 @@
+class: sign-sequence
+label: PA-JA-RE
+description: |
+  A word of three signs. Linear B has the same word with ro in place of its last sign.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  It is an entry on HT 8, HT 29 and HT 88, and on ZA 10 at Zakros. Its RE is doubtful on HT 29.
+  [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  [Younger, other texts](../../catalog/younger-other-texts.md)
+  Linear B has pa-ja-ro whole once, on KN As 1519, before a man sign and 1.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+properties:
+  transliteration: PA-JA-RE
+  sign_count: 3
+  register: administrative
+links:
+  - target: ../sign/ab-03.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-57.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-27.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

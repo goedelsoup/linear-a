@@ -1,0 +1,29 @@
+class: inscription
+label: ZA 4
+description: |
+  A clay page tablet from the palace at Zakros, in an LM IB context, Heraklion Museum 1615 with
+  fragments, published in GORILA III, pages 148 to 150.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It lists words with numbers, and wine on side b. A-TI-RU has 4.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  siglum: ZA 4
+  period: LM IB
+  condition: fragmentary
+  content: "[lost above]; ]vest.[; ]E?[; ]PI?-[.]-SE?[ ]5?; JA-TO-JA[ ]3[; A-TI-RU 4; JA-PA? 1?[; [.]-TU-ME?-SE 18; QE-SI-ZU-E 4; Ib-NU-MA-RE 13; SI-PI-KI 5; E-*82 50; KA-DI 3 // ]VINa? 104[ [verified]"
+links:
+  - target: ../site/zakros.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/a-ti-ru.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

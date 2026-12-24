@@ -1,0 +1,28 @@
+class: sign-sequence
+label: KA-SA-RU
+description: |
+  A word of three signs. Linear B has the same word with ro in place of its last sign.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  It is an entry on HT 10, with 6.
+  [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Linear B has ka-sa-ro whole twice, on KN C 912 and KN Dv 1450, both sheep records.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+properties:
+  transliteration: KA-SA-RU
+  sign_count: 3
+  register: administrative
+links:
+  - target: ../sign/ab-77.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-31.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-26.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

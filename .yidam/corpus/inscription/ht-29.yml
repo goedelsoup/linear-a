@@ -1,0 +1,29 @@
+class: inscription
+label: HT 29
+description: |
+  A clay page tablet from magazine 59 of the Villa at Haghia Triada, Pigorini Museum 81951,
+  published in GORILA I, pages 54 to 55.
+  [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  It lists words with small numbers, perhaps people. PA-JA-RE, its RE doubtful, has a doubtful 2.
+  [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+properties:
+  siglum: HT 29
+  period: LM IB
+  condition: fragmentary
+  content: "RU-MA-TA 2?[; ][.] 1?; PA-JA-RE? 2?[; ]DI-JA-I 2; SA-*323?-MI 1; [.]-KI-TA 2; A-RE-DA-I 2; KA-DU-MA-NE 1 [verified]"
+links:
+  - target: ../site/haghia-triada.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../sign-sequence/pa-ja-re.yml
+    relationship: attests
+    preservation: doubtful
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

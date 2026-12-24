@@ -1,0 +1,20 @@
+class: sign
+label: AB 27
+description: |
+  Linear B sign *27 has the value re.
+  [verified] [Wikipedia, Linear B](../../catalog/wikipedia-linear-b.md)
+  The Linear A sign is transliterated RE on the strength of its likeness to that sign, the
+  convention Younger describes for his whole transcription.
+  [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  SigLA lists it as AB27/re. [verified] [SigLA, sign list](../../catalog/sigla-sign-list.md)
+  RE is on neither of the lists Younger reports from Godart 1984.
+  [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  How close the Linear A sound was to the Linear B one is [open].
+properties:
+  designation: AB 27
+  series: AB
+  kind: syllabogram
+  conventional_value: RE
+links:
+  - target: ../sign.ont.yml
+    relationship: instance-of

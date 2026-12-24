@@ -1,0 +1,121 @@
+class: hypothesis
+label: Linear A words in -RE and -RU answer to Linear B words in -ro
+description: |
+  The proposal that Linear A words ending in RE or RU are the same words that Linear B writes
+  with ro at the end. It came out of the count of shared words in December 2026, where both
+  signs matched better if read as ro. [inference]
+  Eight words fit. In RE they are A-RA-NA-RE, A-TA-RE, PA-JA-RE and TE-JA-RE, and in RU they are
+  A-TI-RU, DI-DE-RU, KA-SA-RU and QA-QA-RU. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  [Younger, other texts](../../catalog/younger-other-texts.md) [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  All but A-TA-RE have their Linear B partner at Knossos, in lists of men, sheep records and
+  one other list. [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  The same 343 Linear A and 3,228 Linear B words were used as in that count. The final signs were
+  dealt out again at random among the Linear A words of equal length, which keeps the number of
+  words in -RE and -RU and the great number of Linear B words in -ro. [inference]
+  Together the two endings match 8 times where chance gives 2.2, and only about 3 shuffles in
+  10,000 do as well. Without doubtful signs it is 7 against 2.2. [inference]
+  That figure flatters the pattern, because the two endings were picked after seeing them
+  match. Asking how often the best two endings for any one Linear B sign do as well in a
+  shuffle gives about 1 in 50. [inference]
+  Neither ending is established alone. RU has 4 matches in 8 words where chance gives 0.9, and
+  RE has 4 in 20 where chance gives 1.3. Among all the pairs of endings that could be tried,
+  chance gives a pair as striking as RU in four shuffles out of five. [inference]
+  RU has one point in its favour that does not come from this count. Chadwick observed in 1959
+  that signs with o are rare in Linear A and signs with u common and often final. [verified] [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md)
+  Against Linear B words from other sites there is one match, where chance gives 0.2. The
+  pattern is a Knossos pattern so far. [inference]
+  Two explanations were tried, and neither passes its own test.
+  The first is that Linear B gave Cretan names an ending in -o. Then words in -TE, -NU, -KU and
+  the like should answer to -to, -no and -ko. Of 106 Linear A words ending in e or u after a
+  consonant other than r, one does, TA-NA-TE, where chance gives 2.4. Of the 28 in -RE and
+  -RU, eight do. [inference]
+  The second is that RE and RU sounded like ro. Then they should match as ro inside words as
+  well. Of 37 words with either sign before the end, one does, RU-I-KO. About one is what a
+  right value would give on so few words, so this neither supports nor excludes it. [inference]
+  Linear A speaks against the second. It also has RO at the end of words, 11 times among the words
+  counted, and RO there matches Linear B ro in KI-DA-RO. RE, RU and RO would then be three
+  signs for one syllable. [inference]
+  Nor does Linear A change the vowel after r unusually often. Seven stems appear with more than
+  one r sign at the end, such as SI-DA-RE and SI-DA-RO, where chance gives five. [inference]
+  An attempt to test the pattern on words left out of the count found nothing to test. They are
+  words with a sign whose value is not agreed, and only one ends in RE or RU. [inference]
+  Whether the pattern is real, and what makes it if it is, is [open]. New Linear A words in
+  -RE and -RU would be the fairest test, since the pattern was not drawn from them. [inference]
+properties:
+  kind: structural
+  standing: "[open]"
+links:
+  - target: ../sign-sequence/a-ra-na-re.yml
+    relationship: interprets
+    claim_tag: open
+  - target: ../sign-sequence/a-ta-re.yml
+    relationship: interprets
+    claim_tag: open
+  - target: ../sign-sequence/pa-ja-re.yml
+    relationship: interprets
+    claim_tag: open
+  - target: ../sign-sequence/te-ja-re.yml
+    relationship: interprets
+    claim_tag: open
+  - target: ../sign-sequence/a-ti-ru.yml
+    relationship: interprets
+    claim_tag: open
+  - target: ../sign-sequence/di-de-ru.yml
+    relationship: interprets
+    claim_tag: open
+  - target: ../sign-sequence/ka-sa-ru.yml
+    relationship: interprets
+    claim_tag: open
+  - target: ../sign-sequence/qa-qa-ru.yml
+    relationship: interprets
+    claim_tag: open
+  - target: ../sign/ab-27.yml
+    relationship: assigns-value-to
+    claim_tag: open
+  - target: ../sign/ab-26.yml
+    relationship: assigns-value-to
+    claim_tag: open
+  - target: ../inscription/ht-1.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-8.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-10.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-86.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-95-113bis.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-88.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-93.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-117.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-118.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-122.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/za-4.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/za-8.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/za-10.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: linear-b-values-carry-over.yml
+    relationship: depends-on
+    claim_tag: open
+  - target: ../hypothesis.ont.yml
+    relationship: instance-of
