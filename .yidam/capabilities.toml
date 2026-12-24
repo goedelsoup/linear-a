@@ -13,3 +13,34 @@ kind   = "calculator"
 reads  = [".yidam/corpus/sign-sequence/*.yml", ".yidam/corpus/sign/*.yml"]
 writes = [".yidam/computed/**"]
 verb   = "compute"
+
+# Whether more Linear A words are spelled like Linear B words than chance allows. Rests on the
+# sources its catalog entries name, which it takes from the local cache by sha256.
+[capability.shared-words]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/shared-words.py"]
+reads  = [
+  ".yidam/capabilities/shared-words.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/catalog/damos-linear-b-corpus.md",
+  ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/shared-words.yml"]
+verb   = "compute"
+
+# Whether Linear A words in -RE and -RU answer to Linear B words in -ro, from the same lists.
+[capability.re-ru-endings]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/re-ru-endings.py"]
+reads  = [
+  ".yidam/capabilities/re-ru-endings.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/catalog/damos-linear-b-corpus.md",
+  ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/re-ru-endings.yml"]
+verb   = "compute"
