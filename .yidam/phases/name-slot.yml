@@ -1,0 +1,9 @@
+format_version: 1
+phase: name-slot
+type: Assessment
+input:
+  commit: c1b8f69a4ce75fbd63d3805d154a00c1488e81bd
+  manifest_sha256: 74fcb6b5b76073e29bcd3b2241b0205108c7b9e4feb080bbc39af7b8dcb2b57e
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2
