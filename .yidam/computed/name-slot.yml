@@ -33,17 +33,17 @@ tests:
   first_word:
     words: 8
     tablet_words:
-      stock: 246
+      stock: 242
       exact: {observed: 0, chance_mean: 0.02, chance_most: 1, p: 1.0, shuffles: 10000}
       near: {observed: 0, chance_mean: 0.19, chance_most: 3, p: 1.0, shuffles: 10000}
       if_they_were_names:
-        words_tried: {3_signs: 34, 4_signs: 16, 5_or_more_signs: 12}
-        exact: {share_with_3_signs: 0.059, share_with_4_signs: 0.0, share_with_5_or_more_signs: 0.0, expected_matches: 0.18, chance_of_no_match_at_all: 0.834}
-        near: {share_with_3_signs: 0.059, share_with_4_signs: 0.125, share_with_5_or_more_signs: 0.0, expected_matches: 0.68, chance_of_no_match_at_all: 0.489}
+        words_tried: {3_signs: 32, 4_signs: 15, 5_or_more_signs: 12}
+        exact: {share_with_3_signs: 0.062, share_with_4_signs: 0.0, share_with_5_or_more_signs: 0.0, expected_matches: 0.19, chance_of_no_match_at_all: 0.824}
+        near: {share_with_3_signs: 0.062, share_with_4_signs: 0.133, share_with_5_or_more_signs: 0.0, expected_matches: 0.72, chance_of_no_match_at_all: 0.465}
     list_entries:
       stock: 142
       exact: {observed: 0, chance_mean: 0.01, chance_most: 1, p: 1.0, shuffles: 10000}
-      near: {observed: 0, chance_mean: 0.1, chance_most: 3, p: 1.0, shuffles: 10000}
+      near: {observed: 0, chance_mean: 0.11, chance_most: 3, p: 1.0, shuffles: 10000}
       if_they_were_names:
         words_tried: {3_signs: 15, 4_signs: 5, 5_or_more_signs: 5}
         exact: {share_with_3_signs: 0.067, share_with_4_signs: 0.0, share_with_5_or_more_signs: 0.0, expected_matches: 0.2, chance_of_no_match_at_all: 0.813}
@@ -51,13 +51,13 @@ tests:
   whole_slot:
     words: 13
     tablet_words:
-      stock: 246
+      stock: 242
       exact: {observed: 0, chance_mean: 0.05, chance_most: 2, p: 1.0, shuffles: 10000}
       near: {observed: 0, chance_mean: 0.3, chance_most: 4, p: 1.0, shuffles: 10000}
       if_they_were_names:
-        words_tried: {3_signs: 34, 4_signs: 16, 5_or_more_signs: 12}
-        exact: {share_with_3_signs: 0.059, share_with_4_signs: 0.0, share_with_5_or_more_signs: 0.0, expected_matches: 0.41, chance_of_no_match_at_all: 0.654}
-        near: {share_with_3_signs: 0.059, share_with_4_signs: 0.125, share_with_5_or_more_signs: 0.0, expected_matches: 1.04, chance_of_no_match_at_all: 0.336}
+        words_tried: {3_signs: 32, 4_signs: 15, 5_or_more_signs: 12}
+        exact: {share_with_3_signs: 0.062, share_with_4_signs: 0.0, share_with_5_or_more_signs: 0.0, expected_matches: 0.44, chance_of_no_match_at_all: 0.637}
+        near: {share_with_3_signs: 0.062, share_with_4_signs: 0.133, share_with_5_or_more_signs: 0.0, expected_matches: 1.1, chance_of_no_match_at_all: 0.311}
     list_entries:
       stock: 142
       exact: {observed: 0, chance_mean: 0.03, chance_most: 2, p: 1.0, shuffles: 10000}
@@ -69,17 +69,17 @@ tests:
   fixed_words:
     words: 13
     tablet_words:
-      stock: 246
+      stock: 242
       exact: {observed: 0, chance_mean: 0.01, chance_most: 1, p: 1.0, shuffles: 10000}
-      near: {observed: 0, chance_mean: 0.05, chance_most: 3, p: 1.0, shuffles: 10000}
+      near: {observed: 0, chance_mean: 0.05, chance_most: 2, p: 1.0, shuffles: 10000}
       if_they_were_names:
-        words_tried: {3_signs: 34, 4_signs: 16, 5_or_more_signs: 12}
-        exact: {share_with_3_signs: 0.059, share_with_4_signs: 0.0, share_with_5_or_more_signs: 0.0, expected_matches: 0.06, chance_of_no_match_at_all: 0.941}
-        near: {share_with_3_signs: 0.059, share_with_4_signs: 0.125, share_with_5_or_more_signs: 0.0, expected_matches: 0.18, chance_of_no_match_at_all: 0.824}
+        words_tried: {3_signs: 32, 4_signs: 15, 5_or_more_signs: 12}
+        exact: {share_with_3_signs: 0.062, share_with_4_signs: 0.0, share_with_5_or_more_signs: 0.0, expected_matches: 0.06, chance_of_no_match_at_all: 0.938}
+        near: {share_with_3_signs: 0.062, share_with_4_signs: 0.133, share_with_5_or_more_signs: 0.0, expected_matches: 0.2, chance_of_no_match_at_all: 0.812}
     list_entries:
       stock: 142
       exact: {observed: 0, chance_mean: 0.0, chance_most: 1, p: 1.0, shuffles: 10000}
-      near: {observed: 0, chance_mean: 0.03, chance_most: 1, p: 1.0, shuffles: 10000}
+      near: {observed: 0, chance_mean: 0.03, chance_most: 2, p: 1.0, shuffles: 10000}
       if_they_were_names:
         words_tried: {3_signs: 15, 4_signs: 5, 5_or_more_signs: 5}
         exact: {share_with_3_signs: 0.067, share_with_4_signs: 0.0, share_with_5_or_more_signs: 0.0, expected_matches: 0.07, chance_of_no_match_at_all: 0.933}
