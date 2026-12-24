@@ -17,11 +17,31 @@ description: |
   with the name of Zeus, so the name was in use in Bronze Age Crete. [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md), [Valério 2015](../../catalog/valerio-du-pu2-re-revisited.md)
   The place proves less than it seems to. Any word used only at that sanctuary, whether a god, a
   title or the givers' own name, would be found on the same four tables. [inference]
+  Where the Linear B di-ka-ta lay is itself disputed. Bennet puts it possibly near Knossos, perhaps
+  at Mount Iouktas, unless it is modern Dikte. [verified] [Bennet 2011](../../catalog/bennet-mycenaean-geography.md)
+  If that is right, the place speaks against this reading and not for it. [inference]
   The sounds agree in part. The consonants match. The vowels do not, since Linear B has di-ka-ta
   where Linear A has DI-KI-TE. [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md), [Younger, other texts](../../catalog/younger-other-texts.md)
   Greek Dikte has no vowel between k and t. Linear B fills such a gap with the vowel that follows,
   which would give DI-KE-TE and not DI-KI-TE if Linear A did the same. Nothing shows that it
   did. [inference]
+  How often so loose a fit happens by accident was counted. A fit here means that a word begins
+  with the name, perhaps after A- or JA-, with every consonant the same and at least one whole sign.
+  The figures are in [place-names.yml](../../computed/place-names.yml), and `python3 .yidam/capabilities/place-names.py` from the repository
+  root writes them again. [verified]
+  A made-up word fits di-ka-ta that well about 1 time in 1,100, and any of 21 Cretan names from
+  Bennet about 1 time in 125. [verified] [place-names.yml](../../computed/place-names.yml)
+  The stone vessels of Palaikastro and Petsofas have eleven different words long enough to test. The
+  chance that one or more fits di-ka-ta is 1 in 100, and that one or more fits any of the 21 names
+  is 8 in 100. [verified] [place-names.yml](../../computed/place-names.yml)
+  The first figure is the right one only if Dikte is the name to expect at Petsofas, which is what
+  Bennet's view puts in doubt. The second applies if any Cretan name would have been welcome. [inference]
+  Both flatter the reading somewhat. The pair was known before the rules were written, and the rules
+  were shaped to admit it. [inference]
+  Fits this loose are not good evidence by themselves. Among 338 other Linear A words, seven fit one
+  of the 21 names loosely and not exactly, where 3.4 would by accident, so about half may be
+  accidents. That is a borderline excess, with a chance of 5 to 8 in 100. On a second list, of 19
+  Knossos words marked with "to", there is no excess at all, three against about three. [verified] [place-names.yml](../../computed/place-names.yml)
   The first sign is a weak point. DI is on neither of the lists of tested values that Younger
   reports from Godart, and Chadwick held the whole d series in doubt. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md), [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md)
   On PK Za 8 the DI is not to be seen and is supplied from the other tables, so three tables show
@@ -36,8 +56,8 @@ description: |
   Woudhuizen follows Best in a Semitic sentence with a-di ki-te-te, "my hand has offered".
   [verified] [Woudhuizen](../../catalog/woudhuizen-minoan-luwian-semitic.md)
   Neither gives a reason to expect the word at Petsofas and nowhere else. [inference]
-  Dikte is the best supported of these readings. It is still a likeness of sound at a fitting
-  place, and it stays [open]. The same word on a table from somewhere unconnected with Dikte would
+  Dikte is the best supported of these readings. The likeness is unlikely to be an accident if
+  Dikte is the name to expect at Petsofas, and unremarkable if it is not. It stays [open]. The same word on a table from somewhere unconnected with Dikte would
   count against it.
 properties:
   kind: lexical-reading
