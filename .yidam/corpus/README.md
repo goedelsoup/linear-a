@@ -20,7 +20,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [affiliation-anatolian.yml](hypothesis/affiliation-anatolian.yml) | hypothesis | Minoan is an Anatolian language | 5 | 12v / 6i / 2o | — | 78 |
 | [affiliation-semitic.yml](hypothesis/affiliation-semitic.yml) | hypothesis | Minoan is a Semitic language | 3 | 30v / 10i / 2o | — | 126 |
 | [affiliation-unclassified.yml](hypothesis/affiliation-unclassified.yml) | hypothesis | Minoan belongs to no known language family | 8 | 14v / 8i / 2o | — | 83 |
-| [di-ki-te-is-dikte.yml](hypothesis/di-ki-te-is-dikte.yml) | hypothesis | DI-KI-TE names Mount Dikte | 8 | 22v / 11i / 2o | 0v / 0i / 7o | 110 |
+| [di-ki-te-is-dikte.yml](hypothesis/di-ki-te-is-dikte.yml) | hypothesis | DI-KI-TE names Mount Dikte | 8 | 27v / 15i / 2o | 0v / 0i / 7o | 133 |
 | [du-pu2-re-is-master.yml](hypothesis/du-pu2-re-is-master.yml) | hypothesis | DU-PU2-RE means master or lord | 6 | 7v / 2i / 2o | 0v / 0i / 5o | 44 |
 | [formula-second-word-is-a-name.yml](hypothesis/formula-second-word-is-a-name.yml) | hypothesis | The second word of the libation formula is the dedicant's name | 13 | 9v / 5i / 2o | 0v / 0i / 12o | 85 |
 | [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- or I- is a prefix | 11 | 14v / 5i / 2o | 0v / 0i / 10o | 95 |
@@ -200,7 +200,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [kophinas.yml](site/kophinas.yml) | site | Kophinas | 1 | 1v / 0i / 0o | — | 10 |
 | [kythera.yml](site/kythera.yml) | site | Kythera | 1 | 1v / 0i / 0o | — | 11 |
 | [malia.yml](site/malia.yml) | site | Malia | 1 | 1v / 0i / 0o | — | 11 |
-| [palaikastro.yml](site/palaikastro.yml) | site | Palaikastro | 1 | 2v / 1i / 0o | — | 14 |
+| [palaikastro.yml](site/palaikastro.yml) | site | Palaikastro | 1 | 3v / 1i / 0o | — | 16 |
 | [petsofas.yml](site/petsofas.yml) | site | Petsofas | 1 | 2v / 0i / 0o | — | 15 |
 | [phaistos.yml](site/phaistos.yml) | site | Phaistos | 1 | 1v / 0i / 0o | — | 11 |
 | [platanos.yml](site/platanos.yml) | site | Platanos | 1 | 1v / 0i / 0o | — | 10 |
