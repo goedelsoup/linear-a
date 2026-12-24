@@ -5,14 +5,15 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/name-slot.py
-input_state: 49a611a72ccb796277196581e3828fe65a70eb49c0eed6fbc2121cae1c1441ab
+input_state: e7c9d02d4fcf080d08048da9daf99d2c6a7d48c716ba6bf8aa26952c6748abe7
 input:
-  commit: 659797760a7db617a1bde41f9d812ea5e76a4dca
-  manifest_sha256: 68187ca6b8b011c6609c0d2b7954abb1a239927e4d8331e7684c21fe4d0a698e
+  commit: adb236442267d410a968f231b5a2352012015097
+  manifest_sha256: d0105c8da8142d98489cddebadbd4ea184536c6c62efc23a63badeaf1b250680
   config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
   reads:
   - .yidam/capabilities/name-slot.py
   - .yidam/capabilities/formula_words.py
+  - .yidam/capabilities/printed_words.py
   - .yidam/capabilities/word_lists.py
   - .yidam/corpus/inscription/*.yml
   - .yidam/catalog/pyaegean-linear-a-inscriptions.md
@@ -22,7 +23,9 @@ input:
   - path: .yidam/capabilities/formula_words.py
     sha256: 79bd750b47f84e7dd04918ecc7df21ae6c364463dbdd70d33a8ad43940001330
   - path: .yidam/capabilities/name-slot.py
-    sha256: 5d5e8befeb800faa5122861922337cf4d398a4a906143b6458ebaa1fa2293f17
+    sha256: 14d49a37a45a598cff1853598db0e6a4741252f27ff2724e407b920b8ec9765e
+  - path: .yidam/capabilities/printed_words.py
+    sha256: cdc5f78d3c9d2d38905f4733cb773d4bd03bd6621548c9f5c889ab5478c3a3e8
   - path: .yidam/capabilities/word_lists.py
     sha256: 8a202b8738dc747df4c99840f937869c0db2eceb2ff7c611e63f2665288842fd
   - path: .yidam/catalog/pyaegean-linear-a-inscriptions.md
