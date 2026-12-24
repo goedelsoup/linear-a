@@ -1,0 +1,9 @@
+format_version: 1
+phase: dikte-chance
+type: Assessment
+input:
+  commit: a71d330cc34c50ac80a403201c466cd2861959fb
+  manifest_sha256: 12aecdaf7a76c59830b36ad4ed04c59920f5a6a28c8511002d1c5b8fccff1b5a
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2
