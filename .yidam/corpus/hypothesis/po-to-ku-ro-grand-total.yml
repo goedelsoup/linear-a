@@ -9,6 +9,11 @@ description: |
   He underlines the 7 of 97 as a doubtful reading. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
   So the misfit of one is weak evidence against this reading, and an exact sum is not
   established either. [inference]
+  HT 131 adds little. Its figure is 452 with a break before it, no plain KU-RO survives there,
+  and the surviving entries already add to more than 452. Younger supposes that it adds only
+  the numbers of the reverse. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  So no tablet shows an exact grand total, and the reading leans on HT 122 and on
+  KU-RO. [inference]
   Gordon in 1957 accepts the sense, "cumulative total", and rejects the division. He says
   he tried for months to read the first two signs as a prefix on the word for total, gave
   it up, and took the whole as one Akkadian word, kitmuru, "heaped up". [verified] [Gordon 1957b](../../catalog/gordon-akkadian-tablets.md)
@@ -31,6 +36,9 @@ links:
     relationship: interprets
   - target: ../inscription/ht-122.yml
     relationship: rests-on
+  - target: ../inscription/ht-131.yml
+    relationship: rests-on
+    claim_tag: inference
   - target: ku-ro-total.yml
     relationship: depends-on
   - target: ../hypothesis.ont.yml

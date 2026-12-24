@@ -1,0 +1,34 @@
+class: inscription
+label: HT 102
+description: |
+  A clay page tablet from room 7 of the Casa del Lebete at Haghia Triada, Heraklion Museum 1310,
+  published in GORILA I, pages 168 to 169. [verified]
+  [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  It lists amounts of grain. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  The seven entries add to 1070, and KU-RO is followed by 1060, its thousand marked doubtful.
+  [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Without the doubtful entry WI 10 the entries add to 1060, which Younger would explain if WI
+  meant "absent". [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  One of the entries, 33, is also broken at its end. The sum is exact only under that choice of
+  entries. [inference]
+properties:
+  siglum: HT 102
+  period: LM IB
+  condition: fragmentary
+  content: "KA-PA; SA-RA2 GRA 976; PA3-NI GRA+PA 33[; ]VIR GRA+PA 33; DI-RI-NA 10; MA-ZU? 3; WI? 10?; I-KA? 5; KU-RO 1060? [verified]"
+links:
+  - target: ../site/haghia-triada.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../sign-sequence/ku-ro.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

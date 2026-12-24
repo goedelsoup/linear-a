@@ -1,0 +1,36 @@
+class: inscription
+label: HT 9
+description: |
+  A clay page tablet from the Villa at Haghia Triada, Heraklion Museum 13, published in GORILA
+  I, pages 18 to 19. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  It records wine in two lists of largely the same names, one on each face. [verified]
+  [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  On side b the seven entries, 3, 3, 8, 2, 2, 2 and 4, add to 24, and KU-RO is followed by 24.
+  [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  On side a the seven entries add to 31 and KU-RO is followed by 31 and three quarters, taking J
+  as a half and E as a quarter. [verified]
+  [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Younger suggests that the entry after the total may be a correction for the difference.
+  [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Capital letters after a number are fraction signs left unconverted. [inference]
+properties:
+  siglum: HT 9
+  period: LM IB
+  condition: fragmentary
+  content: "SA-*315/RO? TE VINa; PA-DE 5 3/4; *306-TU 10; DI-NA-U 4; QE-PU 2; *324-DI-RA 2 1/2; TA-I-*123 2 1/2; A-RU 4 1/4; KU-RO 31 3/4 // PA3; WA?-JA?-PI?-[ ]; KA-*305; PA?-DE? 3; A?-SI? 3; *306-TU? 8; *324?-DI-RA 2; QE-PU 2; TA-I?-*123 2; DI-NA-U? 4; KU-RO 24 [verified]"
+links:
+  - target: ../site/haghia-triada.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../sign-sequence/ku-ro.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

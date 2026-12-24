@@ -1,0 +1,32 @@
+class: inscription
+label: PH(?) 31
+description: |
+  A clay page tablet of unknown context, Heraklion Museum 1609, published in GORILA I, pages 318
+  to 319. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It counts sheep, goats and pigs on both faces. [verified]
+  [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger prints the siglum with a question mark and reports a suggestion, from Schoep 2002,
+  that the tablet comes from Haghia Triada. [verified]
+  [Younger, other texts](../../catalog/younger-other-texts.md)
+  Its site is [open], so no findspot is linked.
+  KU-RO is followed by 1 he-goat, 5 rams and a broken 3 ewes. [verified]
+  [Younger, other texts](../../catalog/younger-other-texts.md)
+  Most entries are broken, so the sums cannot be tested. A colleague cited by Younger takes the
+  figures to total both faces. [verified]
+  [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  siglum: "PH(?) 31"
+  condition: fragmentary
+  content: "[lost above]; ]A?[; ]RU CAPm+KU 1; MA-DI OVISm 1; OVISf?[; .]+NE 1; KU-PA3-NU SUS+SI+RE 1; PA-TA-DA[ ]1; KU-RO CAPm+KU 1; OVISm 5; OVISf 3[ // [lost above]; ]CAPf? 2; OVISf 1?[; ]-DU?-RI CAPm 1; TU-[; ]NE? CAPm 1?; CAPf 5; TE-RI OVISm?[; [ ]1?; RI?-RU-MA-TI OVISm; SUS+SI[; A-MI-DA-O OVISm 1[ [verified]"
+links:
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/ku-ro.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

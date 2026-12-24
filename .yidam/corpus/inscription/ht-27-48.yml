@@ -1,0 +1,33 @@
+class: inscription
+label: HT 27+48
+description: |
+  A clay page tablet from magazine 59 of the Villa at Haghia Triada, Heraklion Museum 36 and 53,
+  published in GORILA I, pages 48 to 51. [verified]
+  [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  It lists people on side a, with rations of figs, wine and another commodity after the total.
+  [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  KU-RO is followed by 335, the 35 marked doubtful. The surviving entries add to 322 and at
+  least two entries have lost their numbers, so the sum fits and cannot be tested. [verified]
+  [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Capital letters after a number are fraction signs left unconverted. [inference]
+properties:
+  siglum: HT 27+48
+  period: LM IB
+  condition: fragmentary
+  content: "TI-NI-TA *307; VIR 90?; ]50; *86 51; RE 20?; ]I-MI-SA-RA 43?; ]QE 21; KI-DA-[; ]KI-*310 KU-*305?[; ]SA-RA-DI 5; VIR 42; KU-RO 335?; *303 9 3/4 B; FIC 10 B?; VINa 7 // ]MI-DA VINa+WA SA 7; ]VINa? GRA SA 1; RE 14; VINa SI [; ]vest.[; ] vacat; PA-SE VINa+WA SA 4; RE 70; VINa? [.] GRA SA 4; RE[ ] 40? [verified]"
+links:
+  - target: ../site/haghia-triada.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../sign-sequence/ku-ro.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

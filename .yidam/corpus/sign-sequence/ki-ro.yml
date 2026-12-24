@@ -1,0 +1,27 @@
+class: sign-sequence
+label: KI-RO
+description: |
+  A two-sign word of the accounts. It heads the lists of names on HT 88 and on side b of
+  HT 94, stands in the heading of HT 117, and marks a separate amount beside each name on
+  side a of HT 123+124. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  On the first three of those tablets the list it heads is closed by KU-RO. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Younger's two text pages print it on twelve tablets, and four of them have nodes here. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md) [Younger, other texts](../../catalog/younger-other-texts.md)
+  Chadwick in 1959 reads it as probably a deficit, and Younger glosses it "owed" or
+  "deficit". [verified] [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md) [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  Gordon in 1957 reads it as Akkadian for "withheld". [verified] [Gordon 1957b](../../catalog/gordon-akkadian-tablets.md)
+  Whether the KI beside the numbers on HT 118 abbreviates it is [open].
+properties:
+  transliteration: KI-RO
+  sign_count: 2
+  register: administrative
+links:
+  - target: ../sign/ab-67.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-02.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

@@ -1,0 +1,31 @@
+class: inscription
+label: HT 46
+description: |
+  A clay page tablet from magazine 59 of the Villa at Haghia Triada, Heraklion Museum 48,
+  published in GORILA I, pages 88 to 89. [verified]
+  [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  What it counted is lost with its upper part. [verified]
+  [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  KU-RO is followed by 43 and a half. The list above it is lost but for one broken entry, so the
+  sum cannot be tested. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+properties:
+  siglum: HT 46
+  period: LM IB
+  condition: fragmentary
+  content: "[lost above]; ]MU-RU 1?[; ]KU-RO 43 1/2 // ]vest.[; ]16 1/2; ]2? [[4? ]] [verified]"
+links:
+  - target: ../site/haghia-triada.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../sign-sequence/ku-ro.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

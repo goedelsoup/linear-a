@@ -1,0 +1,36 @@
+class: inscription
+label: HT 131
+description: |
+  A clay page tablet from room 9 of the Casa del Lebete at Haghia Triada, Heraklion Museum 1372,
+  published in GORILA I, pages 226 to 227. [verified]
+  [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  It lists figs, grain, oil, olives, wine and another commodity on both faces. [verified]
+  [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Its last line reads PO-TO-KU-RO 452 with a broken fraction, the clay broken before the number.
+  No plain KU-RO survives on it. [verified]
+  [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  The surviving numbers add to more than the 452. Younger puts the difference at 79 and supposes
+  that the figure adds only the numbers of the reverse. [verified]
+  [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  So this sum cannot be tested. [inference]
+properties:
+  siglum: HT 131
+  period: LM IB
+  condition: fragmentary
+  content: "[lost above]; ]FIC 62?; KU[; ]353; I-QA-*118 GRA 58[; ] OLE 12 1/2; *304 12 3/4 // ]vest.[; ]FIC 30?[; ]OLIV 2; VINa+SA[; PO-TO-KU-RO [ ]452 1/2[ [verified]"
+links:
+  - target: ../site/haghia-triada.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../sign-sequence/po-to-ku-ro.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

@@ -1,9 +1,10 @@
 class: sign-sequence
 label: PO-TO-KU-RO
 description: |
-  KU-RO with two signs before it. It occurs on HT 122 and HT 131, each time after ordinary
-  KU-RO totals and before a larger number. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
-  On HT 122 that number is the sum of the two KU-RO subtotals plus one. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  KU-RO with two signs before it. It occurs on HT 122 and HT 131, each time in the
+  last written line and before a large number. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  On HT 122 it follows two KU-RO subtotals and its number is their sum plus one, the last
+  digit marked doubtful. No plain KU-RO survives on HT 131, whose upper part is lost. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
   Whether PO-TO is a prefix, a separate word or a borrowed element is [open].
 properties:
   transliteration: PO-TO-KU-RO

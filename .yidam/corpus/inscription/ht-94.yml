@@ -1,0 +1,40 @@
+class: inscription
+label: HT 94
+description: |
+  A clay page tablet from room 7 of the Casa del Lebete at Haghia Triada, Heraklion Museum 1316,
+  published in GORILA I, pages 150 to 153. [verified]
+  [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Side a lists groups of people, then rations. Side b opens with KI-RO and a list of five names.
+  [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  The five entries on side a, 62, 20, 7, 18 and 4, add to 111, and KU-RO is followed by 110.
+  [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  On side b the five names under KI-RO have 1 each, and the KU-RO that closes them is followed
+  by a 5 marked doubtful. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  So KU-RO here sums a list headed KI-RO. [inference]
+  Capital letters after a number are fraction signs left unconverted. [inference]
+properties:
+  siglum: HT 94
+  period: LM IB
+  condition: fragmentary
+  content: "KA-PA VIR 62; *86 20; TI+A 7; VIR+*313b 18; TA 4; KU-RO 110; SA-RA2 *303 5?; FIC 3 H; ]2?; *318-*306 11; *303 D D; FIC D D; ]14? 1/2?; FIC D; ]vacat; ]vacat // KI-RO; TU-MA 1; PA-TA-NE 1; DE-DI 1; KE-KI-RU 1; SA-RU 1; KU-RO 5?; *86; RA-[.]-DE?-ME-TE 1; QIf-TU-[.] 1 [verified]"
+links:
+  - target: ../site/haghia-triada.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../sign-sequence/ku-ro.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../sign-sequence/ki-ro.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of
