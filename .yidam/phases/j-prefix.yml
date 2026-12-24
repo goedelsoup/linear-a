@@ -1,0 +1,9 @@
+format_version: 1
+phase: j-prefix
+type: Assessment
+input:
+  commit: 14fffca5b9c60f0af318f8b1f373a873f5a925ef
+  manifest_sha256: 68187ca6b8b011c6609c0d2b7954abb1a239927e4d8331e7684c21fe4d0a698e
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2

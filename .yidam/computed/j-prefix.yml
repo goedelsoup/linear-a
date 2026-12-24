@@ -1,0 +1,85 @@
+# Linear A words with and without an initial J-. Written by `yidam run j-prefix`.
+# The rules are in .yidam/capabilities/j-prefix.py.
+pairs:
+  - "A-SA-SA-RA-ME / JA-SA-SA-RA-ME"
+pairs_of_two_signs:
+  - "A-SI / JA-SI"
+looser_pairs:
+  - "A-SA-SA-RA-ME / JA-SA-SA-RA-MA-NA, JA-SA-SA-RA-ME"
+  - "A-TA-I-*301-DE-KA, A-TA-I-*301-WA-E, A-TA-I-*301-WA-JA / JA-TA-I-*301-U-JA"
+tests:
+  three_or_more_signs:
+    words: 395
+    words_in_a_bare_vowel: 82
+    words_in_j: 19
+    j_pairs: {observed: 1, chance_mean: 0.21, chance_most: 3, p: 0.193, shuffles: 10000}
+    pairs_needed_for_p_below_0.05: 2
+    all_pairs_of_first_signs: {observed: 27, chance_mean: 25.74, chance_most: 27, p: 0.3331, shuffles: 10000}
+    first_signs_that_swap_more_than_once:
+      - "A-/SI-: 2, by chance 0.28, p 0.03"
+  without_the_libation_word:
+    words: 392
+    words_in_a_bare_vowel: 81
+    words_in_j: 17
+    j_pairs: {observed: 0, chance_mean: 0.14, chance_most: 2, p: 1.0, shuffles: 10000}
+    pairs_needed_for_p_below_0.05: 2
+    all_pairs_of_first_signs: {observed: 26, chance_mean: 24.81, chance_most: 26, p: 0.3628, shuffles: 10000}
+    first_signs_that_swap_more_than_once:
+      - "A-/SI-: 2, by chance 0.25, p 0.0265"
+  every_length:
+    words: 544
+    words_in_a_bare_vowel: 100
+    words_in_j: 26
+    j_pairs: {observed: 2, chance_mean: 1.35, chance_most: 6, p: 0.4041, shuffles: 10000}
+    pairs_needed_for_p_below_0.05: 4
+    all_pairs_of_first_signs: {observed: 235, chance_mean: 209.2, chance_most: 235, p: 0.0008, shuffles: 10000}
+    first_signs_that_swap_more_than_once:
+      - "A-/PA-: 4, by chance 1.0, p 0.0075"
+      - "JA-/KA-: 4, by chance 1.09, p 0.0081"
+      - "KU-/NI-: 2, by chance 0.34, p 0.033"
+      - "A-/SI-: 4, by chance 1.42, p 0.0359"
+      - "I-/RU-: 2, by chance 0.38, p 0.0414"
+      - "PA-/TA-: 2, by chance 0.39, p 0.0454"
+      - "PA-/TE-: 2, by chance 0.42, p 0.0517"
+      - "KI-/SI-: 2, by chance 0.42, p 0.0535"
+      - "I-/QE-: 2, by chance 0.42, p 0.0539"
+      - "KI-/KU-: 2, by chance 0.46, p 0.0686"
+      - "A-/KO-: 2, by chance 0.59, p 0.095"
+      - "KU-/TA-: 2, by chance 0.57, p 0.0977"
+      - "MA-/SA-: 2, by chance 0.63, p 0.1181"
+      - "I-/TA-: 2, by chance 0.66, p 0.1284"
+      - "SA-/SI-: 2, by chance 0.69, p 0.134"
+      - "DA-/TE-: 2, by chance 0.7, p 0.1425"
+      - "DA-/SI-: 2, by chance 0.84, p 0.1921"
+      - "A-/KI-: 2, by chance 0.86, p 0.2018"
+      - "KA-/TA-: 2, by chance 0.93, p 0.2295"
+      - "KA-/U-: 2, by chance 0.97, p 0.2425"
+      - "KA-/MA-: 2, by chance 1.07, p 0.2904"
+      - "KA-/SA-: 2, by chance 1.11, p 0.306"
+      - "A-/TE-: 2, by chance 1.14, p 0.315"
+      - "A-/U-: 2, by chance 1.17, p 0.324"
+      - "A-/KA-: 3, by chance 2.16, p 0.3699"
+      - "I-/KA-: 2, by chance 1.28, p 0.3754"
+      - "A-/SA-: 2, by chance 1.32, p 0.3924"
+      - "DA-/KA-: 2, by chance 1.32, p 0.3937"
+      - "A-/JA-: 2, by chance 1.33, p 0.3967"
+      - "A-/KU-: 2, by chance 1.42, p 0.4264"
+      - "A-/I-: 2, by chance 1.64, p 0.5162"
+  same_start:
+    words: 166
+    words_in_a_bare_vowel: 46
+    words_in_j: 12
+    j_pairs: {observed: 2, chance_mean: 0.1, chance_most: 2, p: 0.0023, shuffles: 10000}
+    pairs_needed_for_p_below_0.05: 2
+    all_pairs_of_first_signs: {observed: 3, chance_mean: 2.78, chance_most: 3, p: 0.7923, shuffles: 10000}
+    first_signs_that_swap_more_than_once:
+      - "A-/JA-: 2, by chance 0.1, p 0.0023"
+  same_start_without_the_libation_word:
+    words: 164
+    words_in_a_bare_vowel: 45
+    words_in_j: 11
+    j_pairs: {observed: 1, chance_mean: 0.06, chance_most: 2, p: 0.0619, shuffles: 10000}
+    pairs_needed_for_p_below_0.05: 2
+    all_pairs_of_first_signs: {observed: 2, chance_mean: 1.85, chance_most: 2, p: 0.8576, shuffles: 10000}
+    first_signs_that_swap_more_than_once: []
+inside_the_word: {observed: 0, chance_mean: 0.05, chance_most: 2, p: 1.0, shuffles: 4000}

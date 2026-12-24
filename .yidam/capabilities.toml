@@ -67,6 +67,7 @@ run    = ["python3", ".yidam/capabilities/name-slot.py"]
 reads  = [
   ".yidam/capabilities/name-slot.py",
   ".yidam/capabilities/formula_words.py",
+  ".yidam/capabilities/printed_words.py",
   ".yidam/capabilities/word_lists.py",
   ".yidam/corpus/inscription/*.yml",
   ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
@@ -74,4 +75,20 @@ reads  = [
   ".yidam/catalog/younger-other-texts.md",
 ]
 writes = [".yidam/computed/name-slot.yml"]
+verb   = "compute"
+
+# Whether more Linear A words come in pairs with and without an initial J- than chance allows.
+[capability.j-prefix]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/j-prefix.py"]
+reads  = [
+  ".yidam/capabilities/j-prefix.py",
+  ".yidam/capabilities/printed_words.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/corpus/inscription/*.yml",
+  ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/j-prefix.yml"]
 verb   = "compute"

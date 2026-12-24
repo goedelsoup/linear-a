@@ -21,6 +21,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [affiliation-semitic.yml](hypothesis/affiliation-semitic.yml) | hypothesis | Minoan is a Semitic language | 3 | 30v / 10i / 2o | — | 126 |
 | [affiliation-unclassified.yml](hypothesis/affiliation-unclassified.yml) | hypothesis | Minoan belongs to no known language family | 8 | 14v / 8i / 2o | — | 83 |
 | [formula-second-word-is-a-name.yml](hypothesis/formula-second-word-is-a-name.yml) | hypothesis | The second word of the libation formula is the dedicant's name | 13 | 7v / 4i / 2o | 0v / 0i / 12o | 77 |
+| [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- is a prefix | 9 | 9v / 3i / 2o | 0v / 0i / 8o | 66 |
 | [ki-ro-deficit.yml](hypothesis/ki-ro-deficit.yml) | hypothesis | KI-RO means "deficit" | 6 | 3v / 10i / 2o | 0v / 5i / 0o | 63 |
 | [ku-ro-semitic-cognate.yml](hypothesis/ku-ro-semitic-cognate.yml) | hypothesis | KU-RO is cognate with Semitic kl, "whole" | 4 | 12v / 5i / 2o | — | 65 |
 | [ku-ro-total.yml](hypothesis/ku-ro-total.yml) | hypothesis | KU-RO means "total" | 19 | 9v / 14i / 0o | 0v / 18i / 0o | 118 |
@@ -170,7 +171,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [i-ja-te.yml](sign-sequence/i-ja-te.yml) | sign-sequence | I-JA-TE | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 29 |
 | [i-pi-na-ma.yml](sign-sequence/i-pi-na-ma.yml) | sign-sequence | I-PI-NA-MA | 1 | 3v / 0i / 1o | — | 17 |
 | [i-ta-ja.yml](sign-sequence/i-ta-ja.yml) | sign-sequence | I-TA-JA | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 29 |
-| [ja-sa-sa-ra-me.yml](sign-sequence/ja-sa-sa-ra-me.yml) | sign-sequence | JA-SA-SA-RA-ME | 3 | 3v / 0i / 1o | 2v / 0i / 0o | 26 |
+| [ja-sa-sa-ra-me.yml](sign-sequence/ja-sa-sa-ra-me.yml) | sign-sequence | JA-SA-SA-RA-ME | 3 | 3v / 0i / 1o | 2v / 0i / 0o | 27 |
 | [ka-sa-ru.yml](sign-sequence/ka-sa-ru.yml) | sign-sequence | KA-SA-RU | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 28 |
 | [ki-da-ro.yml](sign-sequence/ki-da-ro.yml) | sign-sequence | KI-DA-RO | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 28 |
 | [ki-ro.yml](sign-sequence/ki-ro.yml) | sign-sequence | KI-RO | 3 | 6v / 0i / 1o | 2v / 0i / 0o | 28 |
