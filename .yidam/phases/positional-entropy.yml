@@ -1,0 +1,9 @@
+format_version: 1
+phase: positional-entropy
+type: Assessment
+input:
+  commit: b53125ad09d42068d6de02eb88deba2825840905
+  manifest_sha256: 3d03e3a1d3124e628b4df6437fad77352503e9a4653281f1833bdbb92b1626ea
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2
