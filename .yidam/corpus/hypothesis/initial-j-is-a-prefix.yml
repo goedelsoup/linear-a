@@ -8,11 +8,11 @@ description: |
   than chance gives. That was counted, with the pairs defined before counting. The figures are in
   [j-prefix.yml](../../computed/j-prefix.yml), and `python3 .yidam/capabilities/j-prefix.py` from the
   repository root writes them again. [verified]
-  Among 394 whole words of three or more signs there is one such pair, the libation word itself.
-  Chance gives 0.20, and one or more about 18 times in 100. Without the libation word there is no
+  Among 395 whole words of three or more signs there is one such pair, the libation word itself.
+  Chance gives 0.20, and one or more about 19 times in 100. Without the libation word there is no
   pair. [verified] [j-prefix.yml](../../computed/j-prefix.yml)
   So whole words do not show the prefix in general use. They do not count against it either: only 19
-  of the 394 begin with J-, and few Linear A words are found twice in any form. [inference]
+  of the 395 begin with J-, and few Linear A words are found twice in any form. [inference]
   A looser count asks only that the first four signs match but for the J-, whatever the ending. It
   finds two pairs where chance gives 0.1, and as many about 4 times in 1,000. [verified] [j-prefix.yml](../../computed/j-prefix.yml)
   The two are the libation word and the opening word of the formula, A-TA-I-*301- and
@@ -31,7 +31,8 @@ description: |
   Younger's notes name them without the break, and that had made a second pair out of the libation
   word. The shuffle for the looser count had split words of one family. [verified]
   A third fix came later. SA-SA-RA-ME, a piece of the libation word, was taken out of the list. It moved
-  these figures a little and no conclusion. [verified]
+  these figures a little and no conclusion. E-TA2-QE, on the sealing PH Wg 45, was then put back,
+  which moved them less. [verified]
   The other half of the proposal is I- before a consonant, as in I-DA-MA-TE beside DA-MA-TE. It was
   counted in the same way, with the rules fixed first. The figures are in
   [i-prefix.yml](../../computed/i-prefix.yml), and `python3 .yidam/capabilities/i-prefix.py` writes
@@ -39,8 +40,8 @@ description: |
   I-DA-MA-TE, which raised the question, is the only word made of I- and a whole word of three signs or
   more. Chance gives 0.27, and one or more about 25 times in 100. [verified] [i-prefix.yml](../../computed/i-prefix.yml)
   With words of two signs let in there are four, the others being I-QA-*118, I-RU-JA and I-TA-JA.
-  Chance gives 1.46, and four or more about 5 times in 100. Some sign or other does as well by chance
-  about 59 times in 100, and PI- does better here. [verified] [i-prefix.yml](../../computed/i-prefix.yml)
+  Chance gives 1.47, and four or more about 5 times in 100. Some sign or other does as well by chance
+  about 62 times in 100, and PI- does better here. [verified] [i-prefix.yml](../../computed/i-prefix.yml)
   If only the first three signs of the other word must match, there are three: I-DA-MA-TE,
   I-TI-TI-KU-NI beside TI-TI-KU, and I-ZU-RI-NI-TA beside ZU-RI-NI-MA. Chance gives 0.63, and three or
   more about 2 times in 100. It is the best of the signs, but some sign does as well by chance about
