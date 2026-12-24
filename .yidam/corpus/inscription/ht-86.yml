@@ -1,0 +1,30 @@
+class: inscription
+label: HT 86
+description: |
+  A clay page tablet from room 7 of the Casa del Lebete at Haghia Triada, Heraklion Museum 1328,
+  published in GORILA I, pages 134 to 135.
+  [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  It lists grain, mostly 20 each, under the heading A-KA-RU. DI-DE-RU has 20. Side b repeats the
+  start of the list, erased. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Capital letters after a number are fraction signs left unconverted. [inference]
+properties:
+  siglum: HT 86
+  period: LM IB
+  condition: complete
+  content: "A-KA-RU; KU-NI-SU GRA+K+L2 20; SA-RU 20; DI-DE-RU 20; QA-RA2-WA 10; A-DU; DA-ME GRA+B 20; MI-NU-TE 20 // [[A-KA-RU ]]; [[KU-NI-SU GRA+K+L2 20]]; [[SA-RU 20]]; [[DI-DE]]; [[vacant ]] [verified]"
+links:
+  - target: ../site/haghia-triada.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../sign-sequence/di-de-ru.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

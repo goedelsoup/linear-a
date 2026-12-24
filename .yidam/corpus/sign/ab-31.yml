@@ -1,0 +1,20 @@
+class: sign
+label: AB 31
+description: |
+  Linear B sign *31 has the value sa.
+  [verified] [Wikipedia, Linear B](../../catalog/wikipedia-linear-b.md)
+  The Linear A sign is transliterated SA on the strength of its likeness to that sign, the
+  convention Younger describes for his whole transcription.
+  [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  SigLA lists it as AB31/sa. [verified] [SigLA, sign list](../../catalog/sigla-sign-list.md)
+  SA is on neither of the lists Younger reports from Godart 1984.
+  [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  How close the Linear A sound was to the Linear B one is [open].
+properties:
+  designation: AB 31
+  series: AB
+  kind: syllabogram
+  conventional_value: SA
+links:
+  - target: ../sign.ont.yml
+    relationship: instance-of

@@ -1,0 +1,28 @@
+class: sign-sequence
+label: A-TI-RU
+description: |
+  A word of three signs. Linear B has the same word with ro in place of its last sign.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  It is an entry on ZA 4, with 4.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Linear B has a-ti-ro whole once, on KN Dc 1272, a sheep record.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+properties:
+  transliteration: A-TI-RU
+  sign_count: 3
+  register: administrative
+links:
+  - target: ../sign/ab-08.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-37.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-26.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

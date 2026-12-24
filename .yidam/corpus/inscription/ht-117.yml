@@ -38,5 +38,10 @@ links:
     preservation: whole
     claim_tag: verified
     source: younger-ht-texts
+  - target: ../sign-sequence/te-ja-re.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-ht-texts
   - target: ../inscription.ont.yml
     relationship: instance-of

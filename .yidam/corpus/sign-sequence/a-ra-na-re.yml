@@ -1,0 +1,32 @@
+class: sign-sequence
+label: A-RA-NA-RE
+description: |
+  A word of four signs. Linear B has the same word with ro in place of its last sign.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  It is an entry on HT 1, with 105.
+  [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Linear B has a-ra-na-ro whole once, on KN As 1516, before a man sign and 1.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+properties:
+  transliteration: A-RA-NA-RE
+  sign_count: 4
+  register: administrative
+links:
+  - target: ../sign/ab-08.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-60.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-06.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-27.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of
