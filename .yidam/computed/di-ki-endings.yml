@@ -1,0 +1,117 @@
+# Written by yidam run di-ki-endings. Counts overlap. A bare base needs two signs.
+# Tablet sites and following numbers come from pyaegean. Whole spelling checked by type only.
+# Opening test: any repeat among distinct types of at least four signs, sampled without replacement.
+# The extra Petsofas item assumes both a cut and a position. No A/JA merger.
+whole_words:
+  types: 544
+  final_TE_including_TE_TE: 29
+  final_TU: 12
+  final_TE_TE:
+    - "*312-TE-TE"
+  bases_with_TE_and_TU:
+    - "SI"
+  bases_with_TE_and_TE_TE: []
+  bases_with_TU_and_TE_TE: []
+  also_seen_bare:
+    TE:
+      - "I-JA"
+      - "SI-RU"
+    TU:
+      - "SI-TE"
+    TE-TE: []
+tablet_or_bar:
+  types: 349
+  final_TE_including_TE_TE: 14
+  final_TU: 7
+  final_TE_TE:
+    - "*312-TE-TE"
+  bases_with_TE_and_TU: []
+  bases_with_TE_and_TE_TE: []
+  bases_with_TU_and_TE_TE: []
+  also_seen_bare:
+    TE: []
+    TU: []
+    TE-TE: []
+before_number:
+  types: 215
+  final_TE_including_TE_TE: 5
+  final_TU: 5
+  final_TE_TE: []
+  bases_with_TE_and_TU: []
+  bases_with_TE_and_TE_TE: []
+  bases_with_TU_and_TE_TE: []
+  also_seen_bare:
+    TE: []
+    TU: []
+    TE-TE: []
+tablet_candidates:
+  - "Arkhalkhori ARKH2 SI-DA-TE"
+  - "Arkhalkhori ARKH6 DA-NA-TU"
+  - "Haghia Triada HT106 MI-NU-TE"
+  - "Haghia Triada HT115a SE-KU-TU before number"
+  - "Haghia Triada HT116a PI-*34-TE"
+  - "Haghia Triada HT117a MA-KA-RI-TE"
+  - "Haghia Triada HT117a MI-TU before number"
+  - "Haghia Triada HT119 *306-TU before number"
+  - "Haghia Triada HT119 KU-PA3-NA-TU before number"
+  - "Haghia Triada HT12 QA-TI-DA-TE"
+  - "Haghia Triada HT122a *306-TU before number"
+  - "Haghia Triada HT123+124a DA-TU"
+  - "Haghia Triada HT13 TE-TU before number"
+  - "Haghia Triada HT135a MI-TU"
+  - "Haghia Triada HT26a *312-TE-TE"
+  - "Haghia Triada HT34 DA-JU-TE"
+  - "Haghia Triada HT47a KU-PA3-NA-TU before number"
+  - "Haghia Triada HT7a TE-TU before number"
+  - "Haghia Triada HT85b TE-TU before number"
+  - "Haghia Triada HT86a MI-NU-TE before number"
+  - "Haghia Triada HT87 MA-KA-RI-TE"
+  - "Haghia Triada HT95a MI-NU-TE before number"
+  - "Haghia Triada HT95b MI-NU-TE before number"
+  - "Haghia Triada HT98b DA-RU-NE-TE before number"
+  - "Haghia Triada HT9a *306-TU before number"
+  - "Haghia Triada HT9b *306-TU before number"
+  - "Khania KH10 A-KI-PI-E-TE"
+  - "Khania KH6 AU-RE-TE"
+  - "Khania KH92 KU-NI-TE before number"
+  - "Palaikastro PK1 MA-TI-ZA-I-TE before number"
+  - "Palaikastro PK1 TA2-TI-TE before number"
+  - "Pyrgos PYR1 TI-MA-RU-WI-TE"
+after_opener:
+  types: 8
+  final_TE_including_TE_TE: 0
+  final_TU: 2
+  final_TE_TE: []
+  bases_with_TE_and_TU: []
+  bases_with_TE_and_TE_TE: []
+  bases_with_TU_and_TE_TE: []
+  also_seen_bare:
+    TE: []
+    TU: []
+    TE-TE: []
+slot_words:
+  - "I-DA-MI"
+  - "I-NA-TA-I-ZU-DI-SI-KA"
+  - "JA-DI-KI-TU"
+  - "JA-I-NWA-ZA"
+  - "JA-SU-MA-TU"
+  - "JA-TI-*321"
+  - "O-SU-QA-RE"
+  - "TU-RU-SA"
+observed_slot:
+  pairs: []
+  any_initial: {pool: 170, draw: 5, subsets: 1115034284, with_repeat: 8502038, share: 0.007625}
+  JA_only: {pool: 13, draw: 3, subsets: 286, with_repeat: 22, share: 0.076923}
+  JA_matching_lengths: {subsets: 20, with_repeat: 0, share: 0.0}
+adding_Petsofas:
+  pairs:
+    - "JA-DI-KI-TE-TE / JA-DI-KI-TU"
+  any_initial: {pool: 170, draw: 6, subsets: 30663442810, with_repeat: 349973940, share: 0.011413}
+  JA_only: {pool: 13, draw: 4, subsets: 715, with_repeat: 109, share: 0.152448}
+  JA_matching_lengths: {subsets: 60, with_repeat: 0, share: 0.0}
+adding_Petsofas_reference_excludes_JA_DI_KI:
+  pairs:
+    - "JA-DI-KI-TE-TE / JA-DI-KI-TU"
+  any_initial: {pool: 168, draw: 6, subsets: 28530983404, with_repeat: 303049698, share: 0.010622}
+  JA_only: {pool: 11, draw: 4, subsets: 330, with_repeat: 36, share: 0.109091}
+  JA_matching_lengths: {subsets: 30, with_repeat: 0, share: 0.0}
