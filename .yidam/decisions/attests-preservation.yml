@@ -1,0 +1,31 @@
+id: attests-preservation
+summary: A link from an inscription to a sign-sequence says how much of the sequence survives
+context: |
+  14 of the 44 attests links were tagged `inference`. In 13 the sequence has lost a sign, and in
+  the other, PL Zf 1, its last sign could be ME or NE. The tag said that the attestation was
+  uncertain and not why.
+  Younger underlines a sign whose reading is doubtful, and his homepage states the convention.
+  The transliterations held here were taken as plain text and dropped the underline, so seven
+  links tagged `verified` gave no sign that they rest on a doubtful reading.
+  The re-vendor to cli/v0.35.0 brought `qualifiers:` on an edge.
+decision: |
+  inscription attests sign-sequence declares the qualifier `preservation`, with three values.
+  `whole`: every sign survives and none is marked doubtful.
+  `doubtful`: no sign is lost, and at least one is marked doubtful.
+  `part-lost`: at least one sign is lost, whether or not the editor restores it. It is used
+  even where a surviving sign is also doubtful.
+  The value follows the marks in the reading the inscription cites.
+rationale: |
+  The marks are the editor's, so a grade can be checked against the source and needs no
+  judgement of ours. The claim tag keeps its own meaning, which is how well this corpus knows
+  that the sequence is there. No claim tag was changed.
+  `part-lost` was chosen over `part-restored`, because Younger prints JA-SA-[ on PK Za 8 and
+  JA-SA-SA-[ on PK Za 14 without restoring them. A value for a wholly restored sequence was left
+  out: no link here has one, and a sequence with no surviving sign is not attested.
+  A sequence is `whole` where the text breaks off beside it, as with ]I-PI-NA-MA on IO Za 15, so
+  `whole` does not show that a longer word is excluded.
+  The grades do not separate a near-certain restoration from a guess. The facets of IO Za 2 fix
+  how many signs are lost and nothing does so for PK Za 8, but both are `part-lost`. The nodes
+  say this in prose.
+  The key is optional, so a link without it is reported by no check. The query in the
+  inscription ACTIONS.md lists them.

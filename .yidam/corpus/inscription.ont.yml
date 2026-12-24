@@ -33,7 +33,14 @@ edges:
   - relationship: attests
     target: sign-sequence
     direction: out
-    description: A sign-sequence that occurs in this text
+    description: |
+      A sign-sequence that occurs in this text. `preservation` grades the sequence as the cited
+      reading prints it. `whole`: every sign survives and none is marked doubtful, even where
+      the text breaks off beside it. `doubtful`: no sign is lost and at least one is marked
+      doubtful. `part-lost`: at least one sign is lost, whether or not the editor restores it.
+    qualifiers:
+      - name: preservation
+        values: [whole, doubtful, part-lost]
   - relationship: rests-on
     target: hypothesis
     direction: in
