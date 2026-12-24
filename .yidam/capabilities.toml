@@ -219,3 +219,22 @@ reads  = [
 ]
 writes = [".yidam/computed/grain-word.yml"]
 verb   = "compute"
+
+# Compare the two curated positional reports with whole words and within-word shuffles.
+[capability.position-controls]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/position-controls.py"]
+reads  = [
+  ".yidam/capabilities/position-controls.py",
+  ".yidam/capabilities/sign_sequences.py",
+  ".yidam/capabilities/printed_words.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/.vendor/domains/information-theory/python/yidam_domain_information_theory/__init__.py",
+  ".yidam/corpus/sign-sequence/*.yml",
+  ".yidam/corpus/inscription/*.yml",
+  ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/position-controls.yml"]
+verb   = "compute"
