@@ -52,8 +52,26 @@ kind   = "calculator"
 run    = ["python3", ".yidam/capabilities/formula-order.py"]
 reads  = [
   ".yidam/capabilities/formula-order.py",
+  ".yidam/capabilities/formula_words.py",
   ".yidam/capabilities/word_lists.py",
   ".yidam/corpus/inscription/*.yml",
 ]
 writes = [".yidam/computed/formula-order.yml"]
+verb   = "compute"
+
+# Whether the words that vary in the libation formula recur on the tablets, where most words are
+# taken for names, and how many should if they were names.
+[capability.name-slot]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/name-slot.py"]
+reads  = [
+  ".yidam/capabilities/name-slot.py",
+  ".yidam/capabilities/formula_words.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/corpus/inscription/*.yml",
+  ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/name-slot.yml"]
 verb   = "compute"

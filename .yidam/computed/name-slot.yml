@@ -1,0 +1,86 @@
+# The words that vary in the libation formula against the tablets. Written by `yidam run name-slot`.
+# The rules are in .yidam/capabilities/name-slot.py.
+first_word_after_the_opening:
+  - "IO Za 2: JA-DI-KI-TU — no match"
+  - "IO Za 6: I-NA-TA-I-ZU-DI-SI-KA — no match"
+  - "IO Za 7: JA-TI-*321 — no match"
+  - "KO Za 1: TU-RU-SA — no match"
+  - "SY Za 1: I-DA-MI — no match"
+  - "SY Za 2: JA-SU-MA-TU — no match"
+  - "SY Za 4: JA-I-NWA-ZA — no match"
+  - "TL Za 1: O-SU-QA-RE — no match"
+later_words_of_the_slot:
+  - "KO Za 1: DU-PU3-RE — no match"
+  - "KO Za 1: I-DA-A — no match"
+  - "PK Za 11: PI-TE-RI — no match"
+  - "PK Za 11: A-KO-A-NE — no match"
+  - "SY Za 4: PA3-NI-WI — no match"
+fixed_words_of_the_formula:
+  - "formula: A-SA-SA-RA-ME — no match"
+  - "formula: A-TA-I-*301-WA-E — no match"
+  - "formula: A-TA-I-*301-WA-JA — no match"
+  - "formula: I-PI-NA-MA — no match"
+  - "formula: I-PI-NA-MI-NA — no match"
+  - "formula: JA-SA-SA-RA-MA-NA — no match"
+  - "formula: JA-SA-SA-RA-ME — no match"
+  - "formula: JA-TA-I-*301-U-JA — no match"
+  - "formula: SI-RU-TE — no match"
+  - "formula: TA-NA-I-*301-TI — no match"
+  - "formula: TA-NA-I-*301-U-TI-NU — no match"
+  - "formula: U-NA-KA-NA-SI — no match"
+  - "formula: U-NA-RU-KA-NA-TI — no match"
+tests:
+  first_word:
+    words: 8
+    tablet_words:
+      stock: 246
+      exact: {observed: 0, chance_mean: 0.02, chance_most: 1, p: 1.0, shuffles: 10000}
+      near: {observed: 0, chance_mean: 0.19, chance_most: 3, p: 1.0, shuffles: 10000}
+      if_they_were_names:
+        words_tried: {3_signs: 34, 4_signs: 16, 5_or_more_signs: 12}
+        exact: {share_with_3_signs: 0.059, share_with_4_signs: 0.0, share_with_5_or_more_signs: 0.0, expected_matches: 0.18, chance_of_no_match_at_all: 0.834}
+        near: {share_with_3_signs: 0.059, share_with_4_signs: 0.125, share_with_5_or_more_signs: 0.0, expected_matches: 0.68, chance_of_no_match_at_all: 0.489}
+    list_entries:
+      stock: 142
+      exact: {observed: 0, chance_mean: 0.01, chance_most: 1, p: 1.0, shuffles: 10000}
+      near: {observed: 0, chance_mean: 0.1, chance_most: 3, p: 1.0, shuffles: 10000}
+      if_they_were_names:
+        words_tried: {3_signs: 15, 4_signs: 5, 5_or_more_signs: 5}
+        exact: {share_with_3_signs: 0.067, share_with_4_signs: 0.0, share_with_5_or_more_signs: 0.0, expected_matches: 0.2, chance_of_no_match_at_all: 0.813}
+        near: {share_with_3_signs: 0.067, share_with_4_signs: 0.0, share_with_5_or_more_signs: 0.0, expected_matches: 0.2, chance_of_no_match_at_all: 0.813}
+  whole_slot:
+    words: 13
+    tablet_words:
+      stock: 246
+      exact: {observed: 0, chance_mean: 0.05, chance_most: 2, p: 1.0, shuffles: 10000}
+      near: {observed: 0, chance_mean: 0.3, chance_most: 4, p: 1.0, shuffles: 10000}
+      if_they_were_names:
+        words_tried: {3_signs: 34, 4_signs: 16, 5_or_more_signs: 12}
+        exact: {share_with_3_signs: 0.059, share_with_4_signs: 0.0, share_with_5_or_more_signs: 0.0, expected_matches: 0.41, chance_of_no_match_at_all: 0.654}
+        near: {share_with_3_signs: 0.059, share_with_4_signs: 0.125, share_with_5_or_more_signs: 0.0, expected_matches: 1.04, chance_of_no_match_at_all: 0.336}
+    list_entries:
+      stock: 142
+      exact: {observed: 0, chance_mean: 0.03, chance_most: 2, p: 1.0, shuffles: 10000}
+      near: {observed: 0, chance_mean: 0.16, chance_most: 3, p: 1.0, shuffles: 10000}
+      if_they_were_names:
+        words_tried: {3_signs: 15, 4_signs: 5, 5_or_more_signs: 5}
+        exact: {share_with_3_signs: 0.067, share_with_4_signs: 0.0, share_with_5_or_more_signs: 0.0, expected_matches: 0.47, chance_of_no_match_at_all: 0.617}
+        near: {share_with_3_signs: 0.067, share_with_4_signs: 0.0, share_with_5_or_more_signs: 0.0, expected_matches: 0.47, chance_of_no_match_at_all: 0.617}
+  fixed_words:
+    words: 13
+    tablet_words:
+      stock: 246
+      exact: {observed: 0, chance_mean: 0.01, chance_most: 1, p: 1.0, shuffles: 10000}
+      near: {observed: 0, chance_mean: 0.05, chance_most: 3, p: 1.0, shuffles: 10000}
+      if_they_were_names:
+        words_tried: {3_signs: 34, 4_signs: 16, 5_or_more_signs: 12}
+        exact: {share_with_3_signs: 0.059, share_with_4_signs: 0.0, share_with_5_or_more_signs: 0.0, expected_matches: 0.06, chance_of_no_match_at_all: 0.941}
+        near: {share_with_3_signs: 0.059, share_with_4_signs: 0.125, share_with_5_or_more_signs: 0.0, expected_matches: 0.18, chance_of_no_match_at_all: 0.824}
+    list_entries:
+      stock: 142
+      exact: {observed: 0, chance_mean: 0.0, chance_most: 1, p: 1.0, shuffles: 10000}
+      near: {observed: 0, chance_mean: 0.03, chance_most: 1, p: 1.0, shuffles: 10000}
+      if_they_were_names:
+        words_tried: {3_signs: 15, 4_signs: 5, 5_or_more_signs: 5}
+        exact: {share_with_3_signs: 0.067, share_with_4_signs: 0.0, share_with_5_or_more_signs: 0.0, expected_matches: 0.07, chance_of_no_match_at_all: 0.933}
+        near: {share_with_3_signs: 0.067, share_with_4_signs: 0.0, share_with_5_or_more_signs: 0.0, expected_matches: 0.07, chance_of_no_match_at_all: 0.933}
