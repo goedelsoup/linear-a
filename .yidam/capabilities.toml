@@ -132,3 +132,20 @@ reads  = [
 ]
 writes = [".yidam/computed/place-names.yml"]
 verb   = "compute"
+
+# Compare whole endings separately from a proposed cut before DU-PU2-RE.
+[capability.di-ki-endings]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/di-ki-endings.py"]
+reads  = [
+  ".yidam/capabilities/di-ki-endings.py",
+  ".yidam/capabilities/printed_words.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/computed/name-slot.yml",
+  ".yidam/corpus/inscription/*.yml",
+  ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/di-ki-endings.yml"]
+verb   = "compute"

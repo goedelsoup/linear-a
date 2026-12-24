@@ -7,6 +7,24 @@ description: |
   Scholars divide on whether it is the same word. Consani and Soldani both take the Petsofas word
   as Dikte and this one as a personal name. [verified] [Consani 2021](../../catalog/consani-libation-tables-and-formulas.md), [Soldani 2012](../../catalog/soldani-libation-formula.md)
   Soldani reports that Valério 2007 took this one as a place too. [verified] [Soldani 2012](../../catalog/soldani-libation-formula.md)
+  The link to the Petsofas form records the likeness of the signs. Whether the two are forms
+  of one word is [open]. On [PK Za 15](../inscription/pk-za-15.yml) the writing runs on after
+  TE-TE into DU?-PU2-RE. The cut there is inferred from [DU-PU2-RE](du-pu2-re.yml) standing
+  separately elsewhere. [inference]
+  The [endings count](../../computed/di-ki-endings.yml) takes the 544 distinct spellings of two
+  signs or more in the whole-word list, allowing doubtful signs. Run
+  `python3 .yidam/capabilities/di-ki-endings.py` from the repository root to repeat it.
+  Of these, 29 end in TE and 12 in TU. Only SI has both endings. Only *312-TE-TE on HT 26a
+  ends in TE-TE, and neither *312-TE nor *312-TU occurs. [verified] [Younger, HT](../../catalog/younger-ht-texts.md), [word list](../../catalog/pyaegean-linear-a-inscriptions.md)
+  I-JA and SI-RU each occur with and without a final TE. SI-TE also occurs with a further TU.
+  [verified] [endings count](../../computed/di-ki-endings.yml)
+  This gives two possible parallels for adding TE, neither with a base ending in TE. A shared
+  spelling alone cannot show that the shorter word is the stem or that TE means "of". [inference]
+  Both endings occur on tablets at Haghia Triada and Arkhalkhori. Among 215 spellings on tablets
+  or bars immediately before numbers, five end in TE and five in TU. The check for a whole word
+  applies to the spelling, so individual occurrences can still be damaged. [verified] [endings count](../../computed/di-ki-endings.yml)
+  The endings by themselves therefore distinguish neither those sites nor list entries from
+  other uses. A regular change from TU to TE-TE has no independent example here. [inference]
   What it means is [open].
 properties:
   transliteration: JA-DI-KI-TU
