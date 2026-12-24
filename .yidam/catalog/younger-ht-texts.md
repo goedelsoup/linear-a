@@ -32,8 +32,9 @@ the site introduction were read first. On 24 December 2026 every table on the pa
 for KU-RO, and the entries for the tablets that have it were read, with Younger's marks for
 doubt and breakage: HT 9, 11, 25, 27+48, 39, 40+76, 46, 67, 74, 85, 88, 89, 94, 100, 102, 104,
 109, 110, 116, 117, 118, 119, 123+124, 127, 130 and 131. The same was then done for KI-RO,
-which added HT 1, 15, 30+77, 34, 37, 55 and 93. The rest was searched and not read
-through.
+which added HT 1, 15, 30+77, 34, 37, 55 and 93, and for the words shared with Linear B, which
+added HT 28, 47, 97, 115 and 120. Every word on the page was then extracted by script with its
+marks for doubt and breakage. The rest was not read through.
 
 ## What it establishes
 
