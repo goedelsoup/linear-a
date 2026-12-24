@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/re-ru-endings.py
-input_state: 7b1837adadf26781ab2d9132b61d058c3e6a3b8469f087062d52b4533765c4ea
+input_state: 0d3d9e57a588d1d03602c309a255891587347e0bce7c3a3c334b38c98627084c
 input:
-  commit: 3e1f5bdf307536338ff4ec6939e88f617bd7d9e4
+  commit: 5a1039e199f7dd1ef11494f42c31169235a112ff
   manifest_sha256: bb2b11d118f58fca8d84049ef0866240c463fd4b18edee29386b9f5c429c96f0
   config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
   reads:
@@ -21,7 +21,7 @@ input:
   - path: .yidam/capabilities/re-ru-endings.py
     sha256: ac8d3811fe9905d0824f71f1075edac56a099619edac03ee86001091fa9d4b2f
   - path: .yidam/capabilities/word_lists.py
-    sha256: 8b5dc361872decd1a5fc348b9f0d67accdfe812392e6361402ba4af03447ca4e
+    sha256: 8a202b8738dc747df4c99840f937869c0db2eceb2ff7c611e63f2665288842fd
   - path: .yidam/catalog/damos-linear-b-corpus.md
     sha256: 30db93159fc63acc456a046e30c566878c97f68d690350f911b18be957765298
   - path: .yidam/catalog/pyaegean-linear-a-inscriptions.md
@@ -32,4 +32,6 @@ input:
     sha256: c108f1cc36db1a3b7c28e2247eb07574da5feeaeda6ab15b108046463a40c064
 writes:
 - .yidam/computed/re-ru-endings.yml
-outputs: []
+outputs:
+- path: .yidam/computed/re-ru-endings.yml
+  sha256: a8ef66375f95a5c426dc629253a82c5f4bb95d101c2a2760d30f8197826f58de

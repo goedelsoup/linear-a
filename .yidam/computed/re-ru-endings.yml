@@ -1,0 +1,58 @@
+# Linear A -RE and -RU against Linear B -ro. Written by `yidam run re-ru-endings`.
+# The method is in .yidam/capabilities/re-ru-endings.py and the word rules in word_lists.py there.
+matched_words:
+  - "A-RA-NA-RE: Linear B a-ra-na-ro, Knossos"
+  - "A-TA-RE: Linear B a-ta-ro, Pylos"
+  - "A-TI-RU: Linear B a-ti-ro, Knossos"
+  - "DI-DE-RU: Linear B di-de-ro, Knossos"
+  - "KA-SA-RU: Linear B ka-sa-ro, Knossos"
+  - "PA-JA-RE: Linear B pa-ja-ro, Knossos"
+  - "QA-QA-RU: Linear B qa-qa-ro, Knossos"
+  - "TE-JA-RE: Linear B te-ja-ro, Knossos"
+tests:
+  all_words:
+    re_and_ru_to_ro: {observed: 8, chance_mean: 2.18, chance_most: 8, p: 0.0003, shuffles: 10000}
+    re_to_ro: {observed: 4, chance_mean: 1.33, chance_most: 6, p: 0.0341, shuffles: 10000}
+    ru_to_ro: {observed: 4, chance_mean: 0.85, chance_most: 5, p: 0.0042, shuffles: 10000}
+    other_consonants_e_or_u_to_o: {observed: 1, chance_mean: 2.45, chance_most: 9, p: 0.9273, shuffles: 10000}
+    other_consonants_any_vowel_to_o: {observed: 6, chance_mean: 6.52, chance_most: 15, p: 0.6568, shuffles: 10000}
+  without_doubtful_signs:
+    re_and_ru_to_ro: {observed: 7, chance_mean: 2.2, chance_most: 7, p: 0.0007, shuffles: 4000}
+    re_to_ro: {observed: 3, chance_mean: 1.32, chance_most: 6, p: 0.131, shuffles: 4000}
+    ru_to_ro: {observed: 4, chance_mean: 0.88, chance_most: 5, p: 0.004, shuffles: 4000}
+    other_consonants_e_or_u_to_o: {observed: 1, chance_mean: 1.93, chance_most: 7, p: 0.8713, shuffles: 4000}
+    other_consonants_any_vowel_to_o: {observed: 5, chance_mean: 5.05, chance_most: 14, p: 0.5801, shuffles: 4000}
+  linear_b_words_at_knossos:
+    re_and_ru_to_ro: {observed: 7, chance_mean: 1.99, chance_most: 8, p: 0.0015, shuffles: 4000}
+    re_to_ro: {observed: 3, chance_mean: 1.22, chance_most: 6, p: 0.1122, shuffles: 4000}
+    ru_to_ro: {observed: 4, chance_mean: 0.77, chance_most: 4, p: 0.0045, shuffles: 4000}
+    other_consonants_e_or_u_to_o: {observed: 1, chance_mean: 1.94, chance_most: 8, p: 0.8668, shuffles: 4000}
+    other_consonants_any_vowel_to_o: {observed: 4, chance_mean: 4.95, chance_most: 13, p: 0.7528, shuffles: 4000}
+  linear_b_words_not_at_knossos:
+    re_and_ru_to_ro: {observed: 1, chance_mean: 0.2, chance_most: 2, p: 0.1877, shuffles: 4000}
+    re_to_ro: {observed: 1, chance_mean: 0.12, chance_most: 2, p: 0.1177, shuffles: 4000}
+    ru_to_ro: {observed: 0, chance_mean: 0.08, chance_most: 2, p: 1.0, shuffles: 4000}
+    other_consonants_e_or_u_to_o: {observed: 0, chance_mean: 0.51, chance_most: 4, p: 1.0, shuffles: 4000}
+    other_consonants_any_vowel_to_o: {observed: 2, chance_mean: 1.54, chance_most: 7, p: 0.4616, shuffles: 4000}
+  allowing_for_the_choice:
+    best_two_endings_for_one_linear_b_sign: {observed: 8, chance_mean: 5.43, chance_most: 10, p: 0.0212, shuffles: 6000}
+    p_that_some_pair_is_as_rare_as_ru_to_ro: 0.791
+    p_that_some_pair_is_as_rare_as_re_to_ro: 1.0
+a_name_ending_in_o:
+  words_in_re_or_ru: 28
+  that_match: 8
+  words_in_e_or_u_after_another_consonant: 106
+  that_match_there:
+    - "TA-NA-TE"
+a_different_sound:
+  words_with_re_or_ru_before_the_end: 37
+  that_match_if_read_ro:
+    - "RU-I-KO"
+  words_in_ro: 11
+stems_that_change_their_last_vowel:
+  r: {observed: 7, chance_mean: 5.08, chance_most: 11, p: 0.1902, shuffles: 4000}
+  other_consonants: {observed: 11, chance_mean: 11.03, chance_most: 21, p: 0.5764, shuffles: 4000}
+words_left_out_of_the_count:
+  with_a_shared_sign_of_no_agreed_value: 29
+  in_re_or_ru:
+    - "TO-*49-RE"
