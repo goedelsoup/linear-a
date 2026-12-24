@@ -59,6 +59,11 @@ What Soldani argues. He transfers the Linear B sound values and admits the risk 
   sufficient. Of Finkelberg's thirteen features he accepts one, the third person ending -ti,
   and says it would show no more than an Indo-European language (note 156).
 
+- **The DI-KI words** (page 215, and notes 68, 73, 74 and 142), read again on 24 December 2026. Soldani
+  accepts from Valério 2007 that ja-di-ki-te-te-du-bu-re is probably "lord of Dikte", a title later
+  given to Zeus, and traces the idea of a Bronze Age cult of Diktaian Zeus to Pugliese Carratelli.
+  Soldani takes ja-di-ki-tu on IO Za 2 as a personal name instead, beside the Greek name Diktys,
+  and reports that Valério 2007 takes it as a place, with ja-su-ma-tu of SY Za 2.
 - **Citations of older work**, read again on 22 December 2026 for their details.
   - Owens 1996 is "Evidence for the Minoan Language: the Minoan Libation Formula", *Cretan
     Studies* 5 (1996), with the page range printed as "163-20" (note 13).

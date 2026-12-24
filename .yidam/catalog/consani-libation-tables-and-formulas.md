@@ -54,6 +54,10 @@ What Consani argues, and what he counts.
   the god's name is left for a-ta-i-*301-wa-ja. He follows Negri 2020 in reading "father", a male
   sky god who foreshadows Zeus, and takes sign *301 as JO, the Linear B sign turned a quarter.
 - **The second words are names or places** (pages 105 to 107), for the dedicant or the spot.
+- **The DI-KI words** (pages 105 to 106 and note 25), read again on 24 December 2026. Consani
+  takes ja-di-ki-tu on IO Za 2 as a personal name, for its ending in -u, and a/ja-di-ki-te-te on
+  the Petsofas tables as Mount Dikte and its cave. The note cites Valério 2007, Davis 2014, Younger and
+  Negri 2020. For the part that follows it cites Aspesi 1996 for "sacred recess".
 - **Against the verb-first order** (pages 103 and 114). A dedication is not a plain descriptive
   statement, so it cannot safely show the basic order of verb, subject and object. This is aimed
   at Davis 2014.

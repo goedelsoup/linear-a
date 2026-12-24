@@ -1,0 +1,43 @@
+class: hypothesis
+label: DU-PU2-RE means master or lord
+description: |
+  The proposal that [DU-PU2-RE](../sign-sequence/du-pu2-re.yml) means "master" or "lord", so that the
+  long word at Petsofas would be a god's title, "the Diktaian Master". Valério made it in 2007 by
+  comparing the word with tabarna or labarna, a title of the Hittite kings. [verified] [Valério 2015](../../catalog/valerio-du-pu2-re-revisited.md)
+  Valério took it back in 2015. The later article finds no independent ground for tying any
+  Anatolian word to DU-PU2-RE, and no basis for the meaning "master". [verified] [Valério 2015](../../catalog/valerio-du-pu2-re-revisited.md)
+  The reading is still quoted from the 2007 version. Younger gives "lord" or "master" for the word,
+  and Soldani builds "lord of Dikte" on it. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md), [Soldani 2012](../../catalog/soldani-libation-formula.md)
+  Neither gives a ground for the meaning beyond Valério's, so it now has none that this corpus
+  knows of. [inference]
+  What Valério keeps is a link with Linear B da-pu2-ri-to- and the Greek word labyrinthos. The 2015
+  table gives the meaning as uncertain, with "cult cave" as a query. [verified] [Valério 2015](../../catalog/valerio-du-pu2-re-revisited.md)
+  Consani cites an older proposal by Aspesi, "sacred recess". [verified] [Consani 2021](../../catalog/consani-libation-tables-and-formulas.md)
+  Neither proposal has been read here at first hand.
+  Woudhuizen, after Best, takes du-pu2 as a Semitic word for "tablet" and re as a word by itself, and
+  had already rejected "master". [verified] [Woudhuizen](../../catalog/woudhuizen-minoan-luwian-semitic.md)
+  Losing "master" does not touch [the reading of the first part as Dikte](di-ki-te-is-dikte.yml),
+  which rests on other grounds. [inference]
+  The proposal is kept as a record. What the word means is [open].
+properties:
+  kind: lexical-reading
+  proponent: Valério 2007, withdrawn by Valério 2015
+  standing: "[open]"
+links:
+  - target: ../sign-sequence/du-pu2-re.yml
+    relationship: interprets
+    claim_tag: open
+  - target: ../inscription/pk-za-8.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/pk-za-15.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ko-za-1.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: linear-b-values-carry-over.yml
+    relationship: depends-on
+    claim_tag: open
+  - target: ../hypothesis.ont.yml
+    relationship: instance-of

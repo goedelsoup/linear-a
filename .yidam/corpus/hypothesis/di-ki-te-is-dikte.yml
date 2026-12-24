@@ -1,0 +1,69 @@
+class: hypothesis
+label: DI-KI-TE names Mount Dikte
+description: |
+  The proposal that [JA-DI-KI-TE-TE](../sign-sequence/ja-di-ki-te-te.yml), also spelt
+  [with A-](../sign-sequence/a-di-ki-te-te.yml), holds the name of Dikte in eastern Crete, with
+  something added before and after it.
+  It is an old idea. Gordon already reports it in 1957 as Pugliese Carratelli's. [verified] [Gordon 1957](../../catalog/gordon-notes-on-minoan-linear-a.md)
+  Younger takes it from Owens 1993, which has not been read here. Valério, Soldani and Consani
+  follow it. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md), [Valério 2015](../../catalog/valerio-du-pu2-re-revisited.md), [Soldani 2012](../../catalog/soldani-libation-formula.md), [Consani 2021](../../catalog/consani-libation-tables-and-formulas.md)
+  Agreement among them is not separate evidence, since they use the same few texts and the same
+  likeness of sound. [inference]
+  Two things speak for it that the sound does not supply. The first is the place. The word is on
+  four tables, all from Petsofas or its slope, two of them only probably. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Petsofas is beside Palaikastro. Valério points out that Diktaian Zeus was worshipped near there
+  later, and Crowther argues that the name Dikta belongs to the site at Palaikastro. [verified] [Valério 2015](../../catalog/valerio-du-pu2-re-revisited.md), [Crowther 1988, abstract](../../catalog/crowther-minoan-dikta.md)
+  The second is the date. Linear B tablets at Knossos have di-ka-ta-de, "to Dikte", and di-ka-ta-jo
+  with the name of Zeus, so the name was in use in Bronze Age Crete. [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md), [Valério 2015](../../catalog/valerio-du-pu2-re-revisited.md)
+  The place proves less than it seems to. Any word used only at that sanctuary, whether a god, a
+  title or the givers' own name, would be found on the same four tables. [inference]
+  The sounds agree in part. The consonants match. The vowels do not, since Linear B has di-ka-ta
+  where Linear A has DI-KI-TE. [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md), [Younger, other texts](../../catalog/younger-other-texts.md)
+  Greek Dikte has no vowel between k and t. Linear B fills such a gap with the vowel that follows,
+  which would give DI-KE-TE and not DI-KI-TE if Linear A did the same. Nothing shows that it
+  did. [inference]
+  The first sign is a weak point. DI is on neither of the lists of tested values that Younger
+  reports from Godart, and Chadwick held the whole d series in doubt. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md), [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md)
+  On PK Za 8 the DI is not to be seen and is supplied from the other tables, so three tables show
+  it and not four. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  The rest of the word is not explained. If the name is DI-KI-TE, one more TE follows it. Younger
+  gives -TE the sense "from" or "of". [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  [JA-DI-KI-TU](../sign-sequence/ja-di-ki-tu.yml) at Iouktas, far to the west, is a difficulty if it is
+  the same word. Consani and Soldani avoid it by taking that one as a personal name, and Soldani
+  compares the Greek name Diktys. [verified] [Consani 2021](../../catalog/consani-libation-tables-and-formulas.md), [Soldani 2012](../../catalog/soldani-libation-formula.md)
+  Others divide the word elsewhere, and their readings leave no room for Dikte. Finkelberg takes
+  adi- as a verb, "makes", and -kitete as a separate unit. [verified] [Finkelberg 1990](../../catalog/finkelberg-libation-vessels.md)
+  Woudhuizen follows Best in a Semitic sentence with a-di ki-te-te, "my hand has offered".
+  [verified] [Woudhuizen](../../catalog/woudhuizen-minoan-luwian-semitic.md)
+  Neither gives a reason to expect the word at Petsofas and nowhere else. [inference]
+  Dikte is the best supported of these readings. It is still a likeness of sound at a fitting
+  place, and it stays [open]. The same word on a table from somewhere unconnected with Dikte would
+  count against it.
+properties:
+  kind: lexical-reading
+  proponent: Pugliese Carratelli; Owens 1993, as cited by Younger
+  standing: "[open]"
+links:
+  - target: ../sign-sequence/ja-di-ki-te-te.yml
+    relationship: interprets
+    claim_tag: open
+  - target: ../sign-sequence/a-di-ki-te-te.yml
+    relationship: interprets
+    claim_tag: open
+  - target: ../inscription/pk-za-8.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/pk-za-11.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/pk-za-12.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/pk-za-15.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: linear-b-values-carry-over.yml
+    relationship: depends-on
+    claim_tag: open
+  - target: ../hypothesis.ont.yml
+    relationship: instance-of

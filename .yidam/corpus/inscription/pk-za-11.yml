@@ -25,5 +25,10 @@ links:
     preservation: doubtful
     claim_tag: verified
     source: younger-religious-texts
+  - target: ../sign-sequence/a-di-ki-te-te.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-other-texts
   - target: ../inscription.ont.yml
     relationship: instance-of

@@ -20,5 +20,15 @@ links:
     relationship: inscribed-on
     claim_tag: verified
     source: younger-other-texts
+  - target: ../sign-sequence/ja-di-ki-te-te.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/du-pu2-re.yml
+    relationship: attests
+    preservation: doubtful
+    claim_tag: verified
+    source: younger-other-texts
   - target: ../inscription.ont.yml
     relationship: instance-of

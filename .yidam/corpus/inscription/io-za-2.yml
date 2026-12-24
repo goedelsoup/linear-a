@@ -45,5 +45,10 @@ links:
     preservation: whole
     claim_tag: verified
     source: younger-other-texts
+  - target: ../sign-sequence/ja-di-ki-tu.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-other-texts
   - target: ../inscription.ont.yml
     relationship: instance-of

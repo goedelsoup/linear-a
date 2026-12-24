@@ -1,0 +1,39 @@
+class: sign-sequence
+label: JA-DI-KI-TE-TE
+description: |
+  The first part of the long word JA-DI-KI-TE-TE-DU-PU2-RE on PK Za 15, where only DU is
+  doubtful. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  PK Za 8 has nearly the same word, much worn. Its second sign is not to be seen. Younger puts DI
+  there from the parallels, and an older reading was NA. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  So PK Za 8 supports the word but cannot count as an independent reading of DI. [inference]
+  Both tables are from Petsofas or its slope. Spelt [with A-](a-di-ki-te-te.yml), the word is on two
+  more tables that are probably from there. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  The two parts are treated as separate because [DU-PU2-RE](du-pu2-re.yml) also stands without this
+  one. No text has a divider between them. [inference]
+  What it means is [open]. The main proposal is [Mount Dikte](../hypothesis/di-ki-te-is-dikte.yml).
+properties:
+  transliteration: JA-DI-KI-TE-TE
+  sign_count: 5
+  register: religious
+links:
+  - target: ../sign-sequence/a-di-ki-te-te.yml
+    relationship: varies-with
+    claim_tag: inference
+  - target: ../sign/ab-57.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-07.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-67.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-04.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of
