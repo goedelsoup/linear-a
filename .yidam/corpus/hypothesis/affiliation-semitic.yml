@@ -111,6 +111,34 @@ description: |
   Palaima and Wilson-Wright answer that two Semitic languages could also need one, as Ugaritic and
   Akkadian did, and that the interpreter may have served the agents of Mari. [verified] [Palaima and Wilson-Wright 2015](../../catalog/palaima-wilson-wright-review-of-davis.md)
   That removes an objection and adds nothing in favour. [inference]
+  The vessel names on [HT 31](../inscription/ht-31.yml), the best of the evidence in Chadwick's view,
+  were tested against chance. The figures are in [vessel-names.yml](../../computed/vessel-names.yml), and `python3 .yidam/capabilities/vessel-names.py`
+  from the repository root writes them again. [verified]
+  The test takes the five names Gordon calls legible and 145 Akkadian vessel words from the scribes'
+  own lists. As in the proposals, only consonants are compared, k and q are one sound, and so are r
+  and l. [verified] [ORACC](../../catalog/oracc-dcclt.md), [Gordon 1957](../../catalog/gordon-notes-on-minoan-linear-a.md)
+  Three of the five names match, SU-PU, KA-RO-PA3 and QA-PA3. Five made-up words would give 1.4
+  matches, and three or more about 1 time in 8. Other real words of Linear A do as well as made-up
+  ones. [verified] [vessel-names.yml](../../computed/vessel-names.yml)
+  One of the three proposed matches fails here, because saplu is not in the lists. Adding it, and
+  kappu, "bowl", which a later proposal uses, makes four of five, with a chance of 1 in 50. That is
+  too good, since the two were added because they match. If there were twice as many vessel words
+  as the lists have, four matches would come 1 time in 9. [verified] [vessel-names.yml](../../computed/vessel-names.yml)
+  The names do not single out vessels. As many Akkadian nouns of any other meaning, drawn at random,
+  match 3.2 of the five on average. [verified] [vessel-names.yml](../../computed/vessel-names.yml)
+  So the consonants S-P, K-P and K-R-P are common in Akkadian, and finding them among its vessel words
+  is no surprise. [inference]
+  The vowels do not help. If the first vowel must agree as well, only KA-RO-PA3 matches, with
+  karpatu, and a made-up set would do as well 44 times in 100. [verified] [vessel-names.yml](../../computed/vessel-names.yml)
+  The drawings fit unevenly. SU-PU is over a jar where sappu is a bowl. SU-PA3-RA is over a conical
+  vessel, 300 of them, where saplu at Ugarit is a large one, as Gordon grants. KA-RO-PA3 is over a jar,
+  and karpatu is a pot of any kind. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md), [ORACC](../../catalog/oracc-dcclt.md), [Gordon 1957](../../catalog/gordon-notes-on-minoan-linear-a.md)
+  KA-RO-PA3 is the one name that passes on consonants, vowel and drawing. A single word can be
+  borrowed, and one good fit in five is not beyond chance. [inference]
+  This does not show that the names are not Semitic. The rules are a reconstruction of what the
+  proposers allowed, the list of words is not complete, and five names are few, so that even true
+  matches would be hard to tell from accidents. [inference]
+  It does show that the vessel names cannot carry the weight Chadwick gave them. [inference] [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md)
   Whether any Semitic reading survives those objections is [open].
 properties:
   kind: language-affiliation
@@ -118,6 +146,9 @@ properties:
   proponent: Gordon 1957; Gordon and Best, as named by Chadwick 1975
   standing: "[open]"
 links:
+  - target: ../inscription/ht-31.yml
+    relationship: rests-on
+    claim_tag: open
   - target: linear-b-values-carry-over.yml
     relationship: depends-on
   - target: affiliation-unclassified.yml

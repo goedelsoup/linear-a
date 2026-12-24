@@ -149,3 +149,21 @@ reads  = [
 ]
 writes = [".yidam/computed/di-ki-endings.yml"]
 verb   = "compute"
+
+# How easily five words of Linear A match Akkadian vessel words by accident, as three of the
+# vessel names on HT 31 are held to do.
+[capability.vessel-names]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/vessel-names.py"]
+reads  = [
+  ".yidam/capabilities/vessel-names.py",
+  ".yidam/capabilities/printed_words.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/corpus/inscription/*.yml",
+  ".yidam/catalog/oracc-dcclt.md",
+  ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/vessel-names.yml"]
+verb   = "compute"

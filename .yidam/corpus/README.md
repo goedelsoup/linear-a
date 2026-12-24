@@ -18,7 +18,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
 | [affiliation-anatolian.yml](hypothesis/affiliation-anatolian.yml) | hypothesis | Minoan is an Anatolian language | 5 | 12v / 6i / 2o | — | 78 |
-| [affiliation-semitic.yml](hypothesis/affiliation-semitic.yml) | hypothesis | Minoan is a Semitic language | 3 | 30v / 10i / 2o | — | 126 |
+| [affiliation-semitic.yml](hypothesis/affiliation-semitic.yml) | hypothesis | Minoan is a Semitic language | 4 | 37v / 14i / 2o | 0v / 0i / 1o | 157 |
 | [affiliation-unclassified.yml](hypothesis/affiliation-unclassified.yml) | hypothesis | Minoan belongs to no known language family | 8 | 14v / 8i / 2o | — | 83 |
 | [di-ki-te-is-dikte.yml](hypothesis/di-ki-te-is-dikte.yml) | hypothesis | DI-KI-TE names Mount Dikte | 8 | 27v / 16i / 3o | 0v / 0i / 7o | 139 |
 | [du-pu2-re-is-master.yml](hypothesis/du-pu2-re-is-master.yml) | hypothesis | DU-PU2-RE means master or lord | 6 | 7v / 2i / 2o | 0v / 0i / 5o | 44 |
@@ -64,6 +64,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ht-28.yml](inscription/ht-28.yml) | inscription | HT 28 | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 29 |
 | [ht-29.yml](inscription/ht-29.yml) | inscription | HT 29 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
 | [ht-30-77.yml](inscription/ht-30-77.yml) | inscription | HT 30+77 | 4 | 5v / 2i / 0o | 3v / 0i / 0o | 36 |
+| [ht-31.yml](inscription/ht-31.yml) | inscription | HT 31 | 3 | 4v / 2i / 0o | 2v / 0i / 0o | 29 |
 | [ht-34.yml](inscription/ht-34.yml) | inscription | HT 34 | 4 | 5v / 2i / 0o | 3v / 0i / 0o | 35 |
 | [ht-37.yml](inscription/ht-37.yml) | inscription | HT 37 | 4 | 4v / 1i / 0o | 3v / 0i / 0o | 32 |
 | [ht-39.yml](inscription/ht-39.yml) | inscription | HT 39 | 4 | 4v / 0i / 0o | 3v / 0i / 0o | 31 |
