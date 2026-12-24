@@ -1,0 +1,35 @@
+format_version: 3
+step: shared-words
+kind: calculator
+verb: compute
+run:
+- python3
+- .yidam/capabilities/shared-words.py
+input_state: afec8776a1cfe55c5b3ae0c46c4ac160eb1bdfa602791aafbc65b8e1b7c2ff2b
+input:
+  commit: ddddd3a91701fe1835217d5d24525c0772631fe1
+  manifest_sha256: bb2b11d118f58fca8d84049ef0866240c463fd4b18edee29386b9f5c429c96f0
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  reads:
+  - .yidam/capabilities/shared-words.py
+  - .yidam/capabilities/word_lists.py
+  - .yidam/catalog/damos-linear-b-corpus.md
+  - .yidam/catalog/pyaegean-linear-a-inscriptions.md
+  - .yidam/catalog/younger-ht-texts.md
+  - .yidam/catalog/younger-other-texts.md
+  files:
+  - path: .yidam/capabilities/shared-words.py
+    sha256: c34deb4500933d73df35f115f76b82d39092fe6be68ad0a2ab1310af58ddb54d
+  - path: .yidam/capabilities/word_lists.py
+    sha256: 8b5dc361872decd1a5fc348b9f0d67accdfe812392e6361402ba4af03447ca4e
+  - path: .yidam/catalog/damos-linear-b-corpus.md
+    sha256: 30db93159fc63acc456a046e30c566878c97f68d690350f911b18be957765298
+  - path: .yidam/catalog/pyaegean-linear-a-inscriptions.md
+    sha256: 4df590b6bff0d96b1103753894b9fe0d2cb29b6ec28a1140962ed812addd49bb
+  - path: .yidam/catalog/younger-ht-texts.md
+    sha256: d85d760bf780a9bcd74f490d01592e45e50b564c47b6f7708b29739e6c123a2b
+  - path: .yidam/catalog/younger-other-texts.md
+    sha256: c108f1cc36db1a3b7c28e2247eb07574da5feeaeda6ab15b108046463a40c064
+writes:
+- .yidam/computed/shared-words.yml
+outputs: []
