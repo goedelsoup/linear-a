@@ -105,8 +105,9 @@ description: |
   calls certain. [inference]
   KU and PO are in no matched word, so the test does not support or weaken them. KU occurs in
   36 of the words tested. [inference]
-  Two signs do worse with their own values than with another. RE makes no exact match, and
-  would make 4 if it were read as ro. RU makes none, and would make 5. [inference]
+  Many signs do no better with their own value than with some other, mostly by a match or
+  two, which is too little to weigh. RE and RU stand out. RE makes no exact match, and would
+  make 4 if it were read as ro. RU makes none, and would make 5. [inference]
   The same pattern shows in words that differ only in their last vowel, such as DI-DE-RU
   beside di-de-ro. There are 21 where chance gives 11. [inference]
   Either Linear B gave Cretan names an ending in -o, or RE and RU did not sound as their
