@@ -39,6 +39,9 @@ description: |
   [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
   A verb in third or fifth place after another verb-like word is not excluded by a count, but
   nothing in the order asks for one. [inference]
+  With whole words only, the opening word is still first on seven texts with no break before it.
+  This word follows it on two, IO Za 6 and PS Za 2, and never comes before it. The case against a
+  verb here is the same, on fewer texts. [inference] [formula-order.yml](../../computed/formula-order.yml)
   Whether the likeness to the Akkadian verb is more than chance is [open].
 properties:
   kind: lexical-reading
