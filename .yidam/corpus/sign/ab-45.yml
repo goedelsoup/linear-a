@@ -9,6 +9,10 @@ description: |
   SigLA lists it as AB45/de. [verified] [SigLA, sign list](../../catalog/sigla-sign-list.md)
   DE is on neither of the lists Younger reports from Godart 1984.
   [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  Nine eligible words contain DE without another d sign. None matches Linear B exactly
+  as de. [verified] [d-series test](../../computed/d-series.yml)
+  The comparison of [DI-DE-RU](../sign-sequence/di-de-ru.yml) with di-de-ro also assumes
+  DI and allows a change of final vowel. It cannot establish DE alone. [inference]
   How close the Linear A sound was to the Linear B one is [open].
 properties:
   designation: AB 45

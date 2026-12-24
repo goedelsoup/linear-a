@@ -133,10 +133,46 @@ description: |
   These three were already among the words shared with Linear B, so this is not new evidence for the
   values. Looser fits, with the same consonants and one whole sign, are 7 against 3.4, which
   accident can account for. [inference]
+  The [d-series test](../../computed/d-series.yml) asks what survives without Dikte. It drops
+  every Linear A word containing DI-KI and every Linear B word containing di-ka-ta. It uses
+  the same sources as the shared-word test, so it supplies no new texts. Running
+  `python3 .yidam/capabilities/d-series.py` from the repository root repeats the count. [verified]
+  Of 337 Linear A spellings of three or more signs, 104 contain DA, DE, DI, DO or DU.
+  Against 3,225 Linear B spellings the only exact matches are DA-I-PI-TA, DA-MA-TE and KI-DA-RO.
+  Without DA there are 49 spellings and no exact match. Permuting the five vowels gives 24
+  assignments tied for first, all keeping DA. [verified] [d-series count](../../computed/d-series.yml)
+  Taking one d sign at a time, excluding words with any other d sign, gives 50 words for DA,
+  nine for DE, 18 for DI, none for DO and 20 for DU. With doubtful readings excluded, DA keeps
+  all three matches and no other value tried for that sign gets more than two. [verified] [d-series count](../../computed/d-series.yml)
+  For DA and DI the test keeps the d signs in place and shuffles the other signs among first,
+  inner and last positions separately. Repeated spellings count once. In 10,000 trials three
+  or more matches occur eight times for da, 454 times for ta and 2,606 times when any of 77
+  readings can win. [verified] [d-series count](../../computed/d-series.yml)
+  This supports the conventional DA over a chance fit to that particular reading. The three
+  matches were known before this check, and the shuffle breaks real groups of signs. The count
+  cannot establish the precise sound or a contrast in voicing. [inference]
+  Reading the whole d row as t gives four matches, three when doubtful signs are excluded,
+  against three for d in both counts. Swapping the rows in both directions gives four matches
+  against ten unchanged across 212 words with either row. [verified] [d-series count](../../computed/d-series.yml)
+  The swap loses matches on the t side. Its failure cannot confirm the d side independently.
+  The one-way change lets two signs have the same reading and does not establish a merger. [inference]
+  Within Linear A, among 391 whole spellings of at least three signs including signs without
+  agreed values, the only pair differing solely by a d sign against a t sign is DI-RI-NA
+  beside TA-RI-NA. Including shorter words adds KA-DI beside KA-TI, the only pair with the
+  same conventional vowel. Of 120 vowel assignments, 100 give at least one such pair.
+  [verified] [d-series count](../../computed/d-series.yml)
+  These comparisons give no independent reason to change [DI](../sign/ab-07.yml) to TI. [inference]
+  How far DE, DI and DU carry over remains [open]. DO has no eligible example. [verified] [d-series count](../../computed/d-series.yml)
 properties:
   kind: sound-value
   standing: "[inference]"
 links:
+  - target: ../sign/ab-07.yml
+    relationship: assigns-value-to
+    claim_tag: open
+  - target: ../sign/ab-45.yml
+    relationship: assigns-value-to
+    claim_tag: open
   - target: ../sign/ab-81.yml
     relationship: assigns-value-to
   - target: ../sign/ab-02.yml
