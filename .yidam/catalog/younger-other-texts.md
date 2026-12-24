@@ -31,7 +31,9 @@ The Wayback Machine capture of 3 November 2023, as HTML. The entries for PK Za 1
 TL Za 1 were read first. On 22 December 2026 the entries for the other texts in Younger's
 libation-formula table were read: AP Za 1 and 2, IO Za 2 to 16 and IO Zb 10, KN Za 10, KO Za 1,
 MA Zb 8, PK Za 4, 8, 12, 14, 15, 17 and 18, PL Zf 1, POR Zc 1, PR Za 1, PS Za 2, SY Za 1 to 12,
-VRY Za 1 and ZA Zb 3. The rest was searched and not read through.
+VRY Za 1 and ZA Zb 3. On 24 December 2026 the page was searched for KU-RO, and the entries for
+ZA 15 and PH(?) 31, the two tablets that have it, were read. The rest was searched and not read
+through.
 
 ## What it establishes
 
@@ -60,6 +62,8 @@ read for all 26 texts here that come from this page, and the marks were put back
 The entry for PS Za 2 is cut about in the capture's markup, so the first line of that text
 reads only as "]-RE-I-KE" after a gap. The entry for SY Za 4 prints its date as "IIIB-LM IA",
 with the "MM" missing.
+The entries for ZA 1 and ZA 17 print no KU-RO, though Younger's introduction lists both, ZA 1
+with a question mark, among the tablets where the word is secure.
 
 ## Access constraints
 

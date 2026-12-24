@@ -28,7 +28,11 @@ reference, its findspot and Younger's notes. The page says it was last updated o
 ## What was read
 
 The Wayback Machine capture of 8 December 2023, as HTML. The entries for HT 13 and HT 122 and
-the site introduction were read. The rest was searched and not read through.
+the site introduction were read first. On 24 December 2026 every table on the page was searched
+for KU-RO, and the entries for the tablets that have it were read, with Younger's marks for
+doubt and breakage: HT 9, 11, 25, 27+48, 39, 40+76, 46, 67, 74, 85, 88, 89, 94, 100, 102, 104,
+109, 110, 116, 117, 118, 119, 123+124, 127, 130 and 131. The rest was searched and not read
+through.
 
 ## What it establishes
 
