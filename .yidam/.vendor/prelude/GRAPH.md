@@ -104,7 +104,7 @@ against it:
 | `undeclared-property` | a property the class never declared | yes |
 | `property-type` | a value contradicting the declared `type` | yes |
 | `unlicensed-edge` | a relationship the class does not declare | only under `edge_policy: exhaustive` |
-| `edge-key-undeclared` | an edge key beyond `target`, `relationship`, `note`, `claim_tag` and `source`, which no tool reads | no |
+| `edge-key-undeclared` | an edge key beyond `target`, `relationship`, `note`, `claim_tag` and `source` that no class declares under `qualifiers:` | no |
 | `edge-target-class` | an edge resolving to a node of the wrong class | yes |
 | `interval-overlap` | more instances holding one target at once than it seats, or an end before its start | only where the class declares `interval:` |
 | `interval-gap` | a span inside a finished line of holders that fewer hold than it seats | no, and only on a target marking its line finished |
@@ -119,6 +119,8 @@ against it:
 | `edge-target-not-a-string` | an edge `target:` that is a number, a boolean, a list or a mapping, which names no class | yes |
 | `edge-cardinality-exceeded` | an instance reaching multiple nodes through a `one` or `zero-or-one` edge | yes |
 | `edge-cardinality-unmet` | an instance reaching no node through a `one` or `one-or-more` edge | no |
+| `edge-qualifier-invalid` | an edge `qualifiers:` entry that is not a `name` and a closed list of string `values`, or two ends listing different values | yes |
+| `edge-qualifier-value` | a link's qualifier holding a value outside its declared `values` | yes |
 | `edge-cycle` | nodes reaching one another through an edge declared `acyclic: true` | yes |
 
 A standing in an undeclared property is counted by nothing. `claim-property-undeclared` never
@@ -782,7 +784,9 @@ What it may never do follows from the same rule: **no `establish`** (authoring a
 `resolve`**. Linking two nodes asserts a relationship; retagging asserts a standing; splitting
 asserts two nodes and a partition of claims. None of those is in any finding.
 
-**Nothing merges itself.** The branch is reviewed as commits and rejected by deleting it. See
+**Nothing merges itself.** `yidam propose list` shows every open draft, and `yidam propose accept`
+takes the ones a person names. Deleting the branch rejects the rest, but the next `HEAD` drafts
+them again unless a decision record names them under `declines:`. See
 [RFC-0020](https://github.com/goedelsoup/yidam/blob/main/docs/rfcs/0020-proposal-surface.md)
 for the argument. [why](GRAPH.evidence.md#a-tool-writes-four-verbs)
 

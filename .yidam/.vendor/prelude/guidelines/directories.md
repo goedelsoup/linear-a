@@ -438,7 +438,7 @@ postinstall hook as a warning and exits 0 regardless, so run `mise run tonpa-ins
 own and read its exit code. [why](directories.evidence.md#tonpa-install-exits-quietly)
 
 **Reading a dependency needs no network, and the light build can do it.** The `tonpa` feature
-buys resolving, fetching and locking. `query --across`, `neighbors` and `get_node` read a
+buys resolving, fetching and locking. `query --across`, `retrieve` and `get_node` read a
 corpus already on disk, and a path dependency is never on disk under `.yidam/tonpa/` at all —
 its declaration is the only record it exists.
 
@@ -513,8 +513,8 @@ sangha for subsequent choices. Decision files are permanent records — they are
 a decision is superseded; the new one names the prior one by `id` in `supersedes:`.
 
 A record of reading the ontology is marked `reviews: ontology`, whether or not a class changed.
-A class change put to a person and refused is named under `declines:`, as `class:` with `edge:`,
-`values:` or `edge_policy:`, and `yidam propose` does not draft it again.
+A draft a person refused is named under `declines:`, as `node:` with `finding:`, or `class:` with
+`edge:`, `values:` or `edge_policy:`, and `yidam propose` does not draft it again.
 
 ---
 

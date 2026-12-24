@@ -42,7 +42,7 @@ _.path = [".yidam/bin"]
 
 [tools]
 # <!-- YIDAM:TOOLS --> written by yidam-vendor-update from .yidam.toml — do not edit
-"github:goedelsoup/yidam" = { version = "0.34.0", version_prefix = "cli/v" }
+"github:goedelsoup/yidam" = { version = "0.35.0", version_prefix = "cli/v" }
 # <!-- /YIDAM:TOOLS -->
 #
 # The block above is the one part of this file yidam owns. `mise run
