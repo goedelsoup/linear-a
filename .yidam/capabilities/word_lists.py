@@ -163,6 +163,8 @@ def write(path, header, report):
             else:
                 yield f"{pad}{key}: {json.dumps(v, ensure_ascii=False)}"
 
+    # `yidam run` collects what is under $YIDAM_OUT; run by hand, the report lands in place.
+    path = os.path.join(os.environ.get("YIDAM_OUT", "."), path)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         f.write("".join(f"# {line}\n" for line in header) + "\n".join(emit(report, 0)) + "\n")
