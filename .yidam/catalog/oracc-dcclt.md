@@ -9,6 +9,9 @@ location:
   - kind: url
     value: https://oracc.museum.upenn.edu/json/dcclt.zip
     description: the project's open data, rebuilt from time to time
+  - kind: url
+    value: http://build-oracc.museum.upenn.edu/json/dcclt.zip
+    description: the same file on the project's build server
 ---
 
 # Digital Corpus of Cuneiform Lexical Texts
