@@ -49,6 +49,12 @@ enclitic conjunction of the shape -tV. Punctuation shows that the final -me of t
 word is a suffix, so it cannot be compared to Lycian hrmmâ. "Altar" makes no sense on the
 earlier seals from graves. She offers no parallels for the names she supposes.
 
+Pages 227 to 228 and 249 to 254 were read for the DI-KI words on 24 December 2026. Woudhuizen
+gives the Semitic reading that Best proposed in 1981. It divides a-di from ki-te-te, "my hand has
+offered", and takes du-pu2 as "tablet", with re as a separate word, "to". On IO Za 2 ki-tu is
+explained as another form of the same verb. On PK Za 8 the second sign is read NA and the verb
+kept. Note 7 on page 253 rejects Valério 2007 on "master" and observes that it ignores Best.
+
 ## What it does not establish
 
 That either reading is right. The reports of Platon and Palmer are one sentence each, and

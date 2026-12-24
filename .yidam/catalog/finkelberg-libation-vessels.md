@@ -43,6 +43,10 @@ Haghia Triada tablets aside as lists and works on the libation vessels.
   chain of short elements. She matches the chain to the string of particles that opens an
   Anatolian sentence. The sign A 301 is taken as the conjunction "and/but", then -wa-, the
   reflexive -ti-, and the pronouns -nu and -ja.
+- **The DI-KI words** (pages 57 to 58), read again on 24 December 2026. Finkelberg divides them as jadi- or
+  adi- and -kitu or -kitete, takes the first part as a verb, "makes", and calls the whole an
+  additional formula that can hardly hold a proper name, since it recurs. Note 35
+  reports that GORILA's editors later put the NA of PK Za 8 down to the engraver's error for DI.
 - **Verbs** are found in disika (IO Za 6), first person past, and in tanuati (KN Za 10),
   uqeti (PL Zf 1) and adi or jadi "makes", third person in -ti or -di.
 - **The recurring word** follows the verb in four texts and is taken as its direct object, a

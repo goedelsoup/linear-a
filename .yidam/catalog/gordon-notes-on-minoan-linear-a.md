@@ -48,6 +48,11 @@ It also establishes his stated method and its limits. He takes the Linear B valu
 be read as three different Semitic words, and that "etymology without contextual support
 is of scant value".
 
+Two remarks bear on Dikte, read again on 24 December 2026. Note 14a says that di-ka-t(u?) on HT 52
+"quite possibly" refers to Cretan Dicte or Dictos. The addenda on page 129 report Peruzzi's note
+that Pugliese Carratelli identifies di-ki-te, on two Palaikastro texts, with Dicte. Gordon had
+heard of that article and not seen it.
+
 The editorial note establishes how the journal presented it: as the deciphering of
 Linear A.
 
