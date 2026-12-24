@@ -116,6 +116,9 @@ description: |
   explanation passes, so RE and RU stay [open].
   Signs in no matched word keep the uncertainty they had, and so does every phonetic reading
   that needs them. [inference]
+  The figures come from the calculator `shared-words`, whose report is
+  [shared-words.yml](../../computed/shared-words.yml). `yidam run shared-words` repeats it.
+  [verified]
   The standing moves from open to inference for the set of values as a whole. It is not a
   grade for any single sign. [inference]
 properties:

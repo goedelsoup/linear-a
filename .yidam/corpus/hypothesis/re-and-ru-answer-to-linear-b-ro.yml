@@ -39,6 +39,9 @@ description: |
   one r sign at the end, such as SI-DA-RE and SI-DA-RO, where chance gives five. [inference]
   An attempt to test the pattern on words left out of the count found nothing to test. They are
   words with a sign whose value is not agreed, and only one ends in RE or RU. [inference]
+  The figures come from the calculator `re-ru-endings`, whose report is
+  [re-ru-endings.yml](../../computed/re-ru-endings.yml). `yidam run re-ru-endings` repeats it.
+  [verified]
   Whether the pattern is real, and what makes it if it is, is [open]. New Linear A words in
   -RE and -RU would be the fairest test, since the pattern was not drawn from them. [inference]
 properties:
