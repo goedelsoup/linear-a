@@ -1,0 +1,9 @@
+format_version: 1
+phase: whole-word-order
+type: Assessment
+input:
+  commit: 054008157d7741f63f56a23d9bbf164a74916806
+  manifest_sha256: bb2b11d118f58fca8d84049ef0866240c463fd4b18edee29386b9f5c429c96f0
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2
