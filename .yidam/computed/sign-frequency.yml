@@ -1,0 +1,58 @@
+# Sign counts across attested sign-sequence nodes, by position. Written by `yidam run sign-frequency`.
+# Reflects only the curated nodes in .yidam/corpus/sign-sequence/*.yml, not the full Linear A corpus.
+# The rules are in .yidam/capabilities/sign-frequency.py and sign_sequences.py.
+summary:
+  sequences: 33
+  total_tokens: 118
+  distinct_signs: 36
+  signs_in_inventory: 28
+  signs_missing_from_inventory: 8
+  lengths: {len_2: 2, len_3: 17, len_4: 8, len_5: 5, len_6: 1}
+missing_from_sign_inventory:
+  - "*301"
+  - "DU"
+  - "ME"
+  - "PU2"
+  - "SI"
+  - "TU"
+  - "U"
+  - "WA"
+unused_inventory_signs:
+  - "VINa"
+by_sign:
+  "*301": {initial: 0, medial: 1, final: 0, total: 1, in_inventory: false}
+  A: {initial: 8, medial: 0, final: 0, total: 8, in_inventory: true}
+  DA: {initial: 2, medial: 2, final: 0, total: 4, in_inventory: true}
+  DE: {initial: 0, medial: 1, final: 0, total: 1, in_inventory: true}
+  DI: {initial: 1, medial: 3, final: 0, total: 4, in_inventory: true}
+  DU: {initial: 1, medial: 0, final: 0, total: 1, in_inventory: false}
+  I: {initial: 4, medial: 4, final: 0, total: 8, in_inventory: true}
+  JA: {initial: 3, medial: 3, final: 3, total: 9, in_inventory: true}
+  KA: {initial: 1, medial: 1, final: 1, total: 3, in_inventory: true}
+  KI: {initial: 2, medial: 4, final: 0, total: 6, in_inventory: true}
+  KU: {initial: 1, medial: 1, final: 0, total: 2, in_inventory: true}
+  MA: {initial: 0, medial: 2, final: 1, total: 3, in_inventory: true}
+  ME: {initial: 0, medial: 0, final: 2, total: 2, in_inventory: false}
+  NA: {initial: 0, medial: 4, final: 0, total: 4, in_inventory: true}
+  NE: {initial: 0, medial: 0, final: 1, total: 1, in_inventory: true}
+  PA: {initial: 3, medial: 0, final: 0, total: 3, in_inventory: true}
+  PI: {initial: 0, medial: 2, final: 0, total: 2, in_inventory: true}
+  PO: {initial: 1, medial: 0, final: 0, total: 1, in_inventory: true}
+  PU2: {initial: 0, medial: 1, final: 0, total: 1, in_inventory: false}
+  QA: {initial: 1, medial: 1, final: 0, total: 2, in_inventory: true}
+  RA: {initial: 0, medial: 4, final: 0, total: 4, in_inventory: true}
+  RE: {initial: 0, medial: 0, final: 5, total: 5, in_inventory: true}
+  RI: {initial: 0, medial: 1, final: 0, total: 1, in_inventory: true}
+  RO: {initial: 0, medial: 1, final: 4, total: 5, in_inventory: true}
+  RU: {initial: 0, medial: 1, final: 4, total: 5, in_inventory: true}
+  SA: {initial: 0, medial: 5, final: 0, total: 5, in_inventory: true}
+  SE: {initial: 1, medial: 0, final: 0, total: 1, in_inventory: true}
+  SI: {initial: 1, medial: 0, final: 1, total: 2, in_inventory: false}
+  SU: {initial: 1, medial: 0, final: 0, total: 1, in_inventory: true}
+  TA: {initial: 0, medial: 3, final: 2, total: 5, in_inventory: true}
+  TE: {initial: 1, medial: 2, final: 7, total: 10, in_inventory: true}
+  TI: {initial: 0, medial: 2, final: 0, total: 2, in_inventory: true}
+  TO: {initial: 0, medial: 2, final: 1, total: 3, in_inventory: true}
+  TU: {initial: 0, medial: 0, final: 1, total: 1, in_inventory: false}
+  U: {initial: 1, medial: 0, final: 0, total: 1, in_inventory: false}
+  WA: {initial: 0, medial: 1, final: 0, total: 1, in_inventory: false}
