@@ -1,0 +1,25 @@
+class: inscription
+label: IO Za 4
+description: |
+  A libation table of serpentine, Heraklion Museum 3779, published in GORILA V, pages 22 to 23.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Only *301 and a doubtful WA survive. Younger restores A-TA-I-*301-WA-JA. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  siglum: IO Za 4
+  condition: fragmentary
+  content: "]*301-WA?[. [verified]"
+links:
+  - target: ../site/iouktas.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/libation-table.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/a-ta-i-301-wa-ja.yml
+    relationship: attests
+    preservation: part-lost
+    claim_tag: inference
+  - target: ../inscription.ont.yml
+    relationship: instance-of

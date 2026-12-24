@@ -1,0 +1,29 @@
+class: inscription
+label: IO Zb 10
+description: |
+  A square libation table of terracotta from terrace III, Heraklion Museum 22037, published in
+  GORILA V, pages 34 to 35. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It reads A-SA-SA-RA-ME after a break, and Younger marks none after it. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  So the text ends with the word. The break before it leaves open whether the word stood alone.
+  [inference]
+properties:
+  siglum: IO Zb 10
+  period: MM III-LM I
+  condition: fragmentary
+  content: "]A-SA-SA-RA-ME. [verified]"
+links:
+  - target: ../site/iouktas.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/libation-table.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/a-sa-sa-ra-me.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

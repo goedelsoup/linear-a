@@ -1,0 +1,25 @@
+class: inscription
+label: AR Zf 2
+description: |
+  A silver axe, Heraklion Museum 626, published in GORILA IV, page 143. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It reads I-DA-MA-TE and then breaks off. It is in another hand from AR Zf 1. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  siglum: AR Zf 2
+  condition: fragmentary
+  content: "I-DA-MA-TE[. [verified]"
+links:
+  - target: ../site/arkalokhori.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/axe.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/i-da-ma-te.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

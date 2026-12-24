@@ -1,0 +1,26 @@
+class: inscription
+label: IO Za 8
+description: |
+  A circular libation table of serpentine from terrace III, Heraklion Museum 3783, published in
+  GORILA V, pages 30 to 31. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It reads A-NA-TI-*301-WA-JA between two breaks. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger's older table gives the word a heading of its own, apart from the opening words with
+  I-*301. [verified] [Younger, religious texts](../../catalog/younger-religious-texts.md)
+  It ends as the opening word does and has TI where that word has I. Whether it is the same word
+  is [open].
+properties:
+  siglum: IO Za 8
+  period: MM III-LM I
+  condition: fragmentary
+  content: "] A-NA-TI-*301-WA-JA [. [verified]"
+links:
+  - target: ../site/iouktas.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/libation-table.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

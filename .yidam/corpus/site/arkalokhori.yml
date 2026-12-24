@@ -1,0 +1,10 @@
+class: site
+label: Arkalokhori
+description: |
+  Younger lists two inscribed axes under Arkalokhori, one of gold and one of silver, AR Zf 1
+  and AR Zf 2. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  site_code: AR
+links:
+  - target: ../site.ont.yml
+    relationship: instance-of

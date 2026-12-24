@@ -1,0 +1,32 @@
+class: inscription
+label: PK Za 27
+description: |
+  A broken libation table, a surface find from Petsophas, published by Knappett and others in 2017.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It reads JA-SA-SA-RA-ME and then U-NA-KA before a break. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger's older table does not list it. The libation word is whole here, and the start of
+  U-NA-KA-NA-SI follows it directly. [inference]
+properties:
+  siglum: PK Za 27
+  condition: fragmentary
+  content: "] • JA-SA-SA-RA-ME • U?-NA-KA-[. [verified]"
+links:
+  - target: ../site/petsofas.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/libation-table.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/ja-sa-sa-ra-me.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/u-na-ka-na-si.yml
+    relationship: attests
+    preservation: part-lost
+    claim_tag: inference
+  - target: ../inscription.ont.yml
+    relationship: instance-of

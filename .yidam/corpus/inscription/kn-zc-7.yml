@@ -1,0 +1,26 @@
+class: inscription
+label: KN Zc 7
+description: |
+  A short conical cup from the Basement of the Monolithic Pillars, Heraklion Museum 2629, published
+  in GORILA IV, pages 122 to 125. The text is painted inside it in half circles. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger's older table sets its words in the columns of the libation formula. [verified] [Younger, religious texts](../../catalog/younger-religious-texts.md)
+  On the later page he calls them muddled versions of formula words: A-KA-NU-ZA-TI of
+  U-NA-RU-KA-NA-TI, DU-RA-RE of DU-PU2-RE and JA-SA-RA-A-NA-NE of JA-SA-SA-RA. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  None of the words is spelled as in the formula, so this text is not counted as one that
+  has it. [inference]
+properties:
+  siglum: KN Zc 7
+  period: MM III?
+  condition: fragmentary
+  content: "A-KA-NU-ZA?-TI • DU-RA-RE • A-ZU?-RA • JA-SA?-RA?-A-NA-NE • WI-PI-[.]. [verified]"
+links:
+  - target: ../site/knossos.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/cup.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

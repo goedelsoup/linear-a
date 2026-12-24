@@ -1,0 +1,27 @@
+class: inscription
+label: MA Zb 8
+description: |
+  A sherd from Bastion E at Malia, published in GORILA IV, page 89. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It reads JA-SA before a break. Younger does not exclude JA-DA. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger's older table lists it with the JA-SA-SA-RA words. [verified] [Younger, religious texts](../../catalog/younger-religious-texts.md)
+  Two signs are too few to show which word this is. [inference]
+properties:
+  siglum: MA Zb 8
+  period: MM III-LM IA
+  condition: fragmentary
+  content: "JA-SA[. [verified]"
+links:
+  - target: ../site/malia.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/sherd.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/ja-sa-sa-ra-me.yml
+    relationship: attests
+    preservation: part-lost
+    claim_tag: open
+  - target: ../inscription.ont.yml
+    relationship: instance-of

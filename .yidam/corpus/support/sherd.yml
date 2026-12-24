@@ -1,0 +1,10 @@
+class: support
+label: Sherd
+description: |
+  A broken piece of a clay vessel whose shape is not given. MA Zb 8 is one. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  material: clay
+  function: "Unknown, since the shape of the vessel is not given. [open]"
+links:
+  - target: ../support.ont.yml
+    relationship: instance-of

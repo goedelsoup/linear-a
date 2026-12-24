@@ -1,0 +1,10 @@
+class: support
+label: Axe
+description: |
+  An axe of precious metal. AR Zf 1 is one of gold and AR Zf 2 one of silver. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  material: metal
+  function: "Younger calls the gold axe votive. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)"
+links:
+  - target: ../support.ont.yml
+    relationship: instance-of
