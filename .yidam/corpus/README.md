@@ -26,9 +26,9 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [libation-word-is-a-divine-name.yml](hypothesis/libation-word-is-a-divine-name.yml) | hypothesis | A-SA-SA-RA-ME names a goddess | 11 | 35v / 27i / 2o | — | 187 |
 | [libation-word-is-a-verb.yml](hypothesis/libation-word-is-a-verb.yml) | hypothesis | The libation word is an Akkadian verb, "sets aright" | 9 | 9v / 9i / 2o | — | 66 |
 | [libation-word-is-the-offering.yml](hypothesis/libation-word-is-the-offering.yml) | hypothesis | JA-SA-SA-RA-ME names the thing dedicated | 20 | 34v / 26i / 2o | — | 196 |
-| [linear-b-values-carry-over.yml](hypothesis/linear-b-values-carry-over.yml) | hypothesis | Linear B sound values carry over to Linear A | 32 | 18v / 25i / 2o | 0v / 10i / 0o | 201 |
+| [linear-b-values-carry-over.yml](hypothesis/linear-b-values-carry-over.yml) | hypothesis | Linear B sound values carry over to Linear A | 32 | 18v / 25i / 2o | 0v / 10i / 0o | 202 |
 | [po-to-ku-ro-grand-total.yml](hypothesis/po-to-ku-ro-grand-total.yml) | hypothesis | PO-TO-KU-RO means "grand total" | 5 | 8v / 6i / 0o | 0v / 1i / 0o | 45 |
-| [re-and-ru-answer-to-linear-b-ro.yml](hypothesis/re-and-ru-answer-to-linear-b-ro.yml) | hypothesis | Linear A words in -RE and -RU answer to Linear B words in -ro | 25 | 4v / 12i / 2o | 0v / 0i / 24o | 124 |
+| [re-and-ru-answer-to-linear-b-ro.yml](hypothesis/re-and-ru-answer-to-linear-b-ro.yml) | hypothesis | Linear A words in -RE and -RU answer to Linear B words in -ro | 25 | 4v / 12i / 2o | 0v / 0i / 24o | 125 |
 | [ap-za-2.yml](inscription/ap-za-2.yml) | inscription | AP Za 2 | 4 | 4v / 1i / 0o | 3v / 0i / 0o | 31 |
 | [cr-zg-4.yml](inscription/cr-zg-4.yml) | inscription | CR Zg 4 | 3 | 3v / 0i / 1o | 2v / 0i / 0o | 24 |
 | [ht-1.yml](inscription/ht-1.yml) | inscription | HT 1 | 5 | 4v / 1i / 0o | 4v / 0i / 0o | 38 |
