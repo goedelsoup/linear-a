@@ -1,0 +1,9 @@
+format_version: 1
+phase: sound-values
+type: Assessment
+input:
+  commit: 5b7326b16b4b7b81f766f17f2656f79e7712eb18
+  manifest_sha256: 91baf8e30c1a2af9dcb29003aece8192db301437ab5715624b5a8eb9bf102a29
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2

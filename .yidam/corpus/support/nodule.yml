@@ -1,0 +1,13 @@
+class: support
+label: Nodule
+description: |
+  A lump of clay, in Younger's list a single-hole hanging nodule or a nodulus, marked with the
+  letters Wa. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  PH Wa 32 is one, with one word on it.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  material: clay
+  function: "Taken to have hung from a cord as a label or receipt, from the hole Younger describes. [inference]"
+links:
+  - target: ../support.ont.yml
+    relationship: instance-of

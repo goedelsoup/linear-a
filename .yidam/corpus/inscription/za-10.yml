@@ -1,0 +1,29 @@
+class: inscription
+label: ZA 10
+description: |
+  A clay page tablet from room XXVIII of the palace at Zakros, in an LM IB context, Heraklion
+  Museum 1621, published in GORILA III, pages 168 to 171.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It lists names with small numbers, and wine on side b. DA-I-PI-TA has 1.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  siglum: ZA 10
+  period: LM IB
+  condition: fragmentary
+  content: "TA-NA-TE 2; PA+[.] 1; A-KU-MI-NA 1; A-TA-NA-TE 1; A-MI-DA-U 1; A-DU-KU-MI-NA 1; DA-I-PI-TA 1; DU-RE-ZA-SE 2? // WA-*362 2; DU-RE-ZA-SE VINb 5; U-*49 6; MA-ZA 5; MA-KI-DE-TE 5; SA-MA 5; A-DE 4; A-MI-TA 3; RA2-RO-RE 2; PA-JA-RE 1; KA-KU-NE-TE 1/2?; TA 2; DU 1?[ [verified]"
+links:
+  - target: ../site/zakros.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/da-i-pi-ta.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

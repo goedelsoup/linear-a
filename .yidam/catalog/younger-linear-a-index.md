@@ -30,7 +30,8 @@ the libation formula, grammar, numerals and layout. The page says it was last up
 
 The Wayback Machine capture of 22 December 2023, as HTML. Sections 8 (decipherments),
 9 (language), 10b (transaction words) and 12 (the libation formula) were read, and the
-opening of 7a (chronology). The list of epigraphical conventions was read on 24 December 2026.
+opening of 7a (chronology). The list of epigraphical conventions was read on 24 December 2026, and with it the
+two lists of words shared with Linear B: those spelled the same and those that are very similar.
 
 ## What it establishes
 
@@ -42,6 +43,10 @@ those is reported at second hand here.
 The marks used across his pages. An underlined sign is one whose reading is doubtful. A square
 bracket marks where the text is broken off, and double square brackets hold an erased sign that
 can still be read.
+
+The words of three or more signs that are spelled the same in both scripts. The list, with its
+Linear B references, is credited to Godart 1984 with one addition: A-TI-KA, DA-I-PI-TA, I-JA-TE,
+I-TA-JA, KI-DA-RO, PA-I-TO, SE-TO-I-JA and SU-KI-RI-TA, a doubtful A-RA-KO, and the added PA-RA-NE.
 
 ## What it does not establish
 

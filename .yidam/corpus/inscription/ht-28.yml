@@ -1,0 +1,29 @@
+class: inscription
+label: HT 28
+description: |
+  A clay page tablet from room 72 of the Villa at Haghia Triada, Heraklion Museum 51, published in
+  GORILA I, pages 52 to 53. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  It lists grain, oil, figs, wine and other goods on both faces. I-TA-JA has 10 of oil with the
+  added sign DI. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Capital letters after a number are fraction signs left unconverted. [inference]
+properties:
+  siglum: HT 28
+  period: LM IB
+  condition: complete
+  content: "A-SI-JA-KA; JA-QIf GRA+QE (*578) 5; OLE+U 2; OLE+KI 1/2; OLE+MI 1; OLE?+TU? L2; SA-RA2 OLE+DI 1; FIC 2; VINa 3; VIR+KA VINa 6; A-RU-DA-RA GRA 5; *304 2; OLE+DI 3; I-TA-JA OLE?+DI 10 // A-SI-JA-KA U-MI-NA-SI; SA-RA2 GRA 20; OLE+DI 5; FIC 2; VINa? 4?; PU-RA2 FIC 6; JA-QIf VINa 6; WI-DI-NA? OLE+DI 3; VINa 3; 1/4? [verified]"
+links:
+  - target: ../site/haghia-triada.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../sign-sequence/i-ta-ja.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

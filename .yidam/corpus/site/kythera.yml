@@ -1,0 +1,11 @@
+class: site
+label: Kythera
+description: |
+  Younger lists the texts with the prefix KY under Kythera. KY Za 2 comes from the peak sanctuary
+  of Ayios Georgios. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  site_code: KY
+  setting: peak sanctuary
+links:
+  - target: ../site.ont.yml
+    relationship: instance-of

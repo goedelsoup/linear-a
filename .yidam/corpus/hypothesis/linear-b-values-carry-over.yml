@@ -29,8 +29,7 @@ description: |
   That exception presupposes the language is Semitic, so it cannot count as independent
   evidence about the values. [inference]
   That leaves most signs outside both lists, KU, PO and TO among them. How far the proposal
-  holds for those is [open]; every phonetic reading of a Linear A word inherits that
-  uncertainty. [inference]
+  holds for each of those is [open].
   Chadwick in 1959 states the assumption and puts a size on its risk. Linear B derives from
   Linear A or a close relative, not by direct descent, so values of signs that match in
   form are probably similar. He compares the Latin and Greek alphabets, where fifteen
@@ -65,9 +64,61 @@ description: |
   system that stands or falls together. [verified] [Gordon 1958](../../catalog/gordon-correspondence-1958.md)
   That method is what Pope's objection is aimed at. Without a fixed set of values there is
   nothing a single reading can be checked against. [inference]
+  The proposal was tested on 24 December 2026 by counting the words both scripts spell alike.
+  If the values were wrong, a Linear A word turned into Linear B signs would match a Linear B
+  word only by accident. [inference]
+  The rules were fixed before counting. Only whole words of three or more signs were used, and
+  only those written wholly in signs with a Linear B value. Each different word counts once.
+  That gave 343 Linear A words and 3,228 Linear B words. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  [Younger, other texts](../../catalog/younger-other-texts.md) [pyaegean](../../catalog/pyaegean-linear-a-inscriptions.md) [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  Eleven words match exactly: A-RO-TE, A-TI-KA, DA-I-PI-TA, DA-MA-TE, I-JA-TE, I-TA-JA,
+  KI-DA-RO, PA-I-TO, PA-RA-NE, SE-TO-I-JA and SU-KI-RI-TA. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  [Younger, other texts](../../catalog/younger-other-texts.md) [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  Nine of them are on Younger's list of words spelled the same, and were found without using
+  it. The list's only other undoubted word, SU-KI-RI-TE-I-JA, is not whole in this file of
+  Linear B. A-RO-TE and DA-MA-TE are not on the list. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  Chance gives far fewer. When the values are traded at random among signs of similar
+  frequency, the mean is 1.3 matches and the most in 10,000 trials is 8. When the signs are
+  dealt out again among the Linear A words, first signs with first, middle with middle and last
+  with last, the mean is 2.4 and one trial in 10,000 reaches 11. [inference]
+  Leaving out every doubtful sign gives 9 matches against a mean of 1.9. Leaving out the
+  three place names PA-I-TO, SE-TO-I-JA and SU-KI-RI-TA gives 8 against 2.4, which chance
+  reaches in about one trial in 300. [inference]
+  The checks without place names, by site and sign by sign were added after the main count was
+  known, so they carry less weight than it does. [inference]
+  So the values as a set carry over better than chance can explain, and that no longer rests
+  on likeness of shape alone. [inference]
+  The support has limits. About two of the eleven matches should be accidents, and the test
+  does not say which. I-JA-TE, a Greek word in Linear B, is a likely one. [inference]
+  Apart from the three place names, every matched word occurs whole only once in Linear B, and
+  eight of the eleven are at Knossos. Against Linear B words from other sites alone the
+  count is 3 where 1.2 is expected, which chance could give. [inference]
+  Two-sign words show nothing. They match 14 times where redealing the signs gives about 15, so a short
+  word such as KU-RO or KI-RO cannot be tested this way. [inference]
+  Sign by sign the result is thinner. Each value was compared with all 72 others for the
+  same sign. Seven signs fit best with their own value: A, I, JA, PA, TA, TE and TO. Chance
+  gives fewer than one such sign. [inference]
+  Only A, I, TA and TE keep that place when doubtful signs are left out, each on two or three
+  words. TO loses all its support, because both its matches are doubtful readings that may
+  have been made to agree with the Linear B place names. [inference]
+  TE and A are only possible on Godart's list, and do better here than most of the values he
+  calls certain. [inference]
+  KU and PO are in no matched word, so the test does not support or weaken them. KU occurs in
+  36 of the words tested. [inference]
+  Many signs do no better with their own value than with some other, mostly by a match or
+  two, which is too little to weigh. RE and RU stand out. RE makes no exact match, and would
+  make 4 if it were read as ro. RU makes none, and would make 5. [inference]
+  The same pattern shows in words that differ only in their last vowel, such as DI-DE-RU
+  beside di-de-ro. There are 21 where chance gives 11. [inference]
+  Either Linear B gave Cretan names an ending in -o, or RE and RU did not sound as their
+  Linear B counterparts did. Which it is, is [open].
+  Signs in no matched word keep the uncertainty they had, and so does every phonetic reading
+  that needs them. [inference]
+  The standing moves from open to inference for the set of values as a whole. It is not a
+  grade for any single sign. [inference]
 properties:
   kind: sound-value
-  standing: "[open]"
+  standing: "[inference]"
 links:
   - target: ../sign/ab-81.yml
     relationship: assigns-value-to
@@ -81,5 +132,65 @@ links:
     relationship: assigns-value-to
   - target: ../sign/ab-57.yml
     relationship: assigns-value-to
+  - target: ../sign/ab-01.yml
+    relationship: assigns-value-to
+  - target: ../sign/ab-03.yml
+    relationship: assigns-value-to
+  - target: ../sign/ab-04.yml
+    relationship: assigns-value-to
+  - target: ../sign/ab-09.yml
+    relationship: assigns-value-to
+  - target: ../sign/ab-24.yml
+    relationship: assigns-value-to
+  - target: ../sign/ab-28.yml
+    relationship: assigns-value-to
+  - target: ../sign/ab-37.yml
+    relationship: assigns-value-to
+  - target: ../sign/ab-39.yml
+    relationship: assigns-value-to
+  - target: ../sign/ab-53.yml
+    relationship: assigns-value-to
+  - target: ../sign/ab-58.yml
+    relationship: assigns-value-to
+  - target: ../sign/ab-59.yml
+    relationship: assigns-value-to
+  - target: ../sign/ab-60.yml
+    relationship: assigns-value-to
+  - target: ../sign/ab-67.yml
+    relationship: assigns-value-to
+  - target: ../sign/ab-77.yml
+    relationship: assigns-value-to
+  - target: ../sign/ab-80.yml
+    relationship: assigns-value-to
+  - target: ../inscription/ht-28.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-115.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-117.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/za-8.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/za-10.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/za-wc-2.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ph-wa-32.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ph-zb-4.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ky-za-2.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/cr-zg-4.yml
+    relationship: rests-on
+    claim_tag: inference
   - target: ../hypothesis.ont.yml
     relationship: instance-of

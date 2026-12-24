@@ -1,0 +1,27 @@
+class: sign-sequence
+label: A-RO-TE
+description: |
+  A word of three signs that is spelled the same, sign for sign, in Linear B.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  It is read on one stone seal, CR Zg 4, from an impression.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  In Linear B it occurs whole once, on PY La 622, before the number 5.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+properties:
+  transliteration: A-RO-TE
+  sign_count: 3
+links:
+  - target: ../sign/ab-08.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-02.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-04.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

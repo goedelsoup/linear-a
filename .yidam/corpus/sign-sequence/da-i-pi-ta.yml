@@ -1,0 +1,32 @@
+class: sign-sequence
+label: DA-I-PI-TA
+description: |
+  A word of four signs that is spelled the same, sign for sign, in Linear B.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  It is an entry in two lists at Zakros, ZA 8 and ZA 10.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  In Linear B it occurs whole once, on KN Bk 799, next to ke-do-si-ja.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+properties:
+  transliteration: DA-I-PI-TA
+  sign_count: 4
+  register: administrative
+links:
+  - target: ../sign/ab-01.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-28.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-39.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-59.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

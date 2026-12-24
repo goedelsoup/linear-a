@@ -1,0 +1,20 @@
+class: sign
+label: AB 24
+description: |
+  Linear B sign *24 has the value ne.
+  [verified] [Wikipedia, Linear B](../../catalog/wikipedia-linear-b.md)
+  The Linear A sign is transliterated NE on the strength of its likeness to that sign, the
+  convention Younger describes for his whole transcription.
+  [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  SigLA lists it as AB24/ne. [verified] [SigLA, sign list](../../catalog/sigla-sign-list.md)
+  NE is on neither of the lists Younger reports from Godart 1984.
+  [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  How close the Linear A sound was to the Linear B one is [open].
+properties:
+  designation: AB 24
+  series: AB
+  kind: syllabogram
+  conventional_value: NE
+links:
+  - target: ../sign.ont.yml
+    relationship: instance-of

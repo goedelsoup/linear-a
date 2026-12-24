@@ -1,0 +1,28 @@
+class: sign-sequence
+label: A-TI-KA
+description: |
+  A word of three signs that is spelled the same, sign for sign, in Linear B.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  It opens the text of one roundel, ZA Wc 2.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  In Linear B it occurs whole once, on KN V 831, in a list with 1 after each entry.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+properties:
+  transliteration: A-TI-KA
+  sign_count: 3
+  register: administrative
+links:
+  - target: ../sign/ab-08.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-37.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-77.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

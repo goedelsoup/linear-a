@@ -1,0 +1,29 @@
+class: sign-sequence
+label: I-TA-JA
+description: |
+  A word of three signs that is spelled the same, sign for sign, in Linear B.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  It is an entry in one list, HT 28, before an amount of oil.
+  [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  In Linear B it occurs whole once, on KN Ap 769, before a woman sign and 1.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  So it is a woman's name there. [inference]
+properties:
+  transliteration: I-TA-JA
+  sign_count: 3
+  register: administrative
+links:
+  - target: ../sign/ab-28.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-59.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-57.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

@@ -1,0 +1,34 @@
+class: sign-sequence
+label: SE-TO-I-JA
+description: |
+  A word of four signs that is spelled the same, sign for sign, in Linear B.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  It fills one side of a stone box, PR Za 1. Younger marks TO and JA as doubtful.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  In Linear B it occurs whole 15 times, all at Knossos.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  It is a place name there. [inference]
+  A doubtful sign may have been read to agree with the Linear B name, so this match is weaker
+  support than an undoubted one. [inference]
+properties:
+  transliteration: SE-TO-I-JA
+  sign_count: 4
+links:
+  - target: ../sign/ab-09.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-05.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-28.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-57.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

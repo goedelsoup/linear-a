@@ -32,8 +32,10 @@ TL Za 1 were read first. On 22 December 2026 the entries for the other texts in 
 libation-formula table were read: AP Za 1 and 2, IO Za 2 to 16 and IO Zb 10, KN Za 10, KO Za 1,
 MA Zb 8, PK Za 4, 8, 12, 14, 15, 17 and 18, PL Zf 1, POR Zc 1, PR Za 1, PS Za 2, SY Za 1 to 12,
 VRY Za 1 and ZA Zb 3. On 24 December 2026 the page was searched for KU-RO, and the entries for
-ZA 15 and PH(?) 31, the two tablets that have it, were read. The rest was searched and not read
-through.
+ZA 15 and PH(?) 31, the two tablets that have it, were read. The entries for the texts with words
+shared with Linear B were read next: ZA 8, ZA 10, ZA Wc 2, PH Wa 32, PH Zb 4, KY Za 2 and CR Zg 4.
+Every word on the page was then extracted by script with its marks for doubt and breakage. The
+rest was not read through.
 
 ## What it establishes
 

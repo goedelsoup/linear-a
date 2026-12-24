@@ -1,0 +1,30 @@
+class: inscription
+label: ZA 8
+description: |
+  A clay page tablet from the palace at Zakros, in an LM IB context, Heraklion Museum 1619,
+  published in GORILA III, pages 164 to 165.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It lists figs by name. DA-I-PI-TA has 2 and a half.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Capital letters after a number are fraction signs left unconverted. [inference]
+properties:
+  siglum: ZA 8
+  period: LM IB
+  condition: fragmentary
+  content: "KI-RA; A-TA-RE FIC 1/2; KU-TU-KO-RE D D; A-RI-NI-TA 1[ ] B B; TA-I-NU-MA-PA 1/2; MA-KA-I-SE 2 E J; DA-I-PI-TA 2 1/2; KA-I-RO 4 B B [verified]"
+links:
+  - target: ../site/zakros.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/da-i-pi-ta.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

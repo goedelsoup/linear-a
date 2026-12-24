@@ -1,0 +1,28 @@
+class: sign-sequence
+label: PA-RA-NE
+description: |
+  A word of three signs that is spelled the same, sign for sign, in Linear B.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  It is an entry on both faces of one tablet, HT 115.
+  [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  In Linear B it occurs whole once, on KN Vc 7616, before 1.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+properties:
+  transliteration: PA-RA-NE
+  sign_count: 3
+  register: administrative
+links:
+  - target: ../sign/ab-03.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-60.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-24.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

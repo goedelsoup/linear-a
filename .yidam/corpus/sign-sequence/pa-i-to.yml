@@ -1,0 +1,32 @@
+class: sign-sequence
+label: PA-I-TO
+description: |
+  A word of three signs that is spelled the same, sign for sign, in Linear B.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  It is an entry on two tablets, HT 97 and HT 120. Younger marks TO as doubtful on both, and I as
+  well on HT 120. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  In Linear B it occurs whole 38 times, all at Knossos.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  It is the Linear B name of Phaistos, the palace nearest to Haghia Triada, where both Linear A
+  tablets were found. [inference]
+  A doubtful sign may have been read as TO because the Linear B name was known, so this match is
+  weaker support for TO than it looks. [inference]
+properties:
+  transliteration: PA-I-TO
+  sign_count: 3
+  register: administrative
+links:
+  - target: ../sign/ab-03.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-28.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-05.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of
