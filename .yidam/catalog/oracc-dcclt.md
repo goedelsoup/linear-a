@@ -9,9 +9,13 @@ location:
   - kind: url
     value: https://oracc.museum.upenn.edu/json/dcclt.zip
     description: the project's open data, rebuilt from time to time
-  - kind: url
-    value: http://build-oracc.museum.upenn.edu/json/dcclt.zip
-    description: the same file on the project's build server
+artifacts:
+  - sha256: 5b75d5f3c8fdbd51f7c8b47bb06db48395be96bbf86ac495b8d0e390ff28fc40
+    bytes: 76742802
+    media_type: application/zip
+    retrieved: 2026-12-24
+    from: 0
+    redistributable: true
 ---
 
 # Digital Corpus of Cuneiform Lexical Texts
@@ -55,4 +59,5 @@ Released under CC0.
 ## Currency
 
 Built on 28 October 2026. The address serves the newest build, so a later download will not have
-the sha256 recorded here.
+the sha256 recorded here. `yidam catalog fetch` could not download it, since it does not trust the
+site's certificate. The file was downloaded with curl, which does, and put in the local cache.
