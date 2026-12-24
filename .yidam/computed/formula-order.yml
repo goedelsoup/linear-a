@@ -1,0 +1,57 @@
+# The word order of the libation formula from words that survive. Written by `yidam run formula-order`.
+# The rules are in .yidam/capabilities/formula-order.py.
+whole_words_only:
+  texts: 16
+  words: {I-*301 word: "IO Za 2; IO Za 6; IO Za 7; KO Za 1; PS Za 2; SY Za 2; SY Za 4; TL Za 1", JA-SA-SA-RA word: "IO Za 16; IO Za 6; KN Za 10; PR Za 1; PS Za 2", U-NA-KA-NA-SI: "KO Za 1; PK Za 11; SY Za 2", I-PI-NA-MA: "AP Za 2; IO Za 15; IO Za 2; KO Za 1", SI-RU-TE: "IO Za 2; KO Za 1; SY Za 3; VRY Za 1"}
+  place_of_i_301:
+    - "IO Za 2: word 1"
+    - "IO Za 6: word 1"
+    - "IO Za 7: word 1"
+    - "KO Za 1: word 1"
+    - "PS Za 2: word 1"
+    - "SY Za 2: word 1"
+    - "SY Za 4: word 1"
+    - "TL Za 1: word 1"
+  place_of_ja_sa_sa_ra:
+    - "IO Za 16: after a break"
+    - "IO Za 6: word 3"
+    - "KN Za 10: after a break"
+    - "PR Za 1: after a break"
+    - "PS Za 2: after a break"
+  ends_with_ja_sa_sa_ra:
+    - "IO Za 6"
+    - "PR Za 1"
+    - "PS Za 2"
+  orders_shown: {I-*301 word then JA-SA-SA-RA word: "IO Za 6; PS Za 2", I-*301 word then U-NA-KA-NA-SI: "KO Za 1; SY Za 2", I-*301 word then I-PI-NA-MA: "IO Za 2; KO Za 1", I-*301 word then SI-RU-TE: "IO Za 2; KO Za 1", JA-SA-SA-RA word then U-NA-KA-NA-SI: "none", JA-SA-SA-RA word then I-PI-NA-MA: "none", JA-SA-SA-RA word then SI-RU-TE: "none", U-NA-KA-NA-SI then I-PI-NA-MA: "KO Za 1", U-NA-KA-NA-SI then SI-RU-TE: "KO Za 1", I-PI-NA-MA then SI-RU-TE: "IO Za 2; KO Za 1"}
+  fixed_order: {texts_with_two_or_more: 5, one_order_fits_all: true, chance_that_one_order_fits: 0.0417}
+whole_and_doubtful_words:
+  texts: 21
+  words: {I-*301 word: "IO Za 2; IO Za 6; IO Za 7; KO Za 1; PK Za 11; PK Za 12; PS Za 2; SY Za 1; SY Za 2; SY Za 4; TL Za 1", JA-SA-SA-RA word: "IO Za 12; IO Za 16; IO Za 6; KN Za 10; PK Za 11; PL Zf 1; PR Za 1; PS Za 2; TL Za 1", U-NA-KA-NA-SI: "KO Za 1; PK Za 11; PK Za 8; SY Za 2", I-PI-NA-MA: "AP Za 2; IO Za 15; IO Za 2; KO Za 1; PK Za 11; VRY Za 1", SI-RU-TE: "IO Za 2; KO Za 1; SY Za 3; VRY Za 1"}
+  place_of_i_301:
+    - "IO Za 2: word 1"
+    - "IO Za 6: word 1"
+    - "IO Za 7: word 1"
+    - "KO Za 1: word 1"
+    - "PK Za 11: word 1"
+    - "PK Za 12: word 1"
+    - "PS Za 2: word 1"
+    - "SY Za 1: after a break"
+    - "SY Za 2: word 1"
+    - "SY Za 4: word 1"
+    - "TL Za 1: word 1"
+  place_of_ja_sa_sa_ra:
+    - "IO Za 12: after a break"
+    - "IO Za 16: after a break"
+    - "IO Za 6: word 3"
+    - "KN Za 10: after a break"
+    - "PK Za 11: after a break"
+    - "PL Zf 1: after a break"
+    - "PR Za 1: after a break"
+    - "PS Za 2: after a break"
+    - "TL Za 1: word 3"
+  ends_with_ja_sa_sa_ra:
+    - "IO Za 6"
+    - "PR Za 1"
+    - "PS Za 2"
+  orders_shown: {I-*301 word then JA-SA-SA-RA word: "IO Za 6; PK Za 11; PS Za 2; TL Za 1", I-*301 word then U-NA-KA-NA-SI: "KO Za 1; PK Za 11; SY Za 2", I-*301 word then I-PI-NA-MA: "IO Za 2; KO Za 1; PK Za 11", I-*301 word then SI-RU-TE: "IO Za 2; KO Za 1", JA-SA-SA-RA word then U-NA-KA-NA-SI: "PK Za 11", JA-SA-SA-RA word then I-PI-NA-MA: "PK Za 11", JA-SA-SA-RA word then SI-RU-TE: "none", U-NA-KA-NA-SI then I-PI-NA-MA: "KO Za 1; PK Za 11", U-NA-KA-NA-SI then SI-RU-TE: "KO Za 1", I-PI-NA-MA then SI-RU-TE: "IO Za 2; KO Za 1; VRY Za 1"}
+  fixed_order: {texts_with_two_or_more: 8, one_order_fits_all: true, chance_that_one_order_fits: 0.000868}
