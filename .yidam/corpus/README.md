@@ -20,7 +20,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [affiliation-anatolian.yml](hypothesis/affiliation-anatolian.yml) | hypothesis | Minoan is an Anatolian language | 5 | 12v / 6i / 2o | — | 78 |
 | [affiliation-semitic.yml](hypothesis/affiliation-semitic.yml) | hypothesis | Minoan is a Semitic language | 4 | 37v / 14i / 2o | 0v / 0i / 1o | 157 |
 | [affiliation-unclassified.yml](hypothesis/affiliation-unclassified.yml) | hypothesis | Minoan belongs to no known language family | 8 | 14v / 8i / 2o | — | 83 |
-| [di-ki-te-is-dikte.yml](hypothesis/di-ki-te-is-dikte.yml) | hypothesis | DI-KI-TE names Mount Dikte | 8 | 27v / 16i / 3o | 0v / 0i / 7o | 139 |
+| [di-ki-te-is-dikte.yml](hypothesis/di-ki-te-is-dikte.yml) | hypothesis | DI-KI-TE names Mount Dikte | 8 | 28v / 17i / 3o | 0v / 0i / 7o | 143 |
 | [du-pu2-re-is-master.yml](hypothesis/du-pu2-re-is-master.yml) | hypothesis | DU-PU2-RE means master or lord | 6 | 7v / 2i / 2o | 0v / 0i / 5o | 44 |
 | [formula-second-word-is-a-name.yml](hypothesis/formula-second-word-is-a-name.yml) | hypothesis | The second word of the libation formula is the dedicant's name | 13 | 12v / 5i / 2o | 0v / 0i / 12o | 99 |
 | [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- or I- is a prefix | 11 | 14v / 5i / 2o | 0v / 0i / 10o | 95 |
@@ -30,7 +30,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [libation-word-is-a-divine-name.yml](hypothesis/libation-word-is-a-divine-name.yml) | hypothesis | A-SA-SA-RA-ME names a goddess | 12 | 37v / 27i / 2o | — | 194 |
 | [libation-word-is-a-verb.yml](hypothesis/libation-word-is-a-verb.yml) | hypothesis | The libation word is an Akkadian verb, "sets aright" | 9 | 10v / 11i / 2o | — | 72 |
 | [libation-word-is-the-offering.yml](hypothesis/libation-word-is-the-offering.yml) | hypothesis | JA-SA-SA-RA-ME names the thing dedicated | 20 | 42v / 30i / 2o | — | 230 |
-| [linear-b-values-carry-over.yml](hypothesis/linear-b-values-carry-over.yml) | hypothesis | Linear B sound values carry over to Linear A | 32 | 20v / 26i / 2o | 0v / 10i / 0o | 213 |
+| [linear-b-values-carry-over.yml](hypothesis/linear-b-values-carry-over.yml) | hypothesis | Linear B sound values carry over to Linear A | 34 | 27v / 29i / 3o | 0v / 10i / 2o | 249 |
 | [po-to-ku-ro-grand-total.yml](hypothesis/po-to-ku-ro-grand-total.yml) | hypothesis | PO-TO-KU-RO means "grand total" | 5 | 8v / 6i / 0o | 0v / 1i / 0o | 45 |
 | [re-and-ru-answer-to-linear-b-ro.yml](hypothesis/re-and-ru-answer-to-linear-b-ro.yml) | hypothesis | Linear A words in -RE and -RU answer to Linear B words in -ro | 25 | 5v / 12i / 2o | 0v / 0i / 24o | 127 |
 | [ap-za-1.yml](inscription/ap-za-1.yml) | inscription | AP Za 1 | 3 | 4v / 1i / 0o | 2v / 0i / 0o | 25 |
@@ -131,13 +131,13 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [za-8.yml](inscription/za-8.yml) | inscription | ZA 8 | 5 | 3v / 1i / 0o | 4v / 0i / 0o | 35 |
 | [za-wc-2.yml](inscription/za-wc-2.yml) | inscription | ZA Wc 2 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 28 |
 | [za-zb-3.yml](inscription/za-zb-3.yml) | inscription | ZA Zb 3 | 3 | 4v / 2i / 0o | 2v / 0i / 0o | 28 |
-| [ab-01.yml](sign/ab-01.yml) | sign | AB 01 | 1 | 4v / 0i / 1o | — | 20 |
+| [ab-01.yml](sign/ab-01.yml) | sign | AB 01 | 1 | 5v / 1i / 1o | — | 25 |
 | [ab-02.yml](sign/ab-02.yml) | sign | AB 02 | 1 | 5v / 0i / 1o | — | 19 |
 | [ab-03.yml](sign/ab-03.yml) | sign | AB 03 | 1 | 4v / 0i / 1o | — | 20 |
 | [ab-04.yml](sign/ab-04.yml) | sign | AB 04 | 1 | 4v / 0i / 1o | — | 20 |
 | [ab-05.yml](sign/ab-05.yml) | sign | AB 05 | 1 | 5v / 0i / 1o | — | 19 |
 | [ab-06.yml](sign/ab-06.yml) | sign | AB 06 | 1 | 4v / 0i / 1o | — | 20 |
-| [ab-07.yml](sign/ab-07.yml) | sign | AB 07 | 1 | 4v / 0i / 1o | — | 20 |
+| [ab-07.yml](sign/ab-07.yml) | sign | AB 07 | 1 | 6v / 1i / 1o | — | 29 |
 | [ab-08.yml](sign/ab-08.yml) | sign | AB 08 | 1 | 5v / 0i / 1o | — | 20 |
 | [ab-09.yml](sign/ab-09.yml) | sign | AB 09 | 1 | 4v / 0i / 1o | — | 20 |
 | [ab-11.yml](sign/ab-11.yml) | sign | AB 11 | 1 | 5v / 0i / 1o | — | 19 |
@@ -150,7 +150,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ab-31.yml](sign/ab-31.yml) | sign | AB 31 | 1 | 4v / 0i / 1o | — | 20 |
 | [ab-37.yml](sign/ab-37.yml) | sign | AB 37 | 1 | 4v / 0i / 1o | — | 20 |
 | [ab-39.yml](sign/ab-39.yml) | sign | AB 39 | 1 | 4v / 0i / 1o | — | 20 |
-| [ab-45.yml](sign/ab-45.yml) | sign | AB 45 | 1 | 4v / 0i / 1o | — | 20 |
+| [ab-45.yml](sign/ab-45.yml) | sign | AB 45 | 1 | 5v / 1i / 1o | — | 24 |
 | [ab-53.yml](sign/ab-53.yml) | sign | AB 53 | 1 | 4v / 0i / 1o | — | 20 |
 | [ab-57.yml](sign/ab-57.yml) | sign | AB 57 | 1 | 5v / 0i / 1o | — | 19 |
 | [ab-58.yml](sign/ab-58.yml) | sign | AB 58 | 1 | 4v / 0i / 1o | — | 20 |

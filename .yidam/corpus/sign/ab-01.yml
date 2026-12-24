@@ -9,6 +9,11 @@ description: |
   SigLA lists it as AB01/da. [verified] [SigLA, sign list](../../catalog/sigla-sign-list.md)
   DA is among the twelve values Younger reports from Godart 1984 as certain.
   [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  Three of 50 eligible words with DA and no other d sign match Linear B as da. Reading
+  DA as ta gives three different matches, of which two survive removal of doubtful readings.
+  All three as da survive. [verified] [d-series test](../../computed/d-series.yml)
+  The [comparison with shuffled words](../hypothesis/linear-b-values-carry-over.yml) lends
+  support to DA alone among the five d signs tested. [inference]
   How close the Linear A sound was to the Linear B one is [open].
 properties:
   designation: AB 01

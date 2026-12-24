@@ -1,0 +1,258 @@
+# Written by yidam run d-series. Excludes A di-ki and B di-ka-ta anywhere.
+# Distinct types of 3+ signs. Secondary last-vowel pairs exclude final d signs.
+# Individual scores try every value in word_lists.VALUES, keeping other signs fixed.
+# Series scores preserve vowels across complete rows or permute vowels within d.
+# Internal pairs differ in one sign only. The short-word check includes two-sign words.
+whole:
+  linear_b_types: 3225
+  values_tried: 77
+  linear_a_types: 337
+  shuffle:
+    da: {trials: 10000, own_at_least_one: 1625, t_at_least_one: 5680, t_at_least_three: 454, any_at_least_one: 10000, own_at_least_three: 8, any_at_least_three: 2606}
+    di: {trials: 10000, own_at_least_one: 206, t_at_least_one: 1897, t_at_least_three: 5, any_at_least_one: 9854, own_at_least_three: 0, any_at_least_three: 286}
+  d_as_t:
+    - "a-da-ra / a-ta-ra"
+    - "a-da-ro / a-ta-ro"
+    - "me-ki-di / me-ki-ti"
+    - "si-da-ro / si-ta-ro"
+  either_row: {types: 212, unchanged: 10, swapped: 4}
+  by_sign:
+    da:
+      types_including_mixed: 55
+      isolated_types: 50
+      exact:
+        - "da-i-pi-ta"
+        - "da-ma-te"
+        - "ki-da-ro"
+      same_vowel_t: 3
+      nonzero_scores:
+        - "a 2"
+        - "a2 1"
+        - "da 3"
+        - "do 1"
+        - "du 1"
+        - "ja 1"
+        - "jo 1"
+        - "ka 1"
+        - "ke 2"
+        - "ki 1"
+        - "ko 2"
+        - "ku 1"
+        - "ma 1"
+        - "me 1"
+        - "po 1"
+        - "qi 1"
+        - "ra 1"
+        - "re 1"
+        - "ri 1"
+        - "ro 1"
+        - "sa 1"
+        - "ta 3"
+        - "ti 2"
+        - "u 1"
+        - "wa 1"
+        - "wo 1"
+    de:
+      types_including_mixed: 10
+      isolated_types: 9
+      exact: []
+      same_vowel_t: 0
+      nonzero_scores:
+        - "no 1"
+        - "o 1"
+        - "qe 1"
+        - "ra 1"
+        - "ro 1"
+        - "ti 1"
+        - "wo 1"
+    di:
+      types_including_mixed: 21
+      isolated_types: 18
+      exact: []
+      same_vowel_t: 1
+      nonzero_scores:
+        - "ti 1"
+    do:
+      types_including_mixed: 0
+      isolated_types: 0
+      exact: []
+      same_vowel_t: 0
+      nonzero_scores: []
+    du:
+      types_including_mixed: 25
+      isolated_types: 20
+      exact: []
+      same_vowel_t: 0
+      nonzero_scores:
+        - "dwo 1"
+        - "jo 1"
+        - "ro 1"
+        - "to 1"
+  all:
+    types: 104
+    exact:
+      - "da-i-pi-ta"
+      - "da-ma-te"
+      - "ki-da-ro"
+    same_vowels_by_row: {d: 3, k: 1, m: 1, n: 0, p: 0, q: 1, r: 1, s: 1, t: 4, z: 0}
+    vowel_assignments: {tried: 120, tied: 24, better: 0}
+  without_da:
+    types: 49
+    exact: []
+    same_vowels_by_row: {d: 0, k: 0, m: 0, n: 0, p: 0, q: 1, r: 0, s: 0, t: 1, z: 0}
+    vowel_assignments: {tried: 120, tied: 120, better: 0}
+  di_inventory:
+    - "di-de-ru"
+    - "di-di-ka-se"
+    - "di-di-za-ke"
+    - "di-na-ro"
+    - "di-na-u"
+    - "di-re-di-na"
+    - "di-ri-na"
+    - "du-me-di"
+    - "i-na-ta-i-zu-di-si-ka"
+    - "ki-di-ni"
+    - "me-ki-di"
+    - "o-ra2-di-ne"
+    - "re-di-se"
+    - "ru-ja-ta-di"
+    - "si-di-ja"
+    - "ti-di-te-qa-ti"
+    - "tu-pa-di-da"
+    - "u-di-mi"
+    - "wa-di-ni"
+    - "wi-di-na"
+    - "zu-di-ra"
+  last_vowel_only:
+    - "di-de-ru / di-de-ro"
+undoubted:
+  linear_b_types: 3021
+  values_tried: 77
+  linear_a_types: 275
+  shuffle:
+    da: {trials: 10000, own_at_least_one: 1336, t_at_least_one: 5163, t_at_least_three: 279, any_at_least_one: 9999, own_at_least_three: 2, any_at_least_three: 1483}
+    di: {trials: 10000, own_at_least_one: 183, t_at_least_one: 1098, t_at_least_three: 0, any_at_least_one: 9803, own_at_least_three: 0, any_at_least_three: 130}
+  d_as_t:
+    - "a-da-ra / a-ta-ra"
+    - "me-ki-di / me-ki-ti"
+    - "si-da-ro / si-ta-ro"
+  either_row: {types: 170, unchanged: 8, swapped: 3}
+  by_sign:
+    da:
+      types_including_mixed: 45
+      isolated_types: 41
+      exact:
+        - "da-i-pi-ta"
+        - "da-ma-te"
+        - "ki-da-ro"
+      same_vowel_t: 2
+      nonzero_scores:
+        - "a 1"
+        - "a2 1"
+        - "da 3"
+        - "do 1"
+        - "du 1"
+        - "ja 1"
+        - "jo 1"
+        - "ka 1"
+        - "ke 1"
+        - "ki 1"
+        - "ko 1"
+        - "ma 1"
+        - "ra 1"
+        - "ri 1"
+        - "ro 1"
+        - "ta 2"
+        - "ti 1"
+        - "u 1"
+        - "wa 1"
+        - "wo 1"
+    de:
+      types_including_mixed: 8
+      isolated_types: 7
+      exact: []
+      same_vowel_t: 0
+      nonzero_scores:
+        - "no 1"
+        - "o 1"
+        - "qe 1"
+        - "ra 1"
+        - "ro 1"
+        - "wo 1"
+    di:
+      types_including_mixed: 18
+      isolated_types: 15
+      exact: []
+      same_vowel_t: 1
+      nonzero_scores:
+        - "ti 1"
+    do:
+      types_including_mixed: 0
+      isolated_types: 0
+      exact: []
+      same_vowel_t: 0
+      nonzero_scores: []
+    du:
+      types_including_mixed: 20
+      isolated_types: 16
+      exact: []
+      same_vowel_t: 0
+      nonzero_scores:
+        - "dwo 1"
+        - "jo 1"
+        - "ro 1"
+        - "to 1"
+  all:
+    types: 85
+    exact:
+      - "da-i-pi-ta"
+      - "da-ma-te"
+      - "ki-da-ro"
+    same_vowels_by_row: {d: 3, k: 1, m: 1, n: 0, p: 0, q: 1, r: 1, s: 0, t: 3, z: 0}
+    vowel_assignments: {tried: 120, tied: 24, better: 0}
+  without_da:
+    types: 40
+    exact: []
+    same_vowels_by_row: {d: 0, k: 0, m: 0, n: 0, p: 0, q: 1, r: 0, s: 0, t: 1, z: 0}
+    vowel_assignments: {tried: 120, tied: 120, better: 0}
+  di_inventory:
+    - "di-de-ru"
+    - "di-di-ka-se"
+    - "di-na-ro"
+    - "di-na-u"
+    - "di-re-di-na"
+    - "di-ri-na"
+    - "du-me-di"
+    - "ki-di-ni"
+    - "me-ki-di"
+    - "o-ra2-di-ne"
+    - "re-di-se"
+    - "ru-ja-ta-di"
+    - "si-di-ja"
+    - "ti-di-te-qa-ti"
+    - "tu-pa-di-da"
+    - "u-di-mi"
+    - "wa-di-ni"
+    - "zu-di-ra"
+  last_vowel_only:
+    - "di-de-ru / di-de-ro"
+internal:
+  types: 391
+  same_vowel: 0
+  assignments_at_least_as_many_of_120: 120
+  all_pairs_any_vowel:
+    - "di-ri-na / ta-ri-na"
+including_short:
+  types: 540
+  same_vowel: 1
+  assignments_at_least_as_many_of_120: 100
+  all_pairs_any_vowel:
+    - "da-ki / te-ki"
+    - "da-me / to-me"
+    - "da-tu / te-tu"
+    - "di-ri-na / ta-ri-na"
+    - "du-ja / ta-ja"
+    - "du-ja / te-ja"
+    - "i-da / i-ti"
+    - "ka-di / ka-ti"
+    - "sa-di / sa-ta"

@@ -167,3 +167,20 @@ reads  = [
 ]
 writes = [".yidam/computed/vessel-names.yml"]
 verb   = "compute"
+
+# Test each plain d sign and the series independently of Dikte.
+[capability.d-series]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/d-series.py"]
+reads  = [
+  ".yidam/capabilities/d-series.py",
+  ".yidam/capabilities/printed_words.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/corpus/inscription/*.yml",
+  ".yidam/catalog/damos-linear-b-corpus.md",
+  ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/d-series.yml"]
+verb   = "compute"

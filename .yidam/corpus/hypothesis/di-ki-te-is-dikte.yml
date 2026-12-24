@@ -87,6 +87,10 @@ description: |
   Knossos words marked with "to", there is no excess at all, three against about three. [verified] [place-names.yml](../../computed/place-names.yml)
   The first sign is a weak point. DI is on neither of the lists of tested values that Younger
   reports from Godart, and Chadwick held the whole d series in doubt. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md), [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md)
+  Excluding DI-KI and Linear B di-ka-ta, none of 18 whole spellings with DI and no
+  other d sign matches Linear B exactly under that reading. [verified] [d-series test](../../computed/d-series.yml)
+  The evidence for DA does not extend to [DI](../sign/ab-07.yml). Dikte still depends on
+  the assumed reading and cannot independently validate it. [inference]
   On PK Za 8 the DI is not to be seen and is supplied from the other tables, so three tables show
   it and not four. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
   The rest of the word is not explained. If the name is DI-KI-TE, one more TE follows it. Younger
