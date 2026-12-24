@@ -8,6 +8,12 @@ location:
   - kind: url
     value: https://github.com/ryanpavlicek/pyaegean/releases/download/damos-corpus-v2/damos-corpus.json
     description: the release file, version 2, whose checksum the project publishes
+artifacts:
+  - sha256: eab9ccdfc4324b62f015bccd5e3f917f256cab8c058840842127eadecfbca2d2
+    bytes: 3104186
+    media_type: application/octet-stream
+    retrieved: 2026-12-24
+    from: 0
 ---
 
 # DAMOS, Linear B texts
