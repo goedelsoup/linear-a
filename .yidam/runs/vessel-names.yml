@@ -5,13 +5,14 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/vessel-names.py
-input_state: 7b07662a450a24b25326af4811da95b226e1cede4e5cc5f6de7ff3fbe6fa4b2f
+input_state: e21e328ea06e720282f765b114ff08cf923c878ae0a6731d46294993d7a8cc9d
 input:
-  commit: a33259cfdb59812523a8ce6f82ae5d9ab0958e1a
-  manifest_sha256: d009741099cbf4edf1f2f15f91a48611f8a972120607e5bf0f601e1187ea0e86
+  commit: 4cce9ce47f7a9e602e5427a094cc6b30b014b72c
+  manifest_sha256: 6ec7bfba62c15e1103306cceba0f98015e24153bb543ade73d2bf5be4689c456
   config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
   reads:
   - .yidam/capabilities/vessel-names.py
+  - .yidam/capabilities/akkadian.py
   - .yidam/capabilities/printed_words.py
   - .yidam/capabilities/word_lists.py
   - .yidam/corpus/inscription/*.yml
@@ -20,14 +21,16 @@ input:
   - .yidam/catalog/younger-ht-texts.md
   - .yidam/catalog/younger-other-texts.md
   files:
+  - path: .yidam/capabilities/akkadian.py
+    sha256: 5b7684ce68948fd259d34b9e5dcb75f0ad801b0bcc427c15846d0bdf98552544
   - path: .yidam/capabilities/printed_words.py
     sha256: 7b216ce4f78e5f5bb21c923552e8f1569b7498276ef80a58b52dda6843ca6a86
   - path: .yidam/capabilities/vessel-names.py
-    sha256: af7ce6c9baee87a7a3ef81612aa21431d3d87cf01452055373b421a391423c60
+    sha256: e4de9a6d7d54f476757f83f5db36ff6ab04fed52d41e86497c22adaeb28c8d15
   - path: .yidam/capabilities/word_lists.py
     sha256: ed1551699a645477ae1d96d6c3bcb4a91a038d3391d392405ddd6dfe84a449a8
   - path: .yidam/catalog/oracc-dcclt.md
-    sha256: 728253cbe860a6180fb785eb7d460b41ce18fc8a2c616a4e4f5437a83df187db
+    sha256: 52a99d306ebc274284f2d0dc483a0b8e3090ae513cc817772bda80cf6bd6a007
   - path: .yidam/catalog/pyaegean-linear-a-inscriptions.md
     sha256: c65ad5f22cf069b90e84c05a57b65e5fa38c66fc08ee7865154ed44874795f92
   - path: .yidam/catalog/younger-ht-texts.md
@@ -47,7 +50,7 @@ input:
   - path: .yidam/corpus/inscription/ht-1.yml
     sha256: 0cc7bdffc71a3dac0d21cbbf05672748266d162dbf42ad8ac98b45df09bc56f8
   - path: .yidam/corpus/inscription/ht-10.yml
-    sha256: 0c02b103eb28d5f1c90c146352dd25f64641daf91627104ed80f11c153af4f2d
+    sha256: eaf6891bd6b161c218ea1e7ddb7fc470b9cc9555c4f6b1fc6c698fd5766bbe53
   - path: .yidam/corpus/inscription/ht-100.yml
     sha256: 58de4716f3455ba53b0b17c8bfa26b829a4b957746fdb1b19fd166fbb8f460f7
   - path: .yidam/corpus/inscription/ht-102.yml
@@ -121,7 +124,7 @@ input:
   - path: .yidam/corpus/inscription/ht-85.yml
     sha256: 9f78f8382737ee41e1a037dd31f4c243c2b4a47d1697c066b5c86526f1417400
   - path: .yidam/corpus/inscription/ht-86.yml
-    sha256: e317b05050501bbe13c42d3c06c7c26bcaa1b35dda5e9bf3433b862ea6438ebc
+    sha256: 5c2cb6872129c48b24e73cb75192ddcfab7d45e46e94fc7adaff966a620251c3
   - path: .yidam/corpus/inscription/ht-88.yml
     sha256: 82c2bf8592eda8db2a456622d15c74ddacbaa5660f6733234ab4700523b66eb5
   - path: .yidam/corpus/inscription/ht-89.yml
@@ -133,7 +136,7 @@ input:
   - path: .yidam/corpus/inscription/ht-94.yml
     sha256: 7652274531855b636730d9fb41bf302e30cb7473ec6e8d043e101f6aaf1dd782
   - path: .yidam/corpus/inscription/ht-95-113bis.yml
-    sha256: 399d4cba6f5b605910f6074f6ec034d2b02e696e8a992a8cba0c1dc6f1c55fde
+    sha256: 5d3e13ec53b8877a14e3b6b1dab155e81a02c50b9bdd6b5eba36181ec70a02e2
   - path: .yidam/corpus/inscription/ht-97.yml
     sha256: 491c19d816ce84acc0e35003d7854b3793ff0bc83725015d5944d3af02eacf33
   - path: .yidam/corpus/inscription/io-za-12.yml
@@ -230,7 +233,7 @@ input:
     sha256: d79781f6fbd754b1038bfeae80a31f1da78c560c30b67db73a00d9fa4316cf95
   - path: .yidam/corpus/inscription/za-zb-3.yml
     sha256: 87489b300389add20951900e536bd08a3b8d8f6910d1e49092ddbc1c7843bd9e
-  resolved_graph_sha256: 01c6a1731e48f2bebe02d6021aa4dbaf637a82e1be9f771b9941f74e83311561
+  resolved_graph_sha256: 0414303f5845b2b799029a03234828ee1db05d3663cc7c80d9e8b68d7d197459
 writes:
 - .yidam/computed/vessel-names.yml
 outputs:
