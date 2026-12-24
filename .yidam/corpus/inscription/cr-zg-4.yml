@@ -1,0 +1,24 @@
+class: inscription
+label: CR Zg 4
+description: |
+  A reel-shaped seal of steatite in the Metropolitan Museum, New York, CMS XII 96. Younger reads
+  it from the impression. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  One side has A-RO-TE and the other I-DA-DA.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger gives no findspot, so none is linked. Where it comes from is [open].
+properties:
+  siglum: CR Zg 4
+  condition: complete
+  content: "A-RO-TE / I-DA-DA [verified]"
+links:
+  - target: ../support/seal.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/a-ro-te.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

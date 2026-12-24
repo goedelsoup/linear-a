@@ -1,0 +1,28 @@
+class: inscription
+label: ZA Wc 2
+description: |
+  A clay roundel from House A at Zakros, in an LM IB context, published in GORILA II, page 98.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It has two words. The second, A-DU-KO-MI, has a doubtful DU, and its MI is over an erasure.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  siglum: ZA Wc 2
+  period: LM IB
+  condition: complete
+  content: "A-TI-KA A-DU?-KO-[[MI]] [verified]"
+links:
+  - target: ../site/zakros.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/roundel.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/a-ti-ka.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

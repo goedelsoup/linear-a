@@ -1,0 +1,30 @@
+class: inscription
+label: HT 115
+description: |
+  A clay page tablet from room 9 of the Casa del Lebete at Haghia Triada, Heraklion Museum 1360,
+  published in GORILA I, pages 188 to 191.
+  [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  It lists barley by name on both faces, written over an earlier text. PA-RA-NE is an entry on
+  each face. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Capital letters after a number are fraction signs left unconverted. [inference]
+properties:
+  siglum: HT 115
+  period: LM IB
+  condition: fragmentary
+  content: "*47-NU-RA-JA I GRA+*22m; RI?-TA?-MA?-NU-WI 2; [[*301-U?-RA?]]; NA-QIf-NE-MI-NA 1; SE-KU-TU 1/2; PA-RA-NE 1?; A-SE-JA D D D D; KA-PO-RU 1; [[RI?-SU?-MA?[ vest. ]]; [[SU? 2 D?[ vest. ]]; [[vestigia ]] // ]RU PA-RA-NE 1/2; TI-NU-JA NU-WI GRA 1/2; DU-PA3-NA 1; KU-RU-MA I 1/2; *306-TU-JA 1; A-I?-[. .] 1?; *634 1?; KU-TA[ [verified]"
+links:
+  - target: ../site/haghia-triada.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../sign-sequence/pa-ra-ne.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

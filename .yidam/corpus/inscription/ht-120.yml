@@ -1,0 +1,30 @@
+class: inscription
+label: HT 120
+description: |
+  A clay page tablet from room 9 of the Casa del Lebete at Haghia Triada, Heraklion Museum 1363,
+  published in GORILA I, pages 204 to 205.
+  [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  It lists grain by name. PA-I-TO, its I and TO doubtful, is the last entry and has 3 and a
+  fraction. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Capital letters after a number are fraction signs left unconverted. [inference]
+properties:
+  siglum: HT 120
+  period: LM IB
+  condition: complete
+  content: "DA-QE-RA; DA-ME GRA+K+L2 74; GRA+PA 62 J A; DA-U-*49 I GRA+PA 20; KI-RE-TA-NA GRA+B 60; GRA+PA 48; PA-I?-TO? 3 D [verified]"
+links:
+  - target: ../site/haghia-triada.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../sign-sequence/pa-i-to.yml
+    relationship: attests
+    preservation: doubtful
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

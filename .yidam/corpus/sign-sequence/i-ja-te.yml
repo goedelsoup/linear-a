@@ -1,0 +1,29 @@
+class: sign-sequence
+label: I-JA-TE
+description: |
+  A word of three signs that is spelled the same, sign for sign, in Linear B.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  It follows SI-MA on a pithos sherd, PH Zb 4.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  In Linear B it occurs whole once, on PY Eq 146.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  There the same signs spell the Greek word for a physician, so the match may be an accident.
+  [inference]
+properties:
+  transliteration: I-JA-TE
+  sign_count: 3
+links:
+  - target: ../sign/ab-28.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-57.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-04.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

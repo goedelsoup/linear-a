@@ -1,0 +1,28 @@
+class: sign-sequence
+label: DA-MA-TE
+description: |
+  A word of three signs that is spelled the same, sign for sign, in Linear B.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  It is the whole text of a stone ladle, KY Za 2, from the peak sanctuary of Ayios Georgios.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  In Linear B it occurs whole once, on PY En 609, before DA 40.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  Whether the Linear A word is a name, a title or something else is [open].
+properties:
+  transliteration: DA-MA-TE
+  sign_count: 3
+links:
+  - target: ../sign/ab-01.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-80.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-04.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

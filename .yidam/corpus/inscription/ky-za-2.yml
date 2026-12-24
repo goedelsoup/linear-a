@@ -1,0 +1,27 @@
+class: inscription
+label: KY Za 2
+description: |
+  A ladle of serpentine from the peak sanctuary of Ayios Georgios on Kythera, Piraeus Museum 6588.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Its one word, DA-MA-TE, curves round the point of the ladle and is read by the person holding
+  it. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  siglum: KY Za 2
+  condition: complete
+  content: "DA-MA-TE [verified]"
+links:
+  - target: ../site/kythera.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/ladle.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/da-ma-te.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

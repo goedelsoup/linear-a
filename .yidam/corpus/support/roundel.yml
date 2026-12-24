@@ -1,0 +1,12 @@
+class: support
+label: Roundel
+description: |
+  A type of clay document that Younger marks with the letters Wc. ZA Wc 2 carries two words, and
+  Younger records its number of seal impressions.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  material: clay
+  function: "Taken to be a document of a transaction, since it carries seal impressions beside the text. [inference]"
+links:
+  - target: ../support.ont.yml
+    relationship: instance-of

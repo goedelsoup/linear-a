@@ -1,0 +1,11 @@
+class: site
+label: Phaistos
+description: |
+  Younger lists the texts with the prefix PH under Phaistos. PH Zb 4 comes from magazine 27 of the
+  palace. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  site_code: PH
+  setting: palace
+links:
+  - target: ../site.ont.yml
+    relationship: instance-of

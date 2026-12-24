@@ -1,0 +1,10 @@
+class: support
+label: Seal
+description: |
+  An engraved stone that leaves its text in clay. CR Zg 4 is a reel-shaped one of steatite.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  material: stone
+links:
+  - target: ../support.ont.yml
+    relationship: instance-of

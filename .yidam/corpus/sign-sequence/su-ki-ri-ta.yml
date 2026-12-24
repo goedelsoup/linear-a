@@ -1,0 +1,32 @@
+class: sign-sequence
+label: SU-KI-RI-TA
+description: |
+  A word of four signs that is spelled the same, sign for sign, in Linear B.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  It is the whole text of one nodule, PH Wa 32, from an MM III context.
+  [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  In Linear B it occurs whole 5 times, all at Knossos.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  It is a place name there. [inference]
+properties:
+  transliteration: SU-KI-RI-TA
+  sign_count: 4
+links:
+  - target: ../sign/ab-58.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-67.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-53.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-59.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

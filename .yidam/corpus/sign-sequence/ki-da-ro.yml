@@ -1,0 +1,28 @@
+class: sign-sequence
+label: KI-DA-RO
+description: |
+  A word of three signs that is spelled the same, sign for sign, in Linear B.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  It is an entry with 1 on HT 117. On HT 47 the last sign is doubtful and the clay breaks after
+  it. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  In Linear B it occurs whole once, on KN E 842, before an amount of grain.
+  [verified] [DAMOS](../../catalog/damos-linear-b-corpus.md)
+properties:
+  transliteration: KI-DA-RO
+  sign_count: 3
+  register: administrative
+links:
+  - target: ../sign/ab-67.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-01.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-02.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of
