@@ -127,6 +127,12 @@ description: |
   does so only when a source or a script has changed. [verified]
   The standing moves from open to inference for the set of values as a whole. It is not a
   grade for any single sign. [inference]
+  Cretan place names give a further check. Of 21 that Bennet names, three stand in Linear A with
+  every sign the same, PA-I-TO, SE-TO-I-JA and SU-KI-RI-TA, where 0.2 would by accident at
+  most. [verified] [place-names.yml](../../computed/place-names.yml)
+  These three were already among the words shared with Linear B, so this is not new evidence for the
+  values. Looser fits, with the same consonants and one whole sign, are 7 against 3.4, which
+  accident can account for. [inference]
 properties:
   kind: sound-value
   standing: "[inference]"
