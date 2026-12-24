@@ -1,0 +1,9 @@
+format_version: 1
+phase: word-list-recheck
+type: Assessment
+input:
+  commit: 641d4805d5d43f69429d88b20cb4e634367dd31c
+  manifest_sha256: 0b8a58cccb7322cd5db2d1a2c39ab0cc960bff5accd1f553c1f4c658b5ea8437
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2
