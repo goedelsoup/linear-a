@@ -21,7 +21,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [affiliation-semitic.yml](hypothesis/affiliation-semitic.yml) | hypothesis | Minoan is a Semitic language | 3 | 30v / 10i / 2o | — | 126 |
 | [affiliation-unclassified.yml](hypothesis/affiliation-unclassified.yml) | hypothesis | Minoan belongs to no known language family | 8 | 14v / 8i / 2o | — | 83 |
 | [formula-second-word-is-a-name.yml](hypothesis/formula-second-word-is-a-name.yml) | hypothesis | The second word of the libation formula is the dedicant's name | 13 | 7v / 4i / 2o | 0v / 0i / 12o | 77 |
-| [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- is a prefix | 9 | 9v / 3i / 2o | 0v / 0i / 8o | 66 |
+| [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- or I- is a prefix | 11 | 14v / 5i / 2o | 0v / 0i / 10o | 94 |
 | [ki-ro-deficit.yml](hypothesis/ki-ro-deficit.yml) | hypothesis | KI-RO means "deficit" | 6 | 3v / 10i / 2o | 0v / 5i / 0o | 63 |
 | [ku-ro-semitic-cognate.yml](hypothesis/ku-ro-semitic-cognate.yml) | hypothesis | KU-RO is cognate with Semitic kl, "whole" | 4 | 12v / 5i / 2o | — | 65 |
 | [ku-ro-total.yml](hypothesis/ku-ro-total.yml) | hypothesis | KU-RO means "total" | 19 | 9v / 14i / 0o | 0v / 18i / 0o | 118 |
@@ -167,7 +167,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [da-i-pi-ta.yml](sign-sequence/da-i-pi-ta.yml) | sign-sequence | DA-I-PI-TA | 5 | 3v / 0i / 0o | 4v / 0i / 0o | 32 |
 | [da-ma-te.yml](sign-sequence/da-ma-te.yml) | sign-sequence | DA-MA-TE | 4 | 3v / 0i / 1o | 3v / 0i / 0o | 28 |
 | [di-de-ru.yml](sign-sequence/di-de-ru.yml) | sign-sequence | DI-DE-RU | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 28 |
-| [i-da-ma-te.yml](sign-sequence/i-da-ma-te.yml) | sign-sequence | I-DA-MA-TE | 5 | 3v / 0i / 1o | 4v / 0i / 0o | 31 |
+| [i-da-ma-te.yml](sign-sequence/i-da-ma-te.yml) | sign-sequence | I-DA-MA-TE | 5 | 3v / 0i / 1o | 4v / 0i / 0o | 33 |
 | [i-ja-te.yml](sign-sequence/i-ja-te.yml) | sign-sequence | I-JA-TE | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 29 |
 | [i-pi-na-ma.yml](sign-sequence/i-pi-na-ma.yml) | sign-sequence | I-PI-NA-MA | 1 | 3v / 0i / 1o | — | 17 |
 | [i-ta-ja.yml](sign-sequence/i-ta-ja.yml) | sign-sequence | I-TA-JA | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 29 |
