@@ -69,4 +69,4 @@ fixtures = { "head scanning intersections central field loss" = "crossref-search
 [vendored]
 pin = "scholarly@^0.1"
 from = "https://github.com/goedelsoup/yidam.git"
-commit = "13214b7968e9ed115bca0b3ff09a5a13666521f6"
+commit = "8d9204b86c6dba6f595e8b85e1638ba84bdd88e7"
