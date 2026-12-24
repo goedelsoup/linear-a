@@ -2,16 +2,31 @@
 # counts per sign: initial, medial and final.
 [capability.sign-frequency]
 kind   = "calculator"
-reads  = [".yidam/corpus/sign-sequence/*.yml", ".yidam/corpus/sign/*.yml"]
-writes = [".yidam/computed/**"]
+run    = ["python3", ".yidam/capabilities/sign-frequency.py"]
+reads  = [
+  ".yidam/capabilities/sign-frequency.py",
+  ".yidam/capabilities/sign_sequences.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/corpus/sign-sequence/*.yml",
+  ".yidam/corpus/sign/*.yml",
+]
+writes = [".yidam/computed/sign-frequency.yml"]
 verb   = "compute"
 
 # How evenly signs are distributed at each position in a sign-sequence. Returns entropy in
 # bits per position, using the vendored information-theory domain.
 [capability.positional-entropy]
 kind   = "calculator"
-reads  = [".yidam/corpus/sign-sequence/*.yml", ".yidam/corpus/sign/*.yml"]
-writes = [".yidam/computed/**"]
+run    = ["python3", ".yidam/capabilities/positional-entropy.py"]
+reads  = [
+  ".yidam/capabilities/positional-entropy.py",
+  ".yidam/capabilities/sign_sequences.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/.vendor/domains/information-theory/python/yidam_domain_information_theory/__init__.py",
+  ".yidam/corpus/sign-sequence/*.yml",
+  ".yidam/corpus/sign/*.yml",
+]
+writes = [".yidam/computed/positional-entropy.yml"]
 verb   = "compute"
 
 # Whether more Linear A words are spelled like Linear B words than chance allows. Rests on the
