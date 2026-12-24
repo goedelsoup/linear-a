@@ -5,18 +5,21 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/formula-order.py
-input_state: 1ac7a1b4734c823592ba04e0c1fa05e028c90470fa7537ee9d290833e0a258ad
+input_state: 8aab82c0ef17a773621aeec8ce37071d1cd3b2bf04d8bb7be80b7c98df05cbfd
 input:
-  commit: 74c16c8aefc1ba8e9cbd52b579529729efa39a39
-  manifest_sha256: 74fcb6b5b76073e29bcd3b2241b0205108c7b9e4feb080bbc39af7b8dcb2b57e
+  commit: ba4ec1a6ff1bcf5c95829605dcb1a4415f348123
+  manifest_sha256: 68187ca6b8b011c6609c0d2b7954abb1a239927e4d8331e7684c21fe4d0a698e
   config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
   reads:
   - .yidam/capabilities/formula-order.py
+  - .yidam/capabilities/formula_words.py
   - .yidam/capabilities/word_lists.py
   - .yidam/corpus/inscription/*.yml
   files:
   - path: .yidam/capabilities/formula-order.py
-    sha256: 89e781a1abf1b1ff4cd3b5291ba0e5d96bf6578baa1b748d6e2b785a2639acdb
+    sha256: e041e51bb6a4ef8f2d49d1c0f2ec4b7fc6bcaafd7eb458821d2a7853295ab8a5
+  - path: .yidam/capabilities/formula_words.py
+    sha256: 79bd750b47f84e7dd04918ecc7df21ae6c364463dbdd70d33a8ad43940001330
   - path: .yidam/capabilities/word_lists.py
     sha256: 8a202b8738dc747df4c99840f937869c0db2eceb2ff7c611e63f2665288842fd
   - path: .yidam/corpus/inscription/ap-za-1.yml
