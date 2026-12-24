@@ -116,16 +116,16 @@ Generated from [`.github/workflows/ci.yml`](.github/workflows/ci.yml): 29 steps 
 | privacy (private paths stay private) | Download the released binary | _a 14-line script_ | when `steps.declared.outputs.any == 'true' && steps.release.outputs.tag != ''`; reports, gates nothing |
 | privacy (private paths stay private) | Compile the yidam CLI (light build) | _a 3-line script_ | when `steps.declared.outputs.any == 'true' && steps.download.outputs.ok != 'true' && steps.yidam-cache.outputs.cache-hit != 'true'` |
 | privacy (private paths stay private) | Say which yidam is answering | `yidam --version` | when `steps.declared.outputs.any == 'true'` |
-| privacy (private paths stay private) | Listed paths may not sit in a public repository | _a 6-line script_ | when `steps.declared.outputs.any == 'true'` |
+| privacy (private paths stay private) | Listed paths may not sit in a public repository | _a 6-line script_ | runs `yidam policy gate disclose/at_rest`; when `steps.declared.outputs.any == 'true'` |
 | corpus (graph gate) | Read the pinned yidam commit | _a 19-line script_ |  |
 | corpus (graph gate) | Resolve the pin to a release tag | _a 14-line script_ |  |
 | corpus (graph gate) | Download the released binary | _a 14-line script_ | when `steps.release.outputs.tag != ''`; reports, gates nothing |
 | corpus (graph gate) | Compile the yidam CLI (light build) | _a 3-line script_ | when `steps.download.outputs.ok != 'true' && steps.yidam-cache.outputs.cache-hit != 'true'` |
 | corpus (graph gate) | Say which yidam is answering | `yidam --version` |  |
 | corpus (graph gate) | Report how stale the vendored prelude is | _a 60-line script_ | reports, gates nothing |
-| corpus (graph gate) | graph-check | `yidam graph-check` |  |
-| corpus (graph gate) | lint | `yidam lint --commits --range origin/main..HEAD` |  |
-| corpus (graph gate) | REGEN blocks are current | `yidam regen --check` |  |
+| corpus (graph gate) | graph-check | `yidam gates run graph-check --format github` | runs `yidam graph-check` |
+| corpus (graph gate) | lint | `yidam gates run lint --range origin/main..HEAD --format github` | runs `yidam lint --commits` |
+| corpus (graph gate) | REGEN blocks are current | `yidam gates run regen` | runs `yidam regen --check` |
 | detect layers | check | _a 5-line script_ |  |
 | watch (it runs, and it can see) | The ledger is not on this branch | _a 15-line script_ | only when `.github/watch/heartbeats.tsv;` exists |
 | watch (it runs, and it can see) | Fetch the ledger | _a 3-line script_ | only when `.github/watch/heartbeats.tsv;` exists |
