@@ -1,0 +1,63 @@
+class: hypothesis
+label: KI-RO means "deficit"
+description: |
+  The proposal that KI-RO marks an amount still owed. Chadwick in 1959 calls it probable and
+  not certain. [verified] [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md)
+  Younger glosses it "owed" or "deficit" and points to Hooker 1975, Duhoux 1989 and his own
+  2003 paper. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  It was tested on 24 December 2026 on the eleven tablets of Younger's two text pages that
+  have the word, and on HT 118, where KI alone may abbreviate it. The predictions were
+  stated after the tablets and Younger's notes had been read, and before the sums were done
+  here. An amount owed and the amount beside it should make a
+  planned whole, the amount owed should mostly be the smaller, and it should name goods
+  already listed. [inference]
+  HT 118 bears this out best. Three names have 15, 6 and 4 pigs with KI 10, 4 and 1, which make
+  25, 10 and 5, and the fourth has a round 10 and no KI. If the KI figures were random and no
+  larger than their entries, all three would come out as multiples of five once in 120
+  times. [inference]
+  That support counts only if KI there is KI-RO, which is [open].
+  On HT 34 the figures 100, 70 and KI-RO 30 stand in a row, and 30 is what 70 leaves of 100,
+  as Younger had noticed.
+  Among 64 other runs of three whole numbers on the two pages, the first is the sum of the
+  next two once. [inference]
+  On HT 30+77 the KI-RO list repeats five goods of the list before it, with smaller amounts
+  for four of them. [inference]
+  On HT 123+124 one line fits exactly. DA-TU has 15 of olives, 4 and a quarter of *308 and
+  KI-RO three quarters, and the last two make 5, a third of 15. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  The other three lines do not confirm that ratio. One is broken, and two need the unread
+  fraction X to be more than one, with a different value each time. [inference]
+  The totals there cannot be counted as support, since Younger gets the value of the fraction
+  H from the same ratio. [inference]
+  The other eight tablets decide nothing. HT 37, HT 55 and HT 93 are too broken. HT 88, HT 94
+  and HT 117 set KI-RO over names with 1 each and give no whole to compare. HT 15 has a
+  KI-RO of 400 after 684 and 570 and states no total. On HT 1 KI-RO has 197, the largest
+  figure there, and no sum on the tablet explains it. [inference]
+  So the tablets that can speak show KI-RO as one part of a whole, usually the smaller
+  part. [inference]
+  Arithmetic cannot say which part. An amount owed, an amount withheld and a remainder all
+  leave the same figures, so Gordon's "withheld" fits as well as "deficit". Which of them the
+  word means is [open].
+  The standing is an inference, and a weaker one than that of KU-RO, which rests on many more
+  tablets that can be tested. [inference]
+properties:
+  kind: lexical-reading
+  proponent: Chadwick 1959; Hooker 1975 and Duhoux 1989, as cited by Younger
+  standing: "[inference]"
+links:
+  - target: ../sign-sequence/ki-ro.yml
+    relationship: interprets
+    claim_tag: inference
+  - target: ../inscription/ht-30-77.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-34.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-118.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-123-124.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../hypothesis.ont.yml
+    relationship: instance-of
