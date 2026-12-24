@@ -35,5 +35,13 @@ links:
     relationship: attests
     preservation: part-lost
     claim_tag: inference
+  - target: ../sign-sequence/ja-di-ki-te-te.yml
+    relationship: attests
+    preservation: doubtful
+    claim_tag: inference
+  - target: ../sign-sequence/du-pu2-re.yml
+    relationship: attests
+    preservation: doubtful
+    claim_tag: inference
   - target: ../inscription.ont.yml
     relationship: instance-of

@@ -1,0 +1,23 @@
+class: sign-sequence
+label: DU-PU2-RE
+description: |
+  The second part of the long word on PK Za 15 and, much worn, on PK Za 8. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It also stands away from the DI-KI word. KO Za 1 has DU-PU3-RE as a word of its own, with
+  the first and last signs doubtful, and the pithos HT Zb 160 has PA-TA-DA DU-PU2-RE before a
+  break. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  KO Za 1 spells it with a different sign, and Davis remarks that its RE looks like the olive
+  logogram. [verified] [Younger, other texts](../../catalog/younger-other-texts.md) That example is weak. [inference]
+  A pithos from the villa at Haghia Triada is not a cult vessel by its kind, so the word need not be
+  a religious one. [inference]
+  What it means is [open]. The best-known proposal is [lord or master](../hypothesis/du-pu2-re-is-master.yml),
+  which its author has withdrawn.
+properties:
+  transliteration: DU-PU2-RE
+  sign_count: 3
+links:
+  - target: ../sign/ab-27.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

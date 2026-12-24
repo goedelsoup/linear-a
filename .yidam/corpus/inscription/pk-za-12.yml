@@ -26,5 +26,9 @@ links:
     preservation: doubtful
     claim_tag: verified
     source: younger-other-texts
+  - target: ../sign-sequence/a-di-ki-te-te.yml
+    relationship: attests
+    preservation: part-lost
+    claim_tag: inference
   - target: ../inscription.ont.yml
     relationship: instance-of

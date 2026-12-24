@@ -1,0 +1,20 @@
+class: sign-sequence
+label: JA-DI-KI-TU
+description: |
+  The word after the opening word on IO Za 2, from Iouktas, with every sign clear. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It shares its first three signs with [JA-DI-KI-TE-TE](ja-di-ki-te-te.yml) and ends differently, in one
+  sign where that has two. It has no DU-PU2-RE after it. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Scholars divide on whether it is the same word. Consani and Soldani both take the Petsofas word
+  as Dikte and this one as a personal name. [verified] [Consani 2021](../../catalog/consani-libation-tables-and-formulas.md), [Soldani 2012](../../catalog/soldani-libation-formula.md)
+  Soldani reports that Valério 2007 took this one as a place too. [verified] [Soldani 2012](../../catalog/soldani-libation-formula.md)
+  What it means is [open].
+properties:
+  transliteration: JA-DI-KI-TU
+  sign_count: 4
+  register: religious
+links:
+  - target: ../sign-sequence/ja-di-ki-te-te.yml
+    relationship: varies-with
+    claim_tag: inference
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

@@ -1,0 +1,34 @@
+class: sign-sequence
+label: A-DI-KI-TE-TE
+description: |
+  The word after the opening word on PK Za 11, followed by a damaged ending, and probably on PK Za
+  12, where it breaks off after a doubtful TE. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  The ending on PK Za 11 has lost one sign and then has a doubtful RE, where GORILA reads DA. Younger
+  thinks it more likely that the whole was A-DI-KI-TE-TE-DU-PU-RE. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Both tables are "probably" from Petsofas. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It differs from [JA-DI-KI-TE-TE](ja-di-ki-te-te.yml) in its first sign only. Such pairs are set out
+  under [the J- prefix](../hypothesis/initial-j-is-a-prefix.yml). [inference]
+  What it means is [open].
+properties:
+  transliteration: A-DI-KI-TE-TE
+  sign_count: 5
+  register: religious
+links:
+  - target: ../sign/ab-08.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-07.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-67.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-04.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of
