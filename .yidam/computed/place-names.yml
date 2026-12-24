@@ -1,0 +1,187 @@
+# Linear A words that fit Cretan place names, against chance. Written by `yidam run place-names`.
+# The method is in .yidam/capabilities/place-names.py and the word rules in word_lists.py and printed_words.py there.
+left_out:
+  - "DI-KI-SE"
+  - "JA-DI-KI-TU"
+bennet:
+  words: 338
+  names: 21
+  words_fitting_exact:
+    made_up_words: {observed: 3, chance_mean: 0.03, chance_most: 1, p: 0.0005, shuffles: 2000}
+    other_names: {observed: 3, chance_mean: 0.17, chance_most: 3, p: 0.003, shuffles: 2000}
+  words_fitting_like_dikte:
+    made_up_words: {observed: 10, chance_mean: 3.43, chance_most: 13, p: 0.0035, shuffles: 2000}
+    other_names: {observed: 10, chance_mean: 3.63, chance_most: 14, p: 0.0095, shuffles: 2000}
+  words_fitting_consonants:
+    made_up_words: {observed: 14, chance_mean: 7.8, chance_most: 20, p: 0.0235, shuffles: 2000}
+    other_names: {observed: 14, chance_mean: 6.23, chance_most: 18, p: 0.0195, shuffles: 2000}
+  names_fitted_exact:
+    made_up_words: {observed: 3, chance_mean: 0.03, chance_most: 1, p: 0.0005, shuffles: 2000}
+    other_names: {observed: 3, chance_mean: 0.15, chance_most: 2, p: 0.0005, shuffles: 2000}
+  names_fitted_like_dikte:
+    made_up_words: {observed: 7, chance_mean: 2.85, chance_most: 8, p: 0.0095, shuffles: 2000}
+    other_names: {observed: 7, chance_mean: 2.83, chance_most: 9, p: 0.0135, shuffles: 2000}
+  names_fitted_consonants:
+    made_up_words: {observed: 10, chance_mean: 5.46, chance_most: 11, p: 0.012, shuffles: 2000}
+    other_names: {observed: 10, chance_mean: 4.34, chance_most: 11, p: 0.0025, shuffles: 2000}
+  words_fitting_loose_only:
+    made_up_words: {observed: 7, chance_mean: 3.4, chance_most: 13, p: 0.0535, shuffles: 2000}
+    other_names: {observed: 7, chance_mean: 3.46, chance_most: 14, p: 0.084, shuffles: 2000}
+  fits:
+    - "a-mi-ni-so: U-MI-NA-SI, like_dikte"
+    - "ko-no-so: KU-NI-SU, consonants"
+    - "pa-i-to: PA-I-TO, exact"
+    - "ru-ki-to: RI-KA-TA, consonants"
+    - "se-to-i-ja: SE-TO-I-JA, exact"
+    - "si-ra-ro: SA-RA-RA, like_dikte"
+    - "su-ki-ri-ta: SU-KI-RI-TA, exact"
+    - "su-ki-ri-ta: SU-KI-RI-TE-I-JA, like_dikte"
+    - "su-ri-mo: SI-RU-MA-RI-TA2, consonants"
+    - "tu-ri-so: A-TU-RI-SI-TI, like_dikte"
+    - "tu-ri-so: TU-RU-SA, like_dikte"
+    - "u-ta-no: A-TA-NA-TE, like_dikte"
+    - "u-ta-no: I-TI-NI-SA, consonants"
+    - "u-ta-no: O-TA-NI-ZA-SE, like_dikte"
+bennet_without_doubtful_signs:
+  words: 276
+  names: 21
+  words_fitting_exact:
+    made_up_words: {observed: 1, chance_mean: 0.03, chance_most: 1, p: 0.0295, shuffles: 2000}
+    other_names: {observed: 1, chance_mean: 0.13, chance_most: 3, p: 0.1039, shuffles: 2000}
+  words_fitting_like_dikte:
+    made_up_words: {observed: 6, chance_mean: 2.72, chance_most: 9, p: 0.0635, shuffles: 2000}
+    other_names: {observed: 6, chance_mean: 2.95, chance_most: 11, p: 0.098, shuffles: 2000}
+  words_fitting_consonants:
+    made_up_words: {observed: 10, chance_mean: 6.3, chance_most: 16, p: 0.1079, shuffles: 2000}
+    other_names: {observed: 10, chance_mean: 4.99, chance_most: 16, p: 0.051, shuffles: 2000}
+  names_fitted_exact:
+    made_up_words: {observed: 1, chance_mean: 0.03, chance_most: 1, p: 0.0295, shuffles: 2000}
+    other_names: {observed: 1, chance_mean: 0.11, chance_most: 2, p: 0.1039, shuffles: 2000}
+  names_fitted_like_dikte:
+    made_up_words: {observed: 5, chance_mean: 2.34, chance_most: 7, p: 0.057, shuffles: 2000}
+    other_names: {observed: 5, chance_mean: 2.44, chance_most: 8, p: 0.076, shuffles: 2000}
+  names_fitted_consonants:
+    made_up_words: {observed: 8, chance_mean: 4.76, chance_most: 11, p: 0.0485, shuffles: 2000}
+    other_names: {observed: 8, chance_mean: 3.67, chance_most: 9, p: 0.0135, shuffles: 2000}
+  words_fitting_loose_only:
+    made_up_words: {observed: 5, chance_mean: 2.69, chance_most: 9, p: 0.1344, shuffles: 2000}
+    other_names: {observed: 5, chance_mean: 2.83, chance_most: 11, p: 0.1724, shuffles: 2000}
+  fits:
+    - "a-mi-ni-so: U-MI-NA-SI, like_dikte"
+    - "ko-no-so: KU-NI-SU, consonants"
+    - "ru-ki-to: RI-KA-TA, consonants"
+    - "si-ra-ro: SA-RA-RA, like_dikte"
+    - "su-ki-ri-ta: SU-KI-RI-TA, exact"
+    - "su-ki-ri-ta: SU-KI-RI-TE-I-JA, like_dikte"
+    - "su-ri-mo: SI-RU-MA-RI-TA2, consonants"
+    - "tu-ri-so: TU-RU-SA, like_dikte"
+    - "u-ta-no: A-TA-NA-TE, like_dikte"
+    - "u-ta-no: I-TI-NI-SA, consonants"
+bennet_without_a_prefix_allowed:
+  words: 338
+  names: 21
+  words_fitting_exact:
+    made_up_words: {observed: 3, chance_mean: 0.03, chance_most: 1, p: 0.0005, shuffles: 2000}
+    other_names: {observed: 3, chance_mean: 0.13, chance_most: 2, p: 0.0005, shuffles: 2000}
+  words_fitting_like_dikte:
+    made_up_words: {observed: 9, chance_mean: 3.13, chance_most: 13, p: 0.0065, shuffles: 2000}
+    other_names: {observed: 9, chance_mean: 3.41, chance_most: 14, p: 0.0155, shuffles: 2000}
+  words_fitting_consonants:
+    made_up_words: {observed: 13, chance_mean: 7.16, chance_most: 19, p: 0.0295, shuffles: 2000}
+    other_names: {observed: 13, chance_mean: 5.85, chance_most: 17, p: 0.021, shuffles: 2000}
+  names_fitted_exact:
+    made_up_words: {observed: 3, chance_mean: 0.03, chance_most: 1, p: 0.0005, shuffles: 2000}
+    other_names: {observed: 3, chance_mean: 0.13, chance_most: 2, p: 0.0005, shuffles: 2000}
+  names_fitted_like_dikte:
+    made_up_words: {observed: 7, chance_mean: 2.62, chance_most: 8, p: 0.007, shuffles: 2000}
+    other_names: {observed: 7, chance_mean: 2.73, chance_most: 9, p: 0.013, shuffles: 2000}
+  names_fitted_consonants:
+    made_up_words: {observed: 10, chance_mean: 5.07, chance_most: 11, p: 0.005, shuffles: 2000}
+    other_names: {observed: 10, chance_mean: 4.17, chance_most: 11, p: 0.002, shuffles: 2000}
+  words_fitting_loose_only:
+    made_up_words: {observed: 6, chance_mean: 3.1, chance_most: 13, p: 0.0915, shuffles: 2000}
+    other_names: {observed: 6, chance_mean: 3.27, chance_most: 14, p: 0.1354, shuffles: 2000}
+  fits:
+    - "a-mi-ni-so: U-MI-NA-SI, like_dikte"
+    - "ko-no-so: KU-NI-SU, consonants"
+    - "pa-i-to: PA-I-TO, exact"
+    - "ru-ki-to: RI-KA-TA, consonants"
+    - "se-to-i-ja: SE-TO-I-JA, exact"
+    - "si-ra-ro: SA-RA-RA, like_dikte"
+    - "su-ki-ri-ta: SU-KI-RI-TA, exact"
+    - "su-ki-ri-ta: SU-KI-RI-TE-I-JA, like_dikte"
+    - "su-ri-mo: SI-RU-MA-RI-TA2, consonants"
+    - "tu-ri-so: TU-RU-SA, like_dikte"
+    - "u-ta-no: A-TA-NA-TE, like_dikte"
+    - "u-ta-no: I-TI-NI-SA, consonants"
+    - "u-ta-no: O-TA-NI-ZA-SE, like_dikte"
+marked_to:
+  list:
+    - "a-ka-ta-ra-te-so"
+    - "a-ka-wi-ja"
+    - "a-mi-ni-so"
+    - "a-pi-me"
+    - "au-ri-mo"
+    - "da-da-re-jo"
+    - "di-ka-ta"
+    - "e-ke-me"
+    - "e-wo-ta"
+    - "jo-a-mi-ni-so"
+    - "ki-ri-ta"
+    - "ko-no-so"
+    - "ku-do-ni-ja"
+    - "ne-ki-ri"
+    - "ra-ma-na"
+    - "sa-na-to"
+    - "tu-ni-ja"
+    - "wi-jo-ka"
+    - "wo-i-ko"
+  words: 338
+  names: 19
+  words_fitting_exact:
+    made_up_words: {observed: 0, chance_mean: 0.06, chance_most: 2, p: 1.0, shuffles: 2000}
+    other_names: {observed: 0, chance_mean: 0.22, chance_most: 3, p: 1.0, shuffles: 2000}
+  words_fitting_like_dikte:
+    made_up_words: {observed: 3, chance_mean: 2.7, chance_most: 11, p: 0.5022, shuffles: 2000}
+    other_names: {observed: 3, chance_mean: 3.57, chance_most: 14, p: 0.6652, shuffles: 2000}
+  words_fitting_consonants:
+    made_up_words: {observed: 6, chance_mean: 6.01, chance_most: 16, p: 0.5632, shuffles: 2000}
+    other_names: {observed: 6, chance_mean: 6.12, chance_most: 20, p: 0.5532, shuffles: 2000}
+  names_fitted_exact:
+    made_up_words: {observed: 0, chance_mean: 0.06, chance_most: 2, p: 1.0, shuffles: 2000}
+    other_names: {observed: 0, chance_mean: 0.19, chance_most: 2, p: 1.0, shuffles: 2000}
+  names_fitted_like_dikte:
+    made_up_words: {observed: 3, chance_mean: 2.3, chance_most: 8, p: 0.4008, shuffles: 2000}
+    other_names: {observed: 3, chance_mean: 2.77, chance_most: 8, p: 0.5562, shuffles: 2000}
+  names_fitted_consonants:
+    made_up_words: {observed: 5, chance_mean: 4.34, chance_most: 9, p: 0.4518, shuffles: 2000}
+    other_names: {observed: 5, chance_mean: 4.24, chance_most: 10, p: 0.4253, shuffles: 2000}
+  words_fitting_loose_only:
+    made_up_words: {observed: 3, chance_mean: 2.64, chance_most: 11, p: 0.4848, shuffles: 2000}
+    other_names: {observed: 3, chance_mean: 3.35, chance_most: 14, p: 0.6207, shuffles: 2000}
+  fits:
+    - "a-mi-ni-so: U-MI-NA-SI, like_dikte"
+    - "e-ke-me: A-KU-MI-NA, consonants"
+    - "e-ke-me: O-KA-MI-ZA-SI-I-NA, consonants"
+    - "ki-ri-ta: KI-RE-TA-NA, like_dikte"
+    - "ko-no-so: KU-NI-SU, consonants"
+    - "tu-ni-ja: TI-NU-JA, like_dikte"
+one_made_up_word_after_a_prefix:
+  fits_dikte: {exact: 3e-05, like_dikte: 0.0009, consonants: 0.00141}
+  fits_any_of_bennet: {exact: 0.0001, like_dikte: 0.008, consonants: 0.0187}
+  fits_any_of_marked_to: {exact: 0.0001, like_dikte: 0.0064, consonants: 0.0154}
+palaikastro_and_petsofas:
+  different_words:
+    - "DI-KI-TE"
+    - "I-NA-JA"
+    - "I-PI-NA"
+    - "KO-A-NE"
+    - "PA-DU-PA"
+    - "PI-TE-RI"
+    - "SA-SA-RA"
+    - "TA-I-*301"
+    - "TU-ME-I"
+    - "U-NA-KA"
+    - "U-NA-RU"
+  chance_that_one_or_more_fits_dikte: {exact: 0.0003, like_dikte: 0.0099, consonants: 0.0154}
+  chance_that_one_or_more_fits_any_of_bennet: {exact: 0.0011, like_dikte: 0.0846, consonants: 0.1875}
