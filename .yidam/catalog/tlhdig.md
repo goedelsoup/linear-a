@@ -38,7 +38,12 @@ Linear A. They hold about 33,200 forms in Hittite, 6,900 in Hurrian, 6,700 in Ak
 Hattic, 1,300 in Luwian and 330 in Palaic. Luwian, Palaic and Hittite are Anatolian languages. Hurrian, Hattic and Akkadian
 are not.
 
+A sign written before a word marks it as the name of a person, a town or a god. By the same rules the files hold about
+1,980 different forms of personal names, 2,610 of towns and 1,920 of gods, case endings included.
+
 ## What it does not establish
+
+Which language a name belongs to. The mark says only what kind of thing is named.
 
 What a word means, or how it was pronounced. The Luwian here is that of rituals kept at Hattusa, and
 Luwian in hieroglyphs is not included.

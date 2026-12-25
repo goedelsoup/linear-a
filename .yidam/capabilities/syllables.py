@@ -24,6 +24,7 @@ CLASSES = {"k": "K", "g": "K", "q": "K", "ḫ": "K", "x": "K", "p": "P", "b": "P
 VOWELS = {"a": "a", "e": "i", "i": "i", "o": "u", "u": "u"}
 LANGUAGES = {"Luw": "luwian", "Pal": "palaic", "Hit": "hittite", "Hur": "hurrian", "Hat": "hattic", "Hattian": "hattic", "Akk": "akkadian"}
 LYCIAN = str.maketrans({"A": "a", "E": "e", "N": "n", "M": "m", "B": "b", "K": "k", "Θ": "t"})
+KINDS = {"m": "persons", "M": "persons", "f": "persons", "F": "persons", "URU": "towns", "D": "gods"}
 PARTS = 6
 
 
@@ -55,7 +56,8 @@ def _path(entry):
 
 
 def _words(raw):
-    """(language, word) for each word of one TLHdig text in syllables only, with nothing restored or in doubt."""
+    """(language, word, sign of class before it) for each word of one TLHdig text in syllables only, with nothing
+    restored or in doubt."""
     lost, line = False, None
     for m in re.finditer(r"<lb [^>]*>|<w\b[^>]*(?<!/)>.*?</w>|<del_in/>|<del_fin/>", raw, re.S):
         t = m[0]
@@ -74,11 +76,12 @@ def _words(raw):
         language = LANGUAGES.get(mark[1]) if mark and mark[1] else line
         if broken or not language or re.search(r"<[sa]Gr", body):
             continue
+        before = re.match(r"(?:<[a-z_]+/>)*<d>([^<]*)</d>", body)
         body = re.sub(r"<note.*?(/>|</note>)|<[^>]+>", "", re.sub(r"<d>.*?</d>", "", body), flags=re.S).replace("𒀹", "").strip().lower()
         w = unicodedata.normalize("NFC", re.sub("[\u0300\u0301]", "", unicodedata.normalize("NFD", body)))
         w = re.sub("[₀-₉ₓ]", "", w)
         if re.fullmatch(r"[abdegiklmnpqrstuwzšḫṣṭ]+(-[abdegiklmnpqrstuwzšḫṣṭ]+)*", w):
-            yield language, "".join(re.sub(r"^i(?=[aeu])", "y", s) for s in w.split("-"))
+            yield language, "".join(re.sub(r"^i(?=[aeu])", "y", s) for s in w.split("-")), before and before[1]
 
 
 def _part(k):
@@ -89,14 +92,19 @@ def _part(k):
     return found
 
 
-def languages():
-    """language -> its different words in plain letters, sorted."""
+def tlhdig():
+    """What the texts hold, in PARTS lots of files: a list of sets of (language, word, sign of class)."""
     path, digest = _path("tlhdig")
     with open(path, "rb") as f:
         if hashlib.sha256(f.read()).hexdigest() != digest:
             raise SystemExit("tlhdig: the cached bytes are not the ones the catalog records")
     with Pool(PARTS) as pool:
-        found = set().union(*pool.map(_part, range(PARTS)))
+        return pool.map(_part, range(PARTS))
+
+
+def languages():
+    """language -> its different words in plain letters, sorted."""
+    found = {(language, w) for lot in tlhdig() for language, w, _ in lot}
     for row in wl.source("descot21-lycian-concordance").splitlines():
         w = row.split("|")[0].translate(LYCIAN).replace("-", "") if not row.startswith("-") else ""
         if re.fullmatch("[abdeghiklmnopqrstuwxyz]+", w):

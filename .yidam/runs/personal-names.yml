@@ -1,0 +1,58 @@
+format_version: 3
+step: personal-names
+kind: calculator
+verb: compute
+run:
+- python3
+- .yidam/capabilities/personal-names.py
+input_state: 72f27be4185ec0bcb496a315718450123a4a977167e9d1caf5551af109eaff56
+input:
+  commit: e9d78584c281fa22ee61735015953e4e1361611c
+  manifest_sha256: 17ca42e21bb8e84fc92290057345285fadd7338fa39e15e040bb3a35a7b1c648
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  reads:
+  - .yidam/capabilities/personal-names.py
+  - .yidam/capabilities/name-slot.py
+  - .yidam/capabilities/formula_words.py
+  - .yidam/capabilities/anatolian.py
+  - .yidam/capabilities/syllables.py
+  - .yidam/capabilities/akkadian.py
+  - .yidam/capabilities/printed_words.py
+  - .yidam/capabilities/word_lists.py
+  - .yidam/catalog/damos-linear-b-corpus.md
+  - .yidam/catalog/pyaegean-linear-a-inscriptions.md
+  - .yidam/catalog/tlhdig.md
+  - .yidam/catalog/younger-ht-texts.md
+  - .yidam/catalog/younger-other-texts.md
+  files:
+  - path: .yidam/capabilities/akkadian.py
+    sha256: 5b7684ce68948fd259d34b9e5dcb75f0ad801b0bcc427c15846d0bdf98552544
+  - path: .yidam/capabilities/anatolian.py
+    sha256: c68ba6ec851404b3acfabd3fa137f19a7321e0b8915dbb46364a9f963599b9b6
+  - path: .yidam/capabilities/formula_words.py
+    sha256: 79bd750b47f84e7dd04918ecc7df21ae6c364463dbdd70d33a8ad43940001330
+  - path: .yidam/capabilities/name-slot.py
+    sha256: 71f647b8aa7932b414cde17fab1e771538af8f992a1b39097a5e6c1842a419e1
+  - path: .yidam/capabilities/personal-names.py
+    sha256: 943d6e0b1aeb835ded2a52b05339acc4de0047cf525005cc31405625c0814bdf
+  - path: .yidam/capabilities/printed_words.py
+    sha256: 7b216ce4f78e5f5bb21c923552e8f1569b7498276ef80a58b52dda6843ca6a86
+  - path: .yidam/capabilities/syllables.py
+    sha256: 88b42c5f092ba11acea7dc4c428c397eba8cb096895b178be14f1677e17860d2
+  - path: .yidam/capabilities/word_lists.py
+    sha256: ed1551699a645477ae1d96d6c3bcb4a91a038d3391d392405ddd6dfe84a449a8
+  - path: .yidam/catalog/damos-linear-b-corpus.md
+    sha256: 30db93159fc63acc456a046e30c566878c97f68d690350f911b18be957765298
+  - path: .yidam/catalog/pyaegean-linear-a-inscriptions.md
+    sha256: c65ad5f22cf069b90e84c05a57b65e5fa38c66fc08ee7865154ed44874795f92
+  - path: .yidam/catalog/tlhdig.md
+    sha256: bf1264b0bcf88948ac07a05e88559e0ee1b01b7d5d4b12b72451875bb52defd7
+  - path: .yidam/catalog/younger-ht-texts.md
+    sha256: d85d760bf780a9bcd74f490d01592e45e50b564c47b6f7708b29739e6c123a2b
+  - path: .yidam/catalog/younger-other-texts.md
+    sha256: 7ee48d04a1be530970bb38000d268e67bec0187b03e0beffe25cd1eb5deb0f2b
+writes:
+- .yidam/computed/personal-names.yml
+outputs:
+- path: .yidam/computed/personal-names.yml
+  sha256: 43fa7c06a1bbf8573fcd9bbc51a1f6ecfc2d2bc29607db67452af2aa50fb1ffc
