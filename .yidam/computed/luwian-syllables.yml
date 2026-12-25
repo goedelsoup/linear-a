@@ -1,0 +1,27 @@
+# Written by .yidam/capabilities/luwian-syllables.py, which states the rules. Do not edit.
+words: {first_test: 126, fresh: 98, one_unread: 7, two_signs: 63, zakros: 29}
+different_pairs: {first_test: 196, fresh: 124, new_in_fresh: 63}
+first_test: {share: 0.79, chance: 0.709, above: 0.082, p: 0.0005}
+repeat: {share: 0.658, chance: 0.696, above: -0.038, p: 0.912, must_be_above: 0.06, repeated: false}
+by_kind:
+  one_unread: {share: 0.556, chance: 0.575, above: -0.02, p: 0.5127}
+  two_signs: {share: 0.632, chance: 0.693, above: -0.06, p: 0.9175}
+  zakros: {share: 0.734, chance: 0.727, above: 0.007, p: 0.4333}
+new_pairs: {share: 0.52, chance: 0.589, above: -0.069, p: 0.945}
+samples:
+  luwian: {mean_above: 0.086, p_under_0_05: 0.985, pass_both: 0.9, as_far_above_as_fresh: 1.0}
+  hittite: {mean_above: 0.043, p_under_0_05: 0.465, pass_both: 0.27, as_far_above_as_fresh: 1.0}
+  hurrian: {mean_above: 0.028, p_under_0_05: 0.225, pass_both: 0.105, as_far_above_as_fresh: 0.99}
+  hattic: {mean_above: 0.011, p_under_0_05: 0.115, pass_both: 0.015, as_far_above_as_fresh: 0.965}
+  akkadian: {mean_above: 0.011, p_under_0_05: 0.12, pass_both: 0.05, as_far_above_as_fresh: 0.955}
+  linear_b: {mean_above: 0.014, p_under_0_05: 0.105, pass_both: 0.025, as_far_above_as_fresh: 0.965}
+relatives:
+  lycian: {share: 0.52, chance: 0.495, above: 0.026, p: 0.1484}
+  palaic: {share: 0.474, chance: 0.464, above: 0.011, p: 0.3108}
+what_made_the_hint:
+  vowels_kept: {share: 0.79, chance: 0.71, above: 0.08, p: 0.0005}
+  consonants_kept: {share: 0.79, chance: 0.722, above: 0.068, p: 0.0005}
+  no_glides: {share: 0.834, chance: 0.735, above: 0.098, p: 0.0005}
+  stems_once: {luwian_words: 246, mean_above: 0.061, lists_with_p_under_0_05: 0.99}
+  luwian_dealt: {share: 0.79, chance: 0.834, above: -0.043, p: 0.998}
+  one_tablet_out: {tablets: 58, lowest: 0.072, highest: 0.09, lowest_without: "ARKH2"}

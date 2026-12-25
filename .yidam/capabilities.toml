@@ -297,3 +297,25 @@ reads  = [
 ]
 writes = [".yidam/computed/personal-names.yml"]
 verb   = "compute"
+
+# Whether the likeness of listed words to Luwian syllables shows again in words the first test left out.
+[capability.luwian-syllables]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/luwian-syllables.py"]
+reads  = [
+  ".yidam/capabilities/luwian-syllables.py",
+  ".yidam/capabilities/personal-names.py",
+  ".yidam/capabilities/anatolian.py",
+  ".yidam/capabilities/syllables.py",
+  ".yidam/capabilities/akkadian.py",
+  ".yidam/capabilities/printed_words.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/catalog/damos-linear-b-corpus.md",
+  ".yidam/catalog/descot21-lycian-concordance.md",
+  ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
+  ".yidam/catalog/tlhdig.md",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/luwian-syllables.yml"]
+verb   = "compute"
