@@ -165,16 +165,17 @@ def lines(group):
     return out
 
 
-wl.write(".yidam/computed/name-slot.yml", [
-    "The words that vary in the libation formula against the tablets. Written by `yidam run name-slot`.",
-    "The rules are in .yidam/capabilities/name-slot.py.",
-], {
-    "first_word_after_the_opening": lines((t, w) for t, place, w, _ in slot if place == 1),
-    "later_words_of_the_slot": lines((t, w) for t, place, w, _ in slot if place > 1),
-    "fixed_words_of_the_formula": lines(("formula", w) for w in sorted(fixed)),
-    "tests": {
-        "first_word": test([w for _, place, w, _ in slot if place == 1], tablets),
-        "whole_slot": test([w for _, _, w, _ in slot], tablets),
-        "fixed_words": test(fixed, tablets),
-    },
-})
+if __name__ == "__main__":
+    wl.write(".yidam/computed/name-slot.yml", [
+        "The words that vary in the libation formula against the tablets. Written by `yidam run name-slot`.",
+        "The rules are in .yidam/capabilities/name-slot.py.",
+    ], {
+        "first_word_after_the_opening": lines((t, w) for t, place, w, _ in slot if place == 1),
+        "later_words_of_the_slot": lines((t, w) for t, place, w, _ in slot if place > 1),
+        "fixed_words_of_the_formula": lines(("formula", w) for w in sorted(fixed)),
+        "tests": {
+            "first_word": test([w for _, place, w, _ in slot if place == 1], tablets),
+            "whole_slot": test([w for _, _, w, _ in slot], tablets),
+            "fixed_words": test(fixed, tablets),
+        },
+    })
