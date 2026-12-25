@@ -1,6 +1,6 @@
 """Do the words listed on Linear A tablets run like Luwian, when words not yet used are asked?
 
-personal-names.py found by accident that neighbouring syllables of 125 list entries are found in ordinary
+personal-names.py, as it first stood, found by accident that neighbouring syllables of 125 list entries are found in ordinary
 Luwian words more than chance allows. A likeness found in that way has to be shown again on other words, by
 rules made first. These were fixed before any fit was counted, with only the sizes known.
 The fresh words are list entries that the first test left out:
@@ -10,7 +10,8 @@ The fresh words are list entries that the first test left out:
   one_unread  whole words with a sign of no agreed value, taken in pieces of two agreed signs or more
 A word is whole if Younger's tables have it so. Totals, KU-RO and KI-RO, are left out. No word of the first
 test is among them, though single pairs of syllables recur.
-The first test's words are 126 here and 125 there, where one was lost because an unlisted word is spelled alike.
+The first test's words are 126 here and were 125 there, where one was lost because an unlisted word is spelled
+alike. That script has since taken in Zakros and the lost word. This one keeps the two sets apart as they were.
 The measure is that of the first test: the share of the different pairs of neighbouring syllables that are
 found in 800 Luwian words, less the mean share when the signs are dealt out again by their place.
   repeat        that measure for the fresh words. The hint has repeated if p is under 0.05 and the measure is

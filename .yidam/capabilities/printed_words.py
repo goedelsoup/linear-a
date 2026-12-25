@@ -32,8 +32,12 @@ TABLETS = {"Tablet", "Lames (short thin tablet)", "3-sided bar", "4-sided bar"}
 
 
 def on_tablet(record):
-    """The word-split file calls some sealings tablets, so the W in an object's name decides that."""
-    return record["support"] in TABLETS and not re.search(r"W[a-z]\d", record["name"])
+    """The word-split file calls some sealings tablets, so the W in an object's name decides that.
+
+    It calls all the tablets of Zakros stone vessels. Those are known by their numbers, ZA 1 and on;
+    a real vessel from there has a Z and a small letter, as ZA Zb 3 has.
+    """
+    return (record["support"] in TABLETS or bool(re.match(r"ZA\d", record["name"]))) and not re.search(r"W[a-z]\d", record["name"])
 
 
 def _entries():

@@ -34,6 +34,9 @@ words of Luwian than chance gives, where nothing had been expected:
                    how often 125 words of another language, or of Linear B, stand as far above their own
                    chance; and how often the words of the tablets, parted at random into two lots of the
                    same sizes, leave the first as far above the second
+Two faults were put right on 25 December 2026, after the results were known. The tablets of Zakros had been
+left out, because the file of texts calls them stone vessels, and one entry was lost to an unlisted word
+that is spelled alike here. The entries went from 125 to 155.
 Run with `yidam run personal-names`. The seeds are fixed, so the same sources give the same figures.
 """
 import collections
@@ -133,7 +136,11 @@ def main():
     lists = {k: spelled({w for _, w, m in everything if KINDS.get(m) == k}) for k in ("persons", "towns", "gods")}
     lists.update({n: spelled({w for l, w, m in everything if l == n and not m}) for n in ("hittite", "luwian", "hurrian", "hattic", "akkadian")})
     whole = lambda w: len(w) > 2 and all(map(known, w))
-    found = {tuple(value(s) for s in w): x["entry"] for w, x in importlib.import_module("name-slot").tablet_words().items() if "-".join(w).upper() != "PO-TO-KU-RO"}
+    found = {}
+    for w, x in importlib.import_module("name-slot").tablet_words().items():
+        if "-".join(w).upper() != "PO-TO-KU-RO":
+            row = tuple(value(s) for s in w)
+            found[row] = found.get(row, False) or x["entry"]
     entries = sorted(w for w, listed in found.items() if listed and whole(w))
     rest = sorted(w for w, listed in found.items() if not listed and whole(w))
     knossos = sorted({w for w in (tuple(value(s.upper()) for s in b) for b, x in wl.linear_b().items() if "Knossos" in x["sites"]) if whole(w)})
