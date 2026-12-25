@@ -23,7 +23,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [di-ki-te-is-dikte.yml](hypothesis/di-ki-te-is-dikte.yml) | hypothesis | DI-KI-TE names Mount Dikte | 8 | 28v / 17i / 3o | 0v / 0i / 7o | 143 |
 | [du-pu2-re-is-master.yml](hypothesis/du-pu2-re-is-master.yml) | hypothesis | DU-PU2-RE means master or lord | 6 | 7v / 2i / 2o | 0v / 0i / 5o | 44 |
 | [formula-second-word-is-a-name.yml](hypothesis/formula-second-word-is-a-name.yml) | hypothesis | The second word of the libation formula is the dedicant's name | 13 | 12v / 5i / 2o | 0v / 0i / 12o | 99 |
-| [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- or I- is a prefix | 11 | 18v / 7i / 2o | 0v / 0i / 10o | 120 |
+| [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- or I- is a prefix | 11 | 19v / 7i / 2o | 0v / 0i / 10o | 123 |
 | [ki-ro-deficit.yml](hypothesis/ki-ro-deficit.yml) | hypothesis | KI-RO means "deficit" | 6 | 3v / 10i / 2o | 0v / 5i / 0o | 63 |
 | [ku-ni-su-is-emmer.yml](hypothesis/ku-ni-su-is-emmer.yml) | hypothesis | KU-NI-SU means "emmer" | 7 | 14v / 6i / 2o | 0v / 0i / 6o | 75 |
 | [ku-pa3-na-tu-is-a-plural.yml](hypothesis/ku-pa3-na-tu-is-a-plural.yml) | hypothesis | KU-PA3-NA-TU is the plural of KU-PA3-NU | 11 | 12v / 5i / 2o | 0v / 0i / 10o | 81 |
