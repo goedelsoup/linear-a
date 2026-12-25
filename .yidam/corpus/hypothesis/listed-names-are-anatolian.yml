@@ -34,13 +34,27 @@ description: |
   than chance allows, 79 percent against 71, and no shuffle of 2,000 does as well. Samples of Hurrian, Hattic, Akkadian
   and Linear B words stand so far above their own chance at most 1 time in 100, and samples of Hittite, a
   sister language, 1 in 10. The personal names of the archives do so 1 time in 20. [verified] [personal-names.yml](../../computed/personal-names.yml)
-  It is a hint and no more. It turned up among nine lists compared, it is about ordinary words and not names, and whole Luwian words do not
+  It was a hint and no more. It turned up among nine lists compared, it is about ordinary words and not names, and whole Luwian words do not
   match, 1 against 3.6. The other words of the tablets show nothing of it, 73 percent against 73, and only 4 random
   divisions in 1,000 part the two groups as far. [verified] [personal-names.yml](../../computed/personal-names.yml)
-  Why the lists should differ from the rest of the tablets in this is [open].
+  The hint was then put to 98 listed words, or pieces of words, that the first test had left out, by rules made before the count: words
+  of two signs, the lists of Zakros, and words with one sign of unknown value. The figures are in [luwian-syllables.yml](../../computed/luwian-syllables.yml), and
+  `python3 .yidam/capabilities/luwian-syllables.py` from the repository root writes them again. [verified]
+  It does not come again. The fresh words share 66 percent of their pairs with Luwian, where chance gives 70. The two-sign words are below
+  chance and those of Zakros at it, 73 against 73. [verified] [luwian-syllables.yml](../../computed/luwian-syllables.yml)
+  The test could have seen it. Luwian samples of the same size and lengths pass its two marks 90 times in 100, and all 200 samples
+  of Luwian and all 200 of Hittite stand further above chance than the fresh words do. [verified] [luwian-syllables.yml](../../computed/luwian-syllables.yml)
+  Nor do the relatives show it. The words of the first test are at chance with Lycian, 52 percent against 50, and with
+  Palaic, 47 against 46. [verified] [luwian-syllables.yml](../../computed/luwian-syllables.yml)
+  In the first words the likeness is steady. It does not come from one tablet, from the vowels alone, from bare vowels, J and W, or from
+  the many forms of one Luwian word. [verified] [luwian-syllables.yml](../../computed/luwian-syllables.yml)
+  So no single cause was found for it, and the likeliest is chance, since it was picked out after the fact and
+  fails on new words. It is no evidence for Luwian. [inference]
   The test has limits. Lycian names, which Finkelberg leans on most, were not tested, because the collection she uses is not
   held here. The archives name people of many origins and do not say which. Names keep their case endings, d and t, k and g, and e and i
   are taken as one, and not every word before a number need be a name. [inference]
+  The tablets of Zakros are missing from the 125 words, because the file of texts calls them stone vessels. A trial with them
+  gives 154 words and 6 personal names, where chance gives 6.4, so the result stands. The figures above are still without them. [inference]
   A likeness of names would in any case show who was named, or whom they dealt with, and not what language the tablets
   are written in. [inference]
   So the names give no support to an Anatolian language that this test can see, and are not shown to be of any
