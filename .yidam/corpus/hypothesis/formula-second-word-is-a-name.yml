@@ -13,14 +13,16 @@ description: |
   Eight texts have a word of three or more signs directly after the opening word with no sign lost.
   None of the eight is on a tablet, and none is one sign away from a tablet word. The same holds
   for the five later words that stand before the next fixed word. [verified] [name-slot.yml](../../computed/name-slot.yml)
-  The test cannot count against names, because names would seldom be found either. On tablets
-  from places other than Haghia Triada, only 2 of 32 words of three signs recur at another place,
-  and none of 27 longer ones. At that rate eight names would give 0.2 exact matches, and none at
-  all 82 times in 100. With near matches it is 0.7, and none at all 46 times in 100. [verified] [name-slot.yml](../../computed/name-slot.yml)
-  These figures are from a recount. The first count took in nine words that are not whole in
-  Younger's tables, four of them of three or more signs, and one was on a sealing. Without them
-  there is still no match, and no conclusion changed. [verified] [name-slot.yml](../../computed/name-slot.yml)
-  It would take some 130 such words to expect three matches. The texts held here have
+  The test counts little against names, because names would seldom be found either. On tablets
+  from places other than Haghia Triada, only 3 of 53 words of three signs recur at another place,
+  and 3 of 47 longer ones. At that rate eight names would give 0.6 exact matches, and none at
+  all 55 times in 100. With near matches it is 1.4, and none at all 20 times in 100. For all thirteen words
+  it is 1.9, and none at all 11 times in 100. [verified] [name-slot.yml](../../computed/name-slot.yml)
+  This is the third count. The first took in nine words that are not whole in
+  Younger's tables, four of them of three or more signs, and one was on a sealing. The second lacked the tablets
+  of Zakros, which the file of texts calls stone vessels, and it had 0.2 exact matches and none 82 times in 100. With Zakros
+  counted there is still no match. The missing match says a little more than it did, and still does not decide. [inference] [name-slot.yml](../../computed/name-slot.yml)
+  It would take some 40 such words to expect three exact matches. The texts held here have
   eight. [inference]
   What does recur is on other libation texts. JA-DI-KI-TU on IO Za 2, A-DI-KI-TE-TE-[ on PK Za 11
   and A-DI-KI-TE-[ on PK Za 12 all follow the opening word, and JA-DI-KI-TE-TE-DU-PU2-RE or nearly

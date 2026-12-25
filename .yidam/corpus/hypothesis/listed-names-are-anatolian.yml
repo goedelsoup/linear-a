@@ -11,33 +11,35 @@ description: |
   That was counted on 25 December 2026. The figures are in [personal-names.yml](../../computed/personal-names.yml), and
   `python3 .yidam/capabilities/personal-names.py` from the repository root writes them again. [verified]
   The Hittite archives put a sign before the name of a person, a town or a god. That gives 1,233 spellings of personal
-  names of three syllables or more, with towns, gods and ordinary words to compare them with. The Linear A side is 125
+  names of three syllables or more, with towns, gods and ordinary words to compare them with. The Linear A side is 155
   words that stand directly before a number on a tablet. [verified] [TLHdig](../../catalog/tlhdig.md), [personal-names.yml](../../computed/personal-names.yml)
-  Whole names do not match. Five of the 125 are spelled as a personal name is, where chance gives 5.7. Towns
-  give 5 against 6.0 and gods 5 against 3.3. [verified] [personal-names.yml](../../computed/personal-names.yml)
-  The five are loose. They are KA-NU-TI beside Hannutti, KA-PA-QE beside Habahi, KE-KI-RU beside Kikkilus, KU-PA3-PA3 beside
-  Kupapa, and DA-KU-NA beside Tankuna. [verified] [personal-names.yml](../../computed/personal-names.yml), [TLHdig](../../catalog/tlhdig.md)
-  The count can see a likeness where one exists. The same 125 words match 12 words at Knossos, where chance gives 4.4
+  Whole names do not match. Six of the 155 are spelled as a personal name is, where chance gives 6.6. Towns
+  give 6 against 6.9 and gods 6 against 3.9. [verified] [personal-names.yml](../../computed/personal-names.yml)
+  The six are loose. They are KA-NU-TI beside Hannutti, KA-PA-QE beside Habahi, KE-KI-RU beside Kikkilus, KU-PA3-PA3 beside
+  Kupapa, PA-NU-QE beside Panumgi, and DA-KU-NA beside Tankuna. [verified] [personal-names.yml](../../computed/personal-names.yml), [TLHdig](../../catalog/tlhdig.md)
+  The count can see a likeness where one exists. The same 155 words match 16 words at Knossos, where chance gives 5.1
   and none of 2,000 shuffles gives as many. [verified] [personal-names.yml](../../computed/personal-names.yml)
   Of the personal names in one sixth of the files, 43 percent are in the others too. If Linear A names
-  overlapped as much, the test would see them once about one entry in nine was such a name. The same people recur in the
+  overlapped as much, the test would see them once about one entry in eleven was such a name. The same people recur in the
   archives, so a real overlap would be smaller and more names would be needed. [inference] [personal-names.yml](../../computed/personal-names.yml)
-  The elements are no mark of a name. Sixteen of the 125 entries have one, but they stand in 71 of every
+  The elements are no mark of a name. Seventeen of the 155 entries have one, but they stand in 71 of every
   1,000 personal names and in 80 of every 1,000 ordinary Hittite words. NATU is in fewer than one name in a
-  thousand. Of other sets of pairs taken from the entries, 65 in 100 lean towards names as much or more. [verified] [personal-names.yml](../../computed/personal-names.yml)
-  The endings are common on the lists, closing 24 percent of the entries and 14 percent of the other tablet words. About 6 in 100
+  thousand. Of other sets of pairs taken from the entries, 66 in 100 lean towards names as much or more. [verified] [personal-names.yml](../../computed/personal-names.yml)
+  The endings are common on the lists, closing 21 percent of the entries and 13 percent of the other tablet words. About 15 in 100
   other sets of four signs do as well. In the archives they close 13 percent of personal names and 13 percent
   of ordinary Hittite words, and 21 percent of Hurrian words. [verified] [personal-names.yml](../../computed/personal-names.yml)
   So neither the elements nor the endings tell a name from a word, or Anatolian from Hurrian. [inference]
   Knossos does no better. Its 1,240 words match 20 personal names, where chance gives 21.9. [verified] [personal-names.yml](../../computed/personal-names.yml)
-  One result was not looked for. The pairs of neighbouring syllables in the entries are found in ordinary Luwian words more
-  than chance allows, 79 percent against 71, and no shuffle of 2,000 does as well. Samples of Hurrian, Hattic, Akkadian
-  and Linear B words stand so far above their own chance at most 1 time in 100, and samples of Hittite, a
-  sister language, 1 in 10. The personal names of the archives do so 1 time in 20. [verified] [personal-names.yml](../../computed/personal-names.yml)
-  It was a hint and no more. It turned up among nine lists compared, it is about ordinary words and not names, and whole Luwian words do not
-  match, 1 against 3.6. The other words of the tablets show nothing of it, 73 percent against 73, and only 4 random
-  divisions in 1,000 part the two groups as far. [verified] [personal-names.yml](../../computed/personal-names.yml)
-  The hint was then put to 98 listed words, or pieces of words, that the first test had left out, by rules made before the count: words
+  One result was not looked for. When the test was first run, on 125 words, the pairs of neighbouring syllables in them were found
+  in ordinary Luwian words more than chance allows, 79 percent against 71, and no shuffle of 2,000 did as well. [verified] [luwian-syllables.yml](../../computed/luwian-syllables.yml)
+  With all 155 words it is 77 percent against 70. Samples of Hurrian, Hattic, Akkadian and Linear B words stand so far above their
+  own chance at most 3 times in 100, samples of Hittite, a sister language, 23 times, and the personal names of
+  the archives 13 times. [verified] [personal-names.yml](../../computed/personal-names.yml)
+  It was a hint and no more. It turned up among nine lists compared, it is about ordinary words and not names, and whole
+  Luwian words do not match, 1 against 4.3. The other words of the tablets show next to nothing of it, 74 percent against 73. [verified] [personal-names.yml](../../computed/personal-names.yml)
+  Nor is Luwian alone in it. The 155 words stand above chance with Hittite, Hurrian and Hattic words and with the names of
+  gods too, and the words of Knossos do so with every list. [verified] [personal-names.yml](../../computed/personal-names.yml)
+  The hint was then put to 98 listed words, or pieces of words, that the first run had left out, by rules made before the count: words
   of two signs, the lists of Zakros, and words with one sign of unknown value. The figures are in [luwian-syllables.yml](../../computed/luwian-syllables.yml), and
   `python3 .yidam/capabilities/luwian-syllables.py` from the repository root writes them again. [verified]
   It does not come again. The fresh words share 66 percent of their pairs with Luwian, where chance gives 70. The two-sign words are below
@@ -53,8 +55,8 @@ description: |
   The test has limits. Lycian names, which Finkelberg leans on most, were not tested, because the collection she uses is not
   held here. The archives name people of many origins and do not say which. Names keep their case endings, d and t, k and g, and e and i
   are taken as one, and not every word before a number need be a name. [inference]
-  The tablets of Zakros are missing from the 125 words, because the file of texts calls them stone vessels. A trial with them
-  gives 154 words and 6 personal names, where chance gives 6.4, so the result stands. The figures above are still without them. [inference]
+  These figures are from a recount of 25 December 2026. The first count had 125 words. It lacked the tablets of Zakros, which the file of texts
+  calls stone vessels, and one word more, and it gave 5 personal names where chance gave 5.7. No conclusion changed. [verified] [word list](../../catalog/pyaegean-linear-a-inscriptions.md), [personal-names.yml](../../computed/personal-names.yml)
   A likeness of names would in any case show who was named, or whom they dealt with, and not what language the tablets
   are written in. [inference]
   So the names give no support to an Anatolian language that this test can see, and are not shown to be of any
