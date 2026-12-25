@@ -1,0 +1,9 @@
+format_version: 1
+phase: one-lists
+type: Assessment
+input:
+  commit: 135081f46f9b66f7519e0c2a70bb06876286fd62
+  manifest_sha256: 46c9d927526679faca7e4e2b9519a1f862b0c4fdb903cb5cbadccf4b6e1e9d0b
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2

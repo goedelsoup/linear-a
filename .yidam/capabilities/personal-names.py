@@ -41,6 +41,7 @@ Run with `yidam run personal-names`. The seeds are fixed, so the same sources gi
 """
 import collections
 import importlib
+import math
 import random
 import re
 import sys
@@ -97,9 +98,9 @@ def above_chance(job):
 
     def share(ws):
         own = stretches(ws)
-        return sum(odds.get(p, 0) for p in own) / len(own)
+        return math.fsum(odds.get(p, 0) for p in own) / len(own)  # exact, whatever order the set comes in
     here, dealt = share(words), [share(redealt_signs(words, rnd)) for _ in range(n)]
-    return label, here, sum(dealt) / n, (sum(d >= here for d in dealt) + 1) / (n + 1)
+    return label, here, sum(dealt) / n, (sum(d >= here - 1e-12 for d in dealt) + 1) / (n + 1)
 
 
 def luwian_stretches(entries, rest, lists, linear_b):

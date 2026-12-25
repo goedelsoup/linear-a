@@ -1,0 +1,30 @@
+# Written by .yidam/capabilities/one-lists.py, which states the rules. Do not edit.
+entries: 157
+without_an_amount_found: 0
+ones: 64
+ones_in_runs: 50
+tablets_with_most_ones: "HT117 14, PK1 9, ZA10 6, HT122 5, HT87 5, HT88 5"
+whole:
+  main: {ones: 64, ones_people: 5, rest: 93, rest_people: 6, in_100_ones: 7.8, in_100_rest: 6.5, p: 0.489, passes: false, ones_places: 0, rest_places: 1, people_among_ones: "KE-KI-RU, KI-DA-RO, KU-RE-JU, ME-KI-DI, PA-RA-NE", people_among_rest: "A-KI-RO, A-TI-RU, DI-DE-RU, KA-SA-RU, QA-QA-RU, SI-DA-RO"}
+  each:
+    ones:
+      all: {observed: 8, chance_mean: 2.05, chance_most: 9, p: 0.002, shuffles: 5000}
+      people: {knossos_words: 333, observed: 5, chance_mean: 0.79, chance_most: 5, p: 0.0004, shuffles: 5000}
+    rest:
+      all: {observed: 8, chance_mean: 3.02, chance_most: 11, p: 0.0086, shuffles: 5000}
+      people: {knossos_words: 333, observed: 6, chance_mean: 1.11, chance_most: 6, p: 0.0006, shuffles: 5000}
+  power: {matches_with_people: 11, beyond_chance: 9, all_among_ones: 1.0, three_in_four_among_ones: 0.266}
+  runs: {ones: 50, ones_people: 2, rest: 93, rest_people: 6, in_100_ones: 4.0, in_100_rest: 6.5, p: 0.838, passes: false, ones_places: 0, rest_places: 1, people_among_ones: "KE-KI-RU, KI-DA-RO", people_among_rest: "A-KI-RO, A-TI-RU, DI-DE-RU, KA-SA-RU, QA-QA-RU, SI-DA-RO"}
+  fullest_out: {tablet: "HT117", ones: 54, ones_people: 5, rest: 93, rest_people: 6, in_100_ones: 9.3, in_100_rest: 6.5, p: 0.3746, passes: false, ones_places: 0, rest_places: 1, people_among_ones: "KE-KI-RU, KI-DA-RO, KU-RE-JU, ME-KI-DI, PA-RA-NE", people_among_rest: "A-KI-RO, A-TI-RU, DI-DE-RU, KA-SA-RU, QA-QA-RU, SI-DA-RO"}
+last_vowel_free:
+  main: {ones: 64, ones_people: 10, rest: 93, rest_people: 9, in_100_ones: 15.6, in_100_rest: 9.7, p: 0.1905, passes: false, ones_places: 0, rest_places: 2, people_among_ones: "DA-TA-RE, KE-KI-RU, KI-DA-RO, KU-RE-JU, ME-KI-DI, PA-JA-RE, PA-RA-NE, SI-DA-RE, TA-NA-TI, TA2-TA-RE", people_among_rest: "A-KI-RO, A-RA-NA-RE, A-TI-RU, DI-DE-RU, KA-SA-RU, QA-QA-RU, QA-TI-JU, SI-DA-RO, TA-NA-TE"}
+  each:
+    ones:
+      all: {observed: 14, chance_mean: 6.34, chance_most: 15, p: 0.0018, shuffles: 5000}
+      people: {knossos_words: 328, observed: 9, chance_mean: 2.97, chance_most: 10, p: 0.002, shuffles: 5000}
+    rest:
+      all: {observed: 17, chance_mean: 8.31, chance_most: 17, p: 0.0014, shuffles: 5000}
+      people: {knossos_words: 328, observed: 9, chance_mean: 3.28, chance_most: 9, p: 0.0028, shuffles: 5000}
+  power: {matches_with_people: 19, beyond_chance: 13, all_among_ones: 1.0, three_in_four_among_ones: 0.453}
+  runs: {ones: 50, ones_people: 7, rest: 93, rest_people: 9, in_100_ones: 14.0, in_100_rest: 9.7, p: 0.302, passes: false, ones_places: 0, rest_places: 2, people_among_ones: "DA-TA-RE, KE-KI-RU, KI-DA-RO, PA-JA-RE, SI-DA-RE, TA-NA-TI, TA2-TA-RE", people_among_rest: "A-KI-RO, A-RA-NA-RE, A-TI-RU, DI-DE-RU, KA-SA-RU, QA-QA-RU, QA-TI-JU, SI-DA-RO, TA-NA-TE"}
+  fullest_out: {tablet: "HT117", ones: 54, ones_people: 10, rest: 93, rest_people: 9, in_100_ones: 18.5, in_100_rest: 9.7, p: 0.1006, passes: false, ones_places: 0, rest_places: 2, people_among_ones: "DA-TA-RE, KE-KI-RU, KI-DA-RO, KU-RE-JU, ME-KI-DI, PA-JA-RE, PA-RA-NE, SI-DA-RE, TA-NA-TI, TA2-TA-RE", people_among_rest: "A-KI-RO, A-RA-NA-RE, A-TI-RU, DI-DE-RU, KA-SA-RU, QA-QA-RU, QA-TI-JU, SI-DA-RO, TA-NA-TE"}
