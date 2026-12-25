@@ -1,0 +1,184 @@
+# Written by .yidam/capabilities/personal-names.py, which states the rules. Do not edit.
+entries: 125
+other_words_of_tablets: 86
+whole_names:
+  persons: {words: 1233, observed: 5, chance_mean: 5.73, chance_most: 16, p: 0.6952, shuffles: 2000, per_800: 3.24, chance_per_800: 3.72}
+  towns: {words: 1678, observed: 5, chance_mean: 5.97, chance_most: 15, p: 0.7381, shuffles: 2000, per_800: 2.38, chance_per_800: 2.85}
+  gods: {words: 1007, observed: 5, chance_mean: 3.34, chance_most: 10, p: 0.2374, shuffles: 2000, per_800: 3.97, chance_per_800: 2.66}
+  hittite: {words: 12186, observed: 26, chance_mean: 27.75, chance_most: 40, p: 0.7176, shuffles: 2000, per_800: 1.71, chance_per_800: 1.82}
+  luwian: {words: 837, observed: 1, chance_mean: 3.58, chance_most: 11, p: 0.98, shuffles: 2000, per_800: 0.96, chance_per_800: 3.43}
+  hurrian: {words: 3678, observed: 17, chance_mean: 15.99, chance_most: 28, p: 0.4363, shuffles: 2000, per_800: 3.7, chance_per_800: 3.48}
+  hattic: {words: 1248, observed: 3, chance_mean: 4.15, chance_most: 11, p: 0.8046, shuffles: 2000, per_800: 1.92, chance_per_800: 2.66}
+  akkadian: {words: 2804, observed: 9, chance_mean: 13.43, chance_most: 25, p: 0.943, shuffles: 2000, per_800: 2.57, chance_per_800: 3.83}
+whole_names_found:
+  persons:
+    - "Ka-Nu-Ti"
+    - "Ka-Pa-Ki"
+    - "Ki-Ki-Ru"
+    - "Ku-Pa-Pa"
+    - "Ta-Ku-Na"
+  towns:
+    - "Pa-Ta-Ta"
+    - "Sa-Ra-Ra"
+    - "Ta-Ku-Na"
+    - "Ti-Ja-Ri"
+    - "a-Su-Ja"
+  gods:
+    - "Ka-Ru-Na"
+    - "Ku-Pa-Pa"
+    - "Ku-Su-Ni"
+    - "Ti-Ja-Ri"
+    - "a-Ri-Pa"
+  luwian:
+    - "Tu-Pa-Na"
+  hurrian:
+    - "Ka-Pa-Ki"
+    - "Ka-Pu-Ru"
+    - "Ki-Ki-Na"
+    - "Ki-Su-Pu"
+    - "Ki-Ti-Ni"
+    - "Ku-Ra-Mu"
+    - "Ku-Ru-Ku"
+    - "Ku-Su-Ni"
+    - "Pa-Si-Ja"
+    - "Pa-Ta-Ni"
+    - "Sa-Sa-Mi"
+    - "Si-Ki-Ra"
+    - "Ta-Na-Ti"
+    - "Ta-Ri-Na"
+    - "Ti-Ja-Ri"
+    - "a-Ri-Pa"
+    - "u-Ti-Mi"
+  hattic:
+    - "Ri-Ka-Ta"
+    - "Ti-Tu-Ni"
+    - "a-Tu-Sa"
+  akkadian:
+    - "Ka-Ka-Ru"
+    - "Ku-Pa-Pa"
+    - "Pa-Ta-Ni"
+    - "Si-Ki-Ra"
+    - "Ta-Na-Ti"
+    - "Ta-Ti-Ti"
+    - "Tu-Ta-Ma"
+    - "a-Ri-Su"
+    - "u-Ti-Mi"
+  knossos:
+    - "Ka-Ka-Ru"
+    - "Ka-Pu-Ru"
+    - "Ka-Sa-Ru"
+    - "Ki-Ki-Ru"
+    - "Ki-Ta-Ru"
+    - "Ku-Ri-Ju"
+    - "Pa-Ra-Ni"
+    - "Pa-i-Tu"
+    - "Ri-Ka-Ta"
+    - "Si-Ta-Ru"
+    - "Ti-Ti-Ru"
+    - "a-Ki-Ru"
+held_out: {share_found_in_other_files: 0.429, matches_needed: 11, share_of_entries_needed: 0.11}
+stretches:
+  different: 196
+  persons: {share: 0.838, chance: 0.831, p: 0.3318}
+  towns: {share: 0.798, chance: 0.792, p: 0.3628}
+  gods: {share: 0.835, chance: 0.822, p: 0.1994}
+  hittite: {share: 0.826, chance: 0.798, p: 0.0085}
+  luwian: {share: 0.789, chance: 0.708, p: 0.0005}
+  hurrian: {share: 0.842, chance: 0.825, p: 0.076}
+  hattic: {share: 0.822, chance: 0.807, p: 0.1529}
+  akkadian: {share: 0.811, chance: 0.796, p: 0.1059}
+  knossos: {share: 0.845, chance: 0.829, p: 0.1609}
+elements:
+  ARA: {in_entries: 2, persons: 12.2, towns: 13.1, gods: 22.8, hittite: 10.9, luwian: 21.5, hurrian: 8.2, hattic: 2.4, akkadian: 7.1}
+  KUKA/U: {in_entries: 1, persons: 6.5, towns: 6.6, gods: 3.0, hittite: 7.2, luwian: 2.4, hurrian: 5.7, hattic: 16.0, akkadian: 2.1}
+  DARA/E/O: {in_entries: 11, persons: 42.2, towns: 29.2, gods: 48.7, hittite: 55.7, luwian: 70.5, hurrian: 23.7, hattic: 29.6, akkadian: 31.7}
+  SEME: {in_entries: 0, persons: 2.4, towns: 1.8, gods: 10.9, hittite: 1.7, luwian: 0.0, hurrian: 4.1, hattic: 2.4, akkadian: 3.9}
+  NARE/O: {in_entries: 2, persons: 7.3, towns: 4.8, gods: 6.0, hittite: 3.6, luwian: 14.3, hurrian: 3.0, hattic: 0.8, akkadian: 0.7}
+  NATU/O: {in_entries: 2, persons: 0.8, towns: 0.0, gods: 0.0, hittite: 1.6, luwian: 4.8, hurrian: 1.4, hattic: 0.8, akkadian: 1.4}
+  any: {in_entries: 16, persons: 70.6, towns: 55.4, gods: 90.4, hittite: 79.9, luwian: 112.3, hurrian: 45.9, hattic: 52.1, akkadian: 47.1}
+  other_sets: {as_common_among_persons: 0.117, lean_from_hittite_words_to_persons_as_much: 0.654}
+suffixes:
+  entries: {-MI: 40.0, -NA: 104.0, -NU: 16.0, -NI: 80.0, any: 240.0}
+  other_words_of_tablets: {-MI: 23.3, -NA: 34.9, -NU: 11.6, -NI: 69.8, any: 139.5}
+  persons: {-MI: 9.7, -NA: 51.9, -NU: 8.1, -NI: 58.4, any: 128.1}
+  towns: {-MI: 3.6, -NA: 115.6, -NU: 0.0, -NI: 22.6, any: 141.8}
+  gods: {-MI: 21.8, -NA: 82.4, -NU: 24.8, -NI: 42.7, any: 171.8}
+  hittite: {-MI: 31.0, -NA: 35.6, -NU: 18.2, -NI: 46.9, any: 131.8}
+  luwian: {-MI: 17.9, -NA: 25.1, -NU: 0.0, -NI: 44.2, any: 87.2}
+  hurrian: {-MI: 12.8, -NA: 92.7, -NU: 3.8, -NI: 103.0, any: 212.3}
+  hattic: {-MI: 7.2, -NA: 48.9, -NU: 52.9, -NI: 27.2, any: 136.2}
+  akkadian: {-MI: 33.9, -NA: 16.0, -NU: 50.3, -NI: 47.1, any: 147.3}
+  other_sets: {as_common_among_entries: 0.064, as_common_among_persons: 0.575}
+last_syllables:
+  entries:
+    persons: {overlap: 0.597, low: 0.531, high: 0.671, nearest: 0.02}
+    towns: {overlap: 0.469, low: 0.393, high: 0.545, nearest: 0.0}
+    gods: {overlap: 0.637, low: 0.572, high: 0.699, nearest: 0.21}
+    hittite: {overlap: 0.566, low: 0.495, high: 0.628, nearest: 0.0}
+    luwian: {overlap: 0.572, low: 0.504, high: 0.639, nearest: 0.02}
+    hurrian: {overlap: 0.656, low: 0.589, high: 0.727, nearest: 0.7}
+    hattic: {overlap: 0.602, low: 0.53, high: 0.67, nearest: 0.03}
+    akkadian: {overlap: 0.574, low: 0.508, high: 0.638, nearest: 0.02}
+  other_words_of_tablets:
+    persons: {overlap: 0.613, low: 0.535, high: 0.685, nearest: 0.09}
+    towns: {overlap: 0.483, low: 0.406, high: 0.564, nearest: 0.0}
+    gods: {overlap: 0.619, low: 0.544, high: 0.689, nearest: 0.08}
+    hittite: {overlap: 0.573, low: 0.495, high: 0.658, nearest: 0.02}
+    luwian: {overlap: 0.661, low: 0.571, high: 0.742, nearest: 0.64}
+    hurrian: {overlap: 0.617, low: 0.543, high: 0.694, nearest: 0.13}
+    hattic: {overlap: 0.585, low: 0.504, high: 0.654, nearest: 0.01}
+    akkadian: {overlap: 0.584, low: 0.502, high: 0.66, nearest: 0.03}
+linear_b:
+  words_at_knossos: 1240
+  linear_a_entries: {words: 1240, observed: 12, chance_mean: 4.4, chance_most: 11, p: 0.0005, shuffles: 2000, per_800: 7.74, chance_per_800: 2.84}
+  whole_names:
+    persons: {words: 1233, observed: 20, chance_mean: 21.86, chance_most: 41, p: 0.7186, shuffles: 2000, per_800: 12.98, chance_per_800: 14.18}
+    towns: {words: 1678, observed: 21, chance_mean: 18.62, chance_most: 33, p: 0.3013, shuffles: 2000, per_800: 10.01, chance_per_800: 8.88}
+    gods: {words: 1007, observed: 17, chance_mean: 15.14, chance_most: 30, p: 0.3293, shuffles: 2000, per_800: 13.51, chance_per_800: 12.03}
+    hittite: {words: 12186, observed: 136, chance_mean: 101.79, chance_most: 129, p: 0.0005, shuffles: 2000, per_800: 8.93, chance_per_800: 6.68}
+    luwian: {words: 837, observed: 16, chance_mean: 15.7, chance_most: 31, p: 0.5042, shuffles: 2000, per_800: 15.29, chance_per_800: 15.01}
+    hurrian: {words: 3678, observed: 78, chance_mean: 61.64, chance_most: 85, p: 0.014, shuffles: 2000, per_800: 16.97, chance_per_800: 13.41}
+    hattic: {words: 1248, observed: 29, chance_mean: 22.54, chance_most: 38, p: 0.0865, shuffles: 2000, per_800: 18.59, chance_per_800: 14.45}
+    akkadian: {words: 2804, observed: 81, chance_mean: 68.96, chance_most: 95, p: 0.05, shuffles: 2000, per_800: 23.11, chance_per_800: 19.67}
+  stretches:
+    persons: {share: 0.674, chance: 0.645, p: 0.0005}
+    towns: {share: 0.625, chance: 0.602, p: 0.0005}
+    gods: {share: 0.676, chance: 0.647, p: 0.0005}
+    hittite: {share: 0.631, chance: 0.608, p: 0.0005}
+    luwian: {share: 0.529, chance: 0.502, p: 0.0005}
+    hurrian: {share: 0.672, chance: 0.643, p: 0.0005}
+    hattic: {share: 0.692, chance: 0.654, p: 0.0005}
+    akkadian: {share: 0.598, chance: 0.571, p: 0.0005}
+linear_b_names_found:
+  - "Ka-Pa-Ra"
+  - "Ka-Ru-Ku"
+  - "Ka-Ti-Ja"
+  - "Ki-Ki-Ru"
+  - "Ku-Ru-Ta"
+  - "Mu-Ku-Su"
+  - "Pa-Ra-Ja"
+  - "Pi-Ka-Tu"
+  - "Si-Ki-Tu"
+  - "Si-Ri-Na-Ta"
+  - "Tu-Ti-Ja"
+  - "a-Ka-Ti"
+  - "a-Ki-Ta"
+  - "a-Ni-Ja"
+  - "a-Ru-Sa"
+  - "a-Ta-Nu"
+  - "a-Wa-Tu"
+  - "i-Ki-Ja"
+  - "i-Ri-Ta"
+  - "i-Sa-Ri"
+proposed: {TI-TI-KU: "none", TI-TI-KU-NI: "none", DA-KU-NA: "persons, towns", WA-DU-NI-MI: "none", DA-TA-RA: "gods, hittite, akkadian", A-RA-NA-RE: "none", KU-KU-DA-RA: "hittite", KU-PA3-NU: "none", TI-DU-NI: "hattic", DU-SU-NI: "none"}
+luwian_stretches:
+  entries: {share: 0.789, chance: 0.709, p: 0.0005}
+  other_words_of_tablets: {share: 0.726, chance: 0.727, p: 0.5372}
+  both: {share: 0.739, chance: 0.694, p: 0.0005}
+  samples_of_persons: {mean_above_chance: 0.051, share_as_far_above: 0.05}
+  samples_of_hittite: {mean_above_chance: 0.057, share_as_far_above: 0.105}
+  samples_of_hurrian: {mean_above_chance: 0.034, share_as_far_above: 0.01}
+  samples_of_hattic: {mean_above_chance: 0.039, share_as_far_above: 0.005}
+  samples_of_akkadian: {mean_above_chance: 0.025, share_as_far_above: 0.0}
+  samples_of_linear_b: {mean_above_chance: 0.015, share_as_far_above: 0.0}
+  parted_at_random: {entries_above_the_rest_by: 0.081, share_as_far_apart: 0.004}
