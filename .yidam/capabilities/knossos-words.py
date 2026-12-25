@@ -24,11 +24,21 @@ and d for t. The entries are those of personal-names.py.
   exact       the same with every sign as it is written
   others      whole Linear A words that stand before no number, against the same kinds. If the lists are lists
               of people, these should have fewer people among their matches
+Four checks came after the first run, which had passed the main test, to see whether they would undo it:
+  only_people      a match counts as people only if every Knossos word so spelled is one. The first run had let a
+                   person go before a word of unknown kind, for the entries and for chance alike
+  no_ro_or_jo      the entries whose last sign is RO, RU, JO or JU are left out, since many men's names at
+                   Knossos end in -ro or -jo
+  fullest_tablet_out  the entries that stand only on the tablet with the most matches to people are left out
+  listed_or_not    the chance that so many of the matches with people fall among the entries and not among the other
+                   words, if being listed had nothing to do with it (Fisher's exact test), and the same for places
 Run with `yidam run knossos-words`. The seeds are fixed, so the same sources give the same figures.
 """
 import collections
+import functools
 import importlib
 import json
+import math
 import random
 import re
 import sys
@@ -36,9 +46,11 @@ import unicodedata
 
 sys.dont_write_bytecode = True  # a calculator may write only what it declares
 import word_lists as wl
-from anatolian import known, redealt_signs, value
+import anatolian
+from anatolian import known, redealt_signs
 from printed_words import linear_a
 
+value = functools.lru_cache(None)(anatolian.value)  # it is asked for the same few signs millions of times
 SHUFFLES, KINDS = 5000, ("places", "people", "vocabulary", "unplaced")
 BENNET = {tuple(n.split("-")) for n in (
     "a-mi-ni-so a-pa-ta-wa da-da-re-jo di-ka-ta e-ko-so ka-ta-ra-i ko-no-so ku-do-ni-ja o-du-ru-wo pa-i-to "
@@ -89,12 +101,12 @@ def tail(count, trials):
     return round((sum(t >= count for t in trials) + 1) / (len(trials) + 1), 4)
 
 
-def sort_matches(ours, knossos, spell, rnd):
+def sort_matches(ours, knossos, spell, rnd, order=KINDS):
     """The matches by kind, against chance; `spell` turns a word into what has to agree."""
     by = {}
     for w, kind in knossos.items():
         row = spell(w)
-        if row not in by or KINDS.index(kind) < KINDS.index(by[row][0]):
+        if row not in by or order.index(kind) < order.index(by[row][0]):
             by[row] = (kind, w)
     own = {w: spell(w) for w in ours}
     hits = {w: by[r] for w, r in own.items() if r in by}
@@ -132,6 +144,11 @@ def sort_matches(ours, knossos, spell, rnd):
     return report
 
 
+def fisher(a, n, b, m):
+    """The chance of `a` or more of the a + b hits among the first n of n + m words."""
+    return round(sum(math.comb(n, k) * math.comb(m, a + b - k) for k in range(a, min(n, a + b) + 1)) / math.comb(n + m, a + b), 5)
+
+
 def main():
     stock = {w: x for w, x in wl.linear_b().items()}
     found = positions()
@@ -141,11 +158,30 @@ def main():
     entries = sorted(w for w, x in tablets.items() if x["entry"] and fit(w))
     others = sorted(w for w in linear_a() if fit(w) and w not in set(entries))
     loose = lambda w: tuple(value(s) for s in w)
+    tablets_of = lambda w: tablets[w]["on"]
     last = lambda w: (*loose(w)[:-1], loose(w)[-1][:-1])
     report = {"layout": {k: {"different_words": len(c), "lines": sum(c.values()), "lines_with_a_name_of_bennet": sum(n for w, n in c.items() if w in BENNET)} for k, c in found.items()},
               "knossos_words": {k: sum(v == k for v in knossos.values()) for k in KINDS}}
     for i, (label, ours, spell) in enumerate((("main", entries, loose), ("last_vowel", entries, last), ("exact", entries, tuple), ("others", others, loose), ("others_last_vowel", others, last))):
         report[label] = sort_matches(ours, knossos, spell, random.Random(i))
+    kind = {}
+    for w, k in knossos.items():
+        kind.setdefault(loose(w), set()).add(k)
+    people = [w for w in entries if "people" in kind.get(loose(w), ())]
+    count = collections.Counter(on for w in people for on in {re.sub("[a-z]$", "", o) for o in tablets_of(w)})
+    fullest = min(count, key=lambda o: (-count[o], o))
+    checks = {"only_people": sort_matches(entries, knossos, loose, random.Random(5), ("places", "unplaced", "vocabulary", "people")),
+              "no_ro_or_jo": sort_matches([w for w in entries if w[-1] not in ("RO", "RU", "JO", "JU")], knossos, loose, random.Random(6)),
+              "fullest_tablet_out": sort_matches([w for w in entries if {re.sub("[a-z]$", "", o) for o in tablets_of(w)} != {fullest}], knossos, loose, random.Random(7))}
+    report["checks"] = {n: {"entries": c["entries"], "matches": c["matches"]["all"]["observed"], "people": c["matches"]["people"]["observed"], "people_by_chance": c["matches"]["people"]["chance_mean"],
+                            "share_among_chance_matches": c["kinds"]["people"]["share_among_chance_matches"], "p_chance_matches": c["kinds"]["people"]["p_chance_matches"],
+                            "p_words_of_the_lengths": c["kinds"]["people"]["p_words_of_the_lengths"], "shown": c["kinds"]["people"]["shown"]} for n, c in checks.items()}
+    report["checks"]["fullest_tablet"] = f"{fullest}, {count[fullest]} of the entries matching people"
+    seen = lambda label, k: report[label]["matches"][k]["observed"]
+    report["checks"]["listed_or_not"] = {"people_listed": seen("main", "people"), "of_entries": len(entries), "people_not_listed": seen("others", "people"), "of_others": len(others),
+                                         "p_people": fisher(seen("main", "people"), len(entries), seen("others", "people"), len(others)),
+                                         "p_places_not_listed": fisher(seen("others", "places"), len(others), seen("main", "places"), len(entries))}
+    report["where_they_stand"] = [f"{'-'.join(w)}: {', '.join(sorted(tablets_of(w)))}" for w in people]
     wl.write(".yidam/computed/knossos-words.yml", ["Written by .yidam/capabilities/knossos-words.py, which states the rules. Do not edit."], report)
 
 
