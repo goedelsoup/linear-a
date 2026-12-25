@@ -1,0 +1,9 @@
+format_version: 1
+phase: luwian-syllables
+type: Assessment
+input:
+  commit: 24a70daec0da0214a3f177c8ef564f0eb9948f21
+  manifest_sha256: 17ca42e21bb8e84fc92290057345285fadd7338fa39e15e040bb3a35a7b1c648
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2
