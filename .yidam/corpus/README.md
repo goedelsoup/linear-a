@@ -17,7 +17,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 -->
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
-| [affiliation-anatolian.yml](hypothesis/affiliation-anatolian.yml) | hypothesis | Minoan is an Anatolian language | 5 | 12v / 6i / 2o | — | 78 |
+| [affiliation-anatolian.yml](hypothesis/affiliation-anatolian.yml) | hypothesis | Minoan is an Anatolian language | 5 | 20v / 13i / 2o | — | 118 |
 | [affiliation-semitic.yml](hypothesis/affiliation-semitic.yml) | hypothesis | Minoan is a Semitic language | 4 | 38v / 15i / 2o | 0v / 0i / 1o | 161 |
 | [affiliation-unclassified.yml](hypothesis/affiliation-unclassified.yml) | hypothesis | Minoan belongs to no known language family | 8 | 14v / 8i / 2o | — | 83 |
 | [di-ki-te-is-dikte.yml](hypothesis/di-ki-te-is-dikte.yml) | hypothesis | DI-KI-TE names Mount Dikte | 8 | 28v / 17i / 3o | 0v / 0i / 7o | 143 |
@@ -28,7 +28,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ku-ni-su-is-emmer.yml](hypothesis/ku-ni-su-is-emmer.yml) | hypothesis | KU-NI-SU means "emmer" | 7 | 14v / 6i / 2o | 0v / 0i / 6o | 75 |
 | [ku-ro-semitic-cognate.yml](hypothesis/ku-ro-semitic-cognate.yml) | hypothesis | KU-RO is cognate with Semitic kl, "whole" | 4 | 12v / 5i / 2o | — | 65 |
 | [ku-ro-total.yml](hypothesis/ku-ro-total.yml) | hypothesis | KU-RO means "total" | 19 | 9v / 14i / 0o | 0v / 18i / 0o | 118 |
-| [libation-word-is-a-divine-name.yml](hypothesis/libation-word-is-a-divine-name.yml) | hypothesis | A-SA-SA-RA-ME names a goddess | 12 | 37v / 27i / 2o | — | 194 |
+| [libation-word-is-a-divine-name.yml](hypothesis/libation-word-is-a-divine-name.yml) | hypothesis | A-SA-SA-RA-ME names a goddess | 12 | 38v / 29i / 2o | — | 202 |
 | [libation-word-is-a-verb.yml](hypothesis/libation-word-is-a-verb.yml) | hypothesis | The libation word is an Akkadian verb, "sets aright" | 9 | 10v / 11i / 2o | — | 72 |
 | [libation-word-is-the-offering.yml](hypothesis/libation-word-is-the-offering.yml) | hypothesis | JA-SA-SA-RA-ME names the thing dedicated | 20 | 42v / 30i / 2o | — | 230 |
 | [linear-b-values-carry-over.yml](hypothesis/linear-b-values-carry-over.yml) | hypothesis | Linear B sound values carry over to Linear A | 34 | 27v / 29i / 3o | 0v / 10i / 2o | 249 |
