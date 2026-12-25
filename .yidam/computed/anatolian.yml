@@ -1,0 +1,218 @@
+# Written by .yidam/capabilities/anatolian.py, which states the rules. Do not edit.
+different_words: {luwian: 1338, lycian: 699, palaic: 328, hittite: 33170, hurrian: 6880, hattic: 2017, akkadian: 6679}
+linear_a_words: 534
+words_or_ends_on_other_objects: 77
+syllables: 29
+claimed_endings:
+  finkelberg:
+    1 -TI, -DI, 3rd person present: {words: 6, of_all: 0.078, of_all_whole_words: 0.066, signs_ending_as_many: 3, of_signs: 82}
+    2 -KA, 1st person past: {words: 2, of_all: 0.026, of_all_whole_words: 0.024, signs_ending_as_many: 17, of_signs: 82}
+    3 -TA, -DA, 3rd person past: {words: 3, of_all: 0.039, of_all_whole_words: 0.051, signs_ending_as_many: 12, of_signs: 82}
+    5 -I, dative and locative: {words: 1, of_all: 0.013, of_all_whole_words: 0.018, signs_ending_as_many: 30, of_signs: 82}
+    7 -JA, to him or her: {words: 6, of_all: 0.078, of_all_whole_words: 0.057, signs_ending_as_many: 3, of_signs: 82}
+    8 -NU, him or her: {words: 3, of_all: 0.039, of_all_whole_words: 0.015, signs_ending_as_many: 12, of_signs: 82}
+  soldani:
+    -MI, 1st person present: {words: 1, of_all: 0.013, of_all_whole_words: 0.018, signs_ending_as_many: 30, of_signs: 82}
+    -SI, 2nd person present: {words: 4, of_all: 0.052, of_all_whole_words: 0.026, signs_ending_as_many: 7, of_signs: 82}
+    -TI, 3rd person present: {words: 6, of_all: 0.078, of_all_whole_words: 0.066, signs_ending_as_many: 3, of_signs: 82}
+common_endings:
+  luwian: {observed: 9, chance_mean: 6.89, chance_most: 10, p: 0.087, shuffles: 2000, ten: "Ta Ti Sa Ja Si Tu Ri Ni Ra Wa"}
+  lycian: {observed: 8, chance_mean: 6.88, chance_most: 10, p: 0.3003, shuffles: 2000, ten: "Ti Si Ri Ni Ji Ta Ja Pi Ra Mi"}
+  palaic: {observed: 9, chance_mean: 6.88, chance_most: 10, p: 0.071, shuffles: 2000, ten: "Ta Sa Ka Ti Si Na Ra Ri Ja Wa"}
+  hittite: {observed: 9, chance_mean: 6.89, chance_most: 10, p: 0.085, shuffles: 2000, ten: "Sa Si Ka Ma Ja Ta Wa Ni Na Ti"}
+  hurrian: {observed: 10, chance_mean: 6.88, chance_most: 10, p: 0.0045, shuffles: 2000, ten: "Ni Na Ta Ja Ri Ra Sa i Si Ma"}
+  hattic: {observed: 8, chance_mean: 6.85, chance_most: 10, p: 0.3038, shuffles: 2000, ten: "Ri i Tu Ma Nu Wa u Ja Si Ra"}
+  akkadian: {observed: 8, chance_mean: 6.9, chance_most: 10, p: 0.3148, shuffles: 2000, ten: "Su Ma Ti Tu Ru Ni Ri Ta Nu Ra"}
+last_syllables:
+  luwian: {overlap: 0.666, low: 0.6, high: 0.732, nearest: 0.1, with_values_traded: 0.466, p: 0.0005}
+  lycian: {overlap: 0.673, low: 0.608, high: 0.732, nearest: 0.14, with_values_traded: 0.496, p: 0.001}
+  palaic: {overlap: 0.675, low: 0.624, high: 0.724, nearest: 0.07, with_values_traded: 0.524, p: 0.0005}
+  hittite: {overlap: 0.646, low: 0.576, high: 0.716, nearest: 0.02, with_values_traded: 0.555, p: 0.004}
+  hurrian: {overlap: 0.691, low: 0.624, high: 0.752, nearest: 0.34, with_values_traded: 0.567, p: 0.0005}
+  hattic: {overlap: 0.673, low: 0.612, high: 0.732, nearest: 0.12, with_values_traded: 0.626, p: 0.0025}
+  akkadian: {overlap: 0.68, low: 0.616, high: 0.744, nearest: 0.21, with_values_traded: 0.576, p: 0.0015}
+paired_endings:
+  words: 391
+  finkelberg: {observed: 0, chance_mean: 1.89, chance_most: 8, p: 1.0, shuffles: 5000, share_of_other_sets_with_as_many: 1.0}
+  soldani: {observed: 1, chance_mean: 2.35, chance_most: 9, p: 0.9132, shuffles: 5000, share_of_other_sets_with_as_many: 0.377}
+  both: {observed: 4, chance_mean: 5.6, chance_most: 19, p: 0.8096, shuffles: 5000, share_of_other_sets_with_as_many: 0.168}
+  any_endings: {observed: 79, chance_mean: 70.1, chance_most: 79, p: 0.0106, shuffles: 5000}
+  the_pairs:
+    - "Ki-Ri-Si / Ki-Ri-Ta"
+    - "Ma-Ka-i-Si / Ma-Ka-i-Ta"
+    - "Ta-Na-Si / Ta-Na-Ti"
+    - "i-Ta-Mi / i-Ta-Ta"
+power:
+  luwian: {words: 391, pairs_finkelberg: 5.6, pairs_soldani: 2.2, pairs_both: 10.7, found_finkelberg: 0.13, found_soldani: 0.04, found_both: 0.16, samples_with_as_few_finkelberg: 0.0, samples_with_as_few_soldani: 0.37, samples_with_as_few_both: 0.02}
+  lycian: {words: 373, pairs_finkelberg: 4.0, pairs_soldani: 12.0, pairs_both: 18.0, found_finkelberg: 0.0, found_soldani: 0.0, found_both: 0.0, samples_with_as_few_finkelberg: 0.0, samples_with_as_few_soldani: 0.0, samples_with_as_few_both: 0.0}
+  palaic: {words: 215, pairs_finkelberg: 2.0, pairs_soldani: 0.0, pairs_both: 4.0, found_finkelberg: 0.0, found_soldani: 0.0, found_both: 0.0, samples_with_as_few_finkelberg: 0.0, samples_with_as_few_soldani: 1.0, samples_with_as_few_both: 1.0}
+  hittite: {words: 391, pairs_finkelberg: 0.4, pairs_soldani: 0.5, pairs_both: 1.4, found_finkelberg: 0.01, found_soldani: 0.06, found_both: 0.04, samples_with_as_few_finkelberg: 0.66, samples_with_as_few_soldani: 0.89, samples_with_as_few_both: 0.99}
+  hurrian: {words: 391, pairs_finkelberg: 0.8, pairs_soldani: 0.6, pairs_both: 2.0, found_finkelberg: 0.06, found_soldani: 0.11, found_both: 0.1, samples_with_as_few_finkelberg: 0.45, samples_with_as_few_soldani: 0.87, samples_with_as_few_both: 0.94}
+  hattic: {words: 391, pairs_finkelberg: 1.1, pairs_soldani: 0.2, pairs_both: 2.0, found_finkelberg: 0.13, found_soldani: 0.03, found_both: 0.18, samples_with_as_few_finkelberg: 0.31, samples_with_as_few_soldani: 0.97, samples_with_as_few_both: 0.93}
+  akkadian: {words: 391, pairs_finkelberg: 1.8, pairs_soldani: 0.8, pairs_both: 3.6, found_finkelberg: 0.05, found_soldani: 0.01, found_both: 0.08, samples_with_as_few_finkelberg: 0.11, samples_with_as_few_soldani: 0.83, samples_with_as_few_both: 0.7}
+whole_words:
+  linear_a_words: 339
+  luwian: {words: 877, observed: 3, chance_mean: 9.52, chance_most: 21, p: 0.9965, shuffles: 2000}
+  lycian: {words: 373, observed: 3, chance_mean: 5.31, chance_most: 15, p: 0.9145, shuffles: 2000}
+  palaic: {words: 215, observed: 1, chance_mean: 2.91, chance_most: 9, p: 0.957, shuffles: 2000}
+  hittite: {words: 15511, observed: 78, chance_mean: 77.61, chance_most: 100, p: 0.5022, shuffles: 2000}
+  hurrian: {words: 3895, observed: 43, chance_mean: 38.86, chance_most: 57, p: 0.2584, shuffles: 2000}
+  hattic: {words: 1302, observed: 10, chance_mean: 11.11, chance_most: 21, p: 0.6922, shuffles: 2000}
+  akkadian: {words: 3366, observed: 45, chance_mean: 40.94, chance_most: 59, p: 0.2429, shuffles: 2000}
+  linear_b: {words: 3068, observed: 35, chance_mean: 18.01, chance_most: 32, p: 0.0005, shuffles: 2000}
+whole_words_found:
+  luwian:
+    - "Ta-Ma-Ti"
+    - "Tu-Pa-Na"
+    - "a-Sa-Ta-Ka"
+  lycian:
+    - "Ki-Ri-Si"
+    - "Ti-Ki-Si"
+    - "i-Na-Si"
+  palaic:
+    - "a-Ta-Ti"
+  hurrian:
+    - "Ka-Pa-Ki"
+    - "Ka-Pu-Ru"
+    - "Ka-Pu-Si"
+    - "Ka-Ti-Ki"
+    - "Ki-Ki-Na"
+    - "Ki-Ni-Ma"
+    - "Ki-Ri-Si"
+    - "Ki-Ri-Ta"
+    - "Ki-Su-Pu"
+    - "Ki-Ta-i"
+    - "Ki-Ti-Ni"
+    - "Ku-Pa-Pa"
+    - "Ku-Ra-Mu"
+    - "Ku-Ru-Ku"
+    - "Ku-Su-Ni"
+    - "Pa-Si-Ja"
+    - "Pa-Ta-Ni"
+    - "Sa-Ki-Ri"
+    - "Sa-Sa-Mi"
+    - "Si-Ki-Ni"
+    - "Si-Ki-Ra"
+    - "Si-Ru-Ti"
+    - "Ta-Ma-Ti"
+    - "Ta-Na-Ti"
+    - "Ta-Ri-Na"
+    - "Ti-Ja-Ri"
+    - "Tu-Pu-Ri"
+    - "Wi-Ti-Na"
+    - "Wi-Ti-Ru"
+    - "a-Ma-Ja"
+    - "a-Mi-Ta"
+    - "a-Pa-Ki"
+    - "a-Ri-Pa"
+    - "a-Sa-Ra"
+    - "a-Si-Ja"
+    - "a-Su-Ra"
+    - "a-Ta-Ra"
+    - "a-Ta-Ti"
+    - "i-Ku-Ta"
+    - "i-Na-Si"
+    - "i-Ta-Ki"
+    - "i-Ta-Ta"
+    - "u-Ti-Mi"
+  hattic:
+    - "Ka-Ri-Tu"
+    - "Ri-Ka-Ta"
+    - "Ti-Tu-Ni"
+    - "a-Si-Ja"
+    - "a-Ta-Ri"
+    - "a-Ta-Ru"
+    - "a-Tu-Sa"
+    - "a-Wa-Pi"
+    - "i-Ta-Ta"
+    - "i-Tu-Ri"
+  akkadian:
+    - "Ka-Ka-Ru"
+    - "Ka-Ka-Ta"
+    - "Ka-Pa-Ki"
+    - "Ka-Ri-Ru"
+    - "Ka-Ri-Tu"
+    - "Ka-Ti-Ki"
+    - "Ki-Ri-Si"
+    - "Ki-Ri-Ta"
+    - "Ki-Si-Ti"
+    - "Ku-Pa-Pa"
+    - "Ku-Pa-Su"
+    - "Ku-Ru-Ma"
+    - "Mi-Ki-Ti"
+    - "Mi-Ta-Ni"
+    - "Pa-Nu-Ki"
+    - "Pa-Ta-Ni"
+    - "Pi-Ti-Ri"
+    - "Sa-Ki-Ri"
+    - "Si-Ki-Ra"
+    - "Si-Mi-Ta"
+    - "Si-Ru-Ti"
+    - "Si-Ti-Tu"
+    - "Ta-Ma-Ti"
+    - "Ta-Na-Ti"
+    - "Ta-Ni-Ka"
+    - "Ta-Sa-Sa"
+    - "Ta-Ta-Ra"
+    - "Ta-Ti-Ti"
+    - "Tu-Ta-Ma"
+    - "a-Ra-Tu"
+    - "a-Ri-Su"
+    - "a-Ru-Ti"
+    - "a-Sa-Ra"
+    - "a-Sa-Ta-Ka"
+    - "a-Si-Ja"
+    - "a-Ta-Ra"
+    - "a-Ta-Ri"
+    - "a-Ta-Ru"
+    - "a-Ta-Ti"
+    - "a-Ti-Ru"
+    - "i-Ja-Ti"
+    - "i-Ta-Ja"
+    - "i-Ta-Ki"
+    - "u-Ta-Ru"
+    - "u-Ti-Mi"
+  linear_b:
+    - "Ka-Ka-Ru"
+    - "Ka-Pu-Ru"
+    - "Ka-Sa-Ru"
+    - "Ka-Ti-Ju"
+    - "Ka-u-Ti-Ta"
+    - "Ki-Ki-Ru"
+    - "Ki-Ri-Sa"
+    - "Ki-Ri-Ta"
+    - "Ki-Ta-Ru"
+    - "Ki-Tu-Ni"
+    - "Ku-Ri-Ju"
+    - "Ku-Su-Ni"
+    - "Ma-Ti-Ti"
+    - "Mi-Ki-Ti"
+    - "Pa-Ra-Ni"
+    - "Pa-i-Tu"
+    - "Ri-Ka-Ta"
+    - "Ru-i-Ku"
+    - "Si-Ta-Ru"
+    - "Si-Tu-i-Ja"
+    - "Su-Ki-Ri-Ta"
+    - "Ta-Ma-Ti"
+    - "Ta-Na-Tu"
+    - "Ta-i-Pi-Ta"
+    - "Ti-Ti-Ru"
+    - "Tu-Su-Ni"
+    - "Wi-Na-Tu"
+    - "a-Ki-Ru"
+    - "a-Ru-Ti"
+    - "a-Ta-Ra"
+    - "a-Ta-Ru"
+    - "a-Ti-Ru"
+    - "i-Ja-Ti"
+    - "i-Ta-Ja"
+    - "u-Ri-Wi"
+libation_word:
+  luwian: {words: 250, odds_for_a_four_sign_word: 0.26, samples_matching_a_sa_sa_ra: 0.41, in_the_whole_list: true}
+  lycian: {words: 250, odds_for_a_four_sign_word: 0.19, samples_matching_a_sa_sa_ra: 0.0, in_the_whole_list: false}
+  palaic: {words: 243, odds_for_a_four_sign_word: 0.26, samples_matching_a_sa_sa_ra: 1.0, in_the_whole_list: true}
+  hittite: {words: 250, odds_for_a_four_sign_word: 0.25, samples_matching_a_sa_sa_ra: 0.23, in_the_whole_list: true}
+  hurrian: {words: 250, odds_for_a_four_sign_word: 0.25, samples_matching_a_sa_sa_ra: 0.62, in_the_whole_list: true}
+  hattic: {words: 250, odds_for_a_four_sign_word: 0.21, samples_matching_a_sa_sa_ra: 0.65, in_the_whole_list: true}
+  akkadian: {words: 250, odds_for_a_four_sign_word: 0.23, samples_matching_a_sa_sa_ra: 0.34, in_the_whole_list: true}
