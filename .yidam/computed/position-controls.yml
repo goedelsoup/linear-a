@@ -4,21 +4,21 @@
 # Control counts include ties. The final table counts each sign by position in whole spellings.
 trials_per_control: 5000
 curated_shuffled:
-  words: 34
+  words: 36
   positions:
-    initial: {tokens: 34, distinct: 17, bits: 3.690117}
-    medial: {tokens: 53, distinct: 25, bits: 4.409537}
-    final: {tokens: 34, distinct: 14, bits: 3.439933}
-  sign_position_information: {observed_bits: 0.908878, mean_control_bits: 0.513135, at_least_as_extreme: 0}
-  initial_minus_final: {observed_bits: 0.250183, mean_control_bits: 0.000467, at_least_as_extreme: 1327}
+    initial: {tokens: 36, distinct: 17, bits: 3.683542}
+    medial: {tokens: 56, distinct: 26, bits: 4.459427}
+    final: {tokens: 36, distinct: 15, bits: 3.558369}
+  sign_position_information: {observed_bits: 0.937639, mean_control_bits: 0.512533, at_least_as_extreme: 0}
+  initial_minus_final: {observed_bits: 0.125173, mean_control_bits: 0.000326, at_least_as_extreme: 2931}
 curated_against_matched_words:
-  words: 34
+  words: 36
   positions:
-    initial: {tokens: 34, distinct: 17, bits: 3.690117}
-    medial: {tokens: 53, distinct: 25, bits: 4.409537}
-    final: {tokens: 34, distinct: 14, bits: 3.439933}
-  sign_position_information: {observed_bits: 0.908878, mean_control_bits: 0.768372, at_least_as_extreme: 168}
-  initial_minus_final: {observed_bits: 0.250183, mean_control_bits: -0.228009, at_least_as_extreme: 2508}
+    initial: {tokens: 36, distinct: 17, bits: 3.683542}
+    medial: {tokens: 56, distinct: 26, bits: 4.459427}
+    final: {tokens: 36, distinct: 15, bits: 3.558369}
+  sign_position_information: {observed_bits: 0.937639, mean_control_bits: 0.749047, at_least_as_extreme: 32}
+  initial_minus_final: {observed_bits: 0.125173, mean_control_bits: -0.229555, at_least_as_extreme: 3726}
 whole_shuffled:
   words: 544
   positions:

@@ -5,10 +5,10 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/positional-entropy.py
-input_state: 89a905686367af8be11da81450a8a7c8dd22175a03218d6440a1a3298be295ad
+input_state: d2a75e25b4eb689c378da7f5cc4a2f9fba9335bc6545762dc1cb0cfedfbfe180
 input:
-  commit: 093533682e313519ce44818c7263be9c30bb23f0
-  manifest_sha256: 3d03e3a1d3124e628b4df6437fad77352503e9a4653281f1833bdbb92b1626ea
+  commit: 39fc7785afd02f3fa2ff114aa72b816f06a17289
+  manifest_sha256: 8c9fc41bc79114248d8c4cb728ed26c1fe1c59bf2ed71ada7c51f46a8bde84ed
   config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
   reads:
   - .yidam/capabilities/positional-entropy.py
@@ -72,6 +72,10 @@ input:
     sha256: 1853a352b54f4685a68d9067c2110d4cfd7c5b1d8866c7ecc8a041dafcf9f6ea
   - path: .yidam/corpus/sign-sequence/ku-ni-su.yml
     sha256: cd42dbf6549c88f1eb7f69c55044a213a3d496ff804e9a2141f4dc3bc3cd8d56
+  - path: .yidam/corpus/sign-sequence/ku-pa3-na-tu.yml
+    sha256: 604b6346471ff19185d6bb76ecd3937d9ecd7e9d5d013d8edc605aa12f2e5912
+  - path: .yidam/corpus/sign-sequence/ku-pa3-nu.yml
+    sha256: 599c67b33e96d495b004f9196ae5d4f23af8f1847306bf7c753dbc03e8f7868d
   - path: .yidam/corpus/sign-sequence/ku-ro.yml
     sha256: f0e8305eb17722d9935af2dc1356323696cce2b54e7fa9e987ba2e4c13871340
   - path: .yidam/corpus/sign-sequence/pa-i-to.yml
@@ -138,6 +142,10 @@ input:
     sha256: 105fb8f7a7dde0de388ad0532c33d8e3b219072f151dcf9b8ddcf0cd756d7e5d
   - path: .yidam/corpus/sign/ab-53.yml
     sha256: 476606c4777bd58aa26b86761d0a9f45c4275e58df376ccaf2741226548b7a2b
+  - path: .yidam/corpus/sign/ab-55.yml
+    sha256: 3e2d5c56d10f5ee423406a73b11786f92c7c11e3902e82f2ab01370106ca3248
+  - path: .yidam/corpus/sign/ab-56.yml
+    sha256: 72efae1d1a70b1b3e736522bcc2809905ca710d60f5a2e2ec372eec8ffa2f7c8
   - path: .yidam/corpus/sign/ab-57.yml
     sha256: 47870be696e358131943c086c098f9777ce6f120d69f7b9349f83f59057255b3
   - path: .yidam/corpus/sign/ab-58.yml
@@ -148,15 +156,17 @@ input:
     sha256: 6f6421f7559a827c228ca577c5c8b4e885b23c1bc5ed395176451331d42a8c75
   - path: .yidam/corpus/sign/ab-67.yml
     sha256: 1170b4bc708ac9db28cf5058c9442255c769e9bbda2c1f8908cae0aa7f518213
+  - path: .yidam/corpus/sign/ab-69.yml
+    sha256: 9ad7adc1fe6fc1c20b474fb5bd52d38266c90d5a61a629152208ecca62b7cfee
   - path: .yidam/corpus/sign/ab-77.yml
     sha256: b80f3fc1a10b1c7c71cb0b47c8c44e1f4483c42297a4dad4389d58fe3c5243f5
   - path: .yidam/corpus/sign/ab-80.yml
     sha256: f3c20e7c111bb537e2338ec25627e6a667f8282ec83ebaa0d967f5ec52226589
   - path: .yidam/corpus/sign/ab-81.yml
     sha256: d4ac928f93b8268b54d1a2b4fa043f692e9da5ce7e9f31e31c56ef217ef7036c
-  resolved_graph_sha256: ae943b384ba815b8efd4779395fb09fca15367a64c17478b3e9ab7d35456bef0
+  resolved_graph_sha256: d164852bc646a4a8f9b5aa2d2d1995d796a1303576d1c38dd943bd35b7eb693c
 writes:
 - .yidam/computed/positional-entropy.yml
 outputs:
 - path: .yidam/computed/positional-entropy.yml
-  sha256: f32957438639fe82f446ca1e9b6f1b1a2981dcadecc2e774f52ca09f2046b52d
+  sha256: c9a4ba45dfa7f98fbc7ece0c0d13375e2ec45893738f436cb8cfad0a96326255
