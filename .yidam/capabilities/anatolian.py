@@ -8,7 +8,7 @@ beside them as controls. The words and the way they are spelled are in syllables
 The rules, fixed before any fit was counted, with only the sizes of the word lists known:
   claimed_endings  for each ending claimed, how many different words end with it on the inscriptions
                    held here that are not tablets or sealings, where the end of the word survives; and
-                   what share of all syllables end as many words or more
+                   how many of all the signs end as many words or more
   common_endings   how many of a language's ten commonest last syllables end a word on those same
                    inscriptions. Chance deals the syllables other values at random
   last_syllables   how much the last syllables of all whole Linear A words overlap with those of a
@@ -26,6 +26,10 @@ The rules, fixed before any fit was counted, with only the sizes of the word lis
                    the language, vowels ignored and ḫ left out if need be, as Palmer's match of
                    A-SA-SA-RA with Hittite išḫaššara- needs. Every list is cut to 250 words, 200 times
 A Linear A word counts once however often it is written. A sign with no agreed value stays itself.
+Three changes came after the first run. claimed_endings had taken e for i, which made -TE count as -TI, 15 words
+where 6 have the sign. It now goes by the signs, with only d and t as one. The count of the same endings among
+all whole words was added beside it, and so was samples_with_as_few under power, how often a sample has no more
+pairs than Linear A has.
 Run with `yidam run anatolian`. The seeds are fixed, so the same sources give the same figures.
 """
 import collections
@@ -42,9 +46,9 @@ from akkadian import of_sign
 from printed_words import linear_a
 from syllables import languages, spell
 
-FINKELBERG = {"1 -TI, -DI, 3rd person present": "Ti", "2 -KA, 1st person past": "Ka", "3 -TA, -DA, 3rd person past": "Ta",
-              "5 -I, dative and locative": "i", "7 -JA, to him or her": "Ja", "8 -NU, him or her": "Nu"}
-SOLDANI = {"-MI, 1st person present": "Mi", "-SI, 2nd person present": "Si", "-TI, 3rd person present": "Ti"}
+FINKELBERG = {"1 -TI, -DI, 3rd person present": "TI", "2 -KA, 1st person past": "KA", "3 -TA, -DA, 3rd person past": "TA",
+              "5 -I, dative and locative": "I", "7 -JA, to him or her": "JA", "8 -NU, him or her": "NU"}
+SOLDANI = {"-MI, 1st person present": "MI", "-SI, 2nd person present": "SI", "-TI, 3rd person present": "TI"}
 SETS = {"finkelberg": ["Ti", "Ka", "Ta"], "soldani": ["Mi", "Si", "Ti"], "both": ["Ti", "Ka", "Ta", "Mi", "Si"]}
 SIZE = 250
 
@@ -91,17 +95,19 @@ def redealt_ends(words, rnd):
 
 def power(job):
     """How often samples of a language show each set of claimed endings at p < 0.05."""
-    name, words, size = job
+    name, words, size, linear = job
     rnd, size = random.Random(name), min(size, len(words))
-    seen, counts = collections.Counter(), collections.Counter()
+    seen, counts, few = collections.Counter(), collections.Counter(), collections.Counter()
     for _ in range(100):
         sample = sorted(rnd.sample(words, size))
         dealt = [redealt_ends(sample, rnd) for _ in range(100)]
         for label, chosen in SETS.items():
             k = pairs(sample, chosen)
             counts[label] += k
+            few[label] += k <= linear[label]
             seen[label] += (sum(pairs(d, chosen) >= k for d in dealt) + 1) / 101 < 0.05
-    return name, {"words": size, **{f"pairs_{s}": round(counts[s] / 100, 1) for s in SETS}, **{f"found_{s}": round(seen[s] / 100, 2) for s in SETS}}
+    return name, {"words": size, **{f"pairs_{s}": round(counts[s] / 100, 1) for s in SETS}, **{f"found_{s}": round(seen[s] / 100, 2) for s in SETS},
+                  **{f"samples_with_as_few_{s}": round(few[s] / 100, 2) for s in SETS}}
 
 
 def redealt_signs(words, rnd):
@@ -136,8 +142,14 @@ def main():
     report = {"different_words": {n: len(ws) for n, ws in plain.items()}, "linear_a_words": len(linear),
               "words_or_ends_on_other_objects": len(set(others)), "syllables": len(syllables)}
 
+    sign = lambda s: re.sub("^D(?=[AEIOU])", "T", s)
+    here = collections.Counter(sign(w[-1]) for w in on_other_objects())
+    everywhere = collections.Counter(sign(w[-1]) for w in linear_a())
+    signs = {sign(s) for w in linear_a() for s in w}
+
     def standing(s):
-        return {"words": ends[s], "share_of_syllables_with_as_many": round(sum(ends[t] >= ends[s] for t in syllables) / len(syllables), 2)}
+        return {"words": here[s], "of_all": round(here[s] / sum(here.values()), 3), "of_all_whole_words": round(everywhere[s] / sum(everywhere.values()), 3),
+                "signs_ending_as_many": sum(here[t] >= here[s] for t in signs), "of_signs": len(signs)}
     report["claimed_endings"] = {"finkelberg": {k: standing(s) for k, s in FINKELBERG.items()}, "soldani": {k: standing(s) for k, s in SOLDANI.items()}}
 
     rnd, section = random.Random(1), {}
@@ -186,7 +198,7 @@ def main():
     agreed = [w for w in long_a if all(map(known, w))]
     linear_b = sorted({tuple(value(s.upper()) for s in w) for w in wl.linear_b()})
     with Pool(6) as pool:
-        report["power"] = dict(pool.map(power, [(n, ws, len(long_a)) for n, ws in longs.items()], chunksize=1))
+        report["power"] = dict(pool.map(power, [(n, ws, len(long_a), {s: pairs(long_a, c) for s, c in SETS.items()}) for n, ws in longs.items()], chunksize=1))
         found = pool.map(whole_words, [(n, ws, agreed) for n, ws in {**longs, "linear_b": [w for w in linear_b if len(w) > 2]}.items()], chunksize=1)
     report["whole_words"] = {"linear_a_words": len(agreed), **{n: s for n, s, _ in found}}
     report["whole_words_found"] = {n: hits for n, _, hits in found if n != "hittite"}

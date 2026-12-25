@@ -93,7 +93,7 @@ def languages():
     """language -> its different words in plain letters, sorted."""
     path, digest = _path("tlhdig")
     with open(path, "rb") as f:
-        if hashlib.file_digest(f, "sha256").hexdigest() != digest:
+        if hashlib.sha256(f.read()).hexdigest() != digest:
             raise SystemExit("tlhdig: the cached bytes are not the ones the catalog records")
     with Pool(PARTS) as pool:
         found = set().union(*pool.map(_part, range(PARTS)))
