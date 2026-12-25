@@ -1,0 +1,24 @@
+id: synthesis-class
+summary: A seventh class, synthesis, holds accounts that weigh several hypotheses together
+context: |
+  The corpus holds twenty hypotheses and the reports of twenty-one calculators. Each result is set
+  out on the hypothesis it bears on, and nothing said what they show together. The user asked
+  for an account of what survived, what failed and what was too small to tell.
+  None of the six classes fits one. A hypothesis is a proposal with a standing, and an account
+  proposes nothing about the script. Written as a hypothesis it would be counted among the
+  things it weighs.
+decision: |
+  The class `synthesis` is added. It has one property, `as_of`, the date the hypotheses were read,
+  and one relationship, synthesis weighs hypothesis, with `edge_policy: exhaustive`.
+  The edge has a qualifier `outcome` with four values.
+  `held`: the evidence was tested and the proposal stands as an inference.
+  `support-failed`: evidence offered for the proposal was tested and did no better than chance,
+  or its author withdrew it. The proposal is not thereby shown to be wrong.
+  `undecided`: it was tested, and the evidence is too small or points both ways.
+  `untested`: the point that would decide it has not been tested, or cannot be.
+rationale: |
+  The standing stays on the hypothesis, where every reader already looks for it. `outcome` says
+  something else, what testing did to the case, because `[open]` covers a proposal whose
+  support failed and one that nobody could test, and a reader needs to tell them apart.
+  A page outside the graph was the alternative. It would not be reported when a hypothesis
+  it names is removed or renamed, and no query would find it.

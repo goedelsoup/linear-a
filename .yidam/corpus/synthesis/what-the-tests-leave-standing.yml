@@ -1,0 +1,147 @@
+class: synthesis
+label: What the tests leave standing, December 2026
+description: |
+  What the evidence leaves standing of the twenty hypotheses held here, as they were read on 25 December 2026. No new test was made for it.
+  Five of the twenty stand as inferences and fifteen are open. None is settled. [inference]
+  In short, what stands says how the script and the accounts work. Nothing yet shows what language Linear A records. [inference]
+
+  Five proposals held up, and not equally well.
+  [KU-RO marks a sum](../hypothesis/ku-ro-total.yml). Ten of the 18 lists that can be tested add up exactly, and six more come within one unit. The sums were done by hand and
+  have no calculator. [inference] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  [The Linear B sound values hold as a set](../hypothesis/linear-b-values-carry-over.yml). Eleven of 340 words are spelled as a Linear B word is, where chance gives 1.3 or 2.4 depending on
+  how the signs are shuffled, and never more than 9. That grades no single sign. Only A, I, TA and TE stand out by themselves, a separate test favours DA, and KU and PO are in none
+  of the eleven words. [verified] [shared-words.yml](../../computed/shared-words.yml), [d-series.yml](../../computed/d-series.yml), [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  [The lists name people](../hypothesis/listed-words-are-people.yml). Of 16 listed words that recur at Knossos, eleven are people there, which chance matches would give 1 time in 70.
+  Three of the five checks made afterwards fall short, and the match needs a loose spelling. [verified] [knossos-words.yml](../../computed/knossos-words.yml), [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  [KI-RO marks one part of a whole](../hypothesis/ki-ro-deficit.yml), on the four tablets that can show it, one of which counts only if KI there is short for KI-RO. Whether that part was owed, withheld or left over cannot be told. [inference] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  [PO-TO-KU-RO sums the totals above it](../hypothesis/po-to-ku-ro-grand-total.yml). This is the weakest of the five. It rests on HT 122, which is out by one. [inference] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  One more pattern held. The five words of the libation formula keep one order on all five texts that have two or more of them whole, which chance gives
+  4 times in 100. It is an order of words, and it does not say what they mean. [verified] [formula-order.yml](../../computed/formula-order.yml)
+
+  For other proposals the evidence that was offered did no better than chance. That removes a reason to believe them and does not show them wrong. [inference]
+  [Anatolian](../hypothesis/affiliation-anatolian.yml). The last syllables of Linear A words are as near to Hurrian and Akkadian as to Luwian and Lycian. Three words are spelled as a Luwian
+  word is, where chance gives 9.5, and three as a Lycian one, where it gives 5.3. The same count finds Linear B in Linear A, 35 against 18. [verified] [anatolian.yml](../../computed/anatolian.yml)
+  [Anatolian names](../hypothesis/listed-names-are-anatolian.yml). Six listed words match personal names of the Hittite archives, where chance gives 6.6. A likeness to Luwian syllables that
+  nobody had predicted was gone in 98 fresh words, in a test that real Luwian passes 90 times in 100. [verified] [personal-names.yml](../../computed/personal-names.yml), [luwian-syllables.yml](../../computed/luwian-syllables.yml)
+  [Semitic](../hypothesis/affiliation-semitic.yml). Three of the five vessel names of HT 31 match an Akkadian vessel word, as made-up names would 1 time in 8. [verified] [vessel-names.yml](../../computed/vessel-names.yml)
+  [The plural in KU-PA3-NA-TU](../hypothesis/ku-pa3-na-tu-is-a-plural.yml), the best piece of Semitic grammar offered. The numbers beside the two words follow the kind of list they
+  stand in. [inference] [plural.yml](../../computed/plural.yml)
+  [DU-PU2-RE as "master"](../hypothesis/du-pu2-re-is-master.yml) was not tested here. Its author took it back in 2015. [verified] [Valério 2015](../../catalog/valerio-du-pu2-re-revisited.md)
+
+  For a third group the evidence is too small or points both ways.
+  [KU-NI-SU as emmer](../hypothesis/ku-ni-su-is-emmer.yml). The sound is good, with a chance of 1.5 in 100 at best, but the tablets seem to use the word as a name. [inference] [grain-word.yml](../../computed/grain-word.yml)
+  [DI-KI-TE as Dikte](../hypothesis/di-ki-te-is-dikte.yml). The chance of so loose a fit is 1 in 100 if Dikte is the name to expect at Petsofas, and 8 in 100 if any Cretan name would
+  do. [verified] [place-names.yml](../../computed/place-names.yml)
+  [-RE and -RU for Linear B -ro](../hypothesis/re-and-ru-answer-to-linear-b-ro.yml). Eight words fit where chance gives 2.3, but the endings were picked because they fit, and allowing for that
+  it is 1 in 50. No fresh words were found to try it on. [inference] [re-ru-endings.yml](../../computed/re-ru-endings.yml)
+  [J- and I- as a prefix](../hypothesis/initial-j-is-a-prefix.yml). Each has one exact pair of long words, which chance gives about 1 time in 5 and 1 in 4. [verified] [j-prefix.yml](../../computed/j-prefix.yml), [i-prefix.yml](../../computed/i-prefix.yml)
+  [The second word of the formula as a name](../hypothesis/formula-second-word-is-a-name.yml). None of eight such words is on a tablet, but names would give only 0.6 such matches. [verified] [name-slot.yml](../../computed/name-slot.yml)
+  The recurring word of the formula as [a goddess](../hypothesis/libation-word-is-a-divine-name.yml), [the gift](../hypothesis/libation-word-is-the-offering.yml) or [a verb](../hypothesis/libation-word-is-a-verb.yml). Its place is after
+  the opening word. That gives a verb no help, and suits the one given to as well as the thing given. [inference] [formula-order.yml](../../computed/formula-order.yml)
+
+  Two were not tested on the point that matters. It has not been counted here how often chance would match [KU-RO with a Semitic word for "all"](../hypothesis/ku-ro-semitic-cognate.yml).
+  [No known relative](../hypothesis/affiliation-unclassified.yml) is what remains while no language is shown. The failure of the others is not evidence for it. [inference]
+
+  Read together, the results show four things that no single one does.
+  First, the results that stand best on their own feet need no sound values: the sums, the part of a whole and the order of the formula. Every argument tested here for a particular language needs the
+  values, and they are supported as a set and seldom sign by sign. [inference]
+  Second, the values and the people are not two separate finds. KI-DA-RO, PA-I-TO, PA-RA-NE and DA-I-PI-TA are among the matches of both, and both rest on
+  Linear B at Knossos. [verified] [shared-words.yml](../../computed/shared-words.yml), [knossos-words.yml](../../computed/knossos-words.yml)
+  What they show together is that some words of the Linear A tablets, names of people among them, were still in use in the records of Knossos. Names pass between languages, so that does
+  not say what language the tablets are in. [inference]
+  Third, the arguments for a language have mostly failed in one way. They match one syllable, or two or three consonants, and unrelated languages supply such matches as well. Chadwick asked for a high
+  standard for that reason in 1959. [inference] [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md)
+  Fourth, a pattern noticed first and counted afterwards is worth little until fresh words bear it out. The Luwian likeness failed on them, and -RE and -RU have had none. [inference]
+  The rules of the tests are this corpus's own, and many tests were made, so a result near 1 in 20 could be luck. The sums and the sound values are far beyond that. The people and the order of the formula are not so far. [inference]
+
+  Failure means more in some tests than in others. The counts of shared words and of Luwian syllables were shown able to find a likeness that is there. The test
+  for Finkelberg's verb endings finds them in only 13 of 100 samples of real Luwian, so finding none in Linear A says little. [verified] [anatolian.yml](../../computed/anatolian.yml), [luwian-syllables.yml](../../computed/luwian-syllables.yml)
+
+  Three things would move this most. An index of the names at Knossos would test the people on other grounds than the layout of the tablets. Names from Lycia itself are a part of the
+  Anatolian case not yet tried. New Linear A texts would supply the fresh words that most of the undecided proposals lack. [inference]
+  Which language Linear A records is [open].
+properties:
+  as_of: 2026-12-25
+links:
+  - target: ../hypothesis/ku-ro-total.yml
+    relationship: weighs
+    outcome: held
+    claim_tag: inference
+  - target: ../hypothesis/linear-b-values-carry-over.yml
+    relationship: weighs
+    outcome: held
+    claim_tag: inference
+  - target: ../hypothesis/listed-words-are-people.yml
+    relationship: weighs
+    outcome: held
+    claim_tag: inference
+  - target: ../hypothesis/ki-ro-deficit.yml
+    relationship: weighs
+    outcome: held
+    claim_tag: inference
+  - target: ../hypothesis/po-to-ku-ro-grand-total.yml
+    relationship: weighs
+    outcome: held
+    claim_tag: inference
+  - target: ../hypothesis/affiliation-anatolian.yml
+    relationship: weighs
+    outcome: support-failed
+    claim_tag: open
+  - target: ../hypothesis/listed-names-are-anatolian.yml
+    relationship: weighs
+    outcome: support-failed
+    claim_tag: open
+  - target: ../hypothesis/affiliation-semitic.yml
+    relationship: weighs
+    outcome: support-failed
+    claim_tag: open
+  - target: ../hypothesis/ku-pa3-na-tu-is-a-plural.yml
+    relationship: weighs
+    outcome: support-failed
+    claim_tag: open
+  - target: ../hypothesis/du-pu2-re-is-master.yml
+    relationship: weighs
+    outcome: support-failed
+    claim_tag: open
+  - target: ../hypothesis/ku-ni-su-is-emmer.yml
+    relationship: weighs
+    outcome: undecided
+    claim_tag: open
+  - target: ../hypothesis/di-ki-te-is-dikte.yml
+    relationship: weighs
+    outcome: undecided
+    claim_tag: open
+  - target: ../hypothesis/re-and-ru-answer-to-linear-b-ro.yml
+    relationship: weighs
+    outcome: undecided
+    claim_tag: open
+  - target: ../hypothesis/initial-j-is-a-prefix.yml
+    relationship: weighs
+    outcome: undecided
+    claim_tag: open
+  - target: ../hypothesis/formula-second-word-is-a-name.yml
+    relationship: weighs
+    outcome: undecided
+    claim_tag: open
+  - target: ../hypothesis/libation-word-is-a-divine-name.yml
+    relationship: weighs
+    outcome: undecided
+    claim_tag: open
+  - target: ../hypothesis/libation-word-is-the-offering.yml
+    relationship: weighs
+    outcome: undecided
+    claim_tag: open
+  - target: ../hypothesis/libation-word-is-a-verb.yml
+    relationship: weighs
+    outcome: undecided
+    claim_tag: open
+  - target: ../hypothesis/ku-ro-semitic-cognate.yml
+    relationship: weighs
+    outcome: untested
+    claim_tag: open
+  - target: ../hypothesis/affiliation-unclassified.yml
+    relationship: weighs
+    outcome: untested
+    claim_tag: open
+  - target: ../synthesis.ont.yml
+    relationship: instance-of
