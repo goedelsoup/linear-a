@@ -5,10 +5,10 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/luwian-syllables.py
-input_state: efbbdc555b220c3eb9795533f263dbf5164cdb4427db91e5d4dc9d88f2c5bb80
+input_state: fecb01fca0a43c6a4e6b2e0ad56fb4caf0a99324709fc76d261063af2bce5e4c
 input:
-  commit: 2a4edf31974f13f782c8fa58a5ac7af4e3cb9992
-  manifest_sha256: c2982bc8a212cdb1b5484aa7d8b589ee1a6e07a8d8b3eb29822b9f707794a474
+  commit: b4f8a8acc1acea3c2c5cd0e8bd8b77e3132241cf
+  manifest_sha256: 01431b7fce8f0612ece8f9b0da9039aa4632cf617bd0b730a49a0c79ff505374
   config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
   reads:
   - .yidam/capabilities/luwian-syllables.py
@@ -30,21 +30,21 @@ input:
   - path: .yidam/capabilities/anatolian.py
     sha256: c68ba6ec851404b3acfabd3fa137f19a7321e0b8915dbb46364a9f963599b9b6
   - path: .yidam/capabilities/luwian-syllables.py
-    sha256: 2e7f90bd103ef29b2110e979bbc8c5292941d8ecfe872a80a70516e293e7563f
+    sha256: f19d0f83e307c82b138ef9e7158bf161bbc66783ecfb533a0eb360b46b274135
   - path: .yidam/capabilities/personal-names.py
-    sha256: 943d6e0b1aeb835ded2a52b05339acc4de0047cf525005cc31405625c0814bdf
+    sha256: a05b2d3b5ea3a7cff31440228fe080f5224787305733fd544ebebc7e598fa3cf
   - path: .yidam/capabilities/printed_words.py
-    sha256: 7b216ce4f78e5f5bb21c923552e8f1569b7498276ef80a58b52dda6843ca6a86
+    sha256: 26b0ac748bb30f303d3e2051c35eb974c25c15946621b8a016399467786f4a67
   - path: .yidam/capabilities/syllables.py
     sha256: 88b42c5f092ba11acea7dc4c428c397eba8cb096895b178be14f1677e17860d2
   - path: .yidam/capabilities/word_lists.py
     sha256: ed1551699a645477ae1d96d6c3bcb4a91a038d3391d392405ddd6dfe84a449a8
   - path: .yidam/catalog/damos-linear-b-corpus.md
-    sha256: 30db93159fc63acc456a046e30c566878c97f68d690350f911b18be957765298
+    sha256: 449aa375fb12ed2b6ec43b490f1da0dd37bac59d49d1997368d4fd5d6371f370
   - path: .yidam/catalog/descot21-lycian-concordance.md
     sha256: f22df4efa8124629e9e6fa265fe89ff0e335ec880ec7cc8fa207972b0aaa1773
   - path: .yidam/catalog/pyaegean-linear-a-inscriptions.md
-    sha256: c65ad5f22cf069b90e84c05a57b65e5fa38c66fc08ee7865154ed44874795f92
+    sha256: a3516df7b80767db352cb78b82262702fbe885a59ba024644ff978299deedfaa
   - path: .yidam/catalog/tlhdig.md
     sha256: f9c786e24ecd0846a7bf3eefa2fa3e6f22e7964ba0b0c3d79fcff90a63094584
   - path: .yidam/catalog/younger-ht-texts.md
@@ -55,4 +55,4 @@ writes:
 - .yidam/computed/luwian-syllables.yml
 outputs:
 - path: .yidam/computed/luwian-syllables.yml
-  sha256: 75a2affb09828164b276bc3bcd3d13e56baef55aa282dd620cd6f55a1806560d
+  sha256: 7edace57a4663a8e8677d4c124d9eafdbdd2a50c7e3de988972f4de88fc42936
