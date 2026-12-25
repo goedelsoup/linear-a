@@ -27,6 +27,15 @@ Three checks are fixed with the rules:
 What was known before: the 16 matches and their kinds; that -RU and -RE answer to -ro in words that match but for the
 end; and that nine of the eleven matching people end in -RO, -RU or -JU. So the last syllables are not blind. The
 first syllables had not been looked at, and they are the fairer half.
+Three sections came after the first run, in which neither half of the main test passed. They ask why, and none
+of them can pass it:
+  last_consonants  the last syllables without their vowels. Linear B may have given a Cretan name a new last vowel,
+                   as -ro for -RU, and then only the consonant would be left to compare
+  listed_or_not    whether listed words differ from the other Linear A words in their first or last syllables
+                   at all: the chi-square of the two mixes, against the label dealt out again. If they do not, no
+                   list of names from elsewhere could part them by these syllables
+  matches_put_back the main test with the words that match Knossos left in on both sides, to see whether the words
+                   left out would have changed it
 Run with `yidam run name-endings`. The seeds are fixed, so the same sources give the same figures.
 """
 import collections
@@ -89,7 +98,7 @@ def compare(listed, others, people, against, rnd):
         one = mean([score(r, "people") for r in people])
         place = lambda x: round((x - zero) / (one - zero), 2)
         spread = lambda xs: sorted(mean(rnd.choices(xs, k=len(xs))) for _ in range(DRAWS))
-        edges = lambda xs: [place(xs[int(DRAWS * 0.025)]), place(xs[int(DRAWS * 0.975)])]
+        edges = lambda xs: sorted((place(xs[int(DRAWS * 0.025)]), place(xs[int(DRAWS * 0.975)])))
         p = (hits + 1) / (SHUFFLES + 1)
         report[label] = {"gap": round(gap, 3), "p": round(p, 4), "passes": p < 0.025,
                          "scale": {"people_less_the_other_kind": round(one - zero, 3), "listed": place(mean(a)), "listed_range": edges(spread(a)),
@@ -121,6 +130,23 @@ def power(size_listed, size_others, people, against, rnd):
     return report
 
 
+def differ(listed, others, at, rnd):
+    """The chance that two mixes of syllables as unlike as these come of one stock."""
+    pool, n = [r[at] for r in listed + others], len(listed)
+    total = collections.Counter(pool)
+
+    def chi(first):
+        got = collections.Counter(first)
+        return sum((got[s] - c * n / len(pool)) ** 2 / (c * n / len(pool) * (1 - n / len(pool))) for s, c in total.items())
+    seen, hits = chi(pool[:n]), 0
+    gaps = {s: pool[:n].count(s) / n - pool[n:].count(s) / (len(pool) - n) for s in total}
+    for _ in range(SHUFFLES):
+        rnd.shuffle(pool)
+        hits += chi(pool[:n]) >= seen - 1e-9
+    widest = sorted(gaps, key=lambda s: (-abs(gaps[s]), s))[:4]
+    return {"p": round((hits + 1) / (SHUFFLES + 1), 4), "widest_gaps_in_100_words": ", ".join(f"{s} {round(100 * gaps[s]):+d}" for s in widest)}
+
+
 def common(rows, at, n=8):
     count = collections.Counter(r[at] for r in rows)
     return ", ".join(f"{s} {round(100 * c / len(rows))}" for s, c in sorted(count.items(), key=lambda x: (-x[1], x[0]))[:n])
@@ -145,6 +171,7 @@ def main():
     far = lambda rows: [r for r in rows if near(r) not in nears]
     on_tablets = keep(w for w in rest if w in tablets)
     rnd = random.Random
+    bare = lambda rows: [(*r[:-1], r[-1][:-1] or "none") for r in rows]
     size = lambda **g: {k: len(v) for k, v in g.items()}
     report = {"words": size(listed=listed, others=others, people=people, places=places, ordinary=plain),
               "main": compare(listed, others, people, plain, rnd(1)),
@@ -153,6 +180,10 @@ def main():
               "tablets_only": {"words": size(listed=listed, others=on_tablets), **compare(listed, on_tablets, people, plain, rnd(4))},
               "no_near_matches": {"words": size(listed=far(listed), others=far(others)), **compare(far(listed), far(others), people, plain, rnd(5))},
               "no_greek_ends": {"words": size(people=people_g, ordinary=plain_g), **compare(listed, others, people_g, plain_g, rnd(6))},
+              "last_consonants": compare(bare(listed), bare(others), bare(people), bare(plain), rnd(7))["last"],
+              "listed_or_not": {label: differ(listed, others, at, rnd(8)) for label, at in ENDS.items()},
+              "listed_or_not_on_tablets": {label: differ(listed, on_tablets, at, rnd(9)) for label, at in ENDS.items()},
+              "matches_put_back": compare([loose(w) for w in entries], [loose(w) for w in rest], *([loose(w) for w, k in sorted(kinds.items()) if k == kind] for kind in ("people", "vocabulary")), rnd(10)),
               "commonest_syllables_in_100_words": {label: {name: common(g, at) for name, g in (("listed", listed), ("others", others), ("people", people), ("places", places), ("ordinary", plain))}
                                                    for label, at in ENDS.items()}}
     wl.write(".yidam/computed/name-endings.yml", ["Written by .yidam/capabilities/name-endings.py, which states the rules. Do not edit."], report)
