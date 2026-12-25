@@ -1,0 +1,9 @@
+format_version: 1
+phase: anatolian-names
+type: Assessment
+input:
+  commit: 077ce082d3323223cb6d3a7a5e9c72bcc93491db
+  manifest_sha256: 8c9fc41bc79114248d8c4cb728ed26c1fe1c59bf2ed71ada7c51f46a8bde84ed
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2
