@@ -46,6 +46,18 @@ description: |
   alone, which was tried afterwards, shows no difference either. [inference] [name-endings.yml](../../computed/name-endings.yml)
   Listed words do begin differently from the other Linear A words, with fewer in A-, JA- and I- or E-, at about 1 in 370. Among words of tablets alone it is 1
   in 11, so the words of offerings may make the difference. [inference] [name-endings.yml](../../computed/name-endings.yml)
+  A third test on the same day took up the lists that set 1 beside every word, which are easily read as lists of single people. If only those
+  named people, the words with 1 should match people at Knossos more often than the words with other amounts. The marks were again set before
+  counting. [verified] [one-lists.yml](../../computed/one-lists.yml)
+  They do not. Of 64 words that have 1 at least once, 5 match a person, and of the other 93, 6 do. With the last vowel left free it is 10 against
+  9, which chance gives about 1 time in 5. Words in runs of three or more such items do no better. [verified] [one-lists.yml](../../computed/one-lists.yml)
+  The test would have passed if every match beyond chance had 1. If three in four had, it would have passed 27 to 45 times in 100. [verified] [one-lists.yml](../../computed/one-lists.yml)
+  Each half passes chance by itself. The words with 1 match people 5 times where chance gives 0.8, and the others 6 times where it gives 1.1, each
+  about 1 time in 2,000. So the likeness to people at Knossos is not the work of one kind of list. [inference] [one-lists.yml](../../computed/one-lists.yml)
+  An amount above 1 therefore does not mark a word as something other than a person. KI-DA-RO has 1 on HT 117 and 5 on HT 47, and KU-RE-JU 1 on
+  HT 117 and 8 on HT 39, as people who give or receive goods would. [inference] [one-lists.yml](../../computed/one-lists.yml)
+  Davis and Valério wrote on such lists in 2020. Their chapter could not be opened, so it is not known here whether they pair the same
+  words. [open]
   Nothing here tells what language Linear A is. Names pass from one language to another, and
   these stand in Greek records at Knossos. [inference]
   The standing is an inference. More listed words, or an index that sorts the Knossos words by other means, would be a fair test of it. Beginnings and endings
