@@ -319,3 +319,25 @@ reads  = [
 ]
 writes = [".yidam/computed/luwian-syllables.yml"]
 verb   = "compute"
+
+# Whether the listed Linear A words that recur at Knossos are people, places or neither there.
+[capability.knossos-words]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/knossos-words.py"]
+reads  = [
+  ".yidam/capabilities/knossos-words.py",
+  ".yidam/capabilities/name-slot.py",
+  ".yidam/capabilities/formula_words.py",
+  ".yidam/capabilities/anatolian.py",
+  ".yidam/capabilities/syllables.py",
+  ".yidam/capabilities/akkadian.py",
+  ".yidam/capabilities/printed_words.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/corpus/inscription/*.yml",
+  ".yidam/catalog/damos-linear-b-corpus.md",
+  ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/knossos-words.yml"]
+verb   = "compute"
