@@ -59,6 +59,46 @@ description: |
   So most of Finkelberg's grammar did not persuade even a writer who favours her conclusion.
   The two agree on Lycian while disagreeing on the first word, on the recurring word and on
   most of the grammar, so the later article does not confirm the earlier one. [inference]
+  The missing rate was measured on 25 December 2026, against languages that are not Anatolian. The
+  figures are in [anatolian.yml](../../computed/anatolian.yml), and `python3 .yidam/capabilities/anatolian.py`
+  from the repository root writes them again. [verified]
+  The word lists are Luwian, Palaic and Hittite from the Hittite archives, and Lycian from its inscriptions.
+  Hurrian, Hattic and Akkadian from the same archives are the controls. All are spelled as Linear A would
+  spell them, by one rule. [verified] [TLHdig](../../catalog/tlhdig.md), [Lycian concordance](../../catalog/descot21-lycian-concordance.md)
+  The last syllables of Linear A words do not single out Anatolian. With lists of equal size the overlap is
+  0.65 to 0.69 for all seven languages. Hurrian comes nearest in 34 draws of 100, Akkadian in 21, Lycian in
+  14, Hattic in 12, Luwian in 10, Palaic in 7 and Hittite in 2. [verified] [anatolian.yml](../../computed/anatolian.yml)
+  The commonest endings do not either. Of the ten commonest last syllables, nine for Luwian and eight for
+  Lycian end a word on the objects held here that are not tablets. It is ten for Hurrian, eight for Hattic and
+  eight for Akkadian, and ten syllables taken at random would give seven. [verified] [anatolian.yml](../../computed/anatolian.yml)
+  So one-syllable endings of almost any language can be found in these texts, and finding Anatolian ones there
+  is not evidence for Anatolian. [inference]
+  The ending both writers accept, -TI or -DI, is common. It closes 6 of 77 words or ends of words on those
+  objects, or 7.8 percent, and two signs do as well or better. It closes 6.6 percent of all whole words, those on
+  tablets included. [verified] [anatolian.yml](../../computed/anatolian.yml)
+  So it is hardly commoner on these objects, the votive ones among them, where the verbs should be, than anywhere else. [inference]
+  The first person -KA closes two words, as many as 16 other signs do or more, and the locative -I closes
+  one. [verified] [anatolian.yml](../../computed/anatolian.yml)
+  Inflexion should leave words alike but for these endings. Among 391 whole words no pair differs by two of
+  Finkelberg's three verb endings, where chance gives 1.9. With Soldani's two added there are four pairs,
+  where chance gives 5.6. [verified] [anatolian.yml](../../computed/anatolian.yml)
+  That absence proves little. The same test finds the endings in only 13 of 100 samples of real Luwian, and
+  never in Lycian, so it is too weak to exclude either. Luwian samples hold 5.6 such pairs on average and
+  samples of Hittite 0.4, so the count follows the kind of list and not only the family. Finkelberg also sets
+  the Haghia Triada tablets aside, and most of these words are on tablets. [inference]
+  No shared vocabulary shows. Of 339 words, 3 are spelled as a Luwian word is, 3 as a Lycian and 1 as a
+  Palaic, where chance gives 9.5, 5.3 and 2.9. Hittite has 78 against 77.6. The controls are at chance as well.
+  Linear B, put through the same rule, has 35 against 18, more than any of 2,000 shuffles. [verified] [anatolian.yml](../../computed/anatolian.yml)
+  So the count can see shared words where a script is known to have them, and sees none here. Words
+  changed by a thousand years or by inflexion would escape it. [inference]
+  Palmer's match, the "one striking piece", is easy to come by if only consonants are compared, as is explained under
+  [the divine name](libation-word-is-a-divine-name.yml). [inference]
+  The test has limits. The rules treat d and t, k and g, e and i, and o and u as one, and drop consonants
+  that close a syllable, so much is lost. The order of the particles in the first word, one of Finkelberg's
+  thirteen features, was not tested, because the sound of its first sign is unknown and only a few texts have the
+  chain. [inference]
+  The evidence offered for an Anatolian language is therefore no better than an unrelated language would
+  supply, so far as it can be counted. It is not shown to be wrong. [inference]
   Whether any Anatolian reading survives those objections is [open].
 properties:
   kind: language-affiliation

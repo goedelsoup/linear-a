@@ -238,3 +238,24 @@ reads  = [
 ]
 writes = [".yidam/computed/position-controls.yml"]
 verb   = "compute"
+
+# Whether Linear A fits Luwian, Lycian, Palaic and Hittite better than Hurrian, Hattic and Akkadian.
+[capability.anatolian]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/anatolian.py"]
+reads  = [
+  ".yidam/capabilities/anatolian.py",
+  ".yidam/capabilities/syllables.py",
+  ".yidam/capabilities/akkadian.py",
+  ".yidam/capabilities/printed_words.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/corpus/inscription/*.yml",
+  ".yidam/catalog/damos-linear-b-corpus.md",
+  ".yidam/catalog/descot21-lycian-concordance.md",
+  ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
+  ".yidam/catalog/tlhdig.md",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/anatolian.yml"]
+verb   = "compute"
