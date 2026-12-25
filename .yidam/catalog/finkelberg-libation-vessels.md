@@ -62,7 +62,11 @@ Haghia Triada tablets aside as lists and works on the libation vessels.
   rejects Palmer's own Luwian reading of KN Za 10.
 
 She adds names from Haghia Triada and Knossos, and the tradition in Herodotus that the
-Lycians came from Crete.
+Lycians came from Crete. The names, on pages 80 to 82, were read again on 25 December 2026. Six
+elements are said to be shared by words of Haghia Triada, names at Knossos and Lycian names: ARA,
+KUKA/U, DARA/E/O, SEME, NARE/O and NATU/O. The Lycian and other Anatolian names come from Zgusta's collection of 1964.
+Four endings, -na, -nu, -ni and Meriggi's -mi, are set beside the suffixes of Hittite and Luwian names in
+Laroche.
 
 ## What it does not establish
 
