@@ -236,6 +236,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [seal.yml](support/seal.yml) | support | Seal | 1 | 1v / 0i / 0o | — | 10 |
 | [sherd.yml](support/sherd.yml) | support | Sherd | 1 | 1v / 0i / 1o | — | 10 |
 | [tablet.yml](support/tablet.yml) | support | Tablet | 1 | 0v / 2i / 0o | — | 12 |
+| [what-the-tests-leave-standing.yml](synthesis/what-the-tests-leave-standing.yml) | synthesis | What the tests leave standing, December 2026 | 21 | 12v / 17i / 1o | 0v / 5i / 15o | 147 |
 <!-- /REGEN -->
 
 ## Semantic index status
