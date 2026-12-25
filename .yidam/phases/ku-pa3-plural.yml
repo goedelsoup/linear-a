@@ -1,0 +1,9 @@
+format_version: 1
+phase: ku-pa3-plural
+type: Assessment
+input:
+  commit: 38da6974a7eff53f2b0dc319f59f9b4ab92738f4
+  manifest_sha256: 12de981854a6321bb275e212310844a54a8b7184243cd74ab54a09dfce89d837
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2
