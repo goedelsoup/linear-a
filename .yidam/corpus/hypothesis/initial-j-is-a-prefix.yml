@@ -56,18 +56,21 @@ description: |
   All three are on tablets, and A-TA-NA-TE is on the same side of one, ZA 10, as TA-NA-TE. An added A-
   was not what the count set out to test. [inference]
   A separate comparison asks how unusual the position of a sign is before calling it a prefix.
-  The [sign counts](../../computed/sign-frequency.yml) cover 121 signs in 34 selected sequences.
-  Their [entropy](../../computed/positional-entropy.yml) is 3.69 bits initially, 4.41 inside and
-  3.44 finally. Higher entropy means more uncertainty about which sign will occur. [verified]
+  The [sign counts](../../computed/sign-frequency.yml) cover 128 signs in 36 selected sequences.
+  Their [entropy](../../computed/positional-entropy.yml) is 3.68 bits initially, 4.46 inside and
+  3.56 finally. Higher entropy means more uncertainty about which sign will occur. [verified]
   The [whole-word comparison](../../computed/position-controls.yml) counts each of 544 distinct
   spellings once, including doubtful signs. It gives 5.18 bits initially, 5.47 inside and 5.52
   finally. Running `python3 .yidam/capabilities/position-controls.py` repeats the comparison.
   [verified] [pyaegean](../../catalog/pyaegean-linear-a-inscriptions.md), [Younger, HT](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
   The test shuffles signs within each word 5,000 times. A gap between first and last as large
-  in either direction occurs 1,327 times for the selected sequences, never for the whole list
+  in either direction occurs 2,931 times for the selected sequences, never for the whole list
   and once for the 395 spellings of three or more signs. In the whole list, knowing the
   position reduces uncertainty by 0.252 bits, against 0.082 on average after shuffling.
   [verified] [position controls](../../computed/position-controls.yml)
+  The selected sequences are the words with a node here, so their figures move when one is added. Two more on
+  25 December 2026, KU-PA3-NU and KU-PA3-NA-TU, cut their gap from 0.250 to 0.125 bits. The whole list
+  did not change. [verified] [position controls](../../computed/position-controls.yml)
   Thus the selected sequences give a misleading impression of restricted endings. In the
   larger list it is the beginnings that are less varied. The shuffles test order within words.
   Related spellings may repeat the same pattern, and repeated inscriptions get no extra
