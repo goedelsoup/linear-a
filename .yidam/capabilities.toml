@@ -364,3 +364,26 @@ reads  = [
 ]
 writes = [".yidam/computed/name-endings.yml"]
 verb   = "compute"
+
+# Whether the Linear A words counted as 1 are the ones that match people at Knossos.
+[capability.one-lists]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/one-lists.py"]
+reads  = [
+  ".yidam/capabilities/one-lists.py",
+  ".yidam/capabilities/knossos-words.py",
+  ".yidam/capabilities/name-slot.py",
+  ".yidam/capabilities/formula_words.py",
+  ".yidam/capabilities/anatolian.py",
+  ".yidam/capabilities/syllables.py",
+  ".yidam/capabilities/akkadian.py",
+  ".yidam/capabilities/printed_words.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/corpus/inscription/*.yml",
+  ".yidam/catalog/damos-linear-b-corpus.md",
+  ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/one-lists.yml"]
+verb   = "compute"
