@@ -1,0 +1,9 @@
+format_version: 1
+phase: knossos-words
+type: Assessment
+input:
+  commit: 111b8f351e1c4b4f49950472c1568b37c75254be
+  manifest_sha256: c2982bc8a212cdb1b5484aa7d8b589ee1a6e07a8d8b3eb29822b9f707794a474
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2
