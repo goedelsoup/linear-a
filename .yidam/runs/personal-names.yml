@@ -5,10 +5,10 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/personal-names.py
-input_state: 72f27be4185ec0bcb496a315718450123a4a977167e9d1caf5551af109eaff56
+input_state: e6aaef3cfef5e69387f96edb00287289561ddd3190a25df71ea57bd338de54be
 input:
-  commit: e9d78584c281fa22ee61735015953e4e1361611c
-  manifest_sha256: 17ca42e21bb8e84fc92290057345285fadd7338fa39e15e040bb3a35a7b1c648
+  commit: 12daea38bb954910bdca8cb606e1400a71915714
+  manifest_sha256: c2982bc8a212cdb1b5484aa7d8b589ee1a6e07a8d8b3eb29822b9f707794a474
   config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
   reads:
   - .yidam/capabilities/personal-names.py
@@ -34,9 +34,9 @@ input:
   - path: .yidam/capabilities/name-slot.py
     sha256: 71f647b8aa7932b414cde17fab1e771538af8f992a1b39097a5e6c1842a419e1
   - path: .yidam/capabilities/personal-names.py
-    sha256: 943d6e0b1aeb835ded2a52b05339acc4de0047cf525005cc31405625c0814bdf
+    sha256: a05b2d3b5ea3a7cff31440228fe080f5224787305733fd544ebebc7e598fa3cf
   - path: .yidam/capabilities/printed_words.py
-    sha256: 7b216ce4f78e5f5bb21c923552e8f1569b7498276ef80a58b52dda6843ca6a86
+    sha256: 26b0ac748bb30f303d3e2051c35eb974c25c15946621b8a016399467786f4a67
   - path: .yidam/capabilities/syllables.py
     sha256: 88b42c5f092ba11acea7dc4c428c397eba8cb096895b178be14f1677e17860d2
   - path: .yidam/capabilities/word_lists.py
@@ -44,9 +44,9 @@ input:
   - path: .yidam/catalog/damos-linear-b-corpus.md
     sha256: 30db93159fc63acc456a046e30c566878c97f68d690350f911b18be957765298
   - path: .yidam/catalog/pyaegean-linear-a-inscriptions.md
-    sha256: c65ad5f22cf069b90e84c05a57b65e5fa38c66fc08ee7865154ed44874795f92
+    sha256: a3516df7b80767db352cb78b82262702fbe885a59ba024644ff978299deedfaa
   - path: .yidam/catalog/tlhdig.md
-    sha256: bf1264b0bcf88948ac07a05e88559e0ee1b01b7d5d4b12b72451875bb52defd7
+    sha256: f9c786e24ecd0846a7bf3eefa2fa3e6f22e7964ba0b0c3d79fcff90a63094584
   - path: .yidam/catalog/younger-ht-texts.md
     sha256: d85d760bf780a9bcd74f490d01592e45e50b564c47b6f7708b29739e6c123a2b
   - path: .yidam/catalog/younger-other-texts.md
@@ -55,4 +55,4 @@ writes:
 - .yidam/computed/personal-names.yml
 outputs:
 - path: .yidam/computed/personal-names.yml
-  sha256: 43fa7c06a1bbf8573fcd9bbc51a1f6ecfc2d2bc29607db67452af2aa50fb1ffc
+  sha256: 33d9899d6d8a375fea7891b071fa74fcb3199cbbb5951d29464eaa0259d43d70

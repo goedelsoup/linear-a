@@ -20,22 +20,24 @@ whole_words:
       - "SI-TE"
     TE-TE: []
 tablet_or_bar:
-  types: 349
-  final_TE_including_TE_TE: 14
-  final_TU: 7
+  types: 400
+  final_TE_including_TE_TE: 20
+  final_TU: 10
   final_TE_TE:
     - "*312-TE-TE"
-  bases_with_TE_and_TU: []
+  bases_with_TE_and_TU:
+    - "SI"
   bases_with_TE_and_TE_TE: []
   bases_with_TU_and_TE_TE: []
   also_seen_bare:
     TE: []
-    TU: []
+    TU:
+      - "SI-TE"
     TE-TE: []
 before_number:
-  types: 215
-  final_TE_including_TE_TE: 5
-  final_TU: 5
+  types: 255
+  final_TE_including_TE_TE: 9
+  final_TU: 8
   final_TE_TE: []
   bases_with_TE_and_TU: []
   bases_with_TE_and_TE_TE: []
@@ -77,6 +79,15 @@ tablet_candidates:
   - "Palaikastro PK1 MA-TI-ZA-I-TE before number"
   - "Palaikastro PK1 TA2-TI-TE before number"
   - "Pyrgos PYR1 TI-MA-RU-WI-TE"
+  - "Zakros ZA10a A-TA-NA-TE before number"
+  - "Zakros ZA10a TA-NA-TE before number"
+  - "Zakros ZA10b KA-KU-NE-TE before number"
+  - "Zakros ZA10b MA-KI-DE-TE before number"
+  - "Zakros ZA20 SI-TE-TU before number"
+  - "Zakros ZA20 SI-TU before number"
+  - "Zakros ZA26a SI-TE"
+  - "Zakros ZA7a A-RA-TU before number"
+  - "Zakros ZA9 WI-RA-RE-MI-TE"
 after_opener:
   types: 8
   final_TE_including_TE_TE: 0
