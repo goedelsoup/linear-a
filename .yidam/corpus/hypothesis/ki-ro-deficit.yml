@@ -15,13 +15,14 @@ description: |
   25, 10 and 5, and the fourth has a round 10 and no KI. If the KI figures were random and no
   larger than their entries, all three would come out as multiples of five once in 120
   times. [inference]
+  The three KI figures add to 15, and the KU-RO line has 15 for them, broken at its end, so they are summed as a column of their
+  own. [verified] [list-sums.yml](../../computed/list-sums.yml)
   That support counts only if KI there is KI-RO, which is [open].
   On HT 34 the figures 100, 70 and KI-RO 30 stand in a row, and 30 is what 70 leaves of 100,
   as Younger had noticed.
-  Among 64 other runs of three whole numbers on the two pages, the first is the sum of the
-  next two once. [inference]
-  On HT 30+77 the KI-RO list repeats five goods of the list before it, with smaller amounts
-  for four of them. [inference]
+  Among 61 other runs of three whole numbers that begin above ten, the first is the sum of the next two once. [verified] [list-sums.yml](../../computed/list-sums.yml)
+  On HT 30+77 the KI-RO list repeats five goods of the list before it. Figs, wine and OLE+TA have smaller amounts there, and oxen have 1 both
+  times. The *303 is smaller only if the broken 14 on the line after it is its amount, as seems likely. [inference] [list-sums.yml](../../computed/list-sums.yml)
   On HT 123+124 one line fits exactly. DA-TU has 15 of olives, 4 and a quarter of *308 and
   KI-RO three quarters, and the last two make 5, a third of 15. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
   The other three lines do not confirm that ratio. One is broken, and two need the unread
@@ -32,6 +33,9 @@ description: |
   and HT 117 set KI-RO over names with 1 each and give no whole to compare. HT 15 has a
   KI-RO of 400 after 684 and 570 and states no total. On HT 1 KI-RO has 197, the largest
   figure there, and no sum on the tablet explains it. [inference]
+  These points were first worked out by hand. The calculator that adds up the KU-RO lists checks those of HT 118, HT 34 and HT 30+77 again, and they
+  hold but for the *303, which the hand count had taken as shown. `python3 .yidam/capabilities/list-sums.py` from the repository root writes the
+  figures. [verified] [list-sums.yml](../../computed/list-sums.yml)
   So the tablets that can speak show KI-RO as one part of a whole, usually the smaller
   part. [inference]
   Arithmetic cannot say which part. An amount owed, an amount withheld and a remainder all

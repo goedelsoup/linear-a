@@ -6,8 +6,8 @@ description: |
   In short, what stands says how the script and the accounts work. Nothing yet shows what language Linear A records. [inference]
 
   Five proposals held up, and not equally well.
-  [KU-RO marks a sum](../hypothesis/ku-ro-total.yml). Ten of the 18 lists that can be tested add up exactly, and six more come within one unit. The sums were done by hand and
-  have no calculator. [inference] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  [KU-RO marks a sum](../hypothesis/ku-ro-total.yml). Of 17 sums with nothing lost or broken, ten are exact and five more within one unit. Two are far out. Where a
+  sum passes ten, 12 of 14 come that near, and 2 of 169 ordinary entries do. [verified] [list-sums.yml](../../computed/list-sums.yml)
   [The Linear B sound values hold as a set](../hypothesis/linear-b-values-carry-over.yml). Eleven of 340 words are spelled as a Linear B word is, where chance gives 1.3 or 2.4 depending on
   how the signs are shuffled, and never more than 9. That grades no single sign. Only A, I, TA and TE stand out by themselves, a separate test favours DA, and KU and PO are in none
   of the eleven words. [verified] [shared-words.yml](../../computed/shared-words.yml), [d-series.yml](../../computed/d-series.yml), [DAMOS](../../catalog/damos-linear-b-corpus.md)

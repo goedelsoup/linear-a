@@ -3,8 +3,8 @@ label: KU-RO
 description: |
   A two-sign sequence that stands at the end of lists on administrative tablets, followed by
   a number. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
-  Of the 18 lists where the sum can be tested, the number equals it on ten and is within one
-  unit on six. HT 110 and HT 118 miss by more. [inference]
+  Of 17 sums with nothing lost or broken, the number is exact in ten and within one unit in five. HT 118 and HT 127 miss by
+  more. [verified] [list-sums.yml](../../computed/list-sums.yml)
   Younger notes tablets where the figure is restored or rounded. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
   On HT 88, HT 94 and HT 117 it closes lists whose heading is or includes KI-RO. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
   It does not occur in Linear B, which writes "total" with the Greek word to-so. [verified]
