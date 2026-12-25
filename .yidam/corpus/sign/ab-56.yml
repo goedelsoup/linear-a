@@ -1,0 +1,19 @@
+class: sign
+label: AB 56
+description: |
+  Linear B sign *56 is one of the signs still counted as undeciphered. Its value was once given as pa3,
+  with a question mark. [verified] [Wikipedia, Linear B](../../catalog/wikipedia-linear-b.md)
+  The Linear A sign is transliterated PA3 by the convention Younger describes for his whole
+  transcription. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  SigLA lists it as AB56, with no value. [verified] [SigLA, sign list](../../catalog/sigla-sign-list.md)
+  PA3 is on neither of the lists Younger reports from Godart 1984. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  So a word written with PA3 has one sign whose sound is less sure than its spelling suggests. [inference]
+  What the sign sounded like in Linear A is [open].
+properties:
+  designation: AB 56
+  series: AB
+  kind: syllabogram
+  conventional_value: PA3
+links:
+  - target: ../sign.ont.yml
+    relationship: instance-of

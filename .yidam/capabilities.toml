@@ -259,3 +259,19 @@ reads  = [
 ]
 writes = [".yidam/computed/anatolian.yml"]
 verb   = "compute"
+
+# Whether KU-PA3-NU and KU-PA3-NA-TU are a singular and a plural, by their numbers and by other pairs.
+[capability.plural]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/plural.py"]
+reads  = [
+  ".yidam/capabilities/plural.py",
+  ".yidam/capabilities/printed_words.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/corpus/inscription/*.yml",
+  ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/plural.yml"]
+verb   = "compute"

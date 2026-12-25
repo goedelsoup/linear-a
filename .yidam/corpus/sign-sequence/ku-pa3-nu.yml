@@ -1,0 +1,28 @@
+class: sign-sequence
+label: KU-PA3-NU
+description: |
+  A word of three signs in lists of the tablets, whole on HT 1, HT 49, HT 88, HT 117 and HT 122, where it stands
+  twice. It is also on PH(?) 31, on HT 3 with the start of the word broken, and perhaps on HT 42. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
+  It has 1 on HT 49, HT 88 and HT 117 and at both places on HT 122, 109 on HT 1, and 3 or more on HT 3, where the
+  number is broken too. On PH(?) 31 it stands before the sign of an animal and 1. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger takes it for a name and compares ku-pa3-no in the Knossos records. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  What it means is [open].
+properties:
+  transliteration: KU-PA3-NU
+  sign_count: 3
+  register: administrative
+links:
+  - target: ../sign/ab-81.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-56.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-55.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

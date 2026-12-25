@@ -1,0 +1,81 @@
+class: hypothesis
+label: KU-PA3-NA-TU is the plural of KU-PA3-NU
+description: |
+  The proposal that [KU-PA3-NU](../sign-sequence/ku-pa3-nu.yml) and [KU-PA3-NA-TU](../sign-sequence/ku-pa3-na-tu.yml)
+  are one noun, singular and plural. Pope makes it in 1958. The first stands before 1 on HT 3, 49, 88, 117
+  and 122, and the second before more than 1 at both its places. He compares Akkadian hazannu, "mayor", plural
+  hazannatu. [verified] [Pope 1958](../../catalog/pope-language-of-linear-a.md)
+  Chadwick grants that it looks like a plural and agrees with Akkadian ones. Gordon had read a name and an
+  unrelated noun. [verified] [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md), [Pope 1958](../../catalog/pope-language-of-linear-a.md)
+  If it held it would be a piece of grammar, which vocabulary is not, and would count for a Semitic language more
+  than any borrowed word could. [inference]
+  Both halves of the argument were tested in December 2026. The figures are in [plural.yml](../../computed/plural.yml), and
+  `python3 .yidam/capabilities/plural.py` from the repository root writes them again. [verified]
+  The numbers do not bear it out. KU-PA3-NU has 109 on HT 1. Pope explains that by the heading, which would name
+  the thing counted. On HT 3 he has 1, and Younger reads 3, with a break after it and another before the word. [verified] [Pope 1958](../../catalog/pope-language-of-linear-a.md), [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  On HT 88, HT 117 and HT 122 most entries are 1, whatever the word: 5 of the 6 others, all 16, and 8 of 13. On HT 119
+  none of the others is 1. On HT 88 the one exception is in another list of the tablet. [verified] [plural.yml](../../computed/plural.yml), [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  So 1 goes with the lists that hold KU-PA3-NU, and more than 1 with those that hold KU-PA3-NA-TU. The contrast
+  would arise without any plural. [inference]
+  Other words do not change with the number. Of 30 words entered twice or more, 13 stand spelled alike both before 1 and
+  before more, among them *306-TU, with 2 on HT 119 and 1 on HT 122. If words and numbers had nothing to do with each other it
+  would be 17.6, and as few as 13 come 5 times in 100. [verified] [plural.yml](../../computed/plural.yml)
+  That shortfall is what lists all of 1s would give, so it is no sign of a plural. [inference]
+  Pope's inference also needs the number to count the word. On PH(?) 31 it counts an animal, and in lists headed
+  KI-RO it more likely counts what each person owes. [inference]
+  The form fares better. One other word pairs in the same way, A-RU with A-RA-TU, which makes two pairs of X-Cu with X-Ca-TU
+  where chance gives 0.15, and two or more 1 time in 100. No other consonant in the place of T gives more than
+  one. [verified] [plural.yml](../../computed/plural.yml)
+  That is too good, since the first pair raised the question. Without it the one pair left comes 1 time in 8, and some
+  consonant or other has two pairs 5 times in 100. [verified] [plural.yml](../../computed/plural.yml)
+  A-RA-TU is on ZA 7 with 4. A-RU has 4 and a quarter of wine on HT 9 and 1 on HT 49, so it does not keep to 1
+  either. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
+  With any vowel after the T there are still two pairs, where chance gives 1.2. [verified] [plural.yml](../../computed/plural.yml)
+  Pope's second pair, DA-KU-SE-NE and DA-KU-SE-NE-TI, adds a sign and changes nothing. Six words pair so, where chance gives
+  4.7. All three entries of HT 104 end in TI, and Younger allows that it is a commodity sign there. [verified] [plural.yml](../../computed/plural.yml), [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Pope's own doubt has gone. He had read a name kupa3nato in Linear B at Knossos. Younger now compares only ku-pa-nu-we-to,
+  on As 1517. [verified] [Pope 1958](../../catalog/pope-language-of-linear-a.md), [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  The test has limits. Two words that share a beginning are few to judge by, the lists give 243 clean entries in
+  all, and a plural used only where the word itself is counted could not be seen. The value of PA3 does not matter, as both words
+  have it. [inference]
+  So the numbers, which were the reason to say plural, do not support it, and the likeness of form is a hint at most.
+  It stays [open]. KU-PA3-NA-TU before 1, or in a list with KU-PA3-NU, would count against it. More pairs of the same
+  shape whose numbers differ would help it.
+properties:
+  kind: structural
+  candidate_language: Semitic
+  proponent: Pope 1958
+  standing: "[open]"
+links:
+  - target: ../sign-sequence/ku-pa3-na-tu.yml
+    relationship: interprets
+    claim_tag: open
+  - target: ../sign-sequence/ku-pa3-nu.yml
+    relationship: interprets
+    claim_tag: open
+  - target: ../inscription/ht-1.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-47.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-88.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-117.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-119.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-122.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ph-31.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: linear-b-values-carry-over.yml
+    relationship: depends-on
+    claim_tag: open
+  - target: ../hypothesis.ont.yml
+    relationship: instance-of
