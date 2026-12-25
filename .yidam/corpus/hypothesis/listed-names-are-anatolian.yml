@@ -57,6 +57,7 @@ description: |
   are taken as one, and not every word before a number need be a name. [inference]
   These figures are from a recount of 25 December 2026. The first count had 125 words. It lacked the tablets of Zakros, which the file of texts
   calls stone vessels, and one word more, and it gave 5 personal names where chance gave 5.7. No conclusion changed. [verified] [word list](../../catalog/pyaegean-linear-a-inscriptions.md), [personal-names.yml](../../computed/personal-names.yml)
+  That listed words do name people has since found some support, from [the words that recur at Knossos](listed-words-are-people.yml). [inference] [knossos-words.yml](../../computed/knossos-words.yml)
   A likeness of names would in any case show who was named, or whom they dealt with, and not what language the tablets
   are written in. [inference]
   So the names give no support to an Anatolian language that this test can see, and are not shown to be of any

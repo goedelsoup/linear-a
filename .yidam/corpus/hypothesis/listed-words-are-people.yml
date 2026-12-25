@@ -1,0 +1,103 @@
+class: hypothesis
+label: Linear A lists name people, and some of the names are still in use at Knossos
+description: |
+  The proposal that words standing before a number on Linear A tablets are often names of people, as most writers take them, and that
+  some of the same names are borne by people in the Linear B records of Knossos. [inference]
+  It was tested on 25 December 2026. The figures are in [knossos-words.yml](../../computed/knossos-words.yml), and `python3 .yidam/capabilities/knossos-words.py`
+  from the repository root writes them again. [verified]
+  Linear B can be read, so a word that recurs there shows its kind by where it stands. On the sheep tablets a line runs man,
+  slash, place, sheep. Names already known for places are 140 of 395 words after the slash and 6 of 313 before it. Men are also named before the
+  sign for one man and at the head of the tablets of Sc and Vc. [verified] [knossos-words.yml](../../computed/knossos-words.yml), [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  Of 157 listed words, 16 recur at Knossos, where chance gives 5.0. Eleven of the 16 are people there, one is a place, PA-I-TO, and
+  four stand where nothing shows their kind. None falls among the other words that recur at other sites, as Greek vocabulary does. [verified] [knossos-words.yml](../../computed/knossos-words.yml)
+  Among matches made by chance 38 in 100 would be people, and among Knossos words of the same lengths 31. Eleven of 16 passes both, at
+  1 in 70 and 1 in 600. That mark was set before the matches were sorted. [verified] [knossos-words.yml](../../computed/knossos-words.yml)
+  The eleven are A-KI-RO beside a-qi-ro, A-TI-RU beside a-ti-ro, DI-DE-RU beside di-de-ro, KA-SA-RU beside ka-sa-ro, KE-KI-RU beside
+  ki-ke-ro, KI-DA-RO beside qi-ta-ro, KU-RE-JU beside ko-ri-jo, ME-KI-DI beside me-ki-ti, PA-RA-NE, QA-QA-RU beside qa-qa-ro, and
+  SI-DA-RO beside si-ta-ro. Eight stand before the slash on sheep tablets, two before the sign for one man on As 604 and As 1519, and
+  pa-ra-ne at the head of Vc 7616. [verified] [knossos-words.yml](../../computed/knossos-words.yml), [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  Linear A words that are not before a number behave otherwise. Of 185 only one matches a person and three match places,
+  SE-TO-I-JA, SU-KI-RI-TA and WI-NA-DU. If being listed made no difference, so many people among the listed words would come about 1 time in
+  900. [verified] [knossos-words.yml](../../computed/knossos-words.yml)
+  So a listed word that recurs at Knossos is more often a person than anything else, and being listed is what makes the difference. [inference]
+  Five further checks were made afterwards, to see what would undo it. Leaving out the tablet with most matches changes nothing, and
+  the difference between listed and other words is the second. [verified] [knossos-words.yml](../../computed/knossos-words.yml)
+  Three leave it short of the mark. If a spelling counts as a person only when every Knossos word so spelled is one, it is 8 of 16, at about 1 in 11. Without
+  the words in -RO, -RU, -JO and -JU only 6 matches are left, 2 of them people, too few to say. Nine of the eleven have those endings. [verified] [knossos-words.yml](../../computed/knossos-words.yml)
+  The count was not blind either. The lines of eight of the matches had been read here earlier. Of the other eight, five are people, which leans
+  the same way and falls short, at about 1 in 10. [verified] [knossos-words.yml](../../computed/knossos-words.yml)
+  With the last vowel left free there are 29 matches and 16 people, 1 in 10 by the stricter comparison. With every sign the same there are
+  only 4 matches and one person. [verified] [knossos-words.yml](../../computed/knossos-words.yml)
+  So the likeness rests on reading Linear A u as Linear B o and on taking e and i, and d and t, as one. That -RU answers to -ro is
+  [a question of its own](re-and-ru-answer-to-linear-b-ro.yml). [inference]
+  About five of the 16 matches should be accidents, and the test does not say which. The same name need not be the same person or
+  family, and a century or more may lie between the lists. [inference]
+  The other 141 listed words do not recur, and the test says nothing directly about them. Goods and places can stand
+  before a number too. [inference]
+  Nothing here tells what language Linear A is. Names pass from one language to another, and
+  these stand in Greek records at Knossos. [inference]
+  The standing is an inference. More listed words, or a dictionary that sorts the Knossos words by other means, would be a fair test of it. [inference]
+properties:
+  kind: structural
+  proponent: Younger, among others, who takes most listed words for names
+  standing: "[inference]"
+links:
+  - target: ../sign-sequence/a-ti-ru.yml
+    relationship: interprets
+    claim_tag: inference
+  - target: ../sign-sequence/di-de-ru.yml
+    relationship: interprets
+    claim_tag: inference
+  - target: ../sign-sequence/ka-sa-ru.yml
+    relationship: interprets
+    claim_tag: inference
+  - target: ../sign-sequence/ki-da-ro.yml
+    relationship: interprets
+    claim_tag: inference
+  - target: ../sign-sequence/pa-ra-ne.yml
+    relationship: interprets
+    claim_tag: inference
+  - target: ../sign-sequence/qa-qa-ru.yml
+    relationship: interprets
+    claim_tag: inference
+  - target: ../inscription/ht-10.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-39.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-47.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-86.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-93.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-94.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-95-113bis.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-115.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-117.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-118.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-122.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/za-4.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: linear-b-values-carry-over.yml
+    relationship: depends-on
+    claim_tag: inference
+  - target: ../hypothesis.ont.yml
+    relationship: instance-of
