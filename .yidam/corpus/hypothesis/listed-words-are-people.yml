@@ -34,9 +34,22 @@ description: |
   family, and a century or more may lie between the lists. [inference]
   The other 141 listed words do not recur, and the test says nothing directly about them. Goods and places can stand
   before a number too. [inference]
+  A second test on 25 December 2026 left the 16 words out and asked whether the other 141 listed words begin and end as names of people at
+  Knossos do, and do so more than the 178 other Linear A words. The mark was again set before counting, and neither half
+  passes: 1 in 7 for first syllables and 2 in 5 for last ones. [verified] [name-endings.yml](../../computed/name-endings.yml)
+  So the proposal gains nothing from the words that do not recur, and it still rests on the 16 that do. [inference] [name-endings.yml](../../computed/name-endings.yml)
+  That is weak evidence against it, because the test could see little. People and ordinary words at Knossos begin nearly alike, so even if
+  every listed word were a Knossos name and no other word were, first syllables would show it about 1 time in 4. [verified] [name-endings.yml](../../computed/name-endings.yml)
+  Last syllables part the two well at Knossos, but Linear A words of both sorts end like neither. More than half the names there end in -jo, -ro, -to
+  or -so, while a third of the listed words end in -NA, in -SE or -SI, or in T or D with E or I. [verified] [name-endings.yml](../../computed/name-endings.yml)
+  A Cretan name may have been given a new ending in Linear B, and then its last syllable is no guide. Comparing the last consonants
+  alone, which was tried afterwards, shows no difference either. [inference] [name-endings.yml](../../computed/name-endings.yml)
+  Listed words do begin differently from the other Linear A words, with fewer in A-, JA- and I- or E-, at about 1 in 370. Among words of tablets alone it is 1
+  in 11, so the words of offerings may make the difference. [inference] [name-endings.yml](../../computed/name-endings.yml)
   Nothing here tells what language Linear A is. Names pass from one language to another, and
   these stand in Greek records at Knossos. [inference]
-  The standing is an inference. More listed words, or a dictionary that sorts the Knossos words by other means, would be a fair test of it. [inference]
+  The standing is an inference. More listed words, or an index that sorts the Knossos words by other means, would be a fair test of it. Beginnings and endings
+  are not. [inference]
 properties:
   kind: structural
   proponent: Younger, among others, who takes most listed words for names
