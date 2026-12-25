@@ -11,7 +11,8 @@ of word it is that recurs. The kind is told by where a word stands there and by 
   unplaced    all the rest. Many will be names that no tablet shows to be so
 The rules, fixed before the matches were sorted, with the sizes of the groups known and the layout tried on Bennet's
 names: they are 6 of 313 words before the slash and 140 of 395 after it. The matches had been listed before without
-their kinds, and the lines of the eleven exact ones were read when Linear B was first brought in, so this is not blind.
+their kinds, so this is not blind: the lines of the words spelled exactly alike were read when Linear B was first
+brought in, and the node on -RE and -RU says that four words in -RU have partners in lists of men or of sheep.
 Words are whole, of three signs or more, and spelled by the rule of syllables.py, which takes o for u, e for i
 and d for t. The entries are those of personal-names.py.
   matches     for each kind, how many entries are spelled as a word of that kind; chance deals the signs of the
@@ -24,12 +25,13 @@ and d for t. The entries are those of personal-names.py.
   exact       the same with every sign as it is written
   others      whole Linear A words that stand before no number, against the same kinds. If the lists are lists
               of people, these should have fewer people among their matches
-Four checks came after the first run, which had passed the main test, to see whether they would undo it:
+Five checks came after the first run, which had passed the main test, to see whether they would undo it:
   only_people      a match counts as people only if every Knossos word so spelled is one. The first run had let a
                    person go before a word of unknown kind, for the entries and for chance alike
   no_ro_or_jo      the entries whose last sign is RO, RU, JO or JU are left out, since many men's names at
                    Knossos end in -ro or -jo
   fullest_tablet_out  the entries that stand only on the tablet with the most matches to people are left out
+  not_seen_before  the eight matches whose lines at Knossos had been read earlier are left out, for the reason above
   listed_or_not    the chance that so many of the matches with people fall among the entries and not among the other
                    words, if being listed had nothing to do with it (Fisher's exact test), and the same for places
 Run with `yidam run knossos-words`. The seeds are fixed, so the same sources give the same figures.
@@ -55,6 +57,8 @@ SHUFFLES, KINDS = 5000, ("places", "people", "vocabulary", "unplaced")
 BENNET = {tuple(n.split("-")) for n in (
     "a-mi-ni-so a-pa-ta-wa da-da-re-jo di-ka-ta e-ko-so ka-ta-ra-i ko-no-so ku-do-ni-ja o-du-ru-wo pa-i-to "
     "pu-na-so ra-su-to ru-ki-to se-to-i-ja si-ra-ro su-ki-ri-ta su-ri-mo ti-ri-to tu-ri-so u-ta-no wi-na-to").split()}
+
+SEEN = {"PA-I-TO", "DA-I-PI-TA", "KI-DA-RO", "PA-RA-NE", "A-TI-RU", "DI-DE-RU", "KA-SA-RU", "QA-QA-RU"}
 
 
 def word(token):
@@ -172,6 +176,7 @@ def main():
     fullest = min(count, key=lambda o: (-count[o], o))
     checks = {"only_people": sort_matches(entries, knossos, loose, random.Random(5), ("places", "unplaced", "vocabulary", "people")),
               "no_ro_or_jo": sort_matches([w for w in entries if w[-1] not in ("RO", "RU", "JO", "JU")], knossos, loose, random.Random(6)),
+              "not_seen_before": sort_matches([w for w in entries if "-".join(w) not in SEEN], knossos, loose, random.Random(8)),
               "fullest_tablet_out": sort_matches([w for w in entries if {re.sub("[a-z]$", "", o) for o in tablets_of(w)} != {fullest}], knossos, loose, random.Random(7))}
     report["checks"] = {n: {"entries": c["entries"], "matches": c["matches"]["all"]["observed"], "people": c["matches"]["people"]["observed"], "people_by_chance": c["matches"]["people"]["chance_mean"],
                             "share_among_chance_matches": c["kinds"]["people"]["share_among_chance_matches"], "p_chance_matches": c["kinds"]["people"]["p_chance_matches"],
