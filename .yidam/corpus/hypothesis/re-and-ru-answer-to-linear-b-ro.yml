@@ -39,6 +39,9 @@ description: |
   one r sign at the end, such as SI-DA-RE and SI-DA-RO, where chance gives five. [inference]
   An attempt to test the pattern on words left out of the count found nothing to test. They are
   words with a sign whose value is not agreed, and only one ends in RE or RU. [inference]
+  The four words in -RU all have a partner that names a person at Knossos, and so has KE-KI-RU, beside ki-ke-ro, once e and i are taken as
+  one. That is set out under [the listed words](listed-words-are-people.yml). [verified] [knossos-words.yml](../../computed/knossos-words.yml)
+  It fits a Linear B habit of giving Cretan men's names an ending in -o, and does not show it. [inference]
   The figures are from a recount on a cleaned word list, set out under the hypothesis on the sound
   values. The same eight words fit, and no conclusion changed. [verified] [re-ru-endings.yml](../../computed/re-ru-endings.yml)
   The figures come from the calculator `re-ru-endings`, whose report is
