@@ -8,6 +8,12 @@ location:
   - kind: url
     value: https://zenodo.org/api/records/24373727/files/TLHbasisONLINE25_1_ZENODO_Beta_04.zip/content
     description: the release of 19 November 2026 on Zenodo, doi 10.5281/zenodo.24373727
+artifacts:
+  - sha256: 3ec8ca10fde9d73106310f346b1790bf11ce538bcf855721cd75fa92b2d0f798
+    bytes: 78999594
+    media_type: application/octet-stream
+    retrieved: 2026-12-25
+    from: 0
 ---
 
 # Thesaurus Linguarum Hethaeorum digitalis
