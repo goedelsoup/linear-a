@@ -1,0 +1,9 @@
+format_version: 1
+phase: anatolian-chance
+type: Assessment
+input:
+  commit: 948198d972ed77e95a6fc4e8f17140d5cdf76e18
+  manifest_sha256: 1904446e2d6f21dbd06f4e09174e7ca3424411ab3252338cafc57c76a68ca50e
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2
