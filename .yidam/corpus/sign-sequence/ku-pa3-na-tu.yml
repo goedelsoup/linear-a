@@ -1,0 +1,36 @@
+class: sign-sequence
+label: KU-PA3-NA-TU
+description: |
+  A word of four signs on two tablets of Haghia Triada. HT 47 has it with 20 or more, the number being broken, and
+  HT 119 with 7. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  The jar AP Za 2 has a longer word with the same signs in it, I-KU-PA3-NA-TU-NA-TE. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It shares its first two signs and the N of its third with [KU-PA3-NU](ku-pa3-nu.yml). Whether they are one word
+  is asked in [a hypothesis of its own](../hypothesis/ku-pa3-na-tu-is-a-plural.yml). KU-PA3 also begins
+  KU-PA3-PA3, on HT 88, and KU-PA3-RI-JA. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  What it means is [open].
+properties:
+  transliteration: KU-PA3-NA-TU
+  sign_count: 4
+  register: administrative
+links:
+  - target: ../sign/ab-81.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-56.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-06.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-69.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ku-pa3-nu.yml
+    relationship: varies-with
+    claim_tag: inference
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of
