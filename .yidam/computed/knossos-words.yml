@@ -148,6 +148,7 @@ others_last_vowel:
 checks:
   only_people: {entries: 157, matches: 16, people: 8, people_by_chance: 1.59, share_among_chance_matches: 0.312, p_chance_matches: 0.0943, p_words_of_the_lengths: 0.0546, shown: false}
   no_ro_or_jo: {entries: 139, matches: 6, people: 2, people_by_chance: 0.8, share_among_chance_matches: 0.269, p_chance_matches: 0.5065, p_words_of_the_lengths: 0.5812, shown: false}
+  not_seen_before: {entries: 149, matches: 8, people: 5, people_by_chance: 1.47, share_among_chance_matches: 0.343, p_chance_matches: 0.0988, p_words_of_the_lengths: 0.0684, shown: false}
   fullest_tablet_out: {entries: 147, matches: 16, people: 11, people_by_chance: 1.9, share_among_chance_matches: 0.386, p_chance_matches: 0.0137, p_words_of_the_lengths: 0.0015, shown: true}
   fullest_tablet: "HT117, 2 of the entries matching people"
   listed_or_not: {people_listed: 11, of_entries: 157, people_not_listed: 1, of_others: 185, p_people: 0.00112, p_places_not_listed: 0.37538}

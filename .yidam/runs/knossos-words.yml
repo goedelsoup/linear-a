@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/knossos-words.py
-input_state: 7322b4b14d327dbc9dc32363d1224da44cf022bb8540f12b3b2aa71e5d0739b4
+input_state: 17007322d4c44bb77b3f670d58c916a1d346148cc520b62d296848066c966fa4
 input:
-  commit: 253e34b5e58fcb61da88aa20abca9d24dcaad8d1
+  commit: a046fcd0c6440973abd695b1707f2cb837b615c1
   manifest_sha256: 5fef6b61dd6f7286455c3bcb7f4d6046711b8f3e4ffe25c6f80d8204f87217e4
   config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
   reads:
@@ -32,7 +32,7 @@ input:
   - path: .yidam/capabilities/formula_words.py
     sha256: 79bd750b47f84e7dd04918ecc7df21ae6c364463dbdd70d33a8ad43940001330
   - path: .yidam/capabilities/knossos-words.py
-    sha256: 4c6056ca2b19d6b1c599838113ae011194fa7ab15963d29d5ce30fc82e23a524
+    sha256: 23213bc12340a604b0b2f7e89228dcf3030628c993e372bb87e60a7ff42d5fe8
   - path: .yidam/capabilities/name-slot.py
     sha256: 71f647b8aa7932b414cde17fab1e771538af8f992a1b39097a5e6c1842a419e1
   - path: .yidam/capabilities/printed_words.py
@@ -250,4 +250,4 @@ writes:
 - .yidam/computed/knossos-words.yml
 outputs:
 - path: .yidam/computed/knossos-words.yml
-  sha256: dcb34dbbda7841b689a6d6504f791b577c3c6102d81eaa1b033b276ce8589e83
+  sha256: 998feeb91a9942091207dd14579f5ff293bdddaeab51addc8701f88d81a5043e
