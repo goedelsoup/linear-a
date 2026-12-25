@@ -28,6 +28,12 @@ The rules, fixed before any fit was counted, with only the sizes of the lists kn
   linear_b         the main test and the stretches for the words of three signs or more at Knossos, where
                    Billigmeier finds names like the Lycian ones, and with Knossos as a list for Linear A
   proposed         the words others have set beside Anatolian or Alalakh names, and the lists that have them
+One section came after the first run, which had shown the entries to share more stretches with the ordinary
+words of Luwian than chance gives, where nothing had been expected:
+  luwian_stretches the same share and its chance for the entries, the other words of the tablets and both;
+                   how often 125 words of another language, or of Linear B, stand as far above their own
+                   chance; and how often the words of the tablets, parted at random into two lots of the
+                   same sizes, leave the first as far above the second
 Run with `yidam run personal-names`. The seeds are fixed, so the same sources give the same figures.
 """
 import collections
@@ -79,6 +85,42 @@ def against(job):
     here = share(ours)
     runs = {"share": round(here, 3), "chance": round(sum(shares) / SHUFFLES, 3), "p": round((sum(s >= here for s in shares) + 1) / (SHUFFLES + 1), 4)}
     return name, whole, runs, ["-".join(h) for h in hits], sorted(counts)[int(SHUFFLES * 0.95)]
+
+
+def above_chance(job):
+    """How far the share of a set of words with Luwian stands above the mean of its own redealt signs."""
+    label, words, odds, n = job
+    rnd = random.Random(label)
+
+    def share(ws):
+        own = stretches(ws)
+        return sum(odds.get(p, 0) for p in own) / len(own)
+    here, dealt = share(words), [share(redealt_signs(words, rnd)) for _ in range(n)]
+    return label, here, sum(dealt) / n, (sum(d >= here for d in dealt) + 1) / (n + 1)
+
+
+def luwian_stretches(entries, rest, lists, linear_b):
+    rnd = random.Random(2)
+    count = collections.Counter(p for _ in range(200) for p in stretches(rnd.sample(lists["luwian"], SIZE)))
+    odds = {p: c / 200 for p, c in count.items()}
+    every, size = sorted({*entries, *rest}), len(entries)
+    jobs = [(label, ws, odds, SHUFFLES) for label, ws in (("entries", entries), ("other_words_of_tablets", rest), ("both", every))]
+    others = {**{n: lists[n] for n in ("persons", "hittite", "hurrian", "hattic", "akkadian")}, "linear_b": linear_b}
+    jobs += [(f"{n} {i}", sorted(rnd.sample(ws, size)), odds, 100) for n, ws in others.items() for i in range(200)]
+    for i in range(500):
+        dealt = rnd.sample(every, len(every))
+        jobs += [(f"first {i}", sorted(dealt[:size]), odds, 100), (f"second {i}", sorted(dealt[size:]), odds, 100)]
+    with Pool(6) as pool:
+        got = {label: x for label, *x in pool.map(above_chance, jobs, chunksize=10)}
+    gap = lambda label: got[label][0] - got[label][1]
+    own = gap("entries")
+    section = {k: {"share": round(got[k][0], 3), "chance": round(got[k][1], 3), "p": round(got[k][2], 4)} for k in ("entries", "other_words_of_tablets", "both")}
+    for n in others:
+        gaps = [gap(f"{n} {i}") for i in range(200)]
+        section[f"samples_of_{n}"] = {"mean_above_chance": round(sum(gaps) / 200, 3), "share_as_far_above": round(sum(g >= own for g in gaps) / 200, 3)}
+    apart = own - gap("other_words_of_tablets")
+    section["parted_at_random"] = {"entries_above_the_rest_by": round(apart, 3), "share_as_far_apart": round(sum(gap(f"first {i}") - gap(f"second {i}") >= apart for i in range(500)) / 500, 3)}
+    return section
 
 
 def rate(words, test):
@@ -158,6 +200,8 @@ def main():
                           "whole_names": {n: w for n, w, *_ in theirs}, "stretches": {n: r for n, _, r, *_ in theirs}}
     report["linear_b_names_found"] = next(h for n, _, _, h, _ in theirs if n == "persons")
     report["proposed"] = {p: ", ".join(l for l, ws in lists.items() if pair(re.sub(r"\d", "", p).replace("D", "T").replace("E", "I")) in set(ws)) or "none" for p in PROPOSED}
+    linear_b = sorted({w for w in (tuple(value(s.upper()) for s in b) for b in wl.linear_b()) if whole(w)})
+    report["luwian_stretches"] = luwian_stretches(entries, rest, lists, linear_b)
     wl.write(".yidam/computed/personal-names.yml", ["Written by .yidam/capabilities/personal-names.py, which states the rules. Do not edit."], report)
 
 
