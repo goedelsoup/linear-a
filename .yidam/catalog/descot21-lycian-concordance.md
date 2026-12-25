@@ -8,6 +8,12 @@ location:
   - kind: url
     value: https://raw.githubusercontent.com/Descot21/Lycian/afdd83831149d136b100e2101c2916b843b21e46/datasets/concordance.cex
     description: the file as it stood at the repository's last change, 27 May 2022
+artifacts:
+  - sha256: c9e853bf5ac89161597c04b22f8d8514009d690f93e077d9edc139c6ed4fd035
+    bytes: 61619
+    media_type: text/plain
+    retrieved: 2026-12-25
+    from: 0
 ---
 
 # Concordance of a digital corpus of Lycian texts
