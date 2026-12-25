@@ -35,6 +35,7 @@ Run with `yidam run luwian-syllables`. The seeds are fixed, so the same sources 
 import collections
 import importlib
 import json
+import math
 import random
 import re
 import sys
@@ -113,10 +114,10 @@ def measure(job):
 
     def share(ws):
         own = [p for p in names.stretches(ws) if not skip or not skip(p)]
-        return sum(odds.get(p, 0) for p in own) / len(own)
+        return math.fsum(odds.get(p, 0) for p in own) / len(own)  # exact, whatever order the set comes in
     again = {"signs": redealt_signs, "vowels_kept": lambda w, r: traded(w, r, 1), "consonants_kept": lambda w, r: traded(w, r, 0)}[deal]
     here, dealt = share(words), [share(again(words, rnd)) for _ in range(n)]
-    return label, here, sum(dealt) / n, (sum(d >= here for d in dealt) + 1) / (n + 1)
+    return label, here, sum(dealt) / n, (sum(d >= here - 1e-12 for d in dealt) + 1) / (n + 1)
 
 
 class Skip:
