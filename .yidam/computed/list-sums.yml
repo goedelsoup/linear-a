@@ -1,0 +1,93 @@
+# Written by .yidam/capabilities/list-sums.py, which states the rules. Do not edit.
+tablets: 325
+ku_ro: 37
+figures: 41
+whole: {sums: 17, exact: 10, within_one: 5, further_out: 2}
+whole_and_nothing_doubtful: {sums: 10, exact: 5, within_one: 4, further_out: 1}
+whole_over_ten: {sums: 14, exact: 7, within_one: 5, further_out: 2}
+damaged: {sums: 7, exact: 2, within_one: 1, further_out: 4, of_those_cannot_fit: 2}
+the_whole_sums:
+  - "HT 9 a: 7 entries add to 31, the total has 31.75, within one"
+  - "HT 9 b: 7 entries add to 24, the total has 24, exact"
+  - "HT 11 b: 5 entries add to 180, the total has 180, exact, doubtful"
+  - "HT 25 b: 2 entries add to 52, the total has 52, exact"
+  - "HT 88: 6 entries add to 6, the total has 6, exact"
+  - "HT 89: 5 entries add to 87, the total has 87, exact, doubtful"
+  - "HT 94 a: 5 entries add to 111, the total has 110, within one"
+  - "HT 94 b: 5 entries add to 5, the total has 5, exact, doubtful"
+  - "HT 104: 3 entries add to 95, the total has 95, exact, doubtful"
+  - "HT 116 b *304: 2 entries add to 15, the total has 15, exact, doubtful"
+  - "HT 116 OLE: 5 entries add to 18, the total has 17, within one, doubtful"
+  - "HT 117 a: 10 entries add to 10, the total has 10, exact"
+  - "HT 118: 4 entries add to 35, the total has 30, further out"
+  - "HT 119: 9 entries add to 159, the total has 160, within one"
+  - "HT 123+124 a OLIV: 4 entries add to 93.5, the total has 93.5, exact"
+  - "HT 127 b: 4 entries add to 122, the total has 292, further out, doubtful"
+  - "ZA 15 b VINa: 9 entries add to 95.5, the total has 95, within one"
+the_damaged_sums:
+  - "HT 11 a: 3 entries add to 6, the total has 10, further out, may fit, doubtful"
+  - "HT 13: 6 entries add to 131, the total has 130.5, within one"
+  - "HT 85 a: 7 entries add to 66, the total has 66, exact"
+  - "HT 102: 7 entries add to 1070, the total has 1060, further out, cannot fit, doubtful"
+  - "HT 110 a: 2 entries add to 21, the total has 100, further out, cannot fit, doubtful"
+  - "HT 116 b GRA: 6 entries add to 109, the total has 100, further out, may fit"
+  - "HT 118 KI: 3 entries add to 15, the total has 15, exact, doubtful"
+untestable:
+  - "HT 25 b: entries lost"
+  - "HT 27+48 a: entries lost"
+  - "HT 39 *407VAS: entries lost"
+  - "HT 40+76: the total is lost"
+  - "HT 46 a: entries lost"
+  - "HT 67: entries lost"
+  - "HT 74: entries lost"
+  - "HT 100: entries lost"
+  - "HT 109: entries lost"
+  - "HT 122 a: entries lost"
+  - "HT 122 b: entries lost"
+  - "HT 123+124 a *308: a fraction of unknown value"
+  - "HT 123+124 a KI-RO: a fraction of unknown value"
+  - "HT 123+124 b: entries lost"
+  - "HT 127 b *307: entries lost"
+  - "HT 130: the total is lost"
+  - "PH(?) 31 a CAPm: entries lost"
+control:
+  all: {sums: 256, exact: 2, within_one: 15, further_out: 239}
+  over_ten: {sums: 169, exact: 1, within_one: 1, further_out: 167}
+chance:
+  exact: {of_the_totals: 7, expected: 0.16, p: 1e-10}
+  within_one: {of_the_totals: 12, expected: 0.25, p: 8e-20}
+any_start: {totals_tried: 18, totals_exact: 7, others_tried: 71, others_exact: 2}
+po_to_ku_ro:
+  - "HT 122: 97; the totals before it add to 96"
+  - "HT 131: 452 J broken; the totals before it add to nothing, as there are none"
+ki_ro:
+  tablets: 12
+  beside_it:
+    - "HT 1 : QE-RA2-U • KI-RO, 197"
+    - "HT 15 : *188 • KI-RO, 400"
+    - "HT 30+77 : KI-RO, *303 8"
+    - "HT 34 : KI-RO, 30"
+    - "HT 37 : KI-RO, no amount"
+    - "HT 55 a: ]KI-RO, no amount"
+    - "HT 88 : KI-RO, no amount"
+    - "HT 93 b: KI-RO[, no amount"
+    - "HT 94 b: KI-RO, no amount"
+    - "HT 117 a: MA-KA-RI-TE • KI-RO • U-MI-NA-SI, no amount"
+    - "HT 118 : MA-DI, 15; KI 10"
+    - "HT 118 : QA-QA-RU, 6; KI 4"
+    - "HT 118 : A-RI-SU, 4; KI 1"
+    - "HT 118 : KU-RO, 30; KI 15 broken"
+    - "HT 123+124 a: KI-TA-I, OLIV 31; *308 8 E; KI-RO 1 X"
+    - "HT 123+124 a: PU-VINa, OLIV 31 J; *308 8 E J; KI-RO X"
+    - "HT 123+124 a: SA-RU, OLIV 16; *308 4 A broken; KI-RO E J"
+    - "HT 123+124 a: DA-TU, OLIV 15; *308 4 E; KI-RO E J"
+    - "HT 123+124 a: KU-RO, 25 H broken; KI-RO 6 broken"
+    - "HT 123+124 b: KI-RO, 5 broken"
+  ht_118_fives: {pairs: "15 and 10, 6 and 4, 4 and 1", make_a_multiple_of_five: 3, one_time_in: 120}
+  runs_of_three: {with_ki_ro_last: 2, of_those_first_is_the_sum: 1, others_over_ten: 61, of_those_first_is_the_sum_too: 1}
+  ht_30_77_goods:
+    - "*303: no amount before"
+    - "FIC: 7 D before, D D after, smaller"
+    - "VINa: 8 J before, J after, smaller"
+    - "BOSm: 1 before, 1 broken after, not smaller"
+    - "OLE: D D before, D after, smaller"

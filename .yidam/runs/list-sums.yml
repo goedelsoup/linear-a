@@ -1,0 +1,31 @@
+format_version: 3
+step: list-sums
+kind: calculator
+verb: compute
+run:
+- python3
+- .yidam/capabilities/list-sums.py
+input_state: 2fdd9b78469c4beeffaeb80da5c0d32d90269ae0dfef76ade61e0d5f98da8752
+input:
+  commit: 7c1a1674362f12b8ac282cde21043b0b2d715df5
+  manifest_sha256: 569e519785a3ef5867e06445069c56a31a6d5ce10178e5672466772aac3f7a8d
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  reads:
+  - .yidam/capabilities/list-sums.py
+  - .yidam/capabilities/word_lists.py
+  - .yidam/catalog/younger-ht-texts.md
+  - .yidam/catalog/younger-other-texts.md
+  files:
+  - path: .yidam/capabilities/list-sums.py
+    sha256: 56214a3ea78ca1322801508dc9bc40804b85cdf4eef59dd44d57102201f1b26e
+  - path: .yidam/capabilities/word_lists.py
+    sha256: ed1551699a645477ae1d96d6c3bcb4a91a038d3391d392405ddd6dfe84a449a8
+  - path: .yidam/catalog/younger-ht-texts.md
+    sha256: d85d760bf780a9bcd74f490d01592e45e50b564c47b6f7708b29739e6c123a2b
+  - path: .yidam/catalog/younger-other-texts.md
+    sha256: 7ee48d04a1be530970bb38000d268e67bec0187b03e0beffe25cd1eb5deb0f2b
+writes:
+- .yidam/computed/list-sums.yml
+outputs:
+- path: .yidam/computed/list-sums.yml
+  sha256: 43baf4db96f2595e8869062d3c80c274bb53da66f072eaea8384ea75f8c0c838
