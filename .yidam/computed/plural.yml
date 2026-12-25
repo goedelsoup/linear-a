@@ -1,0 +1,57 @@
+# Written by .yidam/capabilities/plural.py, which states the rules. Do not edit.
+entries: {clean: 243, with_1: 96, words: 195, words_entered_twice_or_more: 30}
+both_numbers: {observed: 13, chance_mean: 17.58, chance_most: 26, p: 0.978, shuffles: 10000, always_one: 3, always_more: 14, p_as_few: 0.0517}
+words_with_both_numbers:
+  - "*306-TU: 1, 2, 8, 10"
+  - "*324-DI-RA: 1, 2"
+  - "DA-RE: 1, 2, 2, 4, 72"
+  - "DA-RI-DA: 1, 8, 12"
+  - "DI-NA-U: 1, 4, 4"
+  - "KU-PA3-NU: 1, 1, 1, 1, 1, 109"
+  - "MA-DI: 1, 15"
+  - "ME-ZA: 1, 3"
+  - "PA-DE: 1, 3"
+  - "QA-*310-I: 1, 3"
+  - "SA-RU: 1, 10, 20, 20"
+  - "SI-DA-RE: 1, 5"
+  - "TE-TU: 1, 56"
+on_its_tablet:
+  - "KU-PA3-NU 109: 0 of 3 other entries are 1"
+  - "KU-PA3-NU 1: 2 of 2 other entries are 1"
+  - "KU-PA3-NU 1: 5 of 6 other entries are 1"
+  - "KU-PA3-NU 1: 16 of 16 other entries are 1"
+  - "KU-PA3-NA-TU 7: 0 of 5 other entries are 1"
+  - "KU-PA3-NU 1: 8 of 13 other entries are 1"
+  - "KU-PA3-NU 1: 8 of 13 other entries are 1"
+pairs:
+  words: 544
+  nu_natu: 1
+  u_atu: {observed: 2, chance_mean: 0.15, chance_most: 3, p: 0.0107, shuffles: 10000}
+  u_at: {observed: 2, chance_mean: 1.23, chance_most: 8, p: 0.3477, shuffles: 10000}
+  added_t: {observed: 6, chance_mean: 4.71, chance_most: 14, p: 0.3318, shuffles: 10000}
+  u_atu_without_the_pair: {observed: 1, chance_mean: 0.13, chance_most: 2, p: 0.1247, shuffles: 10000}
+  any_series: {observed: 2, chance_mean: 0.71, chance_most: 3, p: 0.05, shuffles: 2000}
+the_pairs:
+  u_at:
+    - "A-RU / A-RA-TU"
+    - "KU-PA3-NU / KU-PA3-NA-TU"
+  added_t:
+    - "DA-KU-SE-NE / DA-KU-SE-NE-TI"
+    - "I-JA / I-JA-TE"
+    - "JA-KU / JA-KU-TI"
+    - "RI-RU-MA / RI-RU-MA-TI"
+    - "SI-RU / SI-RU-TE"
+    - "SI-TE / SI-TE-TU"
+other_series:
+  D: {u_atu: 0, u_at: 0, added_t: 1}
+  J: {u_atu: 1, u_at: 2, added_t: 5}
+  K: {u_atu: 0, u_at: 0, added_t: 0}
+  M: {u_atu: 0, u_at: 0, added_t: 3}
+  N: {u_atu: 0, u_at: 0, added_t: 3}
+  P: {u_atu: 0, u_at: 0, added_t: 3}
+  Q: {u_atu: 0, u_at: 0, added_t: 1}
+  R: {u_atu: 0, u_at: 5, added_t: 6}
+  S: {u_atu: 0, u_at: 0, added_t: 3}
+  T: {u_atu: 2, u_at: 2, added_t: 6}
+  W: {u_atu: 0, u_at: 0, added_t: 2}
+  Z: {u_atu: 0, u_at: 0, added_t: 2}
