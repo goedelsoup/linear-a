@@ -161,6 +161,14 @@ description: |
   The "Negri 2020" that Consani follows for "father" has not been identified. Negri published a
   book that year, Zeus prima di Zeus e altri studi cretesi, at Mantova, which would suit the
   subject, but Consani's reference list could not be reopened to confirm it. [inference]
+  How easily a match like Palmer's comes was counted in December 2026. A-SA-SA-RA answers to Hittite
+  išḫaššara- if the vowels are ignored and ḫ is left out, so the test asks which languages have a word that
+  begins with the consonants s, s and r. [inference]
+  All of the seven tried do but Lycian. In samples of 250 words, one is there for Hattic 65 times in 100,
+  Hurrian 62, Luwian 41, Akkadian 34 and Hittite 23. In a Hittite sample of that size about one in four
+  Linear A words of four signs finds a match in the same way. [verified] [anatolian.yml](../../computed/anatolian.yml)
+  The match also has a fitting sense, a title for a goddess, which the count leaves out. Its consonants alone
+  say nothing about the language. [inference]
   Whether the word is a name is [open].
 properties:
   kind: lexical-reading
