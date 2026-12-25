@@ -18,6 +18,9 @@ The rules, fixed before any count, with only the places of these four words and 
     added_t        X with X-T and any vowel, as in DA-KU-SE-NE-TI
   other_series   the last three counts again with each other consonant in the place of T
 Chance deals the signs of the words out again, first with first, middle with middle, last with last.
+Two checks were added after the first run, which found a second pair of the u_atu kind. u_atu_without_the_pair
+leaves out KU-PA3-NU and KU-PA3-NA-TU, which raised the question. any_series asks how often some consonant,
+T or another, has as many pairs of that kind by chance, in 2,000 shuffles.
 Signs marked doubtful are allowed in words. Run with `yidam run plural`. The seeds are fixed.
 """
 import collections
@@ -51,8 +54,9 @@ def entries():
                 cells = [plain(c) for c in re.split(r"<T[DH]\b[^>]*>", row, flags=re.I)[1:]]
                 if "statement" in cells and "number" in cells:
                     columns = {c.strip('"'): i for i, c in enumerate(cells)}
+                    width = len(cells)
                     continue
-                if not columns or len(cells) != len(columns):
+                if not columns or len(cells) != width:
                     continue
                 cell = lambda name: cells[columns[name]] if name in columns else ""
                 word = re.sub(r"[{}]", "", cell("statement")).rstrip(" •")
@@ -135,6 +139,16 @@ def main():
     show = lambda found: sorted(f"{wl.name(a)} / {wl.name(b)}" for a, b in found)
     report["pairs"] = {"words": len(stock), "nu_natu": sum(w[-1] == "NU" and w[:-1] + ("NA", "TU") in held for w in stock),
                        **{name: wl.summary(k, trials[name]) for name, k in seen.items()}}
+    rest, once = [w for w in stock if w not in (ONE, MANY)], []
+    for _ in range(10000):
+        fake = redealt(rest, rnd)
+        once.append(len(list(u_a(fake, fake, "T", "U"))))
+    report["pairs"]["u_atu_without_the_pair"] = wl.summary(len(list(u_a(rest, set(rest), "T", "U"))), once)
+    best = []
+    for _ in range(2000):
+        fake = redealt(stock, rnd)
+        best.append(max(len(list(u_a(fake, fake, s, "U"))) for s in SERIES))
+    report["pairs"]["any_series"] = wl.summary(seen["u_atu"], best)
     report["the_pairs"] = {"u_at": show(u_a(stock, held, "T", "AEIOU")), "added_t": show(added(stock, held, "T"))}
     report["other_series"] = {s: counts(stock, s) for s in SERIES}
     wl.write(".yidam/computed/plural.yml", ["Written by .yidam/capabilities/plural.py, which states the rules. Do not edit."], report)
