@@ -46,6 +46,10 @@ sign that Younger doubts the TO. Used alone it would count fragments as words.
 It misses at least seven words of three or more signs that Younger prints whole, A-TI-KA among
 them. Those were added from Younger before anything was counted.
 
+It gives "Stone vessel" as the support of all 44 sides and fragments of the tablets of Zakros, ZA 1 to ZA 33. Until
+25 December 2026 the scripts here took it at its word and left those tablets out wherever they asked for tablets. It also
+calls a few sealings tablets, which the scripts put right from the start.
+
 ## Access constraints
 
 The project's code is under the Apache 2.0 licence. The notice names GORILA and the lineara.xyz
