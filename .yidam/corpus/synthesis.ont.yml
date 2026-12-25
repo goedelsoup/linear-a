@@ -1,0 +1,20 @@
+class: synthesis
+label: Synthesis
+description: |
+  An account of what the evidence leaves standing across several hypotheses at one date. It adds no
+  evidence of its own. The hypotheses carry their own standings, and this says how they compare and
+  what they show together.
+properties:
+  - name: as_of
+    type: date
+    required: true
+    description: The date at which the hypotheses were read
+edge_policy: exhaustive
+edges:
+  - relationship: weighs
+    target: hypothesis
+    direction: out
+    description: A hypothesis the account takes in, with what testing has done to the case for it
+    qualifiers:
+      - name: outcome
+        values: [held, support-failed, undecided, untested]

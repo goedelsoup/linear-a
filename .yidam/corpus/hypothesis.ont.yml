@@ -41,3 +41,7 @@ edges:
     target: hypothesis
     direction: out
     description: A hypothesis that cannot hold together with this one
+  - relationship: weighs
+    target: synthesis
+    direction: in
+    description: An account that sets this hypothesis beside others and says what testing has done to it
