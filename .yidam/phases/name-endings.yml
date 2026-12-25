@@ -1,0 +1,9 @@
+format_version: 1
+phase: name-endings
+type: Assessment
+input:
+  commit: 9a8d71d34a678bc01b169329365b181b44042193
+  manifest_sha256: 5fef6b61dd6f7286455c3bcb7f4d6046711b8f3e4ffe25c6f80d8204f87217e4
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2
