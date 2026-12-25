@@ -31,6 +31,9 @@ The whole file, by script, on 24 December 2026. Every hyphenated word was taken 
 marks kept: whether the clay is broken at it, and whether a sign in it is dotted as doubtful.
 That gave 3,588 different whole words written only in signs of known value, 3,228 of them with
 three or more signs. The lines with the eleven words shared with Linear A were read directly.
+On 25 December 2026 a script read where each word stands on the Knossos tablets: before or after the slash on the sheep
+tablets of series D, before the sign for one man, and first on the tablets of Sc and Vc. The names Bennet gives as places are 140 of the
+395 words after the slash and 6 of the 313 before it.
 
 ## What it establishes
 
