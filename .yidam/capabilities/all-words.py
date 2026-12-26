@@ -31,6 +31,10 @@ share divided by the chance is how far a match should move an opinion: `weight`.
 tries: the odds that at least one of so many unrelated families would match, since many languages
 have been tried on Linear A.
 Pass mark: a likeness is called more than chance if other_families gives under 1 in 20, by consonants.
+Two checks were added after the first run:
+  without_likely_loans  leaves out Brahui, Zarma and Kazakh, spoken by Muslim peoples, whose word looks
+                        like Arabic kull. Which words are loans is a judgement made here by eye
+  one_root              how many two-sign words have the consonants of KU-RO itself, so would find kalu
 Run with `yidam run all-words`. Nothing is random, so the same sources give the same figures.
 """
 import collections
@@ -61,6 +65,7 @@ PLAIN.update({"m": "M", "ɱ": "M", "n": "N", "ɲ": "N", "ŋ": "N", "ɳ": "N", "�
 AFFRICATE = re.compile("^[tdʈɖ]͡?[szʃʒʂʐɕʑ]")
 DOUBLE = ("kp", "gb", "ɡb", "ŋm")  # one sound made in two places
 BREATHY = set("hɦħxɣχʁcɟç")
+LIKELY_LOANS = {"Brahui", "Zarma", "Kazakh"}
 VOWELS = set("aeiouyæɐɑɒɔəɘɛɜɞɤɨɪɵøœɯʉʊʌʏᵻ")
 ROUND = set("uoʊɔʉ")
 SILENT = set("ʔʕ")
@@ -195,6 +200,9 @@ def main():
         report.setdefault("other_families", {})[grade] = row
         report.setdefault("eurasia_and_africa", {})[grade] = near
         report.setdefault("every_or_whole", {})[grade] = wide
+    lent = {key for key, m in words.items() if any(w[2] in LIKELY_LOANS for ws in m.values() for w in ws)}
+    for label, near in (("everywhere", {"Eurasia", "Africa", "Papunesia", "Australia", "North America", "South America"}), ("eurasia_and_africa", {"Eurasia", "Africa"})):
+        report.setdefault("without_likely_loans", {})[label] = by_family(words, {MEANING}, "consonants", lambda k: k not in lent and area[k] in near)[1]
     for grade, p in chance.items():
         report.setdefault("tries", {})[grade] = {f"families_{n}": round(1 - (1 - p) ** n, 3) for n in (1, 3, 5, 10, 20)}
     said = {name: m[KITCHEN] for name, m in semitic.items() if m.get(KITCHEN)}
@@ -226,6 +234,10 @@ def main():
             hit = [w for w in real if cut(word_bones(tuple(map(sign_shape, w)))) in good]
             report.setdefault("other_linear_a", {}).setdefault(label, {})[grade] = {
                 "made_up_words": round(made, 4), "real_words": len(real), "real_words_matching": len(hit), "share": round(len(hit) / len(real), 4)}
+    kr = [w for w in stock if word_bones(tuple(map(sign_shape, w)))[:2] == (False, "KR")]
+    report["other_linear_a"]["one_root"] = {
+        "made_up_words": round(sum(n * m for a, n in first.items() for b, m in last.items() if word_bones((a, b))[:2] == (False, "KR")) / len(stock) ** 2, 4),
+        "real_words": len(stock) - 1, "real_words_matching": len(kr) - 1, "which": ", ".join("-".join(w) for w in kr)}
     report["akkadian_words_glossed_as_all_or_total"] = glossed
     report["semitic_words_for_all"] = [f"{n}: {', '.join(f for _, f in ws)}{' *' if any(like(s, 'consonants') for s, _ in ws) else ''}" for n, ws in sorted(said.items())]
     seen = collections.defaultdict(set)
