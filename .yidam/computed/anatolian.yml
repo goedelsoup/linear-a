@@ -1,20 +1,20 @@
 # Written by .yidam/capabilities/anatolian.py, which states the rules. Do not edit.
 different_words: {luwian: 1338, lycian: 699, palaic: 328, hittite: 33170, hurrian: 6880, hattic: 2017, akkadian: 6679}
 linear_a_words: 534
-words_or_ends_on_other_objects: 77
+words_or_ends_on_other_objects: 79
 syllables: 29
 claimed_endings:
   finkelberg:
-    1 -TI, -DI, 3rd person present: {words: 6, of_all: 0.078, of_all_whole_words: 0.066, signs_ending_as_many: 3, of_signs: 82}
-    2 -KA, 1st person past: {words: 2, of_all: 0.026, of_all_whole_words: 0.024, signs_ending_as_many: 17, of_signs: 82}
-    3 -TA, -DA, 3rd person past: {words: 3, of_all: 0.039, of_all_whole_words: 0.051, signs_ending_as_many: 12, of_signs: 82}
+    1 -TI, -DI, 3rd person present: {words: 7, of_all: 0.089, of_all_whole_words: 0.066, signs_ending_as_many: 3, of_signs: 82}
+    2 -KA, 1st person past: {words: 2, of_all: 0.025, of_all_whole_words: 0.024, signs_ending_as_many: 17, of_signs: 82}
+    3 -TA, -DA, 3rd person past: {words: 3, of_all: 0.038, of_all_whole_words: 0.051, signs_ending_as_many: 12, of_signs: 82}
     5 -I, dative and locative: {words: 1, of_all: 0.013, of_all_whole_words: 0.018, signs_ending_as_many: 30, of_signs: 82}
-    7 -JA, to him or her: {words: 6, of_all: 0.078, of_all_whole_words: 0.057, signs_ending_as_many: 3, of_signs: 82}
-    8 -NU, him or her: {words: 3, of_all: 0.039, of_all_whole_words: 0.015, signs_ending_as_many: 12, of_signs: 82}
+    7 -JA, to him or her: {words: 7, of_all: 0.089, of_all_whole_words: 0.057, signs_ending_as_many: 3, of_signs: 82}
+    8 -NU, him or her: {words: 3, of_all: 0.038, of_all_whole_words: 0.015, signs_ending_as_many: 12, of_signs: 82}
   soldani:
     -MI, 1st person present: {words: 1, of_all: 0.013, of_all_whole_words: 0.018, signs_ending_as_many: 30, of_signs: 82}
-    -SI, 2nd person present: {words: 4, of_all: 0.052, of_all_whole_words: 0.026, signs_ending_as_many: 7, of_signs: 82}
-    -TI, 3rd person present: {words: 6, of_all: 0.078, of_all_whole_words: 0.066, signs_ending_as_many: 3, of_signs: 82}
+    -SI, 2nd person present: {words: 4, of_all: 0.051, of_all_whole_words: 0.026, signs_ending_as_many: 7, of_signs: 82}
+    -TI, 3rd person present: {words: 7, of_all: 0.089, of_all_whole_words: 0.066, signs_ending_as_many: 3, of_signs: 82}
 common_endings:
   luwian: {observed: 9, chance_mean: 6.89, chance_most: 10, p: 0.087, shuffles: 2000, ten: "Ta Ti Sa Ja Si Tu Ri Ni Ra Wa"}
   lycian: {observed: 8, chance_mean: 6.88, chance_most: 10, p: 0.3003, shuffles: 2000, ten: "Ti Si Ri Ni Ji Ta Ja Pi Ra Mi"}

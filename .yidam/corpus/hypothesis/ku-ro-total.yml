@@ -61,6 +61,9 @@ description: |
   Pope in June 1958 prefers "total" to Gordon's Akkadian reading, which he gives as
   "received", for the reason that the word ends lists of people as well as lists of goods. [verified] [Pope 1958b](../../catalog/pope-linear-a-question.md)
   Gordon had glossed his word "paid out", so Pope's gloss differs from Gordon's own. [inference]
+  Nor does it hang on the values of the fractions. Without any sum that has a fraction, 8 of 13 whole sums are exact and 11 come within one. If J were 1/4 and
+  E 1/2, 15 of 17 would still come within one. The exact sum of HT 104 does need J to be a half. [verified] [fraction-values.yml](../../computed/fraction-values.yml)
+  That value has [a node of its own](fraction-signs-halve.yml). [inference]
   The standing stays an inference after both counts, on much wider evidence. That KU-RO marks a
   sum is now shown list by list; that the word itself means "total" is still concluded from
   its use. [inference]

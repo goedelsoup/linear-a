@@ -1,0 +1,63 @@
+class: hypothesis
+label: The fraction signs J, E and F are a half, a quarter and an eighth
+description: |
+  The proposal that three of the Linear A fraction signs halve one after the other: J is 1/2, E is 1/4 and F is 1/8. Bennett made it in 1950, from how common
+  the signs are and by comparison with Egypt. [verified] [Corazza and others 2021](../../catalog/corazza-fraction-values.md)
+  Most later scholars keep it. Was in 1971 and Facchetti in 1994 have J as 1/4, E as 1/2 and F as 3/8. [verified] [Corazza and others 2021](../../catalog/corazza-fraction-values.md)
+  Corazza and others in 2021 take the three values as given and work out the other signs from there. So their results are not evidence for these three. [inference] [Corazza and others 2021](../../catalog/corazza-fraction-values.md)
+
+  The values were tested here on 26 December 2026. The rules are at the head of `.yidam/capabilities/fraction-values.py`, and they were written after the
+  texts had been read. [verified] [fraction-values.yml](../../computed/fraction-values.yml)
+  The sums say little. Five KU-RO sums have J, E or F in them, no other fraction and no lost entry. On HT 123+124 J is on both sides and cancels. HT 104 has 45 J, 20 J
+  and 29 against 95, which is exact if J is a half and for no other value. The other three, HT 9, HT 13 and ZA 15, miss by a half or
+  three quarters, and by a quarter to one with the other set of values. [verified] [fraction-values.yml](../../computed/fraction-values.yml)
+  So one sum fixes J, its second J is doubtful, and no sum fixes E or F. [inference] [fraction-values.yml](../../computed/fraction-values.yml)
+  PE 1 agrees on J. It has 72 people beside 36 of grain, and 50 or more beside 26 J. If each has a half there too, only a J of 1/2 gives a whole number of
+  people. [inference] [fraction-values.yml](../../computed/fraction-values.yml)
+  The best evidence is the graffito HT Zd 156, with 1, 1 J, 2 E and 3 E F. Pope saw in 1960 that with these values each figure is one and a half times the last. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Of 474,474 sets of simple fractions, with denominators up to 16, this is the only one that makes the four figures grow by one ratio. [verified] [fraction-values.yml](../../computed/fraction-values.yml)
+  That counts for less than it seems, since the series was noticed after the values were proposed. If J is a half and E and F are of the form 1/n, 182 pairs are
+  possible. One gives the steady ratio and one other gives a different plain series, so chance would give some series about 1 time in 90. [inference] [fraction-values.yml](../../computed/fraction-values.yml)
+  That other pair has E as 1/3 and F as 1/6. Together they make 1/2, which would be written J, yet E F is written. So it can be set aside. [inference]
+  It does not need the sums, and it gives the same J as HT 104. That two unlike texts agree is the strongest point. [inference]
+
+  The order of the signs agrees and cannot fix a value. Whole numbers are written with the larger first. J is found beside seven other signs and mostly stands before
+  each of them, which chance gives 1 time in 128. E stands before F all three times. [verified] [fraction-values.yml](../../computed/fraction-values.yml)
+  J comes before E 24 times in Younger's tables and after it once, on ZA 8. His own list adds HT 123. [verified] [fraction-values.yml](../../computed/fraction-values.yml) [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  This counts against J as 1/4 and E as 1/2, which would put the smaller first nearly always. That set also misses HT 104 by a half and gives no
+  steady ratio on the graffito. [inference] [fraction-values.yml](../../computed/fraction-values.yml)
+  Doubling agrees too, away from Phaistos. Two halves make one and two quarters a half, so neither sign should be written twice. J never is, in 144 amounts, nor
+  E, in 76, where the fraction sign D is in 12 of 32. [verified] [fraction-values.yml](../../computed/fraction-values.yml)
+  At Phaistos E is doubled in 4 of 11 amounts and J in 1 of 2. [verified] [fraction-values.yml](../../computed/fraction-values.yml)
+  These are three small tablets of E and one of J, from the older period MM II, and Younger marks the reading E E with "if that is what it is". [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Corazza and others leave the tablets out for their date. So the values are shown for the later texts, and Phaistos may have used the signs in another way. [inference] [Corazza and others 2021](../../catalog/corazza-fraction-values.md)
+
+  [KU-RO as a sum](ku-ro-total.yml) does not hang on this. Without any sum that has a fraction, 8 of 13 whole sums are exact and 11 come within one. With the other set of values it is 9 and
+  15 of 17, and with these 10 and 15. [verified] [fraction-values.yml](../../computed/fraction-values.yml)
+  It stands as an inference. J is the surest, on two texts and the order. E and F rest on the graffito and the order. [inference]
+  Another list with a clear total and an odd number of E or F would test them. [inference]
+properties:
+  kind: structural
+  proponent: Bennett 1950; Pope 1960 for the graffito
+  standing: "[inference]"
+links:
+  - target: ../sign/a-707.yml
+    relationship: assigns-value-to
+    claim_tag: inference
+  - target: ../sign/a-704.yml
+    relationship: assigns-value-to
+    claim_tag: inference
+  - target: ../sign/a-705.yml
+    relationship: assigns-value-to
+    claim_tag: inference
+  - target: ../inscription/ht-104.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-zd-157-156.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/pe-1.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../hypothesis.ont.yml
+    relationship: instance-of

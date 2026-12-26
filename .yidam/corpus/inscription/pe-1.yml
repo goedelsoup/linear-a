@@ -1,0 +1,27 @@
+class: inscription
+label: PE 1
+description: |
+  A clay page tablet from a mixed deposit at Petras, Siteia Museum 6606. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It sets people beside a kind of grain twice. The second time it has 72 people and 36 of grain, the 3 of 36 being doubtful. The first time it has 26 J of
+  grain and 50 people, where the clay is broken after the 50. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger and Schoep read it as rations of half a unit for each person, and restore 53 people in the first entry. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  The restoration takes J as a half, so 53 is not evidence for that value. That some number between 50 and 59 has to be twice 26 J is. [inference]
+properties:
+  siglum: PE 1
+  condition: fragmentary
+  content: "U-KA-RE A-SE-SI-NA KU-PA-RI VIR 5?0[ GRA+PA 26 J; E-KA[ VIR 72 GRA+PA 3?6 [verified]"
+links:
+  - target: ../site/petras.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign/a-707.yml
+    relationship: bears
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

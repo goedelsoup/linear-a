@@ -17,18 +17,19 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 -->
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
-| [affiliation-anatolian.yml](hypothesis/affiliation-anatolian.yml) | hypothesis | Minoan is an Anatolian language | 5 | 22v / 14i / 2o | — | 125 |
+| [affiliation-anatolian.yml](hypothesis/affiliation-anatolian.yml) | hypothesis | Minoan is an Anatolian language | 5 | 23v / 14i / 2o | — | 126 |
 | [affiliation-semitic.yml](hypothesis/affiliation-semitic.yml) | hypothesis | Minoan is a Semitic language | 4 | 39v / 18i / 2o | 0v / 0i / 1o | 169 |
 | [affiliation-unclassified.yml](hypothesis/affiliation-unclassified.yml) | hypothesis | Minoan belongs to no known language family | 8 | 22v / 11i / 2o | — | 110 |
 | [di-ki-te-is-dikte.yml](hypothesis/di-ki-te-is-dikte.yml) | hypothesis | DI-KI-TE names Mount Dikte | 8 | 28v / 17i / 3o | 0v / 0i / 7o | 143 |
 | [du-pu2-re-is-master.yml](hypothesis/du-pu2-re-is-master.yml) | hypothesis | DU-PU2-RE means master or lord | 6 | 7v / 2i / 2o | 0v / 0i / 5o | 44 |
 | [formula-second-word-is-a-name.yml](hypothesis/formula-second-word-is-a-name.yml) | hypothesis | The second word of the libation formula is the dedicant's name | 13 | 11v / 6i / 2o | 0v / 0i / 12o | 101 |
+| [fraction-signs-halve.yml](hypothesis/fraction-signs-halve.yml) | hypothesis | The fraction signs J, E and F are a half, a quarter and an eighth | 7 | 12v / 11i / 0o | 0v / 6i / 0o | 63 |
 | [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- or I- is a prefix | 11 | 20v / 8i / 2o | 0v / 0i / 10o | 127 |
 | [ki-ro-deficit.yml](hypothesis/ki-ro-deficit.yml) | hypothesis | KI-RO means "deficit" | 6 | 6v / 9i / 2o | 0v / 5i / 0o | 67 |
 | [ku-ni-su-is-emmer.yml](hypothesis/ku-ni-su-is-emmer.yml) | hypothesis | KU-NI-SU means "emmer" | 7 | 14v / 6i / 2o | 0v / 0i / 6o | 75 |
 | [ku-pa3-na-tu-is-a-plural.yml](hypothesis/ku-pa3-na-tu-is-a-plural.yml) | hypothesis | KU-PA3-NA-TU is the plural of KU-PA3-NU | 11 | 12v / 5i / 2o | 0v / 0i / 10o | 81 |
 | [ku-ro-semitic-cognate.yml](hypothesis/ku-ro-semitic-cognate.yml) | hypothesis | KU-RO is cognate with Semitic kl, "whole" | 4 | 20v / 11i / 3o | — | 87 |
-| [ku-ro-total.yml](hypothesis/ku-ro-total.yml) | hypothesis | KU-RO means "total" | 21 | 15v / 13i / 0o | 0v / 20i / 0o | 132 |
+| [ku-ro-total.yml](hypothesis/ku-ro-total.yml) | hypothesis | KU-RO means "total" | 21 | 16v / 14i / 0o | 0v / 20i / 0o | 135 |
 | [libation-word-is-a-divine-name.yml](hypothesis/libation-word-is-a-divine-name.yml) | hypothesis | A-SA-SA-RA-ME names a goddess | 12 | 38v / 29i / 2o | — | 202 |
 | [libation-word-is-a-verb.yml](hypothesis/libation-word-is-a-verb.yml) | hypothesis | The libation word is an Akkadian verb, "sets aright" | 9 | 10v / 11i / 2o | — | 72 |
 | [libation-word-is-the-offering.yml](hypothesis/libation-word-is-the-offering.yml) | hypothesis | JA-SA-SA-RA-ME names the thing dedicated | 20 | 42v / 30i / 2o | — | 230 |
@@ -46,7 +47,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ht-10.yml](inscription/ht-10.yml) | inscription | HT 10 | 5 | 3v / 0i / 0o | 4v / 0i / 0o | 34 |
 | [ht-100.yml](inscription/ht-100.yml) | inscription | HT 100 | 4 | 4v / 2i / 0o | 3v / 0i / 0o | 34 |
 | [ht-102.yml](inscription/ht-102.yml) | inscription | HT 102 | 4 | 5v / 1i / 0o | 3v / 0i / 0o | 34 |
-| [ht-104.yml](inscription/ht-104.yml) | inscription | HT 104 | 4 | 4v / 0i / 0o | 3v / 0i / 0o | 32 |
+| [ht-104.yml](inscription/ht-104.yml) | inscription | HT 104 | 5 | 4v / 1i / 0o | 4v / 0i / 0o | 38 |
 | [ht-109.yml](inscription/ht-109.yml) | inscription | HT 109 | 4 | 5v / 0i / 0o | 3v / 0i / 0o | 32 |
 | [ht-11.yml](inscription/ht-11.yml) | inscription | HT 11 | 4 | 5v / 0i / 0o | 3v / 0i / 0o | 34 |
 | [ht-110.yml](inscription/ht-110.yml) | inscription | HT 110 | 4 | 4v / 1i / 1o | 3v / 0i / 0o | 34 |
@@ -88,6 +89,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ht-94.yml](inscription/ht-94.yml) | inscription | HT 94 | 5 | 5v / 2i / 0o | 4v / 0i / 0o | 40 |
 | [ht-95-113bis.yml](inscription/ht-95-113bis.yml) | inscription | HT 95+113bis | 5 | 3v / 0i / 0o | 4v / 0i / 0o | 34 |
 | [ht-97.yml](inscription/ht-97.yml) | inscription | HT 97 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
+| [ht-zd-157-156.yml](inscription/ht-zd-157-156.yml) | inscription | HT Zd 157+156 | 6 | 6v / 2i / 0o | 5v / 0i / 0o | 41 |
 | [io-za-12.yml](inscription/io-za-12.yml) | inscription | IO Za 12 | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 28 |
 | [io-za-14.yml](inscription/io-za-14.yml) | inscription | IO Za 14 | 4 | 3v / 1i / 0o | 2v / 1i / 0o | 25 |
 | [io-za-15.yml](inscription/io-za-15.yml) | inscription | IO Za 15 | 5 | 2v / 0i / 0o | 3v / 1i / 0o | 29 |
@@ -105,6 +107,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ko-za-1.yml](inscription/ko-za-1.yml) | inscription | KO Za 1 | 8 | 5v / 2i / 0o | 6v / 1i / 0o | 52 |
 | [ky-za-2.yml](inscription/ky-za-2.yml) | inscription | KY Za 2 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 27 |
 | [ma-zb-8.yml](inscription/ma-zb-8.yml) | inscription | MA Zb 8 | 4 | 4v / 1i / 0o | 2v / 0i / 1o | 27 |
+| [pe-1.yml](inscription/pe-1.yml) | inscription | PE 1 | 4 | 4v / 1i / 0o | 3v / 0i / 0o | 27 |
 | [ph-31.yml](inscription/ph-31.yml) | inscription | PH(?) 31 | 4 | 6v / 0i / 1o | 3v / 0i / 0o | 37 |
 | [ph-wa-32.yml](inscription/ph-wa-32.yml) | inscription | PH Wa 32 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
 | [ph-zb-4.yml](inscription/ph-zb-4.yml) | inscription | PH Zb 4 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
@@ -135,6 +138,9 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [za-8.yml](inscription/za-8.yml) | inscription | ZA 8 | 5 | 3v / 1i / 0o | 4v / 0i / 0o | 35 |
 | [za-wc-2.yml](inscription/za-wc-2.yml) | inscription | ZA Wc 2 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 28 |
 | [za-zb-3.yml](inscription/za-zb-3.yml) | inscription | ZA Zb 3 | 3 | 4v / 2i / 0o | 2v / 0i / 0o | 28 |
+| [a-704.yml](sign/a-704.yml) | sign | A 704 | 1 | 2v / 2i / 0o | — | 16 |
+| [a-705.yml](sign/a-705.yml) | sign | A 705 | 1 | 2v / 2i / 0o | — | 16 |
+| [a-707.yml](sign/a-707.yml) | sign | A 707 | 1 | 2v / 2i / 0o | — | 16 |
 | [ab-01.yml](sign/ab-01.yml) | sign | AB 01 | 1 | 5v / 1i / 1o | — | 25 |
 | [ab-02.yml](sign/ab-02.yml) | sign | AB 02 | 1 | 5v / 0i / 1o | — | 19 |
 | [ab-03.yml](sign/ab-03.yml) | sign | AB 03 | 1 | 4v / 0i / 1o | — | 20 |
@@ -213,6 +219,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [kythera.yml](site/kythera.yml) | site | Kythera | 1 | 1v / 0i / 0o | — | 11 |
 | [malia.yml](site/malia.yml) | site | Malia | 1 | 1v / 0i / 0o | — | 11 |
 | [palaikastro.yml](site/palaikastro.yml) | site | Palaikastro | 1 | 3v / 1i / 0o | — | 16 |
+| [petras.yml](site/petras.yml) | site | Petras | 1 | 2v / 0i / 0o | — | 12 |
 | [petsofas.yml](site/petsofas.yml) | site | Petsofas | 1 | 2v / 0i / 0o | — | 15 |
 | [phaistos.yml](site/phaistos.yml) | site | Phaistos | 1 | 1v / 0i / 0o | — | 11 |
 | [platanos.yml](site/platanos.yml) | site | Platanos | 1 | 1v / 0i / 0o | — | 10 |
@@ -236,7 +243,8 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [seal.yml](support/seal.yml) | support | Seal | 1 | 1v / 0i / 0o | — | 10 |
 | [sherd.yml](support/sherd.yml) | support | Sherd | 1 | 1v / 0i / 1o | — | 10 |
 | [tablet.yml](support/tablet.yml) | support | Tablet | 1 | 0v / 2i / 0o | — | 12 |
-| [what-the-tests-leave-standing.yml](synthesis/what-the-tests-leave-standing.yml) | synthesis | What the tests leave standing, December 2026 | 21 | 15v / 17i / 1o | 0v / 5i / 15o | 151 |
+| [wall-plaster.yml](support/wall-plaster.yml) | support | Wall plaster | 1 | 1v / 1i / 0o | — | 11 |
+| [what-the-tests-leave-standing.yml](synthesis/what-the-tests-leave-standing.yml) | synthesis | What the tests leave standing, December 2026 | 22 | 15v / 18i / 1o | 0v / 6i / 15o | 157 |
 <!-- /REGEN -->
 
 ## Semantic index status

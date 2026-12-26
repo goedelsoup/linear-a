@@ -32,6 +32,8 @@ def load_signs():
         designation = props.get("designation")
         if not designation:
             raise SystemExit(f"{path}: missing properties.designation")
+        if props.get("kind") == "fraction":
+            continue  # the fraction E is not the syllable E, and no fraction is part of a word
         key = props.get("conventional_value") or designation
         signs[key] = {
             "node": os.path.basename(path)[:-4],
