@@ -9,6 +9,8 @@ description: |
   The entries, 45 and a half, 20 and a half, and 29, add to 95, and KU-RO is followed by 95. The
   second half is marked doubtful. [verified]
   [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  The halves are the fraction sign J. Of the KU-RO sums it is the only one that shows J [to be a half](../hypothesis/fraction-signs-halve.yml), as 94 and
+  two J make 95. [inference] [fraction-values.yml](../../computed/fraction-values.yml)
 properties:
   siglum: HT 104
   period: LM IB
@@ -26,6 +28,10 @@ links:
   - target: ../sign-sequence/ku-ro.yml
     relationship: attests
     preservation: whole
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../sign/a-707.yml
+    relationship: bears
     claim_tag: verified
     source: younger-ht-texts
   - target: ../inscription.ont.yml
