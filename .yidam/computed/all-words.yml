@@ -1,0 +1,83 @@
+# Written by .yidam/capabilities/all-words.py, which states the rules. Do not edit.
+# A star marks a Semitic language whose word for "all" sounds like KU-RO by its consonants.
+sources: {languages_outside_afro_asiatic: 1770, semitic_languages: 25}
+other_families:
+  consonants: {chance: 0.0098, families: 266, families_with_a_match: 11, languages: 1765, languages_matching: 24}
+  first_vowel: {chance: 0.0054, families: 266, families_with_a_match: 8, languages: 1765, languages_matching: 15}
+  loose: {chance: 0.0188, families: 266, families_with_a_match: 22, languages: 1765, languages_matching: 62}
+eurasia_and_africa:
+  consonants: {chance: 0.0362, families: 61, families_with_a_match: 6, languages: 729, languages_matching: 12}
+  first_vowel: {chance: 0.0196, families: 61, families_with_a_match: 5, languages: 729, languages_matching: 8}
+  loose: {chance: 0.0409, families: 61, families_with_a_match: 10, languages: 729, languages_matching: 27}
+every_or_whole:
+  consonants: {chance: 0.0098, families: 266, families_with_a_match: 11, languages: 1770, languages_matching: 24}
+  first_vowel: {chance: 0.0054, families: 266, families_with_a_match: 8, languages: 1770, languages_matching: 15}
+  loose: {chance: 0.0188, families: 266, families_with_a_match: 22, languages: 1770, languages_matching: 62}
+tries:
+  consonants: {families_1: 0.01, families_3: 0.029, families_5: 0.048, families_10: 0.094, families_20: 0.179}
+  first_vowel: {families_1: 0.005, families_3: 0.016, families_5: 0.027, families_10: 0.052, families_20: 0.102}
+  loose: {families_1: 0.019, families_3: 0.055, families_5: 0.091, families_10: 0.173, families_20: 0.316}
+semitic_all:
+  consonants: {languages: 25, matching: 12, share: 0.48, of_the_four_oldest: 4, weight: 48.9}
+  first_vowel: {languages: 25, matching: 5, share: 0.2, of_the_four_oldest: 2, weight: 37.3}
+  loose: {languages: 25, matching: 15, share: 0.6, of_the_four_oldest: 4, weight: 31.9}
+other_meanings:
+  consonants: {words: 2283, matching: 25, chance: 0.011}
+  first_vowel: {words: 2283, matching: 3, chance: 0.0013}
+  loose: {words: 2283, matching: 102, chance: 0.0447}
+other_linear_a:
+  akkadian:
+    consonants: {made_up_words: 0.0809, real_words: 122, real_words_matching: 11, share: 0.0902}
+    first_vowel: {made_up_words: 0.0677, real_words: 122, real_words_matching: 9, share: 0.0738}
+  semitic_list:
+    consonants: {made_up_words: 0.0557, real_words: 122, real_words_matching: 8, share: 0.0656}
+    first_vowel: {made_up_words: 0.0534, real_words: 122, real_words_matching: 7, share: 0.0574}
+akkadian_words_glossed_as_all_or_total:
+  - "gabbu"
+  - "gamartu"
+  - "gamrūtu"
+  - "gimru"
+  - "kalû"
+  - "kalāma"
+  - "kiššatu"
+  - "kullatu"
+  - "kumurrû"
+  - "napharu"
+semitic_words_for_all:
+  - "Akkadian: kalu: *"
+  - "Amharic: hullu"
+  - "Aramaic: kul *"
+  - "Argobba: dijju"
+  - "Chaha: ɨnnɨm"
+  - "Gafat: jɨlho"
+  - "Geez: kʷɨllu *"
+  - "Geto: ɨnnɨm"
+  - "Gibbali: kal *"
+  - "Harari: kulluzo:m"
+  - "Harsusi: faχreh, kal *"
+  - "Hebrew: kol *"
+  - "Innemor: ɨnnɨ"
+  - "Mehri: ka:l *"
+  - "Mesmes: ɔtˤtɛmi"
+  - "Mesqan: ɨnɛmɔ"
+  - "MoroccanArabic: koll *"
+  - "OgadenArabic: kull *"
+  - "Soddo: kullɨmu"
+  - "Soqotri: faħre"
+  - "Tigre: kɨllu *"
+  - "Tigrinya: kullu *"
+  - "Ugaritic: kl *"
+  - "Walani: ullimka"
+  - "Zway: hullɨn"
+other_families_matching:
+  - "Austroasiatic: Bonda gulay"
+  - "Austronesian: Ansus kuiɾa; Atayal - C'uli' F69 (Bandai) kóraʔ; Atayal - Squliq F69 kuaraʔ; Atayal - Squliq L04 kwaraʔ and 3 more"
+  - "Barbacoan: Colorado ku'ra"
+  - "Dravidian: Brahui kull"
+  - "Nuclear Trans New Guinea: Anjam kalin; Jilim galʌi; Pulabu kaleɪ; Rerau kilei and 4 more"
+  - "Nuclear-Macro-Je: Kaingang kar; Kaingang kaɾ; Kaingáng kar"
+  - "Pama-Nyungan: Guyani kuru"
+  - "Sino-Tibetan: Fuzhou ko²¹²⁻²¹ louŋ⁵³⁻²¹ ŋa²⁴²; Geshiza gru; Khaling kholeng; Khaling kholenga and 5 more"
+  - "Songhay: Zarma kulu"
+  - "Turkic: Kazakh kʊlːə"
+  - "bert1248: Berta kʼilliŋ"
