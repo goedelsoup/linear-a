@@ -1,0 +1,9 @@
+format_version: 1
+phase: word-beginnings
+type: Assessment
+input:
+  commit: 642b387e1d2060e4b4325c47c06bb15f7c66c221
+  manifest_sha256: 707e82f1e50d1574056c2511e158204748a308bf9d5e6661aba42dcffcfeb1cc
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2

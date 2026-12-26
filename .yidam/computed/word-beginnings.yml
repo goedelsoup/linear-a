@@ -1,0 +1,132 @@
+# Written by .yidam/capabilities/word-beginnings.py, which states the rules. Do not edit.
+main:
+  words: 544
+  start: 6
+  end: 7
+  share_at_start: 0.462
+  linear_b_as_large: 0.0395
+  hattic_as_small: 0.615
+  more_than_linear_b: true
+  less_than_hattic: false
+  passes_from: 0.462
+  linear_b: {low_5: 0.071, middle: 0.231, high_5: 0.429, seen: 0.04, short_of_changes: 0.0}
+  linear_b_respelled: {low_5: 0.143, middle: 0.308, high_5: 0.533, seen: 0.141, short_of_changes: 0.0}
+  hattic: {low_5: 0.231, middle: 0.435, high_5: 0.615, seen: 0.463, short_of_changes: 0.0}
+  akkadian: {low_5: 0.133, middle: 0.308, high_5: 0.5, seen: 0.121, short_of_changes: 0.0}
+  hurrian: {low_5: 0.15, middle: 0.333, high_5: 0.538, seen: 0.19, short_of_changes: 0.0}
+  hittite: {low_5: 0.2, middle: 0.385, high_5: 0.6, seen: 0.307, short_of_changes: 0.0}
+  luwian: {low_5: 0.125, middle: 0.286, high_5: 0.471, seen: 0.085, short_of_changes: 0.0}
+whole_lists:
+  linear_b: {words: 3588, start: 180, end: 555, share_at_start: 0.245}
+  linear_b_respelled: {words: 3137, start: 346, end: 698, share_at_start: 0.331}
+  hattic: {words: 1528, start: 110, end: 139, share_at_start: 0.442}
+  akkadian: {words: 3828, start: 434, end: 803, share_at_start: 0.351}
+  hurrian: {words: 4271, start: 592, end: 978, share_at_start: 0.377}
+  hittite: {words: 16039, start: 5160, end: 8175, share_at_start: 0.387}
+  luwian: {words: 1001, start: 62, end: 145, share_at_start: 0.3}
+checks:
+  tablets_only:
+    words: 430
+    start: 3
+    end: 6
+    share_at_start: 0.333
+    linear_b_as_large: 0.337
+    hattic_as_small: 0.349
+    more_than_linear_b: false
+    less_than_hattic: false
+    passes_from: 0.556
+    linear_b: {low_5: 0.0, middle: 0.222, high_5: 0.5, seen: 0.037, short_of_changes: 0.0}
+    hattic: {low_5: 0.2, middle: 0.444, high_5: 0.667, seen: 0.22, short_of_changes: 0.0}
+  agreed_signs:
+    words: 454
+    start: 6
+    end: 6
+    share_at_start: 0.5
+    linear_b_as_large: 0.022
+    hattic_as_small: 0.769
+    more_than_linear_b: true
+    less_than_hattic: false
+    passes_from: 0.5
+    linear_b: {low_5: 0.077, middle: 0.25, high_5: 0.429, seen: 0.022, short_of_changes: 0.0}
+    hattic: {low_5: 0.231, middle: 0.429, high_5: 0.647, seen: 0.368, short_of_changes: 0.0}
+  no_formula:
+    words: 522
+    start: 5
+    end: 6
+    share_at_start: 0.455
+    linear_b_as_large: 0.076
+    hattic_as_small: 0.607
+    more_than_linear_b: false
+    less_than_hattic: false
+    passes_from: 0.545
+    linear_b: {low_5: 0.077, middle: 0.25, high_5: 0.455, seen: 0.015, short_of_changes: 0.0}
+    hattic: {low_5: 0.231, middle: 0.429, high_5: 0.636, seen: 0.208, short_of_changes: 0.0}
+  undoubted:
+    words: 370
+    start: 5
+    end: 3
+    share_at_start: 0.625
+    linear_b_as_large: 0.016
+    hattic_as_small: 0.921
+    more_than_linear_b: true
+    less_than_hattic: false
+    passes_from: 0.625
+    linear_b: {low_5: 0.0, middle: 0.25, high_5: 0.5, seen: 0.016, short_of_changes: 0.0}
+    hattic: {low_5: 0.2, middle: 0.444, high_5: 0.667, seen: 0.142, short_of_changes: 0.0}
+  two_signs:
+    words: 544
+    start: 8
+    end: 10
+    share_at_start: 0.444
+    linear_b_as_large: 0.102
+    hattic_as_small: 0.549
+    more_than_linear_b: false
+    less_than_hattic: false
+    passes_from: 0.5
+    linear_b: {low_5: 0.15, middle: 0.286, high_5: 0.474, seen: 0.039, short_of_changes: 0.0}
+    hattic: {low_5: 0.263, middle: 0.44, high_5: 0.609, seen: 0.302, short_of_changes: 0.0}
+  one_out: {start_left_out: 0.0855, end_left_out: 0.024}
+same_words:
+  all: {start: 6, start_in_linear_b: 1.91, start_by_chance: 0.44, samples_with_as_many_at_start: 0.0085, end: 7, end_in_linear_b: 6.27, end_by_chance: 0.7, samples_with_as_many_at_end: 0.4295}
+  tablets_only: {start: 3, start_in_linear_b: 1.13, start_by_chance: 0.28, samples_with_as_many_at_start: 0.096, end: 6, end_in_linear_b: 3.27, end_by_chance: 0.45, samples_with_as_many_at_end: 0.1145}
+  undoubted: {start: 5, start_in_linear_b: 1.01, start_by_chance: 0.37, samples_with_as_many_at_start: 0.003, end: 3, end_in_linear_b: 3.02, end_by_chance: 0.58, samples_with_as_many_at_end: 0.579}
+beyond_chance:
+  start: 54
+  start_by_chance: 31.4
+  end: 62
+  end_by_chance: 44.8
+  lead: 5.3
+  samples_with_as_large_a_lead: {linear_b: 0.11, linear_b_respelled: 0.195, hattic: 0.065, akkadian: 0.29, hurrian: 0.13, hittite: 0.135, luwian: 0.0}
+  linear_b: {low_5: -16.5, middle: -3.9, high_5: 9.8}
+  linear_b_respelled: {low_5: -18.7, middle: -3.1, high_5: 11.0}
+  hattic: {low_5: -18.1, middle: -6.0, high_5: 6.5}
+  akkadian: {low_5: -13.8, middle: -0.4, high_5: 15.3}
+  hurrian: {low_5: -19.5, middle: -4.2, high_5: 9.3}
+  hittite: {low_5: -19.6, middle: -5.5, high_5: 10.3}
+  luwian: {low_5: -42.3, middle: -31.2, high_5: -22.2}
+variety:
+  linear_a: 0.327
+  samples_with_as_large_a_gap: {linear_b: 0.0, linear_b_respelled: 0.0, hattic: 1.0, akkadian: 0.16, hurrian: 0.0, hittite: 0.0, luwian: 0.0}
+  linear_b: {low_5: -0.561, middle: -0.401, high_5: -0.247}
+  linear_b_respelled: {low_5: -0.068, middle: 0.046, high_5: 0.141}
+  hattic: {low_5: 0.504, middle: 0.59, high_5: 0.683}
+  akkadian: {low_5: 0.134, middle: 0.24, high_5: 0.395}
+  hurrian: {low_5: 0.031, middle: 0.138, high_5: 0.256}
+  hittite: {low_5: -0.009, middle: 0.106, high_5: 0.198}
+  luwian: {low_5: -0.259, middle: -0.159, high_5: -0.071}
+linear_a_changes:
+  start:
+    - "I-DA-MA-TE / DA-MA-TE"
+    - "DU-MI-TA-TI-RA2 / PI-MI-TA-TI-RA2"
+    - "A-PA-RA-NE / PA-RA-NE"
+    - "A-SA-SA-RA-ME / JA-SA-SA-RA-ME"
+    - "A-SI-KI-RA / SI-KI-RA"
+    - "A-TA-NA-TE / TA-NA-TE"
+  end:
+    - "A-MI-DA-O / A-MI-DA-U"
+    - "A-RA-TU-ME / A-RA-TU"
+    - "A-TA-I-*301-WA-E / A-TA-I-*301-WA-JA"
+    - "DA-KU-SE-NE / DA-KU-SE-NE-TI"
+    - "MA-KA-I-SE / MA-KA-I-TA"
+    - "RI-RU-MA / RI-RU-MA-TI"
+    - "RU-MA-TA / RU-MA-TA-SE"

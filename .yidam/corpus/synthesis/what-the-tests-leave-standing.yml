@@ -1,7 +1,7 @@
 class: synthesis
 label: What the tests leave standing, December 2026
 description: |
-  What the evidence leaves standing of the twenty hypotheses held here, as they were read on 25 December 2026. No new test was made for it.
+  What the evidence leaves standing of the twenty hypotheses held here, as they were read on 26 December 2026. No new test was made for it.
   Five of the twenty stand as inferences and fifteen are open. None is settled. [inference]
   In short, what stands says how the script and the accounts work. Nothing yet shows what language Linear A records. [inference]
 
@@ -41,9 +41,10 @@ description: |
   [KU-RO as a Semitic word for "all"](../hypothesis/ku-ro-semitic-cognate.yml). In an unrelated family a word for "all" sounds like KU-RO about 1 time in 100. But a made-up word of two signs finds some
   Akkadian word for "all" or "total" 1 time in 12. [verified] [all-words.yml](../../computed/all-words.yml)
   Such a word can also be borrowed, so even a true match would not settle the language. [inference]
-
-  One was not tested on the point that matters.
-  [No known relative](../hypothesis/affiliation-unclassified.yml) is what remains while no language is shown. The failure of the others is not evidence for it. [inference]
+  [No known relative](../hypothesis/affiliation-unclassified.yml). One ground for it was tested, that Linear A is heavily prefixed. Six pairs of words differ
+  by one sign at the start, where Linear B lists of the same size have two, but seven differ at the end. [verified] [word-beginnings.yml](../../computed/word-beginnings.yml)
+  Hittite shows as large a share of changed beginnings 31 times in 100, so this does not set Linear A apart from its neighbours. The claim
+  itself is what remains while no language is shown, and the failure of the others is not evidence for it. [inference] [word-beginnings.yml](../../computed/word-beginnings.yml)
 
   Read together, the results show four things that no single one does.
   First, the results that stand best on their own feet need no sound values: the sums, the part of a whole and the order of the formula. Every argument tested here for a particular language needs the
@@ -64,7 +65,7 @@ description: |
   Anatolian case not yet tried. New Linear A texts would supply the fresh words that most of the undecided proposals lack. [inference]
   Which language Linear A records is [open].
 properties:
-  as_of: 2026-12-25
+  as_of: 2026-12-26
 links:
   - target: ../hypothesis/ku-ro-total.yml
     relationship: weighs
@@ -144,7 +145,7 @@ links:
     claim_tag: open
   - target: ../hypothesis/affiliation-unclassified.yml
     relationship: weighs
-    outcome: untested
+    outcome: undecided
     claim_tag: open
   - target: ../synthesis.ont.yml
     relationship: instance-of
