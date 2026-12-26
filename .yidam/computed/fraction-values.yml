@@ -1,0 +1,33 @@
+# Written by .yidam/capabilities/fraction-values.py, which states the rules. Do not edit.
+values_tried: 79
+sums_with_j_e_or_f:
+  - "HT 9 a: entries less total -2 +1E +2J; off by 3/4 as usual, 1 the other way"
+  - "HT 13: entries less total +0 +1J; off by 1/2 as usual, 1/4 the other way, broken"
+  - "HT 104: entries less total -1 +2J; off by 0 as usual, 1/2 the other way; exact only if J is 1/2, doubtful"
+  - "HT 123+124 a OLIV: entries less total +0 the signs are alike on both sides; off by 0 as usual, 0 the other way"
+  - "ZA 15 b VINa: entries less total +0 +1J; off by 1/2 as usual, 1/4 the other way"
+series:
+  read: "1; 1 J; 2 E; 3 E F"
+  figures_usual: "1.0, 1.5, 2.25, 3.375"
+  equal_ratio_usual: true
+  figures_other: "1.0, 1.25, 2.5, 3.875"
+  equal_ratio_other: false
+  sets_of_values_tried: 474474
+  of_those_an_equal_ratio:
+    - "J 1/2, E 1/4, F 1/8"
+  sets_with_j_a_half: {sets: 6006, equal_ratio: 1, another_plain_series: 20}
+  sets_with_j_a_half_and_all_of_the_form_1_n: {sets: 182, equal_ratio: 1, another_plain_series: 1}
+  j_if_the_ratio_is_steady: "between 0.442 and 0.587, from the whole numbers alone"
+rations: {read: "50 broken beside 26 J; 72 beside 36", values_of_j_that_give_whole_people: "1/2"}
+order:
+  amounts_with_a_fraction: 373
+  pairs: {J and A: "J first 1 (1 sure), A first 0 (0 sure)", J and B: "J first 5 (4 sure), B first 0 (0 sure)", J and E: "J first 24 (16 sure), E first 1 (1 sure)", J and F: "J first 1 (1 sure), F first 0 (0 sure)", J and H: "J first 1 (1 sure), H first 0 (0 sure)", J and K: "J first 1 (1 sure), K first 0 (0 sure)", J and L2: "J first 4 (1 sure), L2 first 0 (0 sure)", E and B: "E first 2 (2 sure), B first 0 (0 sure)", E and F: "E first 3 (3 sure), F first 0 (0 sure)", E and L: "E first 0 (0 sure), L first 1 (1 sure)", E and L2: "E first 6 (1 sure), L2 first 0 (0 sure)", E and L4: "E first 1 (1 sure), L4 first 0 (0 sure)", E and L6: "E first 1 (1 sure), L6 first 0 (0 sure)", E and Y: "E first 1 (0 sure), Y first 0 (0 sure)", F and K: "F first 1 (1 sure), K first 0 (0 sure)", F and L2: "F first 1 (0 sure), L2 first 0 (0 sure)"}
+  against_j_e_f:
+    - "ZA 8: E J"
+  e_before_j_by_younger_s_own_list: "HT 123a.3-4; ZA 8.4"
+  signs_found_beside_j: 7
+  of_those_j_mostly_first: 7
+  chance_if_each_went_either_way: 0.0078
+doubled: {J: "1 of 2 at Phaistos, 0 of 144 elsewhere", E: "4 of 11 at Phaistos, 0 of 76 elsewhere", F: "0 of 1 at Phaistos, 0 of 15 elsewhere", K: "0 of 1 at Phaistos, 0 of 31 elsewhere", D: "3 of 3 at Phaistos, 12 of 32 elsewhere", B: "0 of 0 at Phaistos, 4 of 34 elsewhere", chance_that_so_many_doubled_e_are_at_phaistos: 0.00015, chance_that_d_is_doubled_so_much_more_than_e_elsewhere: 8.1e-08}
+ku_ro_whole_sums: {usual: "sums 17, exact 10, within one 5, further out 2", other: "sums 17, exact 9, within one 6, further out 2", no_sum_with_a_fraction: "sums 13, exact 8, within one 3, further out 2"}
+ku_ro_whole_sums_over_ten: {usual: "sums 14, exact 7, within one 5, further out 2", other: "sums 14, exact 6, within one 6, further out 2", no_sum_with_a_fraction: "sums 10, exact 5, within one 3, further out 2"}
