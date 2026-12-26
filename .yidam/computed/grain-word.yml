@@ -6,9 +6,9 @@ cereals:
   words_that_can_be_written: 10
   consonants:
     ku_ni_su: "kunāšu"
-    one_made_up_word_of_three_signs: 0.04684
+    one_made_up_word_of_three_signs: 0.04692
     other_real_words_of_three_signs: "4 of 197"
-    beside_the_grain_sign: {matching: 4, expected_by_chance: 2.375, p_one_or_more: 0.924, p_as_many: 0.205}
+    beside_the_grain_sign: {matching: 4, expected_by_chance: 2.376, p_one_or_more: 0.924, p_as_many: 0.205}
     matches:
       - "A-KI-PI-E-TE: kibtu"
       - "A-SE: šeʾu"
@@ -16,15 +16,15 @@ cereals:
       - "KU-PA: kibtu"
   first_vowel:
     ku_ni_su: "kunāšu"
-    one_made_up_word_of_three_signs: 0.01504
+    one_made_up_word_of_three_signs: 0.01512
     other_real_words_of_three_signs: "3 of 197"
-    beside_the_grain_sign: {matching: 2, expected_by_chance: 0.531, p_one_or_more: 0.416, p_as_many: 0.097}
+    beside_the_grain_sign: {matching: 2, expected_by_chance: 0.532, p_one_or_more: 0.417, p_as_many: 0.098}
     matches:
       - "A-KI-PI-E-TE: kibtu"
       - "KU-NI-SU: kunāšu"
   every_vowel:
     ku_ni_su: "none"
-    one_made_up_word_of_three_signs: 0.00047
+    one_made_up_word_of_three_signs: 0.00048
     other_real_words_of_three_signs: "0 of 197"
     beside_the_grain_sign: {matching: 0, expected_by_chance: 0.015, p_one_or_more: 0.015, p_as_many: 1.0}
     matches: []
@@ -33,9 +33,9 @@ with_products:
   words_that_can_be_written: 26
   consonants:
     ku_ni_su: "kunāšu"
-    one_made_up_word_of_three_signs: 0.08597
+    one_made_up_word_of_three_signs: 0.08619
     other_real_words_of_three_signs: "6 of 197"
-    beside_the_grain_sign: {matching: 4, expected_by_chance: 3.531, p_one_or_more: 0.981, p_as_many: 0.482}
+    beside_the_grain_sign: {matching: 4, expected_by_chance: 3.537, p_one_or_more: 0.981, p_as_many: 0.484}
     matches:
       - "A-KI-PI-E-TE: kibtu"
       - "A-SE: šeʾu"
@@ -43,9 +43,9 @@ with_products:
       - "KU-PA: kibtu"
   first_vowel:
     ku_ni_su: "kunāšu"
-    one_made_up_word_of_three_signs: 0.028
+    one_made_up_word_of_three_signs: 0.02815
     other_real_words_of_three_signs: "4 of 197"
-    beside_the_grain_sign: {matching: 2, expected_by_chance: 0.918, p_one_or_more: 0.61, p_as_many: 0.233}
+    beside_the_grain_sign: {matching: 2, expected_by_chance: 0.922, p_one_or_more: 0.611, p_as_many: 0.235}
     matches:
       - "A-KI-PI-E-TE: kibtu"
       - "KU-NI-SU: kunāšu"
@@ -60,9 +60,9 @@ with_kunishu:
   words_that_can_be_written: 11
   consonants:
     ku_ni_su: "kunāšu, kunīšu"
-    one_made_up_word_of_three_signs: 0.04684
+    one_made_up_word_of_three_signs: 0.04692
     other_real_words_of_three_signs: "4 of 197"
-    beside_the_grain_sign: {matching: 4, expected_by_chance: 2.375, p_one_or_more: 0.924, p_as_many: 0.205}
+    beside_the_grain_sign: {matching: 4, expected_by_chance: 2.376, p_one_or_more: 0.924, p_as_many: 0.205}
     matches:
       - "A-KI-PI-E-TE: kibtu"
       - "A-SE: šeʾu"
@@ -70,9 +70,9 @@ with_kunishu:
       - "KU-PA: kibtu"
   first_vowel:
     ku_ni_su: "kunāšu, kunīšu"
-    one_made_up_word_of_three_signs: 0.01504
+    one_made_up_word_of_three_signs: 0.01512
     other_real_words_of_three_signs: "3 of 197"
-    beside_the_grain_sign: {matching: 2, expected_by_chance: 0.531, p_one_or_more: 0.416, p_as_many: 0.097}
+    beside_the_grain_sign: {matching: 2, expected_by_chance: 0.532, p_one_or_more: 0.417, p_as_many: 0.098}
     matches:
       - "A-KI-PI-E-TE: kibtu"
       - "KU-NI-SU: kunāšu, kunīšu"
@@ -80,7 +80,7 @@ with_kunishu:
     ku_ni_su: "kunīšu"
     one_made_up_word_of_three_signs: 0.00053
     other_real_words_of_three_signs: "0 of 197"
-    beside_the_grain_sign: {matching: 1, expected_by_chance: 0.015, p_one_or_more: 0.015, p_as_many: 0.015}
+    beside_the_grain_sign: {matching: 1, expected_by_chance: 0.016, p_one_or_more: 0.015, p_as_many: 0.015}
     matches:
       - "KU-NI-SU: kunīšu"
 the_words:

@@ -26,11 +26,11 @@ on_its_tablet:
 pairs:
   words: 544
   nu_natu: 1
-  u_atu: {observed: 2, chance_mean: 0.15, chance_most: 3, p: 0.0107, shuffles: 10000}
-  u_at: {observed: 2, chance_mean: 1.23, chance_most: 8, p: 0.3477, shuffles: 10000}
-  added_t: {observed: 6, chance_mean: 4.71, chance_most: 14, p: 0.3318, shuffles: 10000}
-  u_atu_without_the_pair: {observed: 1, chance_mean: 0.13, chance_most: 2, p: 0.1247, shuffles: 10000}
-  any_series: {observed: 2, chance_mean: 0.71, chance_most: 3, p: 0.05, shuffles: 2000}
+  u_atu: {observed: 2, chance_mean: 0.15, chance_most: 3, p: 0.0084, shuffles: 10000}
+  u_at: {observed: 2, chance_mean: 1.21, chance_most: 6, p: 0.3374, shuffles: 10000}
+  added_t: {observed: 6, chance_mean: 4.65, chance_most: 14, p: 0.3195, shuffles: 10000}
+  u_atu_without_the_pair: {observed: 1, chance_mean: 0.14, chance_most: 3, p: 0.1299, shuffles: 10000}
+  any_series: {observed: 2, chance_mean: 0.71, chance_most: 3, p: 0.049, shuffles: 2000}
 the_pairs:
   u_at:
     - "A-RU / A-RA-TU"
