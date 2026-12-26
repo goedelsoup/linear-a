@@ -32,6 +32,12 @@ Checks, by the same rules:
   variety         how much less varied first signs are than last ones, in bits, in words of three signs or
                   more. A few common prefixes would make first signs less varied, but so would habits of
                   spelling. For Linear A this was roughly known before, from position-controls
+Three checks were added after the first run, which found 6 changes at the start and 7 at the end:
+  undoubted       words of agreed signs with no sign marked doubtful in one whole printing at least
+  one_out         the first mark again with one change at the start left out, and with one at the end
+  same_words      how many changes samples of Linear B have when they have as many words as Linear A, and
+                  how many Linear A has when its own signs are dealt out again by place. The samples
+                  are drawn for all its words, for those on tablets and for the undoubted ones
 Run with `yidam run word-beginnings`. The seeds are fixed, so the same sources give the same figures.
 """
 import collections
@@ -45,7 +51,7 @@ sys.dont_write_bytecode = True  # a calculator may write only what it declares
 import word_lists as wl
 from anatolian import redealt_signs
 from formula_words import FORMS
-from printed_words import linear_a, printed_whole
+from printed_words import linear_a, linear_a_in_agreed_signs, printed_whole
 from syllables import languages, spell
 
 DRAWS, SHUFFLES = 2000, 2000
@@ -112,6 +118,12 @@ def same_size(job):
     return beyond(words, rnd, 40)["lead"], gap(words)
 
 
+def only_changes(job):
+    label, groups, profile = job
+    rnd = random.Random(label)
+    return changes(sample({n: rnd.sample(ws, len(ws)) for n, ws in groups.items()}, profile, 1))
+
+
 def beyond(words, rnd, times):
     here, dealt = changes(words, 2), [changes(redealt_signs(words, rnd), 2) for _ in range(times)]
     chance = [sum(d[i] for d in dealt) / times for i in (0, 1)]
@@ -163,15 +175,32 @@ def main():
     parts = {"tablets_only": [w for w in words if w in on_tablets],
              "agreed_signs": [w for w in words if all(s.lower() in wl.VALUES for s in w)],
              "no_formula": [w for w in words if not fixed.match("-".join(w)) and "*301" not in w and ("SA", "SA", "RA") not in zip(w, w[1:], w[2:])]}
+    sure = linear_a_in_agreed_signs()
+    parts["undoubted"] = [w for w in words if sure.get(tuple(s.lower() for s in w), {}).get("undoubted")]
     profile = collections.Counter(min(len(w), 6) for w in words)
+    start, end = changes(words)
+    long = collections.Counter(min(len(w), 6) for w in words if len(w) > 2)
     with Pool(5) as pool:
         report = {"main": compared(words, lists, pool, "main", names=tuple(lists))}
         report["whole_lists"] = {}
         for n, ws in whole.items():
-            start, end = changes(ws)
-            report["whole_lists"][n] = {"words": len(ws), "start": start, "end": end, "share_at_start": round(start / (start + end), 3)}
+            first, last = changes(ws)
+            report["whole_lists"][n] = {"words": len(ws), "start": first, "end": last, "share_at_start": round(first / (first + last), 3)}
         report["checks"] = {k: compared(ws, lists, pool, k, draws=1000) for k, ws in parts.items()}
         report["checks"]["two_signs"] = compared(words, lists, pool, "two_signs", reach=2, draws=1000)
+        fewer = pool.map(same_changes, [(f"one_out {i}", lists["linear_b"], long, start + end - 1, 1) for i in range(DRAWS)], chunksize=50)
+        report["checks"]["one_out"] = {f"{which}_left_out": round(sum(f >= k / (start + end - 1) - 1e-9 for f, _ in fewer) / DRAWS, 4)
+                                       for which, k in (("start", start - 1), ("end", start))}
+        report["same_words"] = {}
+        for k, ws in (("all", words), ("tablets_only", parts["tablets_only"]), ("undoubted", parts["undoubted"])):
+            lengths, (a, z) = collections.Counter(min(len(w), 6) for w in ws), changes(ws)
+            seen = pool.map(only_changes, [(f"same {k} {i}", lists["linear_b"], lengths) for i in range(DRAWS)], chunksize=50)
+            rnd = random.Random(k)
+            dealt = [changes(redealt_signs(ws, rnd)) for _ in range(500)]
+            report["same_words"][k] = {"start": a, "start_in_linear_b": round(sum(x for x, _ in seen) / DRAWS, 2), "start_by_chance": round(sum(x for x, _ in dealt) / 500, 2),
+                                       "samples_with_as_many_at_start": round(sum(x >= a for x, _ in seen) / DRAWS, 4),
+                                       "end": z, "end_in_linear_b": round(sum(y for _, y in seen) / DRAWS, 2), "end_by_chance": round(sum(y for _, y in dealt) / 500, 2),
+                                       "samples_with_as_many_at_end": round(sum(y >= z for _, y in seen) / DRAWS, 4)}
         drawn = {n: pool.map(same_size, [(f"size {n} {i}", lists[n], profile) for i in range(200)], chunksize=10) for n in lists}
     here = beyond(words, random.Random(1), SHUFFLES)
     report["beyond_chance"] = {**here, "samples_with_as_large_a_lead": {n: round(sum(l >= here["lead"] for l, _ in rows) / 200, 3) for n, rows in drawn.items()},
