@@ -1,0 +1,9 @@
+format_version: 1
+phase: knossos-sceptre
+type: Extraction
+input:
+  commit: ce3ae1eb1d9a432d21c22c48b1d14a6bd797d3cc
+  manifest_sha256: b5943be14edb8618dacdb450f09122ad873984c34164a5a929ac4718acaf2c2a
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2
