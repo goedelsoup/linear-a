@@ -23,6 +23,8 @@ Added after the first run, since `firm` had let in pairs seen in one amount:
             sets and the prediction are given for these too
   either    the row on the handle may run up or down. So the prediction for solid ranks lets a row pass in either direction
   order_of_each_set  the order from large to small that each set of values gives, to hold against the row
+  kh_7      KH 7 sets 10 people beside J, 4 beside B and 18 beside 1 J E L2, broken after L2. Noticed after the values were known. For each value tried
+            for B and L2, is the share of each person a whole number of times the share in the line with J, or a whole part of it?
 Asking of J and E that they are not doubled turned out to test nothing for the sets with the usual values, as J is twice E and two J are a whole.
 Run with `yidam run fraction-ranks`. The seed is fixed.
 """
@@ -30,6 +32,7 @@ import collections
 import importlib.util
 import itertools
 import random
+import re
 import statistics
 import sys
 from fractions import Fraction as Q
@@ -99,6 +102,20 @@ def orders(signs, firm):
     return sum(orders(signs - {s}, firm) for s in signs if not any((a, s) in firm for a in signs))
 
 
+def shares():
+    """The people and the amounts on KH 7, and the values of B and L2 that make the shares go evenly into each other."""
+    text = fv.ls.bare(fv.ls.plain(wl.source("younger-other-texts")))
+    tablet = re.search(r"KH 7 ?, page tablet.*?KH 8 ?,", text, re.S)[0]
+    read = re.findall(r"VIR ?\+ ?\*313b ?\*571 ?(?:\[ ?\])? ?(\d+) .{0,10}?\*303\+D ?\*624 ?(1 ?J E L ?2|J|B)", tablet)
+    people = {re.sub(r"1 ?J", "1 J", sign).replace("L 2", "L2"): int(n) for n, sign in read}
+    unit = USUAL["J"] / people["J"]
+    even = lambda share: (share / unit).denominator == 1 or (unit / share).denominator == 1
+    b = [v for v in DRAWN if even(v / people["B"])]
+    l2 = [v for v in DRAWN if even((1 + Q(3, 4) + v) / people["1 J E L2"])]
+    return {"read": "; ".join(f"{n} people, {x}" for x, n in people.items()), "share_beside_j": str(unit), "values_tried": len(DRAWN),
+            "b_even": ", ".join(f"{v} (share {v / people['B']})" for v in b), "l2_even": ", ".join(f"{v} (share {(1 + Q(3, 4) + v) / people['1 J E L2']})" for v in l2)}
+
+
 def main():
     written = [(n, s, sure and n != "KH 86") for n, s, sure in fv.written_order()]
     count = collections.Counter(x for _, signs, _ in written for x in set(signs))
@@ -149,6 +166,8 @@ def main():
                     fit[s][values[s]] += 1
     report["chance"] = {"tries": tries, **{k: passed[k] for k in ("solid_ranks", "ranks", "and_amounts_and_doubles", "and_the_undoubled")}}
     report["values_left_by_all_tests"] = {s: f"{len(c)} of {len(DRAWN)}, most often {', '.join(f'{v} ({n})' for v, n in c.most_common(4))}" for s, c in fit.items()}
+
+    report["kh_7"] = shares()
 
     pool = NINE + RARE
     pass_rate = {}
