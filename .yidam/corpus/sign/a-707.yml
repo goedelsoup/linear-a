@@ -1,0 +1,16 @@
+class: sign
+label: A 707
+description: |
+  The fraction sign transcribed J. It follows the whole number in an amount, or stands alone where the amount is less than one.
+  [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md) [Corazza and others 2021](../../catalog/corazza-fraction-values.md)
+  It is the most common of the fraction signs. [verified] [Corazza and others 2021](../../catalog/corazza-fraction-values.md)
+  It is usually taken as a half. How far the texts bear that out is in [a hypothesis of its own](../hypothesis/fraction-signs-halve.yml). [inference]
+  It stands for a number and spells no sound, so it reads the same whatever the language. [inference]
+properties:
+  designation: A 707
+  series: A
+  kind: fraction
+  conventional_value: J
+links:
+  - target: ../sign.ont.yml
+    relationship: instance-of

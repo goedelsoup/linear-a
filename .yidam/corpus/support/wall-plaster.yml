@@ -1,0 +1,11 @@
+class: support
+label: Wall plaster
+description: |
+  Plaster of a painted wall, written on by hand. HT Zd 155, 156 and 157 are three such pieces from one wall of the villa at Haghia Triada.
+  [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+properties:
+  material: other
+  function: "Part of a building. The writing was not planned with the wall, and Younger calls it graffiti. [inference]"
+links:
+  - target: ../support.ont.yml
+    relationship: instance-of

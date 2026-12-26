@@ -1,0 +1,12 @@
+class: site
+label: Petras
+description: |
+  A site near Siteia in the east of Crete. Younger lists the texts with the prefix PE under Petras, after the publication of Tsipopoulou and
+  Hallager in 1996. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  He puts some of its pots with writing in magazines and by a Central Court of period LM IB. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  site_code: PE
+  region: east Crete, near Siteia
+links:
+  - target: ../site.ont.yml
+    relationship: instance-of
