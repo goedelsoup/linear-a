@@ -45,7 +45,21 @@ description: |
   With whole words only, the opening word is still first on nine texts with no break before it.
   This word follows it on two, IO Za 6 and PS Za 2, and never comes before it. The case against a
   verb here is the same, on fewer texts. [inference] [formula-order.yml](../../computed/formula-order.yml)
-  Whether the likeness to the Akkadian verb is more than chance is [open].
+  The form he compares is Babylonian ušeššer, which he gives as both "I" and "he". He supposes "perhaps" a form (y)ašaššar in the Akkadian of Crete. [verified] [Gordon 1957b](../../catalog/gordon-akkadian-tablets.md)
+  So the vowels of the Linear A word fit a form he had to suppose. His Babylonian form is one for both persons, so it does not explain why the word begins now with A- and now with JA-. [inference] [Gordon 1957b](../../catalog/gordon-akkadian-tablets.md)
+  How easily the consonants match by accident was tested on 26 December 2026, with the rules and the mark of 1 in 20 fixed first. The figures are in [libation-verb.yml](../../computed/libation-verb.yml), and
+  `python3 .yidam/capabilities/libation-verb.py` from the repository root writes them again. [verified]
+  Every Linear A word and every Akkadian verb was given the freedom Gordon takes: a prefix, any vowels, the plain or the causative stem, and a last sign left out.
+  A made-up word of five signs then matches one of 51 verbs that would suit a gift to a god about 1 time in 8, and any verb at all nearly 1 time in 2. [verified] [libation-verb.yml](../../computed/libation-verb.yml)
+  So the reading does not pass. Real words do the same: 13 of the 59 others that begin with a vowel or J- match a fitting verb. [verified] [libation-verb.yml](../../computed/libation-verb.yml)
+  The word itself matches 32 verbs of the lists. Six of them would suit: "sets aright", "help", "guard", "appeal", "bow down" and "ask". [verified] [libation-verb.yml](../../computed/libation-verb.yml)
+  Nothing in the consonants favours Gordon's verb over the other five. [inference]
+  If ME is not left out but taken as the Akkadian ending -am, a made-up word matches a fitting verb only 1 time in 37. [verified] [libation-verb.yml](../../computed/libation-verb.yml)
+  Gordon does not propose that, the vowels are as far off as before, and the same six verbs still match. It would be a better form of the proposal, and it was noticed after the count. [inference]
+  The verb is written in the scribes' lists used here, but the form ušeššer is not among its forms there. [verified] [libation-verb.yml](../../computed/libation-verb.yml)
+  The rules find 65 in 100 of the forms with a prefix in those lists under their own verb. [verified] [libation-verb.yml](../../computed/libation-verb.yml)
+  A likeness of this kind is therefore no evidence for the reading, nor against it. The vowels and the place of the word are what speak against it. [inference]
+  Whether the word is a verb at all is [open].
 properties:
   kind: lexical-reading
   candidate_language: Akkadian
