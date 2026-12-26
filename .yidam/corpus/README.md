@@ -18,7 +18,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
 | [affiliation-anatolian.yml](hypothesis/affiliation-anatolian.yml) | hypothesis | Minoan is an Anatolian language | 5 | 22v / 13i / 2o | — | 122 |
-| [affiliation-semitic.yml](hypothesis/affiliation-semitic.yml) | hypothesis | Minoan is a Semitic language | 4 | 38v / 17i / 2o | 0v / 0i / 1o | 166 |
+| [affiliation-semitic.yml](hypothesis/affiliation-semitic.yml) | hypothesis | Minoan is a Semitic language | 4 | 39v / 18i / 2o | 0v / 0i / 1o | 169 |
 | [affiliation-unclassified.yml](hypothesis/affiliation-unclassified.yml) | hypothesis | Minoan belongs to no known language family | 8 | 14v / 8i / 2o | — | 83 |
 | [di-ki-te-is-dikte.yml](hypothesis/di-ki-te-is-dikte.yml) | hypothesis | DI-KI-TE names Mount Dikte | 8 | 28v / 17i / 3o | 0v / 0i / 7o | 143 |
 | [du-pu2-re-is-master.yml](hypothesis/du-pu2-re-is-master.yml) | hypothesis | DU-PU2-RE means master or lord | 6 | 7v / 2i / 2o | 0v / 0i / 5o | 44 |
@@ -27,7 +27,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ki-ro-deficit.yml](hypothesis/ki-ro-deficit.yml) | hypothesis | KI-RO means "deficit" | 6 | 6v / 9i / 2o | 0v / 5i / 0o | 67 |
 | [ku-ni-su-is-emmer.yml](hypothesis/ku-ni-su-is-emmer.yml) | hypothesis | KU-NI-SU means "emmer" | 7 | 14v / 6i / 2o | 0v / 0i / 6o | 75 |
 | [ku-pa3-na-tu-is-a-plural.yml](hypothesis/ku-pa3-na-tu-is-a-plural.yml) | hypothesis | KU-PA3-NA-TU is the plural of KU-PA3-NU | 11 | 12v / 5i / 2o | 0v / 0i / 10o | 81 |
-| [ku-ro-semitic-cognate.yml](hypothesis/ku-ro-semitic-cognate.yml) | hypothesis | KU-RO is cognate with Semitic kl, "whole" | 4 | 12v / 5i / 2o | — | 65 |
+| [ku-ro-semitic-cognate.yml](hypothesis/ku-ro-semitic-cognate.yml) | hypothesis | KU-RO is cognate with Semitic kl, "whole" | 4 | 20v / 11i / 3o | — | 87 |
 | [ku-ro-total.yml](hypothesis/ku-ro-total.yml) | hypothesis | KU-RO means "total" | 21 | 15v / 13i / 0o | 0v / 20i / 0o | 132 |
 | [libation-word-is-a-divine-name.yml](hypothesis/libation-word-is-a-divine-name.yml) | hypothesis | A-SA-SA-RA-ME names a goddess | 12 | 38v / 29i / 2o | — | 202 |
 | [libation-word-is-a-verb.yml](hypothesis/libation-word-is-a-verb.yml) | hypothesis | The libation word is an Akkadian verb, "sets aright" | 9 | 10v / 11i / 2o | — | 72 |
@@ -236,7 +236,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [seal.yml](support/seal.yml) | support | Seal | 1 | 1v / 0i / 0o | — | 10 |
 | [sherd.yml](support/sherd.yml) | support | Sherd | 1 | 1v / 0i / 1o | — | 10 |
 | [tablet.yml](support/tablet.yml) | support | Tablet | 1 | 0v / 2i / 0o | — | 12 |
-| [what-the-tests-leave-standing.yml](synthesis/what-the-tests-leave-standing.yml) | synthesis | What the tests leave standing, December 2026 | 21 | 13v / 16i / 1o | 0v / 5i / 15o | 147 |
+| [what-the-tests-leave-standing.yml](synthesis/what-the-tests-leave-standing.yml) | synthesis | What the tests leave standing, December 2026 | 21 | 14v / 17i / 1o | 0v / 5i / 15o | 150 |
 <!-- /REGEN -->
 
 ## Semantic index status

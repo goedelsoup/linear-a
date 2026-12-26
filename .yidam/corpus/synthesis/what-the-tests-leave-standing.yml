@@ -38,8 +38,11 @@ description: |
   [The second word of the formula as a name](../hypothesis/formula-second-word-is-a-name.yml). None of eight such words is on a tablet, but names would give only 0.6 such matches. [verified] [name-slot.yml](../../computed/name-slot.yml)
   The recurring word of the formula as [a goddess](../hypothesis/libation-word-is-a-divine-name.yml), [the gift](../hypothesis/libation-word-is-the-offering.yml) or [a verb](../hypothesis/libation-word-is-a-verb.yml). Its place is after
   the opening word. That gives a verb no help, and suits the one given to as well as the thing given. [inference] [formula-order.yml](../../computed/formula-order.yml)
+  [KU-RO as a Semitic word for "all"](../hypothesis/ku-ro-semitic-cognate.yml). In an unrelated family a word for "all" sounds like KU-RO about 1 time in 100. But a made-up word of two signs finds some
+  Akkadian word for "all" or "total" 1 time in 12. [verified] [all-words.yml](../../computed/all-words.yml)
+  Such a word can also be borrowed, so even a true match would not settle the language. [inference]
 
-  Two were not tested on the point that matters. It has not been counted here how often chance would match [KU-RO with a Semitic word for "all"](../hypothesis/ku-ro-semitic-cognate.yml).
+  One was not tested on the point that matters.
   [No known relative](../hypothesis/affiliation-unclassified.yml) is what remains while no language is shown. The failure of the others is not evidence for it. [inference]
 
   Read together, the results show four things that no single one does.
@@ -137,7 +140,7 @@ links:
     claim_tag: open
   - target: ../hypothesis/ku-ro-semitic-cognate.yml
     relationship: weighs
-    outcome: untested
+    outcome: undecided
     claim_tag: open
   - target: ../hypothesis/affiliation-unclassified.yml
     relationship: weighs
