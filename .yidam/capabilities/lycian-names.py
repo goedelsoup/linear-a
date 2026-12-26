@@ -85,15 +85,20 @@ def pairs(words):
     return {p for w in words for p in zip(w, w[1:])}
 
 
-def counts(words, names):
-    """(whole, stem, stretches) of a set of words against a list."""
-    held, stems, runs, own = set(names), {n[:-1] for n in names}, pairs(names), pairs(words)
-    return sum(w in held for w in words), sum(w[:-1] in stems for w in words), len(own & runs) / len(own)
+def counter(names):
+    """What counts (whole, stem, stretches) of a set of words against a list."""
+    held, stems, runs = set(names), {n[:-1] for n in names}, pairs(names)
+
+    def counts(words):
+        own = pairs(words)
+        return sum(w in held for w in words), sum(w[:-1] in stems for w in words), len(own & runs) / len(own)
+    return counts
 
 
 def test(words, names, rnd, shuffles):
-    here = counts(words, names)
-    dealt = [counts(redealt_signs(words, rnd), names) for _ in range(shuffles)]
+    counts = counter(names)
+    here = counts(words)
+    dealt = [counts(redealt_signs(words, rnd)) for _ in range(shuffles)]
     out = {}
     for i, label in enumerate(("whole", "stem", "stretches")):
         trials = [d[i] for d in dealt]
