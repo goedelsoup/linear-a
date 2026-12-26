@@ -472,3 +472,20 @@ reads  = [
 ]
 writes = [".yidam/computed/fraction-ranks.yml"]
 verb   = "compute"
+
+# Whether the words that head lists differ from the words inside them, and whether -TE or -TI marks "from".
+[capability.headings]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/headings.py"]
+reads  = [
+  ".yidam/capabilities/headings.py",
+  ".yidam/capabilities/printed_words.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/corpus/inscription/*.yml",
+  ".yidam/catalog/damos-linear-b-corpus.md",
+  ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/headings.yml"]
+verb   = "compute"
