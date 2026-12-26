@@ -30,6 +30,33 @@ description: |
   They note that Finkelberg takes the same elements as chains of particles like those of Hittite
   and Luwian. [verified] [Palaima and Wilson-Wright 2015](../../catalog/palaima-wilson-wright-review-of-davis.md)
   So prefixing does not by itself favour an isolate over an Anatolian language. [inference]
+  A count made here on 26 December 2026 takes the ground of prefixing by itself, sign by sign and with no
+  sound values. Two words count if they are alike but for one sign at the start, or one at the end, and
+  share three signs or more. The rules were fixed before Linear A was counted. [verified] [word-beginnings.yml](../../computed/word-beginnings.yml)
+  Linear A has 6 such changes at the start and 7 at the end among 544 words. Lists of Linear B words of the
+  same size and lengths have 1.9 and 6.3 on average, and as many as 6 at the start 9 times in 1,000. [verified] [word-beginnings.yml](../../computed/word-beginnings.yml)
+  That last comparison was added after the first run. The one fixed beforehand asks what share of the changes
+  is at the start. It is 0.46 in Linear A and 0.24 in Linear B, and samples of Linear B with 13 changes come
+  as high 4 times in 100. The mark was 5. [verified] [word-beginnings.yml](../../computed/word-beginnings.yml)
+  It passes by a hair. With any one change at the start left out it is 9 in 100, without the words of the
+  libation formula 8 in 100, and on tablets alone, 3 changes against 6, it is 34 in 100. With
+  doubtful readings left out, 5 against 3, it is 2 in 100. [verified] [word-beginnings.yml](../../computed/word-beginnings.yml)
+  One of the six pairs is weak, DU-MI-TA-TI-RA2 beside PI-MI-TA-TI-RA2. Every sign of both is marked doubtful, and they
+  stand on two spindle whorls from Troy. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  So Linear A probably changes the beginnings of its words more often than Linear B does, and its endings about as
+  often, though this rests on six pairs of words. "Heavily prefixed" says more than the count does, since its beginnings do not change more than its
+  endings. [inference]
+  Nor does it tell one family from another. Samples as high as Linear A come 46 times in 100 from Hattic,
+  which is known for prefixes, but also 31 times from Hittite, an Indo-European language that changes its
+  endings, 19 from Hurrian, 12 from Akkadian and 9 from Luwian. [verified] [word-beginnings.yml](../../computed/word-beginnings.yml)
+  Those languages are respelled in open syllables, which raises the share by itself: Linear B goes from 0.24 to 0.33
+  so treated. [verified] [word-beginnings.yml](../../computed/word-beginnings.yml)
+  The first signs of Linear A words are less varied than the last, by 0.33 bits in words of three signs or more. Linear B is
+  the other way round, by 0.40, and no sample of Hittite, Luwian or Hurrian comes near. Akkadian does 16 times in 100, and
+  Hattic goes further. This was roughly known before the count. [verified] [word-beginnings.yml](../../computed/word-beginnings.yml)
+  A few common prefixes would do that, and so would a habit of spelling or a liking for words in A-. [inference]
+  Duhoux's 59 against 12 percent is not repeated here. How he singled out his words is not known from the
+  sources held, so his figure is neither confirmed nor refuted. [inference]
   Duhoux, also reviewing Davis, reports the claim as a suggestion made with every reservation, that
   the language is neither Indo-European nor proto-Afro-Asiatic, and calls the study original but
   solid. [verified] [Duhoux 2016](../../catalog/duhoux-review-of-davis.md)

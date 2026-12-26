@@ -55,6 +55,10 @@ description: |
   100. [verified] [i-prefix.yml](../../computed/i-prefix.yml)
   All three are on tablets, and A-TA-NA-TE is on the same side of one, ZA 10, as TA-NA-TE. An added A-
   was not what the count set out to test. [inference]
+  A later count of all words alike but for one sign at the start finds six pairs with three signs or more in common.
+  Five of them are the three with A-, the one with I- and the libation word with A- or JA-. [verified] [word-beginnings.yml](../../computed/word-beginnings.yml)
+  Linear B words change so about a third as often. That makes prefixes in Linear A somewhat likelier, and A- is
+  as good a candidate as J- or I-. [inference]
   A separate comparison asks how unusual the position of a sign is before calling it a prefix.
   The [sign counts](../../computed/sign-frequency.yml) cover 128 signs in 36 selected sequences.
   Their [entropy](../../computed/positional-entropy.yml) is 3.68 bits initially, 4.46 inside and
