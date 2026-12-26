@@ -1,0 +1,15 @@
+class: sign
+label: A 702
+description: |
+  The fraction sign transcribed B. It is in 34 amounts of Younger's tables, and is written twice in four of them. It comes after J in all five amounts that have both. [verified] [fraction-ranks.yml](../../computed/fraction-ranks.yml)
+  The sign W may be two of it drawn as one. [verified] [Corazza and others 2021](../../catalog/corazza-fraction-values.md)
+  What it is worth is [open]. The proposals and a test of them are in [a hypothesis of its own](../hypothesis/other-fraction-values.yml).
+  It stands for a number and spells no sound, so it reads the same whatever the language. [inference]
+properties:
+  designation: A 702
+  series: A
+  kind: fraction
+  conventional_value: B
+links:
+  - target: ../sign.ont.yml
+    relationship: instance-of

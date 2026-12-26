@@ -1,0 +1,14 @@
+class: sign
+label: A 708
+description: |
+  The fraction sign transcribed K. It is in 32 amounts of Younger's tables. It stands before L2 in all five amounts that have both. [verified] [fraction-ranks.yml](../../computed/fraction-ranks.yml)
+  What it is worth is [open]. The proposals and a test of them are in [a hypothesis of its own](../hypothesis/other-fraction-values.yml).
+  It stands for a number and spells no sound, so it reads the same whatever the language. [inference]
+properties:
+  designation: A 708
+  series: A
+  kind: fraction
+  conventional_value: K
+links:
+  - target: ../sign.ont.yml
+    relationship: instance-of

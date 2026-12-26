@@ -1,0 +1,67 @@
+class: hypothesis
+label: The fraction signs B, D, K and L2 are a fifth, a sixth, a tenth and a twentieth
+description: |
+  The proposal of Corazza and others in 2021 for the fraction signs other than J, E and F. B is 1/5, D 1/6, K 1/10 and L2 1/20, and with less confidence H is 1/16 and A 1/24. [verified] [Corazza and others 2021](../../catalog/corazza-fraction-values.md)
+  They tabulate seven earlier sets of values, which disagree on every one of these signs. [verified] [Corazza and others 2021](../../catalog/corazza-fraction-values.md)
+
+  Eight sets were tested here on 26 December 2026, against the order in which the signs are written, amounts that would reach one, and signs written twice. The rules were fixed before the
+  run. A stricter count was added after it, because the first took a pair seen in one amount as settled. [verified] [fraction-ranks.yml](../../computed/fraction-ranks.yml)
+  This takes it that the larger fraction is written first. Whole numbers are written so, and J, E and F fit, but for the other signs it is a premise. [inference]
+  Only five pairs are seen in clear readings on two tablets or more: J before E, J before B, E before F, E before B, and K before L2. J before F follows. That is 6 of the 36 pairs among the nine commoner signs. Counting pairs
+  seen once, it is 11. [verified] [fraction-ranks.yml](../../computed/fraction-ranks.yml)
+  The 2021 set breaks none of the rules. That is weak support. Values drawn at random for the six signs, with J, E and F as usual, pass as well 22 times in 100, and
+  the authors used the same order to find their values. [inference] [fraction-ranks.yml](../../computed/fraction-ranks.yml)
+  Any one of the six signs could still have 32 or more of the 36 values tried. So order and doubling do not fix the value of any. [verified] [fraction-ranks.yml](../../computed/fraction-ranks.yml)
+
+  Some rivals do worse. Was and Facchetti put E above J, against 24 amounts to one. Younger has B as 1/3 in the table, above E, against two tablets. Stoltenberg, and Cash and Cash,
+  have L2 above K, against two tablets. [verified] [fraction-ranks.yml](../../computed/fraction-ranks.yml)
+  Younger's B, and the K and L2 of Cash and Cash, carry question marks in the table of Corazza and others, so these were offered as guesses. [verified] [Corazza and others 2021](../../catalog/corazza-fraction-values.md)
+  Younger himself prefers 1/5 for B on the strength of KH 7, and that breaks nothing. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md) [fraction-ranks.yml](../../computed/fraction-ranks.yml)
+  Schrijver's set breaks no rank. In it two B make 1/3, which is his H, and scribes might not write B B for a value that had its own sign. That is a weaker objection. [inference] [fraction-ranks.yml](../../computed/fraction-ranks.yml)
+  Bennett's D as 2/3 cannot be added to itself, since two make more than one. He gave D D as 1/6 and said the two might have to change places, so the test does not count against him. [inference] [Corazza and others 2021](../../catalog/corazza-fraction-values.md)
+
+  Three arguments of another kind bear on single signs.
+  KH 7 lists 10 people beside J, 4 beside B, and 18 beside 1 J E L2, where the line breaks off. Younger takes the first two for the same share each, a twentieth, which makes B 1/5. He then has to change 18 to
+  38, and gets 3/20 for L2. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  With L2 as 1/20 the 18 can stay, and each of those people has exactly a tenth, twice the share of the others. Of the 36 values tried for L2 no other gives a whole number of shares. [verified] [fraction-ranks.yml](../../computed/fraction-ranks.yml)
+  This was noticed here after the values were known, and the line is broken after L2. So it favours B 1/5 and L2 1/20 without showing them. [inference]
+  The graffito [HT Zd 157+156](../inscription/ht-zd-157-156.yml) speaks against K as 1/10. After 1, 1 J, 2 E and 3 E F the next figure would be 5 and 1/16, and the text goes on with TA-JA and K. So K is 1/16 if TA-JA is
+  the number five, as Olivier proposed in 1992. [inference] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Corazza and others know this and set it aside, since it hangs on that reading. [verified] [Corazza and others 2021](../../catalog/corazza-fraction-values.md)
+  They point out that K has the shape of a Linear B sign for a tenth of the largest dry measure, and D D that of one for a third of the largest weight of wool. That suits K as 1/10 and D as 1/6, if the signs
+  kept their worth. [verified] [Corazza and others 2021](../../catalog/corazza-fraction-values.md)
+
+  The next test is already in the ground. The handle [KN Zg 58](../inscription/kn-zg-58.yml) has six different fraction signs in a row, not yet named in print. [verified] [Kanta and others 2024](../../catalog/kanta-knossos-ivory-sceptre.md)
+  What follows was written down before they were known, on 26 December 2026. If the row goes from large to small, or the other way throughout, J stands before E, E before B and F, and K before L2, as far as those
+  signs are in it. [inference] [fraction-ranks.yml](../../computed/fraction-ranks.yml)
+  A row that breaks this would show that the order in amounts is not one of size, or that these ranks are wrong. A row that keeps to it would prove little. Even in the best case, J, E, F, B, K and L2, a
+  random order does so 1 time in 12. [inference] [fraction-ranks.yml](../../computed/fraction-ranks.yml)
+  Each full set of values gives an order for all nine signs, and there a match would tell much more. For 2021 it is J E B D F K H L2 A, and for Schrijver J H E D B F A K L2. [verified] [fraction-ranks.yml](../../computed/fraction-ranks.yml)
+  The editors say the row differs from the sequences suggested until now. If so, each of these sets is wrong somewhere. As the sets with the usual J, E and F differ over the other signs, the fault may
+  well lie there. [inference] [Kanta and others 2024](../../catalog/kanta-knossos-ivory-sceptre.md)
+  Which values are right is [open].
+properties:
+  kind: structural
+  proponent: Corazza, Ferrara, Montecchi, Tamburini and Valério 2021
+  standing: "[open]"
+links:
+  - target: ../sign/a-702.yml
+    relationship: assigns-value-to
+    claim_tag: open
+  - target: ../sign/a-703.yml
+    relationship: assigns-value-to
+    claim_tag: open
+  - target: ../sign/a-708.yml
+    relationship: assigns-value-to
+    claim_tag: open
+  - target: ../sign/a-709-2.yml
+    relationship: assigns-value-to
+    claim_tag: open
+  - target: fraction-signs-halve.yml
+    relationship: depends-on
+    claim_tag: inference
+  - target: ../inscription/kh-7.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../hypothesis.ont.yml
+    relationship: instance-of
