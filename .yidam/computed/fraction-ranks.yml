@@ -51,6 +51,7 @@ sets:
 order_of_each_set: {Bennett 1950: "D J H E F B", Stoltenberg 1955: "J H E D B F L2 K A", Was 1971: "E F J B", Facchetti 1994: "E F J B", Younger 2000-2020: "J B E D H A F K", Cash and Cash 2012: "J H E B D L2 F K A", Schrijver 2014: "J H E D B F A K L2", Corazza and others 2021: "J E B D F K H L2 A"}
 chance: {tries: 100000, solid_ranks: 45807, ranks: 35900, and_amounts_and_doubles: 22050, and_the_undoubled: 22050}
 values_left_by_all_tests: {B: "32 of 36, most often 1/84 (822), 3/20 (820), 1/90 (815), 1/9 (813)", D: "32 of 36, most often 1/108 (828), 1/9 (820), 1/300 (808), 1/84 (801)", K: "33 of 36, most often 1/3 (1328), 3/20 (1291), 1/5 (1200), 1/6 (1176)", H: "34 of 36, most often 1/108 (734), 1/240 (733), 1/70 (722), 1/300 (721)", A: "33 of 36, most often 1/90 (771), 1/3 (767), 1/15 (767), 3/20 (759)", L2: "33 of 36, most often 1/320 (1405), 1/300 (1325), 1/240 (1309), 1/200 (1264)"}
+kh_7: {read: "10 people, J; 4 people, B; 18 people, 1 J E L2", share_beside_j: "1/20", values_tried: 36, b_even: "1/5 (share 1/20), 1/10 (share 1/40), 1/15 (share 1/60), 1/20 (share 1/80), 1/30 (share 1/120), 1/40 (share 1/160), 1/50 (share 1/200), 1/60 (share 1/240), 1/70 (share 1/280), 1/80 (share 1/320), 1/90 (share 1/360), 1/100 (share 1/400), 1/120 (share 1/480), 1/160 (share 1/640), 1/200 (share 1/800), 1/240 (share 1/960), 1/300 (share 1/1200), 1/320 (share 1/1280)", l2_even: "1/20 (share 1/10)"}
 prediction:
   rows_of_six_from_the_nine: 84
   a_random_order_passes_at_most: 1.0

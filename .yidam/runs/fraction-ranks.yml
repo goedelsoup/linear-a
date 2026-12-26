@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/fraction-ranks.py
-input_state: 8c4014a48d74c114f79e2a8c2261cf462a7771c88ea990111466a5b00abb2117
+input_state: d442cb3c2c49d22b4880b03a288b9acaabe1f6a2da103e6e6b884365d52a5a2e
 input:
-  commit: cea6850b34843b8d977ef5728277575a99c26d2e
+  commit: 0ad400af6b425561500d16a37e9c4dcab98e2d06
   manifest_sha256: b5ce47bbae776433e848b287e288168a03b4edf0fb913558dc89f9b679c022ed
   config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
   reads:
@@ -19,7 +19,7 @@ input:
   - .yidam/catalog/younger-other-texts.md
   files:
   - path: .yidam/capabilities/fraction-ranks.py
-    sha256: 47d7010595ea8b901be3737114782c925fe90e5b82878c2a37c9524702ac64c0
+    sha256: 72bd5861d3619e3f4e08e097eb64ccf955b343eac0cba2da2ecda98cd396d424
   - path: .yidam/capabilities/fraction-values.py
     sha256: 741c91336d3f7b5fffaa7720fcbb180985f978d40b76b00110110f45687c8a76
   - path: .yidam/capabilities/list-sums.py
@@ -34,4 +34,4 @@ writes:
 - .yidam/computed/fraction-ranks.yml
 outputs:
 - path: .yidam/computed/fraction-ranks.yml
-  sha256: 1435b21fde586667897c3cd7a875201b7b0acfeeab110958b4a2fe134c6872c2
+  sha256: e10233677dbbe2b9c38cdd347aaf9ec6d11f9588ae2ce584e21c5d5a391a89a8
