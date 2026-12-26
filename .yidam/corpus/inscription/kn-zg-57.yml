@@ -1,0 +1,27 @@
+class: inscription
+label: KN Zg 57
+description: |
+  The inscription on the ring of the ivory sceptre from the Anetaki plot at Knossos. It is on at least three faces and probably on all four, each sign or group in a
+  frame of its own. [verified] [Kanta and others 2024](../../catalog/kanta-knossos-ivory-sceptre.md)
+  About 84 signs are whole or partly preserved, and with traces and likely losses there were about 119. That makes it the longest Linear A text known. [verified] [Kanta and others 2024](../../catalog/kanta-knossos-ivory-sceptre.md)
+  One face has 12 animals and a set of vases, one has six groups of signs, and one at least nine. There is no numeral. [verified] [Kanta and others 2024](../../catalog/kanta-knossos-ivory-sceptre.md)
+  The authors take it for a record of what a ritual feast needed. [verified] [Kanta and others 2024](../../catalog/kanta-knossos-ivory-sceptre.md)
+  The article transcribes no group of signs. The word-split file has a list of single signs for one face, with no source given, and nothing for the handle. [verified]
+  [word-split file](../../catalog/pyaegean-linear-a-inscriptions.md)
+  So none of its words can be used here yet. [inference]
+properties:
+  siglum: KN Zg 57
+  period: Neopalatial
+  condition: fragmentary
+  content: "12 animals and at least 10 vases; six groups of signs, then signs like Linear B GRA, FAR and OLIV; at least nine groups of signs and five textiles; about nine hides [verified]"
+links:
+  - target: ../site/knossos.yml
+    relationship: found-at
+    claim_tag: verified
+    source: kanta-knossos-ivory-sceptre
+  - target: ../support/ivory-sceptre.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: kanta-knossos-ivory-sceptre
+  - target: ../inscription.ont.yml
+    relationship: instance-of

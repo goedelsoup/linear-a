@@ -1,0 +1,12 @@
+class: support
+label: Ivory sceptre
+description: |
+  A ring cut from an elephant tusk, about 14 cm across and open at one side, with an ivory handle fitted into the opening. One is known, from Knossos. Something that has
+  perished once hung in the middle. [verified] [Kanta and others 2024](../../catalog/kanta-knossos-ivory-sceptre.md)
+  Its excavator calls it a religious sceptre for want of a parallel, and compares objects held by a goddess on seals and rings. [verified] [Kanta and others 2024](../../catalog/kanta-knossos-ivory-sceptre.md)
+properties:
+  material: other
+  function: "Taken to be a cult object made for display, since it is fragile and came from a building of cult use. [inference]"
+links:
+  - target: ../support.ont.yml
+    relationship: instance-of

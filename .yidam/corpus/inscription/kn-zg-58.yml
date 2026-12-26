@@ -1,0 +1,26 @@
+class: inscription
+label: KN Zg 58
+description: |
+  The inscription on the handle of the ivory sceptre from the Anetaki plot at Knossos. It is an account, on four faces, and seems to be by another hand than the ring. [verified]
+  [Kanta and others 2024](../../catalog/kanta-knossos-ivory-sceptre.md)
+  On the last face two vases are followed by units and then by six different fraction signs in a row. [verified] [Kanta and others 2024](../../catalog/kanta-knossos-ivory-sceptre.md)
+  The authors say that the row may show how the six rank, and that it gives a different sequence of values from those suggested until now. They do not name the
+  signs. [verified] [Kanta and others 2024](../../catalog/kanta-knossos-ivory-sceptre.md)
+  So it bears on [the values of J, E and F](../hypothesis/fraction-signs-halve.yml) if any of the three is among the six, which is [open].
+  Younger gives the same siglum to a seal, Heraklion Museum 843, which is another object. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  siglum: KN Zg 58
+  period: Neopalatial
+  condition: fragmentary
+  content: "two vases and the sign for 10, a sign not known before, then the hieroglyphic signs 180 and 181; four signs and a hide; a boar and probably a pig; two vases, units and six different fraction signs [verified]"
+links:
+  - target: ../site/knossos.yml
+    relationship: found-at
+    claim_tag: verified
+    source: kanta-knossos-ivory-sceptre
+  - target: ../support/ivory-sceptre.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: kanta-knossos-ivory-sceptre
+  - target: ../inscription.ont.yml
+    relationship: instance-of
