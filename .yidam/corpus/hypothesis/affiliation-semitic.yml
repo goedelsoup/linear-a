@@ -146,8 +146,11 @@ description: |
   The best piece of grammar, KU-PA3-NA-TU as the plural of KU-PA3-NU, was tested and is
   [a node of its own](ku-pa3-na-tu-is-a-plural.yml). The numbers beside the two words follow the kind of list they stand in,
   and the likeness of form is a little above chance only if the pair that raised the question is counted. [inference] [plural.yml](../../computed/plural.yml)
-  Of what has been tested here for a Semitic language, only the sound of KU-NI-SU did clearly better than chance, and its
-  use leans the other way. None of it is shown to be wrong. [inference]
+  KU-RO as Semitic "all" was tested too, in [a node of its own](ku-ro-semitic-cognate.yml). A word for "all" sounds like it about 1 time in 100 in an unrelated
+  family, but a made-up word of two signs finds some Akkadian word for "all" or "total" 1 time in 12. [verified] [all-words.yml](../../computed/all-words.yml)
+  Such a word can also be borrowed. [inference]
+  Of what has been tested here for a Semitic language, only the sounds of KU-NI-SU and KU-RO did better than chance. The use of
+  KU-NI-SU leans the other way, and Chadwick says no Semitic language totals an account with the word "all". None of it is shown to be wrong. [inference] [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md)
   Whether any Semitic reading survives those objections is [open].
 properties:
   kind: language-affiliation

@@ -48,8 +48,30 @@ description: |
   The test of words shared with Linear B, made in December 2026, supports the carried-over
   values as a set but has no word with KU in it. So it adds nothing to the reading of this
   word's first sign. [inference]
-  A match of two consonants in one short word is weak evidence of kinship, since a word for
-  a total can be borrowed. Whether the likeness is more than chance is [open].
+  The likeness was tested against chance on 25 December 2026. The figures are in [all-words.yml](../../computed/all-words.yml), and
+  `python3 .yidam/capabilities/all-words.py` from the repository root writes them again. [verified]
+  A word was said to sound like KU-RO if its consonants are a k, g or q and then an l or r, with no others but a final n. The rules
+  were fixed before any word for "all" was looked up, except the three the proposal gives. [verified] [all-words.yml](../../computed/all-words.yml)
+  In 266 language families with no tie to Semitic, a word for "all" sounds like KU-RO about 1 time in 100, and 1 in 180 if the
+  vowel must fit too. In Europe, Asia and Africa alone it is 1 in 28. [verified] [all-words.yml](../../computed/all-words.yml), [Lexibank](../../catalog/lexibank-analysed.md)
+  Some of those few look like loans from Arabic kull, as Brahui kull and Zarma kulu do. [inference] [all-words.yml](../../computed/all-words.yml)
+  Without them and a Kazakh word like them, the odds are 1 in 180, and 1 in 57 in Europe, Asia and Africa. [verified] [all-words.yml](../../computed/all-words.yml)
+  In Semitic itself 12 of 25 languages have such a word, Akkadian, Ugaritic, Hebrew and Aramaic among them. [verified] [all-words.yml](../../computed/all-words.yml), [Kitchen et al.](../../catalog/kitchen-semitic.md)
+  So for one language named beforehand the likeness is more than chance would easily give, and it passes the mark of 1 in 20 set for this
+  test. [inference]
+  Two things weaken that. Many languages have been tried on Linear A. With five unrelated families to try, one would match 1 time in 20, and with
+  ten, 1 time in 11. [verified] [all-words.yml](../../computed/all-words.yml)
+  And Akkadian has several words to choose from. The scribes' lists gloss ten as "all", "total" or the like, and a made-up word of two signs finds one of them
+  1 time in 12. Of 122 other real words of two signs, 11 do. [verified] [all-words.yml](../../computed/all-words.yml), [ORACC](../../catalog/oracc-dcclt.md)
+  Six of the 122 have the very consonants of KU-RO, and KI-RO, which stands in the same accounts and does not mark the total, is one. [verified] [all-words.yml](../../computed/all-words.yml)
+  Which odds are the fair ones depends on how freely Gordon and Pope chose, which cannot be known. They lie between 1 in 100 and 1 in 12. [inference]
+  Chadwick's objection stands beside this. In the scribes' lists the Akkadian word glossed "total" is mostly napharu, and kalu and kullatu are glossed "all" and
+  "totality". Napharu has an h and does not sound like KU-RO. [inference] [ORACC](../../catalog/oracc-dcclt.md)
+  The test says nothing of how such a word came to Crete. A word for "all" can be borrowed, as Brahui and Zarma seem to show, so even a true match
+  would not make the language Semitic. [inference]
+  It takes the sound of both signs for granted. If KU or RO sounded otherwise in Linear A, the match is gone. [inference]
+  It stays [open] and leans in favour. The same word for "all" in a text that is not an account, or a second Semitic word used in the accounts, would
+  help it. Whether the likeness is kinship, a loan or an accident is [open].
 properties:
   kind: lexical-reading
   candidate_language: Semitic
