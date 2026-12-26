@@ -400,3 +400,23 @@ reads  = [
 ]
 writes = [".yidam/computed/list-sums.yml"]
 verb   = "compute"
+
+# How often a word for "all" sounds like KU-RO in languages unrelated to Semitic, and how often in Semitic.
+[capability.all-words]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/all-words.py"]
+reads  = [
+  ".yidam/capabilities/all-words.py",
+  ".yidam/capabilities/akkadian.py",
+  ".yidam/capabilities/printed_words.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/corpus/inscription/*.yml",
+  ".yidam/catalog/kitchen-semitic.md",
+  ".yidam/catalog/lexibank-analysed.md",
+  ".yidam/catalog/oracc-dcclt.md",
+  ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/all-words.yml"]
+verb   = "compute"
