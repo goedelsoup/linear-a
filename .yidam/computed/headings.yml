@@ -1,0 +1,133 @@
+# Written by .yidam/capabilities/headings.py, which states the rules. Do not edit.
+main:
+  headings: 47
+  tablets: 46
+  entries: 255
+  first: {p: 0.5723, passes: false, widest_gaps_in_100: "A +5, *47 +4, *21F +4, KI +4, DU -3, U +3", verdict: "too few to tell"}
+  last: {p: 0.4812, passes: false, widest_gaps_in_100: "RE -6, RA +6, TE +5, SI +5, RI +4, JU -4", verdict: "too few to tell"}
+  length: {p: 0.3642, passes: false, mean_heading: 3.13, mean_entry: 2.99, verdict: "too few to tell"}
+  te_headings: {headings_with: 5, of: 47, entries_with: 22, of_entries: 255, chance_mean: 4.5, p: 0.4829, passes: false}
+  recur: {headings: 55, entries: 339, seen: 12, chance_mean: 19.57, p: 0.0222, passes: false}
+te_pairs: {words: 541, pairs: "DA-KU-SE-NE-TI, I-JA-TE, JA-KU-TI, RI-RU-MA-TI, SI-RU-TE", observed: 5, chance_mean: 1.97, chance_most: 9, p: 0.0414, shuffles: 20000, passes: false, every_added_sign: "JA 5 of 23, TI 3 of 21, NA 2 of 27, PA 2 of 4, RE 2 of 24, RO 2 of 10, TE 2 of 28, *188 1 of 1, A 1 of 4, DA 1 of 6, ME 1 of 6, MI 1 of 9, MU 1 of 4, NE 1 of 13, PU2 1 of 1, QE 1 of 4, RA 1 of 15, RI 1 of 6, SA 1 of 3, SE 1 of 14, SU 1 of 4, TU 1 of 7, WA 1 of 4, WI 1 of 3, ZA 1 of 8, ZU 1 of 2"}
+te_power: {1_in_10: 0.315, 1_in_5: 0.855, 1_in_3: 1.0}
+control:
+  headings: 301
+  entries: 1110
+  samples: 200
+  first_passes: 0.015
+  last_passes: 0.09
+  length_passes: 0.035
+  whole: {first: 0.011, last: 0.0005, length: 0.0345}
+recur_checks:
+  haghia_triada: {headings: 44, entries: 251, seen: 9, chance_mean: 16.99, p: 0.0102}
+  no_twin_lists: {dropped: "HT85, HT9, HT95, ZA4", headings: 50, entries: 304, seen: 9, chance_mean: 14.55, p: 0.0627}
+  without_the_most_repeated: {word: "KU-PA3-NU", headings: 55, entries: 333, seen: 12, chance_mean: 19.07, p: 0.0322}
+recur_control:
+  whole: {headings: 426, entries: 1650, seen: 91, chance_mean: 173.65, p: 0.0005}
+  samples: 100
+  passes_with_fewer: 0.54
+  passes_with_more: 0.0
+checks:
+  haghia_triada:
+    headings: 36
+    tablets: 36
+    entries: 184
+    first: {p: 0.825, passes: false, widest_gaps_in_100: "A +7, KA +5, U +4, DI -4, DU -4, DA +4"}
+    last: {p: 0.5219, passes: false, widest_gaps_in_100: "RE -7, SI +6, PA +5, RA +5, DU +4, TE +4"}
+    length: {p: 0.0204, passes: false, mean_heading: 3.17, mean_entry: 2.84}
+    te_headings: {headings_with: 3, of: 36, entries_with: 14, of_entries: 184, chance_mean: 3.28, p: 0.6773, passes: false}
+  first_sides:
+    headings: 43
+    tablets: 43
+    entries: 255
+    first: {p: 0.5501, passes: false, widest_gaps_in_100: "A +6, *47 +5, *21F +4, U +3, DA +3, DU -3"}
+    last: {p: 0.6309, passes: false, widest_gaps_in_100: "RA +7, RE -6, TE +6, SI +5, DU +4, JU -4"}
+    length: {p: 0.2603, passes: false, mean_heading: 3.16, mean_entry: 2.99}
+    te_headings: {headings_with: 5, of: 43, entries_with: 22, of_entries: 255, chance_mean: 4.2, p: 0.4141, passes: false}
+  one_role:
+    headings: 37
+    tablets: 38
+    entries: 265
+    first: {p: 0.3669, passes: false, widest_gaps_in_100: "A +9, *47 +5, U +5, SA -5, I +3, DU -3"}
+    last: {p: 0.2883, passes: false, widest_gaps_in_100: "TE +7, SI +7, RE -6, RI +5, DU +5, JA +4"}
+    length: {p: 0.022, passes: false, mean_heading: 3.32, mean_entry: 2.97}
+    te_headings: {headings_with: 5, of: 37, entries_with: 22, of_entries: 265, chance_mean: 3.82, p: 0.3277, passes: false}
+  with_te:
+    headings: 8
+    tablets: 9
+    entries: 263
+    first: {p: 0.4215, passes: false, widest_gaps_in_100: "SA +21, NU +12, RA +11, PI +11, U +9, KA -6"}
+    last: {p: 0.3789, passes: false, widest_gaps_in_100: "RO +23, *331 +12, DU +12, MA +10, RA +9, SE +9"}
+    length: {p: 0.5365, passes: false, mean_heading: 2.75, mean_entry: 2.98}
+    te_headings: {headings_with: 1, of: 8, entries_with: 22, of_entries: 263, chance_mean: 0.58, p: 0.4555, passes: false}
+headings:
+  - "*21F-*118: ZA5; also an entry"
+  - "*21F-TU-NE: HT117, HT87; also an entry"
+  - "*312-TE-TE: HT26"
+  - "*47-KU-NA: ZA15"
+  - "*47-NU-RA-JA: HT115"
+  - "A-DA-*21F-RI: KH92"
+  - "A-DA-KI-SI-KA: KH5"
+  - "A-DU: HT133, HT95, HT99; with TE"
+  - "A-KA-RU: HT86"
+  - "A-PA-RA-NE: HT96"
+  - "A-RA-U-DA: KH5"
+  - "A-SI-JA-KA: HT28"
+  - "DA-DU-MA-TA: HT95"
+  - "DA-NA-SI: HT126"
+  - "DA-QE-RA: HT120; also an entry"
+  - "DA-TA-RA: HT6; with TE"
+  - "E-TO-RI: ZA11"
+  - "I-KU-RI-NA: HT90"
+  - "I-TI-TI-KU-NI: HT96"
+  - "KA-*305: HT9"
+  - "KA-KU-PA: HT16"
+  - "KA-PA: HT102, HT6; also an entry"
+  - "KA-U-DE-TA: HT13"
+  - "KI-KI-RA-JA: HT85"
+  - "KI-RA: ZA8; also an entry"
+  - "KI-RI-TA2: HT114"
+  - "KU-NI-SU: HT10; also an entry"
+  - "KU-PA3-RI-JA: HT24"
+  - "MA-KA-RI-TE: HT117, HT87"
+  - "MA-SI-DU: HT43"
+  - "NU-DU-*331: HT40; with TE"
+  - "PA-RA: HT128"
+  - "PA-RO-SU: HT20"
+  - "PI-TA-KA-SE: HT21; with TE"
+  - "QA-NU-MA: KH88"
+  - "QE-RA2-U: HT1; also an entry"
+  - "RA-*164-TI: HT17, HT19; with TE"
+  - "RE-ZA: KH86; also an entry"
+  - "RU-RA2: HT11"
+  - "SA-MA: HT52; with TE; also an entry"
+  - "SA-RO: HT9; with TE; also an entry"
+  - "SI-DA-TE: ARKH2"
+  - "SI-TE: ZA26"
+  - "TI-TI-KU: HT35"
+  - "U-*34-SI: HT140, HT15"
+  - "U-MI-NA-SI: HT117, HT28"
+  - "U-TA-RO: HT116; with TE"
+entries_in_te_or_ti:
+  - "A-TA-NA-TE"
+  - "DA-KU-SE-NE-TI"
+  - "DA-NE-KU-TI"
+  - "DA-RU-NE-TE"
+  - "I-DU-TI"
+  - "KA-KU-NE-TE"
+  - "KA-NU-TI"
+  - "KA-TI"
+  - "KO-SA-I-TI"
+  - "KU-NI-TE"
+  - "MA-KI-DE-TE"
+  - "MA-TE-TI"
+  - "MA-TI-ZA-I-TE"
+  - "MI-NU-TE"
+  - "NA-TI"
+  - "PA-DA-SU-TI"
+  - "PA3-KA-RA-TI"
+  - "TA-NA-TE"
+  - "TA-NA-TI"
+  - "TA-TI"
+  - "TA2-TI-TE"
+  - "U-TI"
