@@ -1,0 +1,46 @@
+# Written by .yidam/capabilities/fraction-ranks.py, which states the rules. Do not edit.
+amounts: {J: 146, E: 87, F: 16, B: 34, D: 35, K: 32, H: 15, A: 15, L2: 29, L3: 2, L4: 4, L6: 2, W: 6, X: 2, Y: 2}
+firm_ranks:
+  - "J above E: 24 to 1, 16 sure"
+  - "J above F: 1 to 0, 1 sure"
+  - "J above B: 5 to 0, 4 sure"
+  - "J above K: 1 to 0, 1 sure"
+  - "J above H: 1 to 0, 1 sure"
+  - "J above A: 1 to 0, 1 sure"
+  - "J above L2: 4 to 0, 1 sure"
+  - "J above L4: follows"
+  - "J above L6: follows"
+  - "E above F: 3 to 0, 3 sure"
+  - "E above B: 2 to 0, 2 sure"
+  - "E above L2: 6 to 0, 1 sure"
+  - "E above L4: 1 to 0, 1 sure"
+  - "E above L6: 1 to 0, 1 sure"
+  - "K above L2: 5 to 0, 4 sure"
+  - "L above L2: 1 to 0, 1 sure"
+weak_ranks:
+  - "E above Y: 1 to 0, 0 sure"
+  - "F above K: 1 to 0, 0 sure"
+  - "F above L2: 1 to 0, 0 sure"
+  - "B above L6: 1 to 0, 0 sure"
+  - "H above K: 1 to 0, 0 sure"
+  - "A above B: 1 to 0, 0 sure"
+  - "L2 above L4: 1 to 0, 0 sure"
+  - "L above E: 1 to 0, 0 sure"
+  - "L above A: 1 to 0, 0 sure"
+pairs_of_the_nine: {all: 36, firm: 11}
+pairs_the_texts_leave_open: "J D, E D, E K, E H, E A, F B, F D, F K, F H, F A, F L2, B D, B K, B H, B A, B L2, D K, D H, D A, D L2, K H, K A, H A, H L2, A L2"
+doubled_away_from_phaistos: {J: "0 of 144", E: "0 of 76", F: "0 of 15", B: "4 of 34", D: "12 of 32", K: "0 of 31", H: "0 of 14", A: "1 of 15", L2: "0 of 28"}
+never_doubled_by_luck: {J: 0.0, E: 0.0053, F: 0.3553, K: 0.1178, H: 0.3806, L2: 0.1449}
+asked_of: "J, E"
+sets:
+  Bennett 1950: {signs_valued: 6, faults: 2, amounts_of_one_or_more: "D D; D D D D"}
+  Stoltenberg 1955: {signs_valued: 9, faults: 3, ranks_broken: "K not above L2", doubled_though_the_double_has_a_sign: "B B is H; A A is B"}
+  Was 1971: {signs_valued: 4, faults: 3, ranks_broken: "J not above E; J not above F", never_doubled_though_the_double_has_none: "E"}
+  Facchetti 1994: {signs_valued: 4, faults: 3, ranks_broken: "J not above E; J not above F", never_doubled_though_the_double_has_none: "E"}
+  Younger 2000-2020: {signs_valued: 8, faults: 4, ranks_broken: "E not above B", amounts_of_one_or_more: "J E B", doubled_though_the_double_has_a_sign: "A A is B", one_value_for_two_signs: "H and A"}
+  Cash and Cash 2012: {signs_valued: 9, faults: 1, ranks_broken: "K not above L2"}
+  Schrijver 2014: {signs_valued: 9, faults: 2, doubled_though_the_double_has_a_sign: "B B is H; A A is B"}
+  Corazza and others 2021: {signs_valued: 9, faults: 0}
+chance: {tries: 100000, ranks: 35900, and_amounts_and_doubles: 22050, and_the_undoubled: 22050}
+values_left_by_all_tests: {B: "32 of 36, most often 1/84 (822), 3/20 (820), 1/90 (815), 1/9 (813)", D: "32 of 36, most often 1/108 (828), 1/9 (820), 1/300 (808), 1/84 (801)", K: "33 of 36, most often 1/3 (1328), 3/20 (1291), 1/5 (1200), 1/6 (1176)", H: "34 of 36, most often 1/108 (734), 1/240 (733), 1/70 (722), 1/300 (721)", A: "33 of 36, most often 1/90 (771), 1/3 (767), 1/15 (767), 3/20 (759)", L2: "33 of 36, most often 1/320 (1405), 1/300 (1325), 1/240 (1309), 1/200 (1264)"}
+prediction: {rows_of_six_from_the_nine: 84, a_random_order_passes_at_most: 1.0, at_middle: 0.1, at_least: 0.025, rows_with_rare_signs_too: 5005, at_middle_with_them: 0.3333}
