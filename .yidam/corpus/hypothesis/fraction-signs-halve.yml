@@ -34,6 +34,11 @@ description: |
 
   [KU-RO as a sum](ku-ro-total.yml) does not hang on this. Without any sum that has a fraction, 8 of 13 whole sums are exact and 11 come within one. With the other set of values it is 9 and
   15 of 17, and with these 10 and 15. [verified] [fraction-values.yml](../../computed/fraction-values.yml)
+  New evidence may change this. The handle of the ivory sceptre from Knossos, [KN Zg 58](../inscription/kn-zg-58.yml), has six different fraction signs in a row. Its editors say the row
+  gives a different sequence of values from those suggested until now, and cite Corazza and others there. They do not say which signs they are. [verified] [Kanta and others 2024](../../catalog/kanta-knossos-ivory-sceptre.md)
+  If J, E or F is out of its place in that row, the argument from order is weaker or fails for that sign. The sum of HT 104 and the graffito do not rest on
+  order and would stand. [inference]
+  Whether the row touches these three signs is [open].
   It stands as an inference. J is the surest, on two texts and the order. E and F rest on the graffito and the order. [inference]
   Another list with a clear total and an odd number of E or F would test them. [inference]
 properties:
