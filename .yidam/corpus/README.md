@@ -23,7 +23,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [di-ki-te-is-dikte.yml](hypothesis/di-ki-te-is-dikte.yml) | hypothesis | DI-KI-TE names Mount Dikte | 8 | 28v / 17i / 3o | 0v / 0i / 7o | 143 |
 | [du-pu2-re-is-master.yml](hypothesis/du-pu2-re-is-master.yml) | hypothesis | DU-PU2-RE means master or lord | 6 | 7v / 2i / 2o | 0v / 0i / 5o | 44 |
 | [formula-second-word-is-a-name.yml](hypothesis/formula-second-word-is-a-name.yml) | hypothesis | The second word of the libation formula is the dedicant's name | 13 | 11v / 6i / 2o | 0v / 0i / 12o | 101 |
-| [fraction-signs-halve.yml](hypothesis/fraction-signs-halve.yml) | hypothesis | The fraction signs J, E and F are a half, a quarter and an eighth | 7 | 12v / 11i / 0o | 0v / 6i / 0o | 63 |
+| [fraction-signs-halve.yml](hypothesis/fraction-signs-halve.yml) | hypothesis | The fraction signs J, E and F are a half, a quarter and an eighth | 7 | 13v / 12i / 1o | 0v / 6i / 0o | 68 |
 | [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- or I- is a prefix | 11 | 20v / 8i / 2o | 0v / 0i / 10o | 127 |
 | [ki-ro-deficit.yml](hypothesis/ki-ro-deficit.yml) | hypothesis | KI-RO means "deficit" | 6 | 6v / 9i / 2o | 0v / 5i / 0o | 67 |
 | [ku-ni-su-is-emmer.yml](hypothesis/ku-ni-su-is-emmer.yml) | hypothesis | KU-NI-SU means "emmer" | 7 | 14v / 6i / 2o | 0v / 0i / 6o | 75 |
@@ -104,6 +104,8 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [io-zb-10.yml](inscription/io-zb-10.yml) | inscription | IO Zb 10 | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 29 |
 | [kn-za-10.yml](inscription/kn-za-10.yml) | inscription | KN Za 10 | 3 | 3v / 1i / 0o | 2v / 0i / 0o | 25 |
 | [kn-zc-7.yml](inscription/kn-zc-7.yml) | inscription | KN Zc 7 | 3 | 4v / 1i / 0o | 2v / 0i / 0o | 26 |
+| [kn-zg-57.yml](inscription/kn-zg-57.yml) | inscription | KN Zg 57 | 3 | 6v / 1i / 0o | 2v / 0i / 0o | 27 |
+| [kn-zg-58.yml](inscription/kn-zg-58.yml) | inscription | KN Zg 58 | 3 | 5v / 0i / 1o | 2v / 0i / 0o | 26 |
 | [ko-za-1.yml](inscription/ko-za-1.yml) | inscription | KO Za 1 | 8 | 5v / 2i / 0o | 6v / 1i / 0o | 52 |
 | [ky-za-2.yml](inscription/ky-za-2.yml) | inscription | KY Za 2 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 27 |
 | [ma-zb-8.yml](inscription/ma-zb-8.yml) | inscription | MA Zb 8 | 4 | 4v / 1i / 0o | 2v / 0i / 1o | 27 |
@@ -233,6 +235,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [base.yml](support/base.yml) | support | Base | 1 | 1v / 0i / 1o | — | 11 |
 | [box.yml](support/box.yml) | support | Box | 1 | 1v / 0i / 1o | — | 10 |
 | [cup.yml](support/cup.yml) | support | Cup | 1 | 1v / 1i / 0o | — | 12 |
+| [ivory-sceptre.yml](support/ivory-sceptre.yml) | support | Ivory sceptre | 1 | 2v / 1i / 0o | — | 12 |
 | [jar.yml](support/jar.yml) | support | Jar | 1 | 1v / 1i / 0o | — | 10 |
 | [ladle.yml](support/ladle.yml) | support | Ladle | 1 | 3v / 3i / 0o | — | 19 |
 | [libation-table.yml](support/libation-table.yml) | support | Libation table | 1 | 5v / 2i / 0o | — | 23 |
@@ -244,7 +247,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [sherd.yml](support/sherd.yml) | support | Sherd | 1 | 1v / 0i / 1o | — | 10 |
 | [tablet.yml](support/tablet.yml) | support | Tablet | 1 | 0v / 2i / 0o | — | 12 |
 | [wall-plaster.yml](support/wall-plaster.yml) | support | Wall plaster | 1 | 1v / 1i / 0o | — | 11 |
-| [what-the-tests-leave-standing.yml](synthesis/what-the-tests-leave-standing.yml) | synthesis | What the tests leave standing, December 2026 | 22 | 15v / 18i / 1o | 0v / 6i / 15o | 157 |
+| [what-the-tests-leave-standing.yml](synthesis/what-the-tests-leave-standing.yml) | synthesis | What the tests leave standing, December 2026 | 22 | 16v / 19i / 1o | 0v / 6i / 15o | 160 |
 <!-- /REGEN -->
 
 ## Semantic index status
