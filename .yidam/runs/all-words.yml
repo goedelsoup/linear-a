@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/all-words.py
-input_state: 20042806fd362dfe4a281da3f032bb6fe122c1c818b404c05e3e860c70d90fdb
+input_state: 1ace499dbd17038abde2d4f5a0c9fd0d411af31aba47a4edcac884ee8bb11105
 input:
-  commit: d28be4b11c5d5a07e30c2fe829820b5cca877b15
+  commit: 10e2ff1cfaeab7b81a0771a8a9814d0b12c65389
   manifest_sha256: 707e82f1e50d1574056c2511e158204748a308bf9d5e6661aba42dcffcfeb1cc
   config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
   reads:
@@ -26,7 +26,7 @@ input:
   - path: .yidam/capabilities/akkadian.py
     sha256: 5b7684ce68948fd259d34b9e5dcb75f0ad801b0bcc427c15846d0bdf98552544
   - path: .yidam/capabilities/all-words.py
-    sha256: 573ee8fc37f7e4a35142e8452c55695a1c27feafb10aa4a710d5e1256914b782
+    sha256: 181e8ab952308d26cf22c6ac06c853f98094f926013be786cc26d02c6caf99d6
   - path: .yidam/capabilities/printed_words.py
     sha256: 26b0ac748bb30f303d3e2051c35eb974c25c15946621b8a016399467786f4a67
   - path: .yidam/capabilities/word_lists.py
@@ -244,4 +244,4 @@ writes:
 - .yidam/computed/all-words.yml
 outputs:
 - path: .yidam/computed/all-words.yml
-  sha256: 8c83f7439089fab8b0a522bfc8afec9bafff7d0a66ee7918bb4f21e94f9c3b96
+  sha256: cf22191d02f16f03e7093f253eb4321da1b2a25b40e494378da3ae76dc8a7c63

@@ -13,6 +13,9 @@ every_or_whole:
   consonants: {chance: 0.0098, families: 266, families_with_a_match: 11, languages: 1770, languages_matching: 24}
   first_vowel: {chance: 0.0054, families: 266, families_with_a_match: 8, languages: 1770, languages_matching: 15}
   loose: {chance: 0.0188, families: 266, families_with_a_match: 22, languages: 1770, languages_matching: 62}
+without_likely_loans:
+  everywhere: {chance: 0.0055, families: 265, families_with_a_match: 8, languages: 1762, languages_matching: 21}
+  eurasia_and_africa: {chance: 0.0175, families: 60, families_with_a_match: 3, languages: 726, languages_matching: 9}
 tries:
   consonants: {families_1: 0.01, families_3: 0.029, families_5: 0.048, families_10: 0.094, families_20: 0.179}
   first_vowel: {families_1: 0.005, families_3: 0.016, families_5: 0.027, families_10: 0.052, families_20: 0.102}
@@ -32,6 +35,7 @@ other_linear_a:
   semitic_list:
     consonants: {made_up_words: 0.0557, real_words: 122, real_words_matching: 8, share: 0.0656}
     first_vowel: {made_up_words: 0.0534, real_words: 122, real_words_matching: 7, share: 0.0574}
+  one_root: {made_up_words: 0.0412, real_words: 122, real_words_matching: 6, which: "KA-RU, KI-RA, KI-RO, KI-RU, KO-RU, KU-RA, KU-RO"}
 akkadian_words_glossed_as_all_or_total:
   - "gabbu"
   - "gamartu"
