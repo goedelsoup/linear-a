@@ -36,7 +36,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [linear-b-values-carry-over.yml](hypothesis/linear-b-values-carry-over.yml) | hypothesis | Linear B sound values carry over to Linear A | 34 | 27v / 29i / 3o | 0v / 10i / 2o | 249 |
 | [listed-names-are-anatolian.yml](hypothesis/listed-names-are-anatolian.yml) | hypothesis | The names listed on the tablets are Anatolian | 8 | 21v / 6i / 2o | 0v / 0i / 7o | 93 |
 | [listed-words-are-people.yml](hypothesis/listed-words-are-people.yml) | hypothesis | Linear A lists name people, and some of the names are still in use at Knossos | 20 | 16v / 13i / 1o | 0v / 19i / 0o | 128 |
-| [other-fraction-values.yml](hypothesis/other-fraction-values.yml) | hypothesis | The fraction signs B, D, K and L2 are a fifth, a sixth, a tenth and a twentieth | 7 | 14v / 9i / 2o | 0v / 2i / 4o | 67 |
+| [other-fraction-values.yml](hypothesis/other-fraction-values.yml) | hypothesis | The fraction signs B, D, K and L2 are a fifth, a sixth, a tenth and a twentieth | 7 | 14v / 9i / 2o | 0v / 0i / 6o | 67 |
 | [po-to-ku-ro-grand-total.yml](hypothesis/po-to-ku-ro-grand-total.yml) | hypothesis | PO-TO-KU-RO means "grand total" | 5 | 8v / 6i / 0o | 0v / 1i / 0o | 45 |
 | [re-and-ru-answer-to-linear-b-ro.yml](hypothesis/re-and-ru-answer-to-linear-b-ro.yml) | hypothesis | Linear A words in -RE and -RU answer to Linear B words in -ro | 25 | 6v / 13i / 2o | 0v / 0i / 24o | 130 |
 | [ap-za-1.yml](inscription/ap-za-1.yml) | inscription | AP Za 1 | 3 | 4v / 1i / 0o | 2v / 0i / 0o | 25 |
@@ -254,7 +254,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [sherd.yml](support/sherd.yml) | support | Sherd | 1 | 1v / 0i / 1o | — | 10 |
 | [tablet.yml](support/tablet.yml) | support | Tablet | 1 | 0v / 2i / 0o | — | 12 |
 | [wall-plaster.yml](support/wall-plaster.yml) | support | Wall plaster | 1 | 1v / 1i / 0o | — | 11 |
-| [what-the-tests-leave-standing.yml](synthesis/what-the-tests-leave-standing.yml) | synthesis | What the tests leave standing, December 2026 | 22 | 16v / 19i / 1o | 0v / 6i / 15o | 160 |
+| [what-the-tests-leave-standing.yml](synthesis/what-the-tests-leave-standing.yml) | synthesis | What the tests leave standing, December 2026 | 23 | 17v / 21i / 1o | 0v / 7i / 15o | 167 |
 <!-- /REGEN -->
 
 ## Semantic index status

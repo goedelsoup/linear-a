@@ -59,9 +59,9 @@ Fields per entry: entry, type, description, whether it was obtained, its artifac
 | [wikipedia-linear-b.md](wikipedia-linear-b.md) | document | The English Wikipedia article on Linear B, at one pinned revision, with its tables of sign numbers and values. | yes | 1 | 33 | 0 |
 | [wikipedia-petsofas.md](wikipedia-petsofas.md) | document | The English Wikipedia article on the Petsofas peak sanctuary, at one pinned revision. | yes | 1 | 1 | 0 |
 | [woudhuizen-minoan-luwian-semitic.md](woudhuizen-minoan-luwian-semitic.md) | document | A 2016 monograph offering its own decipherment of the Cretan scripts, read here for what it reports Platon and Palmer to have said of the libation word, and for its rejection of Finkelberg's Lycian reading. | yes | 1 | 5 | 0 |
-| [younger-ht-texts.md](younger-ht-texts.md) | document | John Younger's transcription of the Linear A documents from Haghia Triada, with findspots and commentary. | yes | 1 | 81 | 0 |
+| [younger-ht-texts.md](younger-ht-texts.md) | document | John Younger's transcription of the Linear A documents from Haghia Triada, with findspots and commentary. | yes | 1 | 83 | 0 |
 | [younger-linear-a-index.md](younger-linear-a-index.md) | document | The introduction to John Younger's Linear A website, covering chronology, sign values, vocabulary, the libation formula and grammar. | yes | 1 | 59 | 0 |
-| [younger-other-texts.md](younger-other-texts.md) | document | John Younger's transcription of the Linear A documents from every site but Haghia Triada, with object types, findspots and commentary. | yes | 1 | 122 | 0 |
+| [younger-other-texts.md](younger-other-texts.md) | document | John Younger's transcription of the Linear A documents from every site but Haghia Triada, with object types, findspots and commentary. | yes | 1 | 124 | 0 |
 | [younger-religious-texts.md](younger-religious-texts.md) | document | John Younger's table of the Linear A inscriptions that carry the libation formula, aligned word by word. | yes | 1 | 23 | 0 |
 | [younger-review-of-companion-to-linear-b.md](younger-review-of-companion-to-linear-b.md) | document | John Younger's 2012 review in the American Journal of Archaeology, used here for its report of Hiller's chapter on Mycenaean religion, which puts the worship of Diktaian Zeus on Fp 1 in the palace at Knossos. | yes | — | 1 | 0 |
 
