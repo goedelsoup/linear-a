@@ -442,3 +442,18 @@ reads  = [
 ]
 writes = [".yidam/computed/word-beginnings.yml"]
 verb   = "compute"
+
+# Whether the sums, the order of the signs and one graffito bear out J, E and F as a half, a quarter and an eighth.
+[capability.fraction-values]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/fraction-values.py"]
+reads  = [
+  ".yidam/capabilities/fraction-values.py",
+  ".yidam/capabilities/list-sums.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-linear-a-index.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/fraction-values.yml"]
+verb   = "compute"
