@@ -37,6 +37,17 @@ What was known before: that there are about 49 headings and 326 entries; the ope
 while the rules were made, among them QA-TI-DA-TE, MA-KA-RI-TE and two in RA-...-TI, so te_headings is not blind; that
 I-JA and SI-RU occur with and without TE, and Younger's pairs with -TI, so te_pairs is not either. How the endings of
 entries fall was known only in part, from name-endings.py, which found no more than the commonest.
+Changed after the first run, which had 45 headings and 248 entries, and in which only `recur` passed (9 seen, 17.6 by
+chance, p 0.0061). Two faults in the reading were found by looking at every opening. Neither is a change of rule:
+  names      five signs go by other names in Younger's tables than in the word-split file, so that words such as
+             *21F-TU-NE, RA-*164-TI and SA-RO, all of them headings, were taken for words he does not print
+  commodity  a commodity sign tied to another sign by a hyphen, as GRA-PA3 is on HT 93, was taken for a word
+Added after the first run, to try the one result that passed and to weigh the ones that did not. None can pass a test:
+  recur_checks   `recur` again: at Haghia Triada alone; without lists that share three entries or more with a list
+                 before them, since such a pair brings the same entries back; and without the most repeated entry
+  recur_control  `recur` on Linear B, whole and in samples with as many headings
+  control_whole  the tests of signs and length on all the Linear B words at once, to tell whether small samples or
+                 likeness is the reason if the control seldom passes
 Run with `yidam run headings`. The seeds are fixed, so the same sources give the same figures.
 """
 import collections
@@ -55,7 +66,27 @@ SUMS = {("KU", "RO"), ("KI", "RO"), ("PO", "TO", "KU", "RO")}
 FROM = {"TE", "TI"}
 NUMBER = re.compile(r"≈|[\d¹²³⁴⁵⁶⁷⁸⁹⅝]")
 BROKEN = "\U0001076b"
+NAMES = {"QIf": "*21F", "Ib": "*28B", "*164a": "*164", "*22f": "*22F", "*315/RO": "RO", "\U000fd1eb": "*164"}
+COMMODITIES = {"GRA", "VIN", "OLE", "CYP", "OLIV", "VIR"}
 Token = collections.namedtuple("Token", "word where first te")  # `te`: the sign TE stands after it
+
+
+def spelled(token):
+    """The signs of a word under one name each, or None if it is not a word."""
+    w = signs("-".join(NAMES.get(s, s) for s in token.split("-")))
+    good = len(w) > 1 and re.match(r"[A-Z*]", token) and all(s and "+" not in s and s not in COMMODITIES for s in w)
+    return w if good else None
+
+
+def whole_words():
+    """The words Younger's tables print whole, with those that have a sign under another name."""
+    extra = set()
+    for cell in wl._younger_texts()[0]:
+        for t in re.split(r"[\s,;•()]+", re.sub(r"\{/?u\}", "", cell)):
+            t = t.rstrip(".:=")
+            if any(s in NAMES for s in t.split("-")) and not re.search(r"[\[\]?]", t) and spelled(t):
+                extra.add(spelled(t))
+    return printed_whole(tables_only=True) | extra
 
 
 def size(w):
@@ -82,12 +113,8 @@ def read(line, number, broken, word, te, near):
 
 
 def linear_a_lists():
-    whole = printed_whole(tables_only=True)
+    whole, word = whole_words(), spelled
     heads, entries = [], []
-
-    def word(t):
-        w = signs(t) if re.match(r"[A-Z*]", t) and "-" in t else ()
-        return w if len(w) > 1 else None
     for r in json.loads(wl.source("pyaegean-linear-a-inscriptions")):
         if not on_tablet(r):
             continue
@@ -101,7 +128,8 @@ def linear_a_lists():
 
 
 def linear_b_lists():
-    heads, entries = set(), set()
+    """The headings and entries of the Linear B lists."""
+    heads, entries = [], []
 
     def word(t):
         w = tuple(t.split("-"))
@@ -114,9 +142,14 @@ def linear_b_lists():
         if sum(map(number, line)) < 3:
             continue
         h, e = read(line, number, lambda t: "[" in t or "]" in t or "mut" in t, word, lambda t: False, True)
-        heads |= {w for w, _ in h}
-        entries |= set(e)
-    return sorted(heads), sorted(entries - heads)
+        heads += [Token(w, (doc["site"], doc["id"]), True, False) for w, _ in h]
+        entries += [Token(w, (doc["site"], doc["id"]), True, False) for w in e]
+    return heads, entries
+
+
+def groups_of(heads, entries):
+    h = {t.word for t in heads}
+    return sorted(h), sorted({t.word for t in entries} - h)
 
 
 def deal(groups, rnd):
@@ -220,8 +253,7 @@ def pairs(rnd, shuffles):
 
 def compared(heads, entries, seed, shuffles=SHUFFLES):
     """The tests of the two groups, on tokens."""
-    h = sorted({t.word for t in heads})
-    e = sorted({t.word for t in entries} - set(h))
+    h, e = groups_of(heads, entries)
     p = mixes(h, e, random.Random(seed), shuffles)
     mean = lambda ws: round(sum(map(len, ws)) / len(ws), 2)
     te = te_headings(h, e, random.Random(seed + 1), shuffles)
@@ -233,12 +265,55 @@ def compared(heads, entries, seed, shuffles=SHUFFLES):
 
 
 def control(n, m, seed):
-    heads, entries = linear_b_lists()
+    heads, entries = groups_of(*linear_b_lists())
     rnd, passed = random.Random(seed), collections.Counter()
     for _ in range(SAMPLES):
         for k, p in mixes(rnd.sample(heads, n), rnd.sample(entries, m), rnd, SAMPLE_SHUFFLES).items():
             passed[k] += p < 0.0125
-    return {"headings": len(heads), "entries": len(entries), "samples": SAMPLES, **{f"{k}_passes": passed[k] / SAMPLES for k in ("first", "last", "length")}}
+    return {"headings": len(heads), "entries": len(entries), "samples": SAMPLES, **{f"{k}_passes": passed[k] / SAMPLES for k in ("first", "last", "length")},
+            "whole": mixes(heads, entries, random.Random(seed + 1), 2000)}
+
+
+def no_twins(heads, entries):
+    """Without the lists that share three entries or more with a list kept before them."""
+    on = collections.defaultdict(set)
+    for t in entries:
+        on[t.where].add(t.word)
+    kept, dropped = [], []
+    for where in sorted(on):
+        (dropped if any(len(on[where] & on[k]) > 2 for k in kept) else kept).append(where)
+    left = lambda ts: [t for t in ts if t.where not in dropped]
+    return left(heads), left(entries), ", ".join(t for _, t in dropped)
+
+
+def recur_checks(heads, entries):
+    ht = lambda ts: [t for t in ts if t.where[0] == "Haghia Triada"]
+    h, e, dropped = no_twins(heads, entries)
+    often = collections.Counter(w for w, _ in {(t.word, t.where) for t in entries}).most_common(1)[0][0]
+    out = lambda ts: [t for t in ts if t.word != often]
+    return {"haghia_triada": recur(ht(heads), ht(entries), random.Random(71), 4000),
+            "no_twin_lists": {"dropped": dropped, **recur(h, e, random.Random(72), 4000)},
+            "without_the_most_repeated": {"word": "-".join(often), **recur(out(heads), out(entries), random.Random(73), 4000)}}
+
+
+def recur_control(n, seed):
+    heads, entries = linear_b_lists()
+    by = collections.defaultdict(lambda: ([], []))
+    for i, ts in enumerate((heads, entries)):
+        for t in ts:
+            by[t.where][i].append(t)
+    texts, rnd, fewer, more = sorted(by), random.Random(seed), 0, 0
+    for _ in range(SAMPLES // 2):
+        rnd.shuffle(texts)
+        h, e = [], []
+        for where in texts:
+            h, e = h + by[where][0], e + by[where][1]
+            if len({(t.word, t.where) for t in h}) >= n:
+                break
+        got = recur(h, e, rnd, SAMPLE_SHUFFLES)
+        fewer += got["p"] < 0.0125 and got["seen"] < got["chance_mean"]
+        more += got["p"] < 0.0125 and got["seen"] > got["chance_mean"]
+    return {"whole": recur(heads, entries, random.Random(seed + 1), 2000), "samples": SAMPLES // 2, "passes_with_fewer": fewer / (SAMPLES // 2), "passes_with_more": more / (SAMPLES // 2)}
 
 
 def te_power(heads, entries, seed):
@@ -256,8 +331,7 @@ def te_power(heads, entries, seed):
 
 def main():
     heads, entries = linear_a_lists()
-    h = sorted({t.word for t in heads})
-    e = sorted({t.word for t in entries} - set(h))
+    h, e = groups_of(heads, entries)
     also = {t.word for t in entries} & set(h)
     again = recur(heads, entries, random.Random(3), SHUFFLES)
     main_test = compared(heads, entries, 1)
@@ -271,11 +345,13 @@ def main():
         "te_pairs": pairs(random.Random(5), SHUFFLES),
         "te_power": te_power(h, e, 21),
         "control": seen,
+        "recur_checks": recur_checks(heads, entries),
+        "recur_control": recur_control(again["headings"], 81),
         "checks": {
-            "haghia_triada": compared(ht(heads), ht(entries), 31),
-            "first_sides": compared([t for t in heads if t.first], entries, 41),
-            "one_role": compared([t for t in heads if t.word not in also], entries, 51),
-            "with_te": compared([t for t in heads if t.te], entries, 61),
+            "haghia_triada": compared(ht(heads), ht(entries), 31, 5000),
+            "first_sides": compared([t for t in heads if t.first], entries, 41, 5000),
+            "one_role": compared([t for t in heads if t.word not in also], entries, 51, 5000),
+            "with_te": compared([t for t in heads if t.te], entries, 61, 5000),
         },
         "headings": [f"{'-'.join(w)}: {', '.join(sorted({t.where[1] for t in heads if t.word == w}))}" + ("; with TE" if any(t.te for t in heads if t.word == w) else "") + ("; also an entry" if w in also else "") for w in h],
         "entries_in_te_or_ti": ["-".join(w) for w in e if w[-1] in FROM],
