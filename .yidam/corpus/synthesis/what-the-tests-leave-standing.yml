@@ -1,11 +1,11 @@
 class: synthesis
 label: What the tests leave standing, December 2026
 description: |
-  What the evidence leaves standing of the twenty hypotheses held here, as they were read on 26 December 2026. No new test was made for it.
-  Five of the twenty stand as inferences and fifteen are open. None is settled. [inference]
+  What the evidence leaves standing of the twenty-one hypotheses held here, as they were read on 26 December 2026. No new test was made for it.
+  Six of the twenty-one stand as inferences and fifteen are open. None is settled. [inference]
   In short, what stands says how the script and the accounts work. Nothing yet shows what language Linear A records. [inference]
 
-  Five proposals held up, and not equally well.
+  Six proposals held up, and not equally well.
   [KU-RO marks a sum](../hypothesis/ku-ro-total.yml). Of 17 sums with nothing lost or broken, ten are exact and five more within one unit. Two are far out. Where a
   sum passes ten, 12 of 14 come that near, and 2 of 169 ordinary entries do. [verified] [list-sums.yml](../../computed/list-sums.yml)
   [The Linear B sound values hold as a set](../hypothesis/linear-b-values-carry-over.yml). Eleven of 340 words are spelled as a Linear B word is, where chance gives 1.3 or 2.4 depending on
@@ -14,7 +14,9 @@ description: |
   [The lists name people](../hypothesis/listed-words-are-people.yml). Of 16 listed words that recur at Knossos, eleven are people there, which chance matches would give 1 time in 70.
   Three of the five checks made afterwards fall short, and the match needs a loose spelling. [verified] [knossos-words.yml](../../computed/knossos-words.yml), [DAMOS](../../catalog/damos-linear-b-corpus.md)
   [KI-RO marks one part of a whole](../hypothesis/ki-ro-deficit.yml), on the four tablets that can show it, one of which counts only if KI there is short for KI-RO. Whether that part was owed, withheld or left over cannot be told. [inference] [Younger, HT texts](../../catalog/younger-ht-texts.md)
-  [PO-TO-KU-RO sums the totals above it](../hypothesis/po-to-ku-ro-grand-total.yml). This is the weakest of the five. It rests on HT 122, which is out by one. [inference] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  [PO-TO-KU-RO sums the totals above it](../hypothesis/po-to-ku-ro-grand-total.yml). This is the weakest of the six. It rests on HT 122, which is out by one. [inference] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  [J, E and F as a half, a quarter and an eighth](../hypothesis/fraction-signs-halve.yml). One sum, HT 104, is exact only if J is a half. On a plaster graffito 1, 1 J, 2 E and
+  3 E F grow by one ratio with these values and with no other simple ones. The larger sign is written first. E and F rest on the graffito and that order. [inference] [fraction-values.yml](../../computed/fraction-values.yml)
   One more pattern held. The five words of the libation formula keep one order on all five texts that have two or more of them whole, which chance gives
   4 times in 100. It is an order of words, and it does not say what they mean. [verified] [formula-order.yml](../../computed/formula-order.yml)
 
@@ -47,7 +49,7 @@ description: |
   itself is what remains while no language is shown, and the failure of the others is not evidence for it. [inference] [word-beginnings.yml](../../computed/word-beginnings.yml)
 
   Read together, the results show four things that no single one does.
-  First, the results that stand best on their own feet need no sound values: the sums, the part of a whole and the order of the formula. Every argument tested here for a particular language needs the
+  First, the results that stand best on their own feet need no sound values: the sums, the part of a whole, the fractions and the order of the formula. Every argument tested here for a particular language needs the
   values, and they are supported as a set and seldom sign by sign. [inference]
   Second, the values and the people are not two separate finds. KI-DA-RO, PA-I-TO, PA-RA-NE and DA-I-PI-TA are among the matches of both, and both rest on
   Linear B at Knossos. [verified] [shared-words.yml](../../computed/shared-words.yml), [knossos-words.yml](../../computed/knossos-words.yml)
@@ -84,6 +86,10 @@ links:
     outcome: held
     claim_tag: inference
   - target: ../hypothesis/po-to-ku-ro-grand-total.yml
+    relationship: weighs
+    outcome: held
+    claim_tag: inference
+  - target: ../hypothesis/fraction-signs-halve.yml
     relationship: weighs
     outcome: held
     claim_tag: inference
