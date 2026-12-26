@@ -420,3 +420,25 @@ reads  = [
 ]
 writes = [".yidam/computed/all-words.yml"]
 verb   = "compute"
+
+[capability.word-beginnings]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/word-beginnings.py"]
+reads  = [
+  ".yidam/capabilities/word-beginnings.py",
+  ".yidam/capabilities/anatolian.py",
+  ".yidam/capabilities/syllables.py",
+  ".yidam/capabilities/akkadian.py",
+  ".yidam/capabilities/formula_words.py",
+  ".yidam/capabilities/printed_words.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/corpus/inscription/*.yml",
+  ".yidam/catalog/damos-linear-b-corpus.md",
+  ".yidam/catalog/descot21-lycian-concordance.md",
+  ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
+  ".yidam/catalog/tlhdig.md",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/word-beginnings.yml"]
+verb   = "compute"
