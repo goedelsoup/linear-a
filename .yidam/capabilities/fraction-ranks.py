@@ -18,6 +18,12 @@ that they say the row gives a different sequence of values from those suggested 
   chance    how often values drawn at random for B, D, K, H, A and L2 pass the same tests, with J, E and F as usual. The values are the ones
             Corazza and others tried
   prediction  the firm ranks among any six signs, and how often six signs in a random order would keep to them
+Added after the first run, since `firm` had let in pairs seen in one amount:
+  solid     a firm rank with sure amounts on two tablets or more, and what follows from two of those. The random draw, the faults of the
+            sets and the prediction are given for these too
+  either    the row on the handle may run up or down. So the prediction for solid ranks lets a row pass in either direction
+  order_of_each_set  the order from large to small that each set of values gives, to hold against the row
+Asking of J and E that they are not doubled turned out to test nothing for the sets with the usual values, as J is twice E and two J are a whole.
 Run with `yidam run fraction-ranks`. The seed is fixed.
 """
 import collections
@@ -59,11 +65,18 @@ def ranks(written):
             every[a, b] += 1
             sure[a, b] += clear and not name.startswith("PH")
     firm = {(a, b) for a, b in every if sure[a, b] and every[a, b] >= 10 * every[b, a]}
-    grown = True
-    while grown:
-        more = {(a, d) for a, b in firm for c, d in firm if b == c} - firm
-        firm, grown = firm | more, bool(more)
-    return firm, {(a, b) for a, b in every if every[a, b] > every[b, a] and (a, b) not in firm}, every, sure
+    solid = follow({p for p in firm if len({n for n, signs, clear in written if clear and not n.startswith("PH") and p in itertools.combinations(signs, 2)}) > 1})
+    firm = follow(firm)
+    return firm, {(a, b) for a, b in every if every[a, b] > every[b, a] and (a, b) not in firm}, every, sure, solid
+
+
+def follow(pairs):
+    """The pairs, and every pair that follows from two of them."""
+    while True:
+        more = {(a, d) for a, b in pairs for c, d in pairs if b == c} - pairs
+        if not more:
+            return pairs
+        pairs = pairs | more
 
 
 def faults(values, firm, amounts, twice, never):
@@ -90,11 +103,12 @@ def main():
     written = [(n, s, sure and n != "KH 86") for n, s, sure in fv.written_order()]
     count = collections.Counter(x for _, signs, _ in written for x in set(signs))
     report = {"amounts": {s: count[s] for s in NINE + RARE}}
-    firm, weak, every, sure = ranks(written)
+    firm, weak, every, sure, solid = ranks(written)
     show = lambda pairs: [f"{a} above {b}: {every[a, b]} to {every[b, a]}, {sure[a, b]} sure" if every[a, b] else f"{a} above {b}: follows" for a, b in sorted(pairs, key=lambda p: ((NINE + RARE + ('L',)).index(p[0]), (NINE + RARE + ('L',)).index(p[1])))]
     report["firm_ranks"], report["weak_ranks"] = show(firm), show(weak)
+    report["solid_ranks"] = show(solid)
     unsettled = [(a, b) for a, b in itertools.combinations(NINE, 2) if (a, b) not in firm and (b, a) not in firm]
-    report["pairs_of_the_nine"] = {"all": 36, "firm": 36 - len(unsettled)}
+    report["pairs_of_the_nine"] = {"all": 36, "firm": 36 - len(unsettled), "solid": len(solid)}
     report["pairs_the_texts_leave_open"] = ", ".join(f"{a} {b}" for a, b in unsettled)
 
     away = [(signs, clear) for name, signs, clear in written if not name.startswith("PH")]
@@ -112,7 +126,9 @@ def main():
     report["sets"] = {}
     for name, values in SETS.items():
         f = faults(values, firm, amounts, twice, others)
-        report["sets"][name] = {"signs_valued": len(values), "faults": sum(map(len, f.values())), **{k: "; ".join(v) for k, v in f.items() if v}}
+        report["sets"][name] = {"signs_valued": len(values), "faults": sum(map(len, f.values())), **{k: "; ".join(v) for k, v in f.items() if v},
+                                 "solid_ranks_broken": len(faults(values, solid, [], [], [])["ranks_broken"])}
+    report["order_of_each_set"] = {name: " ".join(sorted(values, key=lambda s: -values[s])) for name, values in SETS.items()}
 
     dice, tries, passed = random.Random(20261226), 100000, collections.Counter()
     hard = ("ranks_broken", "amounts_of_one_or_more", "doubled_though_the_double_has_a_sign")
@@ -120,6 +136,7 @@ def main():
     fit = collections.defaultdict(collections.Counter)
     for _ in range(tries):
         values = {**USUAL, **dict(zip(("B", "D", "K", "H", "A", "L2"), dice.sample(DRAWN, 6)))}
+        passed["solid_ranks"] += all(values[a] > values[b] for a, b in solid if a in values and b in values)
         if not all(values[a] > values[b] for a, b in firm if a in values and b in values):
             continue
         passed["ranks"] += 1
@@ -130,7 +147,7 @@ def main():
                 passed["and_the_undoubled"] += 1
                 for s in ("B", "D", "K", "H", "A", "L2"):
                     fit[s][values[s]] += 1
-    report["chance"] = {"tries": tries, **{k: passed[k] for k in ("ranks", "and_amounts_and_doubles", "and_the_undoubled")}}
+    report["chance"] = {"tries": tries, **{k: passed[k] for k in ("solid_ranks", "ranks", "and_amounts_and_doubles", "and_the_undoubled")}}
     report["values_left_by_all_tests"] = {s: f"{len(c)} of {len(DRAWN)}, most often {', '.join(f'{v} ({n})' for v, n in c.most_common(4))}" for s, c in fit.items()}
 
     pool = NINE + RARE
@@ -140,6 +157,9 @@ def main():
     nine = [p for six, p in pass_rate.items() if set(six) <= set(NINE)]
     report["prediction"] = {"rows_of_six_from_the_nine": len(nine), "a_random_order_passes_at_most": round(max(nine), 4), "at_middle": round(statistics.median(nine), 4), "at_least": round(min(nine), 4),
                             "rows_with_rare_signs_too": len(pass_rate), "at_middle_with_them": round(statistics.median(pass_rate.values()), 4)}
+    either = {six: (2 if any(a in six and b in six for a, b in solid) else 1) * orders(frozenset(six), solid) / 720 for six in itertools.combinations(NINE, 6)}
+    report["prediction"]["solid_ranks_in_either_direction"] = {"best_row": " ".join(min(either, key=either.get)), "a_random_order_passes": round(min(either.values()), 4), "at_middle": round(statistics.median(either.values()), 4),
+                                                              "rows_under_1_in_20": sum(p < 0.05 for p in either.values()), "rows_that_test_nothing": sum(p == 1 for p in either.values())}
     wl.write(".yidam/computed/fraction-ranks.yml", ["Written by .yidam/capabilities/fraction-ranks.py, which states the rules. Do not edit."], report)
 
 
