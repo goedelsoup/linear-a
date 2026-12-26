@@ -1,7 +1,7 @@
 class: sign
 label: A 708
 description: |
-  The fraction sign transcribed K. It is in 32 amounts of Younger's tables. It stands before L2 in all five amounts that have both. [verified] [fraction-ranks.yml](../../computed/fraction-ranks.yml)
+  The fraction sign transcribed K. It is in 32 amounts of Younger's tables. It stands before L2 in all five amounts that have both. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md), [other texts](../../catalog/younger-other-texts.md) [fraction-ranks.yml](../../computed/fraction-ranks.yml)
   What it is worth is [open]. The proposals and a test of them are in [a hypothesis of its own](../hypothesis/other-fraction-values.yml).
   It stands for a number and spells no sound, so it reads the same whatever the language. [inference]
 properties:

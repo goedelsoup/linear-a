@@ -59,9 +59,9 @@ links:
     claim_tag: open
   - target: fraction-signs-halve.yml
     relationship: depends-on
-    claim_tag: inference
+    claim_tag: open
   - target: ../inscription/kh-7.yml
     relationship: rests-on
-    claim_tag: inference
+    claim_tag: open
   - target: ../hypothesis.ont.yml
     relationship: instance-of
