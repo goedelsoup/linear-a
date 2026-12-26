@@ -89,7 +89,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ht-94.yml](inscription/ht-94.yml) | inscription | HT 94 | 5 | 5v / 2i / 0o | 4v / 0i / 0o | 40 |
 | [ht-95-113bis.yml](inscription/ht-95-113bis.yml) | inscription | HT 95+113bis | 5 | 3v / 0i / 0o | 4v / 0i / 0o | 34 |
 | [ht-97.yml](inscription/ht-97.yml) | inscription | HT 97 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
-| [ht-zd-157-156.yml](inscription/ht-zd-157-156.yml) | inscription | HT Zd 157+156 | 6 | 6v / 2i / 0o | 5v / 0i / 0o | 41 |
+| [ht-zd-157-156.yml](inscription/ht-zd-157-156.yml) | inscription | HT Zd 157+156 | 6 | 6v / 1i / 0o | 5v / 0i / 0o | 39 |
 | [io-za-12.yml](inscription/io-za-12.yml) | inscription | IO Za 12 | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 28 |
 | [io-za-14.yml](inscription/io-za-14.yml) | inscription | IO Za 14 | 4 | 3v / 1i / 0o | 2v / 1i / 0o | 25 |
 | [io-za-15.yml](inscription/io-za-15.yml) | inscription | IO Za 15 | 5 | 2v / 0i / 0o | 3v / 1i / 0o | 29 |
