@@ -26,19 +26,19 @@ whole_lists:
   luwian: {words: 1001, start: 62, end: 145, share_at_start: 0.3}
 checks:
   tablets_only:
-    words: 429
+    words: 430
     start: 3
     end: 6
     share_at_start: 0.333
-    linear_b_as_large: 0.341
-    hattic_as_small: 0.35
+    linear_b_as_large: 0.337
+    hattic_as_small: 0.349
     more_than_linear_b: false
     less_than_hattic: false
     passes_from: 0.556
-    linear_b: {low_5: 0.0, middle: 0.222, high_5: 0.5, seen: 0.038, short_of_changes: 0.0}
+    linear_b: {low_5: 0.0, middle: 0.222, high_5: 0.5, seen: 0.037, short_of_changes: 0.0}
     hattic: {low_5: 0.2, middle: 0.444, high_5: 0.667, seen: 0.22, short_of_changes: 0.0}
   agreed_signs:
-    words: 453
+    words: 454
     start: 6
     end: 6
     share_at_start: 0.5
@@ -48,7 +48,7 @@ checks:
     less_than_hattic: false
     passes_from: 0.5
     linear_b: {low_5: 0.077, middle: 0.25, high_5: 0.429, seen: 0.022, short_of_changes: 0.0}
-    hattic: {low_5: 0.231, middle: 0.429, high_5: 0.647, seen: 0.369, short_of_changes: 0.0}
+    hattic: {low_5: 0.231, middle: 0.429, high_5: 0.647, seen: 0.368, short_of_changes: 0.0}
   no_formula:
     words: 522
     start: 5
@@ -62,7 +62,7 @@ checks:
     linear_b: {low_5: 0.077, middle: 0.25, high_5: 0.455, seen: 0.015, short_of_changes: 0.0}
     hattic: {low_5: 0.231, middle: 0.429, high_5: 0.636, seen: 0.208, short_of_changes: 0.0}
   undoubted:
-    words: 369
+    words: 370
     start: 5
     end: 3
     share_at_start: 0.625
@@ -87,16 +87,16 @@ checks:
     hattic: {low_5: 0.263, middle: 0.44, high_5: 0.609, seen: 0.302, short_of_changes: 0.0}
   one_out: {start_left_out: 0.0855, end_left_out: 0.024}
 same_words:
-  all: {start: 6, start_in_linear_b: 1.91, start_by_chance: 0.45, samples_with_as_many_at_start: 0.0085, end: 7, end_in_linear_b: 6.27, end_by_chance: 0.76, samples_with_as_many_at_end: 0.4295}
-  tablets_only: {start: 3, start_in_linear_b: 1.13, start_by_chance: 0.3, samples_with_as_many_at_start: 0.0955, end: 6, end_in_linear_b: 3.26, end_by_chance: 0.46, samples_with_as_many_at_end: 0.114}
-  undoubted: {start: 5, start_in_linear_b: 1.01, start_by_chance: 0.38, samples_with_as_many_at_start: 0.003, end: 3, end_in_linear_b: 3.0, end_by_chance: 0.62, samples_with_as_many_at_end: 0.575}
+  all: {start: 6, start_in_linear_b: 1.91, start_by_chance: 0.44, samples_with_as_many_at_start: 0.0085, end: 7, end_in_linear_b: 6.27, end_by_chance: 0.7, samples_with_as_many_at_end: 0.4295}
+  tablets_only: {start: 3, start_in_linear_b: 1.13, start_by_chance: 0.28, samples_with_as_many_at_start: 0.096, end: 6, end_in_linear_b: 3.27, end_by_chance: 0.45, samples_with_as_many_at_end: 0.1145}
+  undoubted: {start: 5, start_in_linear_b: 1.01, start_by_chance: 0.37, samples_with_as_many_at_start: 0.003, end: 3, end_in_linear_b: 3.02, end_by_chance: 0.58, samples_with_as_many_at_end: 0.579}
 beyond_chance:
   start: 54
-  start_by_chance: 31.3
+  start_by_chance: 31.4
   end: 62
-  end_by_chance: 44.7
-  lead: 5.4
-  samples_with_as_large_a_lead: {linear_b: 0.11, linear_b_respelled: 0.195, hattic: 0.065, akkadian: 0.285, hurrian: 0.13, hittite: 0.135, luwian: 0.0}
+  end_by_chance: 44.8
+  lead: 5.3
+  samples_with_as_large_a_lead: {linear_b: 0.11, linear_b_respelled: 0.195, hattic: 0.065, akkadian: 0.29, hurrian: 0.13, hittite: 0.135, luwian: 0.0}
   linear_b: {low_5: -16.5, middle: -3.9, high_5: 9.8}
   linear_b_respelled: {low_5: -18.7, middle: -3.1, high_5: 11.0}
   hattic: {low_5: -18.1, middle: -6.0, high_5: 6.5}
@@ -105,8 +105,8 @@ beyond_chance:
   hittite: {low_5: -19.6, middle: -5.5, high_5: 10.3}
   luwian: {low_5: -42.3, middle: -31.2, high_5: -22.2}
 variety:
-  linear_a: 0.341
-  samples_with_as_large_a_gap: {linear_b: 0.0, linear_b_respelled: 0.0, hattic: 1.0, akkadian: 0.135, hurrian: 0.0, hittite: 0.0, luwian: 0.0}
+  linear_a: 0.327
+  samples_with_as_large_a_gap: {linear_b: 0.0, linear_b_respelled: 0.0, hattic: 1.0, akkadian: 0.16, hurrian: 0.0, hittite: 0.0, luwian: 0.0}
   linear_b: {low_5: -0.561, middle: -0.401, high_5: -0.247}
   linear_b_respelled: {low_5: -0.068, middle: 0.046, high_5: 0.141}
   hattic: {low_5: 0.504, middle: 0.59, high_5: 0.683}

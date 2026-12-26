@@ -1,5 +1,5 @@
 # Written by .yidam/capabilities/vessel-names.py, which states the rules. Do not edit.
-linear_a_words: 465
+linear_a_words: 466
 akkadian_nouns: 4334
 vessel_words:
   words: 145
@@ -12,9 +12,9 @@ vessel_words:
       - "KA-RO-PA3: karpatu"
       - "SU-PA3-RA: none"
       - "PA-TA-QE: none"
-    odds_for_a_made_up_word: {signs_2: 0.464, signs_3: 0.171}
+    odds_for_a_made_up_word: {signs_2: 0.463, signs_3: 0.17}
     odds_for_another_real_word: {signs_2: 0.439, signs_3: 0.182}
-    made_up_words: {expected: 1.44, p: 0.133}
+    made_up_words: {expected: 1.44, p: 0.132}
     other_words: {expected: 1.42, p: 0.132}
     other_akkadian: {observed: 3, chance_mean: 3.17, chance_most: 5, p: 0.7721, shuffles: 2000}
   first_vowel:
@@ -25,9 +25,9 @@ vessel_words:
       - "KA-RO-PA3: karpatu"
       - "SU-PA3-RA: none"
       - "PA-TA-QE: none"
-    odds_for_a_made_up_word: {signs_2: 0.161, signs_3: 0.072}
+    odds_for_a_made_up_word: {signs_2: 0.161, signs_3: 0.071}
     odds_for_another_real_word: {signs_2: 0.22, signs_3: 0.106}
-    made_up_words: {expected: 0.54, p: 0.437}
+    made_up_words: {expected: 0.54, p: 0.436}
     other_words: {expected: 0.76, p: 0.565}
     other_akkadian: {observed: 1, chance_mean: 1.55, chance_most: 5, p: 0.8621, shuffles: 2000}
 wide:
@@ -41,9 +41,9 @@ wide:
       - "KA-RO-PA3: karpatu"
       - "SU-PA3-RA: none"
       - "PA-TA-QE: none"
-    odds_for_a_made_up_word: {signs_2: 0.486, signs_3: 0.186}
+    odds_for_a_made_up_word: {signs_2: 0.485, signs_3: 0.185}
     odds_for_another_real_word: {signs_2: 0.472, signs_3: 0.187}
-    made_up_words: {expected: 1.53, p: 0.155}
+    made_up_words: {expected: 1.52, p: 0.154}
     other_words: {expected: 1.5, p: 0.15}
     other_akkadian: {observed: 3, chance_mean: 3.36, chance_most: 5, p: 0.8441, shuffles: 2000}
   first_vowel:
@@ -56,7 +56,7 @@ wide:
       - "PA-TA-QE: none"
     odds_for_a_made_up_word: {signs_2: 0.192, signs_3: 0.081}
     odds_for_another_real_word: {signs_2: 0.244, signs_3: 0.111}
-    made_up_words: {expected: 0.63, p: 0.494}
+    made_up_words: {expected: 0.63, p: 0.493}
     other_words: {expected: 0.82, p: 0.598}
     other_akkadian: {observed: 1, chance_mean: 1.74, chance_most: 5, p: 0.8996, shuffles: 2000}
 with_theirs:
@@ -70,7 +70,7 @@ with_theirs:
       - "KA-RO-PA3: karpatu"
       - "SU-PA3-RA: saplu"
       - "PA-TA-QE: none"
-    odds_for_a_made_up_word: {signs_2: 0.464, signs_3: 0.172}
+    odds_for_a_made_up_word: {signs_2: 0.463, signs_3: 0.171}
     odds_for_another_real_word: {signs_2: 0.439, signs_3: 0.182}
     made_up_words: {expected: 1.44, p: 0.019}
     other_words: {expected: 1.42, p: 0.02}
@@ -83,18 +83,18 @@ with_theirs:
       - "KA-RO-PA3: karpatu"
       - "SU-PA3-RA: none"
       - "PA-TA-QE: none"
-    odds_for_a_made_up_word: {signs_2: 0.165, signs_3: 0.073}
+    odds_for_a_made_up_word: {signs_2: 0.164, signs_3: 0.072}
     odds_for_another_real_word: {signs_2: 0.228, signs_3: 0.106}
-    made_up_words: {expected: 0.55, p: 0.093}
+    made_up_words: {expected: 0.54, p: 0.093}
     other_words: {expected: 0.77, p: 0.171}
     other_akkadian: {observed: 2, chance_mean: 1.57, chance_most: 5, p: 0.5022, shuffles: 2000}
-if_twice_as_many_vessel_words: {words: 290, expected: 2.24, p_three_or_more: 0.394, p_four_or_more: 0.111}
+if_twice_as_many_vessel_words: {words: 290, expected: 2.23, p_three_or_more: 0.392, p_four_or_more: 0.11}
 sumerian:
   words: 134
   words_that_can_be_written: 94
   consonants:
     names_matching: 1
-    expected_of_made_up_words: 1.06
+    expected_of_made_up_words: 1.05
     matches:
       - "QA-PA3: none"
       - "SU-PU: sab"

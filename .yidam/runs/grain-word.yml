@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/grain-word.py
-input_state: d33d3f5fc4162cabe0aee63539ca764a814f9e288ba4d6be532861e9d60b84e2
+input_state: 844d9adff31f8d53ea8057cc95c000dde78ddc0d1c97875d381363edd6b8db03
 input:
-  commit: 1e7201e9b9a08659d6997965c86b41b86fe883c3
+  commit: 109aad46d26d93063f95515c49adf865cdab0ceb
   manifest_sha256: b5943be14edb8618dacdb450f09122ad873984c34164a5a929ac4718acaf2c2a
   config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
   reads:
@@ -140,7 +140,7 @@ input:
   - path: .yidam/corpus/inscription/ht-97.yml
     sha256: 491c19d816ce84acc0e35003d7854b3793ff0bc83725015d5944d3af02eacf33
   - path: .yidam/corpus/inscription/ht-zd-157-156.yml
-    sha256: dc396b20b74c2d473331d98918f6f9cc54c273d8a722afe4833ced1dad27ebbd
+    sha256: 78619529d9e4519d0e8839cfddc1935927f8e06818cb01b9e6925bc10da599f9
   - path: .yidam/corpus/inscription/io-za-12.yml
     sha256: 207b784bea9bf0ad8f535e098e301d75839f0214f84d153742e41b05cce814d6
   - path: .yidam/corpus/inscription/io-za-14.yml
@@ -237,9 +237,9 @@ input:
     sha256: d79781f6fbd754b1038bfeae80a31f1da78c560c30b67db73a00d9fa4316cf95
   - path: .yidam/corpus/inscription/za-zb-3.yml
     sha256: 87489b300389add20951900e536bd08a3b8d8f6910d1e49092ddbc1c7843bd9e
-  resolved_graph_sha256: 039e75bfcc9b47cf5f6d0ddd7501123aa030256e782bb7bf8ee9521167655e76
+  resolved_graph_sha256: 693c6921f469173dbe4798acc6a51dec7a222ce3e3c09c5acac6e7b7591a5e57
 writes:
 - .yidam/computed/grain-word.yml
 outputs:
 - path: .yidam/computed/grain-word.yml
-  sha256: aea1ae0cb2a4d2ed67ba45ae469badfb5f6bcf08f5d6b74732d5110fb989ff7d
+  sha256: 71ceb30abb876e54643850546286ca186ac625cf1ed8ff069f0898cc52cd38fd

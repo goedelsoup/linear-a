@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/plural.py
-input_state: f8189c058b5fd747ac56db8a08f3d78febacbe31d03f9c848b93e3e5322b710a
+input_state: cce247a36c3f13f70532c350b7376d65af27db9a98a52f2f9a9105135f7981f6
 input:
-  commit: 1e7201e9b9a08659d6997965c86b41b86fe883c3
+  commit: 109aad46d26d93063f95515c49adf865cdab0ceb
   manifest_sha256: b5943be14edb8618dacdb450f09122ad873984c34164a5a929ac4718acaf2c2a
   config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
   reads:
@@ -134,7 +134,7 @@ input:
   - path: .yidam/corpus/inscription/ht-97.yml
     sha256: 491c19d816ce84acc0e35003d7854b3793ff0bc83725015d5944d3af02eacf33
   - path: .yidam/corpus/inscription/ht-zd-157-156.yml
-    sha256: dc396b20b74c2d473331d98918f6f9cc54c273d8a722afe4833ced1dad27ebbd
+    sha256: 78619529d9e4519d0e8839cfddc1935927f8e06818cb01b9e6925bc10da599f9
   - path: .yidam/corpus/inscription/io-za-12.yml
     sha256: 207b784bea9bf0ad8f535e098e301d75839f0214f84d153742e41b05cce814d6
   - path: .yidam/corpus/inscription/io-za-14.yml
@@ -231,9 +231,9 @@ input:
     sha256: d79781f6fbd754b1038bfeae80a31f1da78c560c30b67db73a00d9fa4316cf95
   - path: .yidam/corpus/inscription/za-zb-3.yml
     sha256: 87489b300389add20951900e536bd08a3b8d8f6910d1e49092ddbc1c7843bd9e
-  resolved_graph_sha256: 039e75bfcc9b47cf5f6d0ddd7501123aa030256e782bb7bf8ee9521167655e76
+  resolved_graph_sha256: 693c6921f469173dbe4798acc6a51dec7a222ce3e3c09c5acac6e7b7591a5e57
 writes:
 - .yidam/computed/plural.yml
 outputs:
 - path: .yidam/computed/plural.yml
-  sha256: 73b1db12865d377cce18d718755dbed66c8fa2f2c852b34e47ee12ed76d4baff
+  sha256: 73255c3be144961c2bf6f87c9b8272bea5d742383fbd8f52849072b6bc2e04b6

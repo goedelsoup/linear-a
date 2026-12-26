@@ -17,9 +17,6 @@ missing_from_sign_inventory:
   - "U"
   - "WA"
 unused_inventory_signs:
-  - "E"
-  - "F"
-  - "J"
   - "VINa"
 by_sign:
   "*301": {initial: 0, medial: 1, final: 0, total: 1, in_inventory: false}

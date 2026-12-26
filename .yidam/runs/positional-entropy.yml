@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/positional-entropy.py
-input_state: 0a77b7a9ad6829ffe9abcdbe59e7153c9c21525980ccf9c8df0d00a32fa83968
+input_state: 7711be61aba189746e1c142dda03ccb67619939d6dfecbeefd85fd41aa998e13
 input:
-  commit: 1e7201e9b9a08659d6997965c86b41b86fe883c3
+  commit: 109aad46d26d93063f95515c49adf865cdab0ceb
   manifest_sha256: b5943be14edb8618dacdb450f09122ad873984c34164a5a929ac4718acaf2c2a
   config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
   reads:
@@ -23,7 +23,7 @@ input:
   - path: .yidam/capabilities/positional-entropy.py
     sha256: 50d8186b5d4f0b8ee5a10199c79455985d8801d74fe776700a3c68e770ea5e57
   - path: .yidam/capabilities/sign_sequences.py
-    sha256: a30a85b7972d29d103aa65d9494459bc444a01059f9bf50f2c3e627b0281c6db
+    sha256: 354781330fffb896d7c9d75d3cebdd801de3de28f15c0489bb3e8ebe092180bb
   - path: .yidam/capabilities/word_lists.py
     sha256: ed1551699a645477ae1d96d6c3bcb4a91a038d3391d392405ddd6dfe84a449a8
   - path: .yidam/corpus/sign-sequence/a-di-ki-te-te.yml
@@ -175,4 +175,4 @@ writes:
 - .yidam/computed/positional-entropy.yml
 outputs:
 - path: .yidam/computed/positional-entropy.yml
-  sha256: 86fadc39e4fa45ab0f56ac1cc058a9d350de155d13f321f505244d4a98a7e977
+  sha256: c9a4ba45dfa7f98fbc7ece0c0d13375e2ec45893738f436cb8cfad0a96326255

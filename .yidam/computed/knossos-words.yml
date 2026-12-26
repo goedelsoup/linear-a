@@ -97,17 +97,17 @@ exact:
     - "DA-I-PI-TA: da-i-pi-ta, unplaced"
     - "KI-DA-RO: ki-da-ro, unplaced"
 others:
-  entries: 184
+  entries: 185
   matches:
-    all: {observed: 7, chance_mean: 4.52, chance_most: 13, p: 0.1592, shuffles: 5000}
-    places: {knossos_words: 30, observed: 3, chance_mean: 0.11, chance_most: 3, p: 0.0006, shuffles: 5000}
-    people: {knossos_words: 333, observed: 1, chance_mean: 1.3, chance_most: 7, p: 0.7335, shuffles: 5000}
-    vocabulary: {knossos_words: 145, observed: 0, chance_mean: 0.56, chance_most: 4, p: 1.0, shuffles: 5000}
-    unplaced: {knossos_words: 749, observed: 3, chance_mean: 2.54, chance_most: 9, p: 0.4723, shuffles: 5000}
+    all: {observed: 7, chance_mean: 4.49, chance_most: 13, p: 0.1528, shuffles: 5000}
+    places: {knossos_words: 30, observed: 3, chance_mean: 0.12, chance_most: 2, p: 0.0002, shuffles: 5000}
+    people: {knossos_words: 333, observed: 1, chance_mean: 1.29, chance_most: 6, p: 0.7409, shuffles: 5000}
+    vocabulary: {knossos_words: 145, observed: 0, chance_mean: 0.57, chance_most: 4, p: 1.0, shuffles: 5000}
+    unplaced: {knossos_words: 749, observed: 3, chance_mean: 2.51, chance_most: 10, p: 0.4629, shuffles: 5000}
   kinds:
-    people: {matches: 7, of_the_kind: 1, share: 0.143, share_among_chance_matches: 0.288, p_chance_matches: 0.9047, share_among_words_of_the_lengths: 0.292, p_words_of_the_lengths: 0.912, shown: false}
-    places: {matches: 7, of_the_kind: 3, share: 0.429, share_among_chance_matches: 0.025, p_chance_matches: 0.0006, share_among_words_of_the_lengths: 0.029, p_words_of_the_lengths: 0.0007, shown: true}
-  power: {people_needed_to_pass: 5, matches_beyond_chance: 2, all_of_them_people: 0.151, half_of_them_people: 0.047, three_in_four_people: 0.101}
+    people: {matches: 7, of_the_kind: 1, share: 0.143, share_among_chance_matches: 0.287, p_chance_matches: 0.9051, share_among_words_of_the_lengths: 0.292, p_words_of_the_lengths: 0.9125, shown: false}
+    places: {matches: 7, of_the_kind: 3, share: 0.429, share_among_chance_matches: 0.026, p_chance_matches: 0.0007, share_among_words_of_the_lengths: 0.029, p_words_of_the_lengths: 0.0006, shown: true}
+  power: {people_needed_to_pass: 5, matches_beyond_chance: 3, all_of_them_people: 0.322, half_of_them_people: 0.08, three_in_four_people: 0.176}
   the_matches:
     - "SE-TO-I-JA: se-to-i-ja, places"
     - "SU-KI-RI-TA: su-ki-ri-ta, places"
@@ -117,17 +117,17 @@ others:
     - "KI-RI-TA2: ki-ri-ta, unplaced"
     - "QE-TU-NE: ki-to-ne, unplaced"
 others_last_vowel:
-  entries: 184
+  entries: 185
   matches:
-    all: {observed: 16, chance_mean: 14.7, chance_most: 26, p: 0.3849, shuffles: 5000}
-    places: {knossos_words: 30, observed: 3, chance_mean: 0.6, chance_most: 5, p: 0.021, shuffles: 5000}
-    people: {knossos_words: 328, observed: 5, chance_mean: 6.1, chance_most: 14, p: 0.7526, shuffles: 5000}
-    vocabulary: {knossos_words: 132, observed: 0, chance_mean: 1.51, chance_most: 6, p: 1.0, shuffles: 5000}
-    unplaced: {knossos_words: 682, observed: 8, chance_mean: 6.48, chance_most: 15, p: 0.3161, shuffles: 5000}
+    all: {observed: 16, chance_mean: 14.61, chance_most: 26, p: 0.3919, shuffles: 5000}
+    places: {knossos_words: 30, observed: 3, chance_mean: 0.59, chance_most: 4, p: 0.0166, shuffles: 5000}
+    people: {knossos_words: 328, observed: 5, chance_mean: 6.04, chance_most: 15, p: 0.7427, shuffles: 5000}
+    vocabulary: {knossos_words: 132, observed: 0, chance_mean: 1.48, chance_most: 8, p: 1.0, shuffles: 5000}
+    unplaced: {knossos_words: 682, observed: 8, chance_mean: 6.51, chance_most: 16, p: 0.3251, shuffles: 5000}
   kinds:
-    people: {matches: 16, of_the_kind: 5, share: 0.312, share_among_chance_matches: 0.415, p_chance_matches: 0.8592, share_among_words_of_the_lengths: 0.323, p_words_of_the_lengths: 0.6287, shown: false}
-    places: {matches: 16, of_the_kind: 3, share: 0.188, share_among_chance_matches: 0.041, p_chance_matches: 0.0247, share_among_words_of_the_lengths: 0.034, p_words_of_the_lengths: 0.0173, shown: true}
-  power: {people_needed_to_pass: 11, matches_beyond_chance: 1, all_of_them_people: 0.046, half_of_them_people: 0.026, three_in_four_people: 0.038}
+    people: {matches: 16, of_the_kind: 5, share: 0.312, share_among_chance_matches: 0.413, p_chance_matches: 0.8622, share_among_words_of_the_lengths: 0.322, p_words_of_the_lengths: 0.6261, shown: false}
+    places: {matches: 16, of_the_kind: 3, share: 0.188, share_among_chance_matches: 0.04, p_chance_matches: 0.0243, share_among_words_of_the_lengths: 0.034, p_words_of_the_lengths: 0.0175, shown: true}
+  power: {people_needed_to_pass: 11, matches_beyond_chance: 1, all_of_them_people: 0.039, half_of_them_people: 0.026, three_in_four_people: 0.031}
   the_matches:
     - "SE-TO-I-JA: se-to-i-ja, places"
     - "SU-KI-RI-TA: su-ki-ri-ta, places"
@@ -151,7 +151,7 @@ checks:
   not_seen_before: {entries: 149, matches: 8, people: 5, people_by_chance: 1.47, share_among_chance_matches: 0.343, p_chance_matches: 0.0988, p_words_of_the_lengths: 0.0684, shown: false}
   fullest_tablet_out: {entries: 147, matches: 16, people: 11, people_by_chance: 1.9, share_among_chance_matches: 0.386, p_chance_matches: 0.0137, p_words_of_the_lengths: 0.0015, shown: true}
   fullest_tablet: "HT117, 2 of the entries matching people"
-  listed_or_not: {people_listed: 11, of_entries: 157, people_not_listed: 1, of_others: 184, p_people: 0.00116, p_places_not_listed: 0.3732}
+  listed_or_not: {people_listed: 11, of_entries: 157, people_not_listed: 1, of_others: 185, p_people: 0.00112, p_places_not_listed: 0.37538}
 where_they_stand:
   - "A-KI-RO: ARKH4b"
   - "A-TI-RU: ZA4a"

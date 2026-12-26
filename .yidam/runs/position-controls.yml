@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/position-controls.py
-input_state: cda3868c94e1787039deb09843d4f230bb81329fda28dbd58d1e21772daa48ce
+input_state: a9258da7318c77a43dbec733798e7e408a6ca521a729c08b8a19e18dda050317
 input:
-  commit: 1e7201e9b9a08659d6997965c86b41b86fe883c3
+  commit: 109aad46d26d93063f95515c49adf865cdab0ceb
   manifest_sha256: b5943be14edb8618dacdb450f09122ad873984c34164a5a929ac4718acaf2c2a
   config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
   reads:
@@ -29,7 +29,7 @@ input:
   - path: .yidam/capabilities/printed_words.py
     sha256: 26b0ac748bb30f303d3e2051c35eb974c25c15946621b8a016399467786f4a67
   - path: .yidam/capabilities/sign_sequences.py
-    sha256: a30a85b7972d29d103aa65d9494459bc444a01059f9bf50f2c3e627b0281c6db
+    sha256: 354781330fffb896d7c9d75d3cebdd801de3de28f15c0489bb3e8ebe092180bb
   - path: .yidam/capabilities/word_lists.py
     sha256: ed1551699a645477ae1d96d6c3bcb4a91a038d3391d392405ddd6dfe84a449a8
   - path: .yidam/catalog/pyaegean-linear-a-inscriptions.md
@@ -141,7 +141,7 @@ input:
   - path: .yidam/corpus/inscription/ht-97.yml
     sha256: 491c19d816ce84acc0e35003d7854b3793ff0bc83725015d5944d3af02eacf33
   - path: .yidam/corpus/inscription/ht-zd-157-156.yml
-    sha256: dc396b20b74c2d473331d98918f6f9cc54c273d8a722afe4833ced1dad27ebbd
+    sha256: 78619529d9e4519d0e8839cfddc1935927f8e06818cb01b9e6925bc10da599f9
   - path: .yidam/corpus/inscription/io-za-12.yml
     sha256: 207b784bea9bf0ad8f535e098e301d75839f0214f84d153742e41b05cce814d6
   - path: .yidam/corpus/inscription/io-za-14.yml
@@ -310,9 +310,9 @@ input:
     sha256: 9697ba2dd589131b06591466fc3277f2b0065df5d306d64aa1df612d9dad1659
   - path: .yidam/corpus/sign-sequence/u-na-ka-na-si.yml
     sha256: 36c5cd1f2e421692511bd6450f72913842f0ab2e1ede8ba02a73f7543f94f694
-  resolved_graph_sha256: 7b42df594eae3bd55b33ae620a26fea4d2ab3e34935992f4b618e6dba75ac9b9
+  resolved_graph_sha256: 1d9e6b5a3d353b21ec70be80e54518ccb4ea6874d00e2caac5265988d2ba0488
 writes:
 - .yidam/computed/position-controls.yml
 outputs:
 - path: .yidam/computed/position-controls.yml
-  sha256: 109801084af3b80b2ad61b4207a1cc572e2be3cbb5b102a27774d4563596cb03
+  sha256: a7a1d9d4228d02bd022c5e7c9bb623fe21cd980d308d20c20385f094f5810517
