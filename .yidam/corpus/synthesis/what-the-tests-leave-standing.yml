@@ -1,8 +1,8 @@
 class: synthesis
 label: What the tests leave standing, December 2026
 description: |
-  What the evidence leaves standing of the twenty-two hypotheses held here, as they were read on 26 December 2026. No new test was made for it.
-  Six of the twenty-two stand as inferences and sixteen are open. None is settled. [inference]
+  What the evidence leaves standing of the twenty-four hypotheses held here, as they were read on 26 December 2026. No new test was made for it.
+  Six of the twenty-four stand as inferences and eighteen are open. None is settled. [inference]
   In short, what stands says how the script and the accounts work. Nothing yet shows what language Linear A records. [inference]
 
   Six proposals held up, and not equally well.
@@ -43,6 +43,10 @@ description: |
   [The other fraction signs](../hypothesis/other-fraction-values.yml). The values of Corazza and others for B, D, K and L2 break none of the ranks the texts show, but neither do values drawn at random 22 times in 100. [verified] [fraction-ranks.yml](../../computed/fraction-ranks.yml)
   One tablet, KH 7, favours their B and L2, and one graffito would speak against their K. [inference]
   The order expected on the Knossos handle was written down before its signs are known. [inference]
+  [Headings as another kind of word](../hypothesis/headings-are-another-kind-of-word.yml). Words that head lists are entries elsewhere 12 times where chance gives 19.6, 1 in 45, which falls short of the mark
+  set. Their signs and length show nothing, and there are too few of them to tell. [verified] [headings.yml](../../computed/headings.yml)
+  [TE and TI as "from"](../hypothesis/te-and-ti-mark-from.yml). Headings do not end so more often than entries. Five words are found with and without the ending, where chance
+  gives 2.0, and four of the five were known before the count. [verified] [headings.yml](../../computed/headings.yml)
   [The second word of the formula as a name](../hypothesis/formula-second-word-is-a-name.yml). None of eight such words is on a tablet, but names would give only 0.6 such matches. [verified] [name-slot.yml](../../computed/name-slot.yml)
   The recurring word of the formula as [a goddess](../hypothesis/libation-word-is-a-divine-name.yml), [the gift](../hypothesis/libation-word-is-the-offering.yml) or [a verb](../hypothesis/libation-word-is-a-verb.yml). Its place is after
   the opening word. That gives a verb no help, and suits the one given to as well as the thing given. [inference] [formula-order.yml](../../computed/formula-order.yml)
@@ -136,6 +140,14 @@ links:
     outcome: undecided
     claim_tag: open
   - target: ../hypothesis/initial-j-is-a-prefix.yml
+    relationship: weighs
+    outcome: undecided
+    claim_tag: open
+  - target: ../hypothesis/headings-are-another-kind-of-word.yml
+    relationship: weighs
+    outcome: undecided
+    claim_tag: open
+  - target: ../hypothesis/te-and-ti-mark-from.yml
     relationship: weighs
     outcome: undecided
     claim_tag: open
