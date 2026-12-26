@@ -1,0 +1,15 @@
+class: sign
+label: A 709 2
+description: |
+  The fraction sign transcribed L2. It is in 29 amounts of Younger's tables. It comes after J, E and K wherever it is beside them. [verified] [fraction-ranks.yml](../../computed/fraction-ranks.yml)
+  It is one of a series, L2, L3, L4 and L6, whose strokes match the numerals 20, 30, 40 and 60. [verified] [Corazza and others 2021](../../catalog/corazza-fraction-values.md)
+  What it is worth is [open]. The proposals and a test of them are in [a hypothesis of its own](../hypothesis/other-fraction-values.yml).
+  It stands for a number and spells no sound, so it reads the same whatever the language. [inference]
+properties:
+  designation: A 709 2
+  series: A
+  kind: fraction
+  conventional_value: L2
+links:
+  - target: ../sign.ont.yml
+    relationship: instance-of

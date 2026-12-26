@@ -25,7 +25,8 @@ Archaeological Science* 125 (2021), article 105214, 14 pages. It appeared online
 ## What was read
 
 The introduction and the start of the methods (pages 1 to 4), with Tables 1 to 3, on 26 December 2026. Table 3 was read
-from an image of the page. The rest was only searched for J, E and F, for doubled signs and for the results. No copy is held in the
+from an image of the page. Later that day the rest of the methods (page 5) and the passages on B, D and K in the results and the discussion were read too. The
+rest was only searched. No copy is held in the
 cache and no artifact is declared.
 
 ## What it establishes
@@ -46,10 +47,17 @@ cache and no artifact is declared.
 - **The sums are poor evidence.** No Linear A text with a total is free of problems of reading or arithmetic (page 2). It cites Montecchi for this.
 - **What it proposes for the rest.** B 1/5, D 1/6, K 1/10, L2 1/20, L3 1/30, L4 1/40 and L6 1/60, with H 1/16 and A 1/24 as tentative.
 
+- **Two more likenesses.** K has the shape of the Linear B sign for a tenth of the largest dry measure, and D D that of the sign for a third of the largest
+  weight of wool (in the discussion).
+- **K on the graffito.** The next step of the series on HT Zd 156 would make K 1/16, if TA-JA is the word for five. It calls that spelling
+  questionable and does not use it (page 3).
+
 ## What it does not establish
 
 That J, E and F have these values. It argues for them from the three texts and then assumes them. It gives no measure of how easily other
 values would fit the same texts.
+
+That the order of the signs bears out its values for the rest. That order is one of its premises too.
 
 ## Defects
 

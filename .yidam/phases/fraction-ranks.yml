@@ -1,0 +1,9 @@
+format_version: 1
+phase: fraction-ranks
+type: Assessment
+input:
+  commit: a6d53465faa7361f34fd2c49cbebbfa9ba5210e7
+  manifest_sha256: b5943be14edb8618dacdb450f09122ad873984c34164a5a929ac4718acaf2c2a
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2

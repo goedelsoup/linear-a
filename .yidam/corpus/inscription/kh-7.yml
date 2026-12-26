@@ -1,0 +1,32 @@
+class: inscription
+label: KH 7
+description: |
+  A clay page tablet from Khania, in an LM IB context, published in GORILA III, pages 28 to 31. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Three times it sets people beside a commodity. Ten people have J, four have B, and eighteen have 1 J E L2, where the line breaks off. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger sees one fixed share for each person in the first two, and so takes B for 1/5. For the third to fit he restores 38 people, though he calls the 18 certain. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  With L2 as 1/20 nothing need be restored, and the eighteen have twice the share of the rest. [inference]
+  [fraction-ranks.yml](../../computed/fraction-ranks.yml)
+properties:
+  siglum: KH 7
+  period: LM IB
+  condition: fragmentary
+  content: "E-NA-SI VIR+*313b 10 *303+D J; I-JA-PA-ME TA-TA QA-TI-KI VIR+*313b 4 *303+D B; SE-*305 KU-[.]-KO-E VIR+*313b [ ]18 *303+D 1 J E L2[ [verified]"
+links:
+  - target: ../site/khania.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign/a-702.yml
+    relationship: bears
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign/a-709-2.yml
+    relationship: bears
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

@@ -1,8 +1,8 @@
 class: synthesis
 label: What the tests leave standing, December 2026
 description: |
-  What the evidence leaves standing of the twenty-one hypotheses held here, as they were read on 26 December 2026. No new test was made for it.
-  Six of the twenty-one stand as inferences and fifteen are open. None is settled. [inference]
+  What the evidence leaves standing of the twenty-two hypotheses held here, as they were read on 26 December 2026. No new test was made for it.
+  Six of the twenty-two stand as inferences and sixteen are open. None is settled. [inference]
   In short, what stands says how the script and the accounts work. Nothing yet shows what language Linear A records. [inference]
 
   Six proposals held up, and not equally well.
@@ -40,6 +40,9 @@ description: |
   [-RE and -RU for Linear B -ro](../hypothesis/re-and-ru-answer-to-linear-b-ro.yml). Eight words fit where chance gives 2.3, but the endings were picked because they fit, and allowing for that
   it is 1 in 50. No fresh words were found to try it on. [inference] [re-ru-endings.yml](../../computed/re-ru-endings.yml)
   [J- and I- as a prefix](../hypothesis/initial-j-is-a-prefix.yml). Each has one exact pair of long words, which chance gives about 1 time in 5 and 1 in 4. [verified] [j-prefix.yml](../../computed/j-prefix.yml), [i-prefix.yml](../../computed/i-prefix.yml)
+  [The other fraction signs](../hypothesis/other-fraction-values.yml). The values of Corazza and others for B, D, K and L2 break none of the ranks the texts show, but neither do values drawn at random 22 times in 100. [verified] [fraction-ranks.yml](../../computed/fraction-ranks.yml)
+  One tablet, KH 7, favours their B and L2, and one graffito would speak against their K. [inference]
+  The order expected on the Knossos handle was written down before its signs are known. [inference]
   [The second word of the formula as a name](../hypothesis/formula-second-word-is-a-name.yml). None of eight such words is on a tablet, but names would give only 0.6 such matches. [verified] [name-slot.yml](../../computed/name-slot.yml)
   The recurring word of the formula as [a goddess](../hypothesis/libation-word-is-a-divine-name.yml), [the gift](../hypothesis/libation-word-is-the-offering.yml) or [a verb](../hypothesis/libation-word-is-a-verb.yml). Its place is after
   the opening word. That gives a verb no help, and suits the one given to as well as the thing given. [inference] [formula-order.yml](../../computed/formula-order.yml)
@@ -96,6 +99,10 @@ links:
     relationship: weighs
     outcome: held
     claim_tag: inference
+  - target: ../hypothesis/other-fraction-values.yml
+    relationship: weighs
+    outcome: undecided
+    claim_tag: open
   - target: ../hypothesis/affiliation-anatolian.yml
     relationship: weighs
     outcome: support-failed

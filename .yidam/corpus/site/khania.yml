@@ -1,0 +1,10 @@
+class: site
+label: Khania
+description: |
+  Younger lists the texts with the prefix KH under Khania. He takes all the documents there to come from contexts of period LM IB, most of them from the
+  Katre archive. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  site_code: KH
+links:
+  - target: ../site.ont.yml
+    relationship: instance-of

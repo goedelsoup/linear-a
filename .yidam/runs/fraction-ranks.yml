@@ -1,0 +1,37 @@
+format_version: 3
+step: fraction-ranks
+kind: calculator
+verb: compute
+run:
+- python3
+- .yidam/capabilities/fraction-ranks.py
+input_state: d442cb3c2c49d22b4880b03a288b9acaabe1f6a2da103e6e6b884365d52a5a2e
+input:
+  commit: 0ad400af6b425561500d16a37e9c4dcab98e2d06
+  manifest_sha256: b5ce47bbae776433e848b287e288168a03b4edf0fb913558dc89f9b679c022ed
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  reads:
+  - .yidam/capabilities/fraction-ranks.py
+  - .yidam/capabilities/fraction-values.py
+  - .yidam/capabilities/list-sums.py
+  - .yidam/capabilities/word_lists.py
+  - .yidam/catalog/younger-ht-texts.md
+  - .yidam/catalog/younger-other-texts.md
+  files:
+  - path: .yidam/capabilities/fraction-ranks.py
+    sha256: 72bd5861d3619e3f4e08e097eb64ccf955b343eac0cba2da2ecda98cd396d424
+  - path: .yidam/capabilities/fraction-values.py
+    sha256: 741c91336d3f7b5fffaa7720fcbb180985f978d40b76b00110110f45687c8a76
+  - path: .yidam/capabilities/list-sums.py
+    sha256: 56214a3ea78ca1322801508dc9bc40804b85cdf4eef59dd44d57102201f1b26e
+  - path: .yidam/capabilities/word_lists.py
+    sha256: ed1551699a645477ae1d96d6c3bcb4a91a038d3391d392405ddd6dfe84a449a8
+  - path: .yidam/catalog/younger-ht-texts.md
+    sha256: d85d760bf780a9bcd74f490d01592e45e50b564c47b6f7708b29739e6c123a2b
+  - path: .yidam/catalog/younger-other-texts.md
+    sha256: 7ee48d04a1be530970bb38000d268e67bec0187b03e0beffe25cd1eb5deb0f2b
+writes:
+- .yidam/computed/fraction-ranks.yml
+outputs:
+- path: .yidam/computed/fraction-ranks.yml
+  sha256: e10233677dbbe2b9c38cdd347aaf9ec6d11f9588ae2ce584e21c5d5a391a89a8

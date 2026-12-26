@@ -457,3 +457,18 @@ reads  = [
 ]
 writes = [".yidam/computed/fraction-values.yml"]
 verb   = "compute"
+
+# How the other fraction signs rank, which proposed values fit, and what the unpublished row on KN Zg 58 should look like.
+[capability.fraction-ranks]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/fraction-ranks.py"]
+reads  = [
+  ".yidam/capabilities/fraction-ranks.py",
+  ".yidam/capabilities/fraction-values.py",
+  ".yidam/capabilities/list-sums.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/fraction-ranks.yml"]
+verb   = "compute"

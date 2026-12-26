@@ -1,0 +1,15 @@
+class: sign
+label: A 703
+description: |
+  The fraction sign transcribed D. It is in 35 amounts of Younger's tables. Away from Phaistos it is doubled in 12 of 32. [verified] [fraction-ranks.yml](../../computed/fraction-ranks.yml)
+  It is never written beside another fraction sign, so nothing shows where it ranks. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md), [other texts](../../catalog/younger-other-texts.md) [fraction-ranks.yml](../../computed/fraction-ranks.yml)
+  What it is worth is [open]. The proposals and a test of them are in [a hypothesis of its own](../hypothesis/other-fraction-values.yml).
+  It stands for a number and spells no sound, so it reads the same whatever the language. [inference]
+properties:
+  designation: A 703
+  series: A
+  kind: fraction
+  conventional_value: D
+links:
+  - target: ../sign.ont.yml
+    relationship: instance-of

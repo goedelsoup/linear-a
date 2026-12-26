@@ -36,6 +36,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [linear-b-values-carry-over.yml](hypothesis/linear-b-values-carry-over.yml) | hypothesis | Linear B sound values carry over to Linear A | 34 | 27v / 29i / 3o | 0v / 10i / 2o | 249 |
 | [listed-names-are-anatolian.yml](hypothesis/listed-names-are-anatolian.yml) | hypothesis | The names listed on the tablets are Anatolian | 8 | 21v / 6i / 2o | 0v / 0i / 7o | 93 |
 | [listed-words-are-people.yml](hypothesis/listed-words-are-people.yml) | hypothesis | Linear A lists name people, and some of the names are still in use at Knossos | 20 | 16v / 13i / 1o | 0v / 19i / 0o | 128 |
+| [other-fraction-values.yml](hypothesis/other-fraction-values.yml) | hypothesis | The fraction signs B, D, K and L2 are a fifth, a sixth, a tenth and a twentieth | 7 | 14v / 9i / 2o | 0v / 0i / 6o | 67 |
 | [po-to-ku-ro-grand-total.yml](hypothesis/po-to-ku-ro-grand-total.yml) | hypothesis | PO-TO-KU-RO means "grand total" | 5 | 8v / 6i / 0o | 0v / 1i / 0o | 45 |
 | [re-and-ru-answer-to-linear-b-ro.yml](hypothesis/re-and-ru-answer-to-linear-b-ro.yml) | hypothesis | Linear A words in -RE and -RU answer to Linear B words in -ro | 25 | 6v / 13i / 2o | 0v / 0i / 24o | 130 |
 | [ap-za-1.yml](inscription/ap-za-1.yml) | inscription | AP Za 1 | 3 | 4v / 1i / 0o | 2v / 0i / 0o | 25 |
@@ -102,6 +103,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [io-za-8.yml](inscription/io-za-8.yml) | inscription | IO Za 8 | 3 | 4v / 0i / 1o | 2v / 0i / 0o | 26 |
 | [io-za-9.yml](inscription/io-za-9.yml) | inscription | IO Za 9 | 5 | 3v / 1i / 0o | 2v / 2i / 0o | 32 |
 | [io-zb-10.yml](inscription/io-zb-10.yml) | inscription | IO Zb 10 | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 29 |
+| [kh-7.yml](inscription/kh-7.yml) | inscription | KH 7 | 5 | 4v / 1i / 0o | 4v / 0i / 0o | 32 |
 | [kn-za-10.yml](inscription/kn-za-10.yml) | inscription | KN Za 10 | 3 | 3v / 1i / 0o | 2v / 0i / 0o | 25 |
 | [kn-zc-7.yml](inscription/kn-zc-7.yml) | inscription | KN Zc 7 | 3 | 4v / 1i / 0o | 2v / 0i / 0o | 26 |
 | [kn-zg-57.yml](inscription/kn-zg-57.yml) | inscription | KN Zg 57 | 3 | 6v / 1i / 0o | 2v / 0i / 0o | 27 |
@@ -140,9 +142,13 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [za-8.yml](inscription/za-8.yml) | inscription | ZA 8 | 5 | 3v / 1i / 0o | 4v / 0i / 0o | 35 |
 | [za-wc-2.yml](inscription/za-wc-2.yml) | inscription | ZA Wc 2 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 28 |
 | [za-zb-3.yml](inscription/za-zb-3.yml) | inscription | ZA Zb 3 | 3 | 4v / 2i / 0o | 2v / 0i / 0o | 28 |
+| [a-702.yml](sign/a-702.yml) | sign | A 702 | 1 | 2v / 1i / 1o | — | 15 |
+| [a-703.yml](sign/a-703.yml) | sign | A 703 | 1 | 2v / 1i / 1o | — | 15 |
 | [a-704.yml](sign/a-704.yml) | sign | A 704 | 1 | 2v / 2i / 0o | — | 16 |
 | [a-705.yml](sign/a-705.yml) | sign | A 705 | 1 | 2v / 2i / 0o | — | 16 |
 | [a-707.yml](sign/a-707.yml) | sign | A 707 | 1 | 2v / 2i / 0o | — | 16 |
+| [a-708.yml](sign/a-708.yml) | sign | A 708 | 1 | 1v / 1i / 1o | — | 14 |
+| [a-709-2.yml](sign/a-709-2.yml) | sign | A 709 2 | 1 | 2v / 1i / 1o | — | 15 |
 | [ab-01.yml](sign/ab-01.yml) | sign | AB 01 | 1 | 5v / 1i / 1o | — | 25 |
 | [ab-02.yml](sign/ab-02.yml) | sign | AB 02 | 1 | 5v / 0i / 1o | — | 19 |
 | [ab-03.yml](sign/ab-03.yml) | sign | AB 03 | 1 | 4v / 0i / 1o | — | 20 |
@@ -216,6 +222,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [arkalokhori.yml](site/arkalokhori.yml) | site | Arkalokhori | 1 | 1v / 0i / 0o | — | 10 |
 | [haghia-triada.yml](site/haghia-triada.yml) | site | Haghia Triada | 1 | 3v / 2i / 0o | — | 19 |
 | [iouktas.yml](site/iouktas.yml) | site | Iouktas | 1 | 1v / 0i / 0o | — | 10 |
+| [khania.yml](site/khania.yml) | site | Khania | 1 | 1v / 0i / 0o | — | 10 |
 | [knossos.yml](site/knossos.yml) | site | Knossos | 1 | 1v / 0i / 0o | — | 10 |
 | [kophinas.yml](site/kophinas.yml) | site | Kophinas | 1 | 1v / 0i / 0o | — | 10 |
 | [kythera.yml](site/kythera.yml) | site | Kythera | 1 | 1v / 0i / 0o | — | 11 |
@@ -247,7 +254,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [sherd.yml](support/sherd.yml) | support | Sherd | 1 | 1v / 0i / 1o | — | 10 |
 | [tablet.yml](support/tablet.yml) | support | Tablet | 1 | 0v / 2i / 0o | — | 12 |
 | [wall-plaster.yml](support/wall-plaster.yml) | support | Wall plaster | 1 | 1v / 1i / 0o | — | 11 |
-| [what-the-tests-leave-standing.yml](synthesis/what-the-tests-leave-standing.yml) | synthesis | What the tests leave standing, December 2026 | 22 | 16v / 19i / 1o | 0v / 6i / 15o | 160 |
+| [what-the-tests-leave-standing.yml](synthesis/what-the-tests-leave-standing.yml) | synthesis | What the tests leave standing, December 2026 | 23 | 17v / 21i / 1o | 0v / 6i / 16o | 167 |
 <!-- /REGEN -->
 
 ## Semantic index status
