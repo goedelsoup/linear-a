@@ -102,7 +102,7 @@ links:
   - target: ../hypothesis/other-fraction-values.yml
     relationship: weighs
     outcome: undecided
-    claim_tag: inference
+    claim_tag: open
   - target: ../hypothesis/affiliation-anatolian.yml
     relationship: weighs
     outcome: support-failed
