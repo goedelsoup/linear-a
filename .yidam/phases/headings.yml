@@ -1,0 +1,9 @@
+format_version: 1
+phase: headings
+type: Assessment
+input:
+  commit: 23a5c535242c6282d4517b6ec41d0a86f46032b8
+  manifest_sha256: b5ce47bbae776433e848b287e288168a03b4edf0fb913558dc89f9b679c022ed
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2

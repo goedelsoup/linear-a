@@ -1,0 +1,49 @@
+class: hypothesis
+label: TE, by itself or as an ending -TE or -TI, means "from"
+description: |
+  The proposal that the ending -TE, with a variant -TI, means "from" or "of", and that the sign TE standing alone after a heading means the same. Younger takes it from Valério 2007 and
+  calls it demonstrated. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  Valério's article of 2007 was not read here. In 2015 its author took back the reading "master" for DU-PU2-RE from the same article, and did not take back Dikte. [verified] [Valério 2015](../../catalog/valerio-du-pu2-re-revisited.md)
+  Younger's examples are DA-KU-SE-NE-TI, I-DU-TI and PA-DA-SU-TI on HT 104, RI-RU-MA-TI on PH(?) 31 beside RI-RU-MA on HT 118, a word on KN Zb 5, and
+  the words with DI-KI-TE-TE. For I-DU-TI and PA-DA-SU-TI he has to suppose the shorter word. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  Two things that would follow were tested on 26 December 2026, with the marks set at 1 in 40 before counting. Neither passes. The figures are in [headings.yml](../../computed/headings.yml), and
+  `python3 .yidam/capabilities/headings.py` from the repository root writes them again. [verified]
+  If the ending says where goods come from, as TE after a heading is said to, it might be commoner in headings than in entries. It is not. Five of 47 headings end in TE or TI
+  and 22 of 255 entries do, where chance gives 4.5 of the 47. [verified] [headings.yml](../../computed/headings.yml)
+  The test would have passed 85 times in 100 if one heading in five had been given the ending, and 31 times if one in ten had. So the ending is no usual mark of a heading,
+  and a rare one could have been missed. [inference] [headings.yml](../../computed/headings.yml)
+  This weighs little against the proposal itself, since an entry can also be a place that goods come from, as on HT 104. [inference]
+  If -TE and -TI are added to words, some words should be found with and without them. Five are: DA-KU-SE-NE-TI, I-JA-TE, JA-KU-TI, RI-RU-MA-TI and SI-RU-TE.
+  Chance gives 2.0, and five or more 1 time in 24. [verified] [headings.yml](../../computed/headings.yml)
+  That falls short, and it flatters the proposal. Two of the five are the examples it was made from, and two more were known here before the count. JA does as well as an added
+  sign, with five words. [inference] [headings.yml](../../computed/headings.yml)
+  HT 104 is the better argument. All three of its entries end in -TI, though two of them are partly doubtful. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  That looks like an ending with a use, and it was not counted here. It does not say that the use is "from". [inference]
+  The sign TE by itself is another matter from the ending. It follows eight whole headings on nine tablets, and only one of them, RA-*164-TI on HT 17 and HT 19, ends in TI. [verified] [headings.yml](../../computed/headings.yml)
+  If both meant "from", that heading would say it twice. [inference]
+  Whether TE or TI means "from" is [open].
+properties:
+  kind: lexical-reading
+  proponent: Valério 2007, as cited by Younger
+  standing: "[open]"
+links:
+  - target: ../inscription/ht-9.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-104.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-118.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ph-31.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../sign-sequence/i-ja-te.yml
+    relationship: interprets
+    claim_tag: open
+  - target: ../sign-sequence/si-ru-te.yml
+    relationship: interprets
+    claim_tag: open
+  - target: ../hypothesis.ont.yml
+    relationship: instance-of
