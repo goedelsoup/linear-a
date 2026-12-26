@@ -4,6 +4,8 @@ description: |
   A graffito on plaster from the east wall of a light well, room 54, in the villa at Haghia Triada, Heraklion Museum 54 and 53, published in GORILA IV,
   pages 132 to 135. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
   It is on two pieces of plaster. Younger puts 157 first and takes them as one line, with HT Zd 155 after them. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Younger joins *319 to the end of the first word. Here it is set apart, as the word-split file has it, since the same sign stands before the figures. [inference]
+  [word-split file](../../catalog/pyaegean-linear-a-inscriptions.md)
   After a first word come four figures, 1, 1 J, 2 E and 3 E F. Each has a sign before it that may be a divider or a commodity. Then come a doubtful
   TA-JA, the fraction K and a break. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
   Pope in 1960 saw that the four figures make a series if J, E and F are a half, a quarter and an eighth, each figure being one and a half times the
@@ -13,7 +15,7 @@ description: |
 properties:
   siglum: HT Zd 157+156
   condition: fragmentary
-  content: "WI-JA-SU-MA-TI-TI-*319 [ ] NE? 1 NE? 1 J *319 2 E *319 3 E F TA-JA? K [ [verified]"
+  content: "WI-JA-SU-MA-TI-TI *319 [ ] NE? 1 NE? 1 J *319 2 E *319 3 E F TA-JA? K [ [verified]"
 links:
   - target: ../site/haghia-triada.yml
     relationship: found-at
