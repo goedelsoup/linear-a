@@ -1,0 +1,9 @@
+format_version: 1
+phase: fraction-values
+type: Assessment
+input:
+  commit: 6e5f3fe3ceb41df1b73fc867e647e0dfc3183c2d
+  manifest_sha256: f48a5302c786b8080f44e9ef4db44742e450e8cc1703b5cca7d61710912b0cd5
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2
