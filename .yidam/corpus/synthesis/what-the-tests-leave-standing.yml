@@ -17,6 +17,9 @@ description: |
   [PO-TO-KU-RO sums the totals above it](../hypothesis/po-to-ku-ro-grand-total.yml). This is the weakest of the six. It rests on HT 122, which is out by one. [inference] [Younger, HT texts](../../catalog/younger-ht-texts.md)
   [J, E and F as a half, a quarter and an eighth](../hypothesis/fraction-signs-halve.yml). One sum, HT 104, is exact only if J is a half. On a plaster graffito 1, 1 J, 2 E and
   3 E F grow by one ratio with these values and with no other simple ones. The larger sign is written first. E and F rest on the graffito and that order. [inference] [fraction-values.yml](../../computed/fraction-values.yml)
+  A row of six fraction signs on an ivory handle from Knossos is said to give another sequence of values than any suggested so far. Which signs they are
+  is not yet published. [verified] [Kanta and others 2024](../../catalog/kanta-knossos-ivory-sceptre.md)
+  Until it is, the argument from order is provisional. [inference]
   One more pattern held. The five words of the libation formula keep one order on all five texts that have two or more of them whole, which chance gives
   4 times in 100. It is an order of words, and it does not say what they mean. [verified] [formula-order.yml](../../computed/formula-order.yml)
 
@@ -63,7 +66,7 @@ description: |
   Failure means more in some tests than in others. The counts of shared words and of Luwian syllables were shown able to find a likeness that is there. The test
   for Finkelberg's verb endings finds them in only 13 of 100 samples of real Luwian, so finding none in Linear A says little. [verified] [anatolian.yml](../../computed/anatolian.yml), [luwian-syllables.yml](../../computed/luwian-syllables.yml)
 
-  Three things would move this most. An index of the names at Knossos would test the people on other grounds than the layout of the tablets. Names from Lycia itself are a part of the
+  Four things would move this most. The full publication of the ivory sceptre from Knossos would test the fractions and give fresh words. An index of the names at Knossos would test the people on other grounds than the layout of the tablets. Names from Lycia itself are a part of the
   Anatolian case not yet tried. New Linear A texts would supply the fresh words that most of the undecided proposals lack. [inference]
   Which language Linear A records is [open].
 properties:
