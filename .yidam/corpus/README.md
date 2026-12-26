@@ -17,7 +17,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 -->
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
-| [affiliation-anatolian.yml](hypothesis/affiliation-anatolian.yml) | hypothesis | Minoan is an Anatolian language | 5 | 22v / 14i / 2o | — | 125 |
+| [affiliation-anatolian.yml](hypothesis/affiliation-anatolian.yml) | hypothesis | Minoan is an Anatolian language | 5 | 23v / 14i / 2o | — | 126 |
 | [affiliation-semitic.yml](hypothesis/affiliation-semitic.yml) | hypothesis | Minoan is a Semitic language | 4 | 39v / 18i / 2o | 0v / 0i / 1o | 169 |
 | [affiliation-unclassified.yml](hypothesis/affiliation-unclassified.yml) | hypothesis | Minoan belongs to no known language family | 8 | 22v / 11i / 2o | — | 110 |
 | [di-ki-te-is-dikte.yml](hypothesis/di-ki-te-is-dikte.yml) | hypothesis | DI-KI-TE names Mount Dikte | 8 | 28v / 17i / 3o | 0v / 0i / 7o | 143 |
@@ -89,7 +89,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ht-94.yml](inscription/ht-94.yml) | inscription | HT 94 | 5 | 5v / 2i / 0o | 4v / 0i / 0o | 40 |
 | [ht-95-113bis.yml](inscription/ht-95-113bis.yml) | inscription | HT 95+113bis | 5 | 3v / 0i / 0o | 4v / 0i / 0o | 34 |
 | [ht-97.yml](inscription/ht-97.yml) | inscription | HT 97 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
-| [ht-zd-157-156.yml](inscription/ht-zd-157-156.yml) | inscription | HT Zd 157+156 | 6 | 6v / 1i / 0o | 5v / 0i / 0o | 39 |
+| [ht-zd-157-156.yml](inscription/ht-zd-157-156.yml) | inscription | HT Zd 157+156 | 6 | 6v / 2i / 0o | 5v / 0i / 0o | 41 |
 | [io-za-12.yml](inscription/io-za-12.yml) | inscription | IO Za 12 | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 28 |
 | [io-za-14.yml](inscription/io-za-14.yml) | inscription | IO Za 14 | 4 | 3v / 1i / 0o | 2v / 1i / 0o | 25 |
 | [io-za-15.yml](inscription/io-za-15.yml) | inscription | IO Za 15 | 5 | 2v / 0i / 0o | 3v / 1i / 0o | 29 |
