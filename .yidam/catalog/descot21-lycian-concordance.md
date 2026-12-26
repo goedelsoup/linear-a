@@ -32,6 +32,10 @@ The whole file, by script, on 25 December 2026.
 A list of 758 word forms of Lycian as the inscriptions write them, chosen with no thought of
 Linear A.
 
+The epitaphs among the texts follow one pattern, so names can be picked out by their place. By the
+rules of `lycian-names` that gives 40 different names of three syllables or more. The file does not
+mark names itself.
+
 ## What it does not establish
 
 That a form missing from it is not Lycian. It covers only the texts edited there.

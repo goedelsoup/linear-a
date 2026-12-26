@@ -47,7 +47,8 @@ first and gave it up. He reads a date formula of month, day and year on HT 16 an
 and a word u, "and", on HT 15 and HT 103.
 
 He reads the libation word, "ya-sa-sa-ra, var. a-sa-sa-ra" on "no less than five inscribed
-religious objects", as an Akkadian verb, "I/he set(s) aright", and a-ga-nu on a Knossos
+religious objects", as an Akkadian verb, "I/he set(s) aright". The classical Babylonian form he gives is
+*ušeššer*, and he adds "perhaps (y)ašaššar in the Linear A dialect", with a question mark. He also reads a-ga-nu on a Knossos
 bowl as Akkadian for "bowl".
 
 ## What it does not establish
