@@ -387,3 +387,16 @@ reads  = [
 ]
 writes = [".yidam/computed/one-lists.yml"]
 verb   = "compute"
+
+# Whether KU-RO is the sum of the entries before it, by one set of rules for every list, and what KI-RO gives.
+[capability.list-sums]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/list-sums.py"]
+reads  = [
+  ".yidam/capabilities/list-sums.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/list-sums.yml"]
+verb   = "compute"

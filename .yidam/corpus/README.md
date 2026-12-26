@@ -24,11 +24,11 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [du-pu2-re-is-master.yml](hypothesis/du-pu2-re-is-master.yml) | hypothesis | DU-PU2-RE means master or lord | 6 | 7v / 2i / 2o | 0v / 0i / 5o | 44 |
 | [formula-second-word-is-a-name.yml](hypothesis/formula-second-word-is-a-name.yml) | hypothesis | The second word of the libation formula is the dedicant's name | 13 | 11v / 6i / 2o | 0v / 0i / 12o | 101 |
 | [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- or I- is a prefix | 11 | 19v / 7i / 2o | 0v / 0i / 10o | 123 |
-| [ki-ro-deficit.yml](hypothesis/ki-ro-deficit.yml) | hypothesis | KI-RO means "deficit" | 6 | 3v / 10i / 2o | 0v / 5i / 0o | 63 |
+| [ki-ro-deficit.yml](hypothesis/ki-ro-deficit.yml) | hypothesis | KI-RO means "deficit" | 6 | 6v / 9i / 2o | 0v / 5i / 0o | 67 |
 | [ku-ni-su-is-emmer.yml](hypothesis/ku-ni-su-is-emmer.yml) | hypothesis | KU-NI-SU means "emmer" | 7 | 14v / 6i / 2o | 0v / 0i / 6o | 75 |
 | [ku-pa3-na-tu-is-a-plural.yml](hypothesis/ku-pa3-na-tu-is-a-plural.yml) | hypothesis | KU-PA3-NA-TU is the plural of KU-PA3-NU | 11 | 12v / 5i / 2o | 0v / 0i / 10o | 81 |
 | [ku-ro-semitic-cognate.yml](hypothesis/ku-ro-semitic-cognate.yml) | hypothesis | KU-RO is cognate with Semitic kl, "whole" | 4 | 12v / 5i / 2o | — | 65 |
-| [ku-ro-total.yml](hypothesis/ku-ro-total.yml) | hypothesis | KU-RO means "total" | 19 | 9v / 14i / 0o | 0v / 18i / 0o | 118 |
+| [ku-ro-total.yml](hypothesis/ku-ro-total.yml) | hypothesis | KU-RO means "total" | 21 | 15v / 13i / 0o | 0v / 20i / 0o | 132 |
 | [libation-word-is-a-divine-name.yml](hypothesis/libation-word-is-a-divine-name.yml) | hypothesis | A-SA-SA-RA-ME names a goddess | 12 | 38v / 29i / 2o | — | 202 |
 | [libation-word-is-a-verb.yml](hypothesis/libation-word-is-a-verb.yml) | hypothesis | The libation word is an Akkadian verb, "sets aright" | 9 | 10v / 11i / 2o | — | 72 |
 | [libation-word-is-the-offering.yml](hypothesis/libation-word-is-the-offering.yml) | hypothesis | JA-SA-SA-RA-ME names the thing dedicated | 20 | 42v / 30i / 2o | — | 230 |
@@ -193,7 +193,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ku-ni-su.yml](sign-sequence/ku-ni-su.yml) | sign-sequence | KU-NI-SU | 4 | 2v / 0i / 0o | 3v / 0i / 0o | 27 |
 | [ku-pa3-na-tu.yml](sign-sequence/ku-pa3-na-tu.yml) | sign-sequence | KU-PA3-NA-TU | 6 | 3v / 0i / 1o | 4v / 1i / 0o | 36 |
 | [ku-pa3-nu.yml](sign-sequence/ku-pa3-nu.yml) | sign-sequence | KU-PA3-NU | 4 | 3v / 0i / 1o | 3v / 0i / 0o | 28 |
-| [ku-ro.yml](sign-sequence/ku-ro.yml) | sign-sequence | KU-RO | 3 | 5v / 1i / 0o | 2v / 0i / 0o | 28 |
+| [ku-ro.yml](sign-sequence/ku-ro.yml) | sign-sequence | KU-RO | 3 | 6v / 0i / 0o | 2v / 0i / 0o | 28 |
 | [pa-i-to.yml](sign-sequence/pa-i-to.yml) | sign-sequence | PA-I-TO | 4 | 3v / 2i / 0o | 3v / 0i / 0o | 32 |
 | [pa-ja-re.yml](sign-sequence/pa-ja-re.yml) | sign-sequence | PA-JA-RE | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
 | [pa-ra-ne.yml](sign-sequence/pa-ra-ne.yml) | sign-sequence | PA-RA-NE | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 28 |
@@ -236,7 +236,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [seal.yml](support/seal.yml) | support | Seal | 1 | 1v / 0i / 0o | — | 10 |
 | [sherd.yml](support/sherd.yml) | support | Sherd | 1 | 1v / 0i / 1o | — | 10 |
 | [tablet.yml](support/tablet.yml) | support | Tablet | 1 | 0v / 2i / 0o | — | 12 |
-| [what-the-tests-leave-standing.yml](synthesis/what-the-tests-leave-standing.yml) | synthesis | What the tests leave standing, December 2026 | 21 | 12v / 17i / 1o | 0v / 5i / 15o | 147 |
+| [what-the-tests-leave-standing.yml](synthesis/what-the-tests-leave-standing.yml) | synthesis | What the tests leave standing, December 2026 | 21 | 13v / 16i / 1o | 0v / 5i / 15o | 147 |
 <!-- /REGEN -->
 
 ## Semantic index status

@@ -8,24 +8,32 @@ description: |
   them, and cites Schoep 2002 and his own 2003 paper for it. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
   The arithmetic is not always exact. On HT 13 the entries add to 131 and KU-RO is followed
   by 130 and a half, with one entry damaged. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
-  The sums were tested on 24 December 2026 over every KU-RO on Younger's two text pages, 37
-  of them on 29 tablets. Of these, 16 cannot be tested, because an entry or the figure is
-  lost. On three more, HT 102, HT 127 and side b of HT 123+124, the sum is exact only under a
-  choice of which entries count. [inference]
-  The other 18 can be tested, and ten are exact: HT 9 side b, HT 11 side b, the last list of
-  HT 25, HT 85, HT 88, HT 89, HT 94 side b, HT 104, HT 117 and the olives of HT 123+124. Four
-  of the ten, HT 11, HT 89, HT 94 and HT 104, rest on a figure Younger marks doubtful. [inference]
-  Six miss by one unit or less: HT 9 side a, HT 13, HT 94 side a, HT 116, HT 119 and
-  ZA 15. [inference]
-  Two fail. HT 118 has 30 where the entries add to 35. HT 110 has at least 100 after entries
-  of 20 and 1, and Younger's list of KU-RO tablets leaves it out. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md) [Younger, introduction](../../catalog/younger-linear-a-index.md)
-  Ordinary entries on the same pages were set against the sum of the entries before them, as
-  a control. Where that sum passes ten, 2 of 250 match it and 5 come within one unit. Of the
-  15 testable KU-RO lists whose entries pass ten, 7 match and 13 come within one. [inference]
-  So the fit is far beyond chance, and the misses are the size a counting slip would
-  leave, HT 110 and HT 118 apart. [inference]
-  The test has two limits. The lists were sorted into these groups after the figures had
-  been seen, and an editor who expects a total may read a damaged numeral to fit one. [inference]
+  The sums were tested by hand on 24 December 2026, over every KU-RO on Younger's two text pages, 37 of them on 29 tablets, and
+  counted again on 25 December by one set of rules for every list. The figures are in [list-sums.yml](../../computed/list-sums.yml), and
+  `python3 .yidam/capabilities/list-sums.py` from the repository root writes them again. [verified]
+  The 37 give 41 figures, since some lists total several goods. Seventeen of these stand under lists with nothing lost or broken. Ten are
+  exact: HT 9 side b, HT 11 side b, the last list of HT 25, HT 88, HT 89, HT 94 side b, HT 104, HT 117, the olives of HT 123+124 and the
+  *304 of HT 116. Five are within one unit: HT 9 side a, HT 94 side a, the oil of HT 116, HT 119 and ZA 15. [verified] [list-sums.yml](../../computed/list-sums.yml)
+  Two are far out. HT 118 has 30 where the entries add to 35, and HT 127 has 292 where the entries since the KU-RO before it add to
+  122. [verified] [list-sums.yml](../../computed/list-sums.yml)
+  Seven more can be added up, but an entry or the total is broken and may have been larger. HT 85 and the KI figures of HT 118 are exact and
+  HT 13 is half a unit out. HT 11 side a and the grain of HT 116 may fit. HT 102 and HT 110 cannot, whatever is lost: HT 102 has 1060 where the
+  entries already make 1070, and HT 110 has at least 100 after entries of 20 and 1. The other 17 cannot be tested. [verified] [list-sums.yml](../../computed/list-sums.yml)
+  Of ten whole sums with no doubtful sign in any figure, five are exact, four are within one and HT 118 is out. [verified] [list-sums.yml](../../computed/list-sums.yml)
+  Ordinary entries were put through the same rules as a control. Where the entries before them add to more than ten, 1 of 169 matches the sum
+  and 1 more comes within one unit. Of the 14 whole sums over ten, 7 match and 12 come within one. [verified] [list-sums.yml](../../computed/list-sums.yml)
+  So the fit is far beyond chance, and most misses are the size a counting slip would leave. [inference]
+  Nor does it hang on where a list is taken to begin. If any earlier start is allowed, 7 of 18 KU-RO figures over ten are the exact sum of the
+  entries just before them, and 2 of 71 ordinary ones. [verified] [list-sums.yml](../../computed/list-sums.yml)
+  The hand count had 18 lists to test, with ten exact, six within one unit, and HT 110 and HT 118 failing. The recount leaves the exact and near
+  sums almost as they were and raises the failures from two to four, of 24 sums that can be added up. [inference] [list-sums.yml](../../computed/list-sums.yml)
+  The two new ones had been set aside by hand, because each comes right by a choice. HT 102 is exact if the doubtful entry WI 10 is left out.
+  HT 127 is exact if the KU-RO of 156 before it and an erased 14 are counted in. Either may be so, but a rule that is the same for every list
+  cannot choose. [inference] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  The test has limits. The rules were written after the tables and the hand count had been read, and an editor who expects a total may read a
+  damaged numeral to fit one. [inference]
+  The numerals were compared once with those in the word-split file, which goes back to the same edition. They agree on 16 of the 18 tablets with such
+  sums. It has 67 for the 68 of HT 119, which would leave that total two over, and it counts the erased 14 of HT 127. [inference] [word-split file](../../catalog/pyaegean-linear-a-inscriptions.md)
   A general reference calls this the most secure word in Linear A. [verified] [Wikipedia, Linear A](../../catalog/wikipedia-linear-a.md)
   Gordon in 1957 credits his predecessors with deducing from the numerals that the word
   means "something like" a total of the items listed, and then reads it as Akkadian for
@@ -53,7 +61,7 @@ description: |
   Pope in June 1958 prefers "total" to Gordon's Akkadian reading, which he gives as
   "received", for the reason that the word ends lists of people as well as lists of goods. [verified] [Pope 1958b](../../catalog/pope-linear-a-question.md)
   Gordon had glossed his word "paid out", so Pope's gloss differs from Gordon's own. [inference]
-  The standing stays an inference after the test, on much wider evidence. That KU-RO marks a
+  The standing stays an inference after both counts, on much wider evidence. That KU-RO marks a
   sum is now shown list by list; that the word itself means "total" is still concluded from
   its use. [inference]
 properties:
@@ -90,6 +98,9 @@ links:
   - target: ../inscription/ht-94.yml
     relationship: rests-on
     claim_tag: inference
+  - target: ../inscription/ht-102.yml
+    relationship: rests-on
+    claim_tag: inference
   - target: ../inscription/ht-104.yml
     relationship: rests-on
     claim_tag: inference
@@ -109,6 +120,9 @@ links:
     relationship: rests-on
     claim_tag: inference
   - target: ../inscription/ht-123-124.yml
+    relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-127.yml
     relationship: rests-on
     claim_tag: inference
   - target: ../inscription/za-15.yml
