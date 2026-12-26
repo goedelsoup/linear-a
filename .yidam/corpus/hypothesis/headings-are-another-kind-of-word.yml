@@ -1,0 +1,62 @@
+class: hypothesis
+label: The words that head Linear A lists are of another kind than the words inside them
+description: |
+  The proposal that a word standing without a number at the head of a list, as A-DU, KA-PA or MA-KA-RI-TE do, names something else than the words
+  with numbers under it, such as a transaction or a place above a list of people. Younger sorts headings so, and is often unsure which it is. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  It was tested on 26 December 2026 without using any sound value. The figures are in [headings.yml](../../computed/headings.yml), and
+  `python3 .yidam/capabilities/headings.py` from the repository root writes them again. [verified]
+  A heading was taken to be a word before the first number on a side of a tablet, with another word or the sign TE between them. An entry is a word directly
+  before a number. That gives 47 headings on 46 tablets, and 255 words found only as entries. [verified] [headings.yml](../../computed/headings.yml)
+  Four differences were looked for: in first signs, in last signs, in length, and in whether a heading is an entry on another tablet. The marks were set before the
+  first count, at 1 in 80 for each so that all four together stay at 1 in 20. None passes. [verified] [headings.yml](../../computed/headings.yml)
+  First signs, last signs and length show nothing, at 1 in 2, 1 in 2 and 1 in 3. [verified] [headings.yml](../../computed/headings.yml)
+  That is no sign that the two are alike, because there are too few words to tell. All the lists of Linear B together do show a difference in last signs, at 1 in 2,000 or less, but
+  samples of its words as small as these show it only 9 times in 100. [verified] [headings.yml](../../computed/headings.yml)
+  The fourth leans towards the proposal and falls short. A heading is an entry on another tablet 12 times, where chance gives 19.6, at 1 in 45. [verified] [headings.yml](../../computed/headings.yml)
+  Linear B leans the same way, 91 times where chance gives 174. A sample of its lists with as few headings would pass about half the time, so to fall short here says little. [verified] [headings.yml](../../computed/headings.yml)
+  In its first run this fourth test had passed, with 9 against 17.6, at 1 in 160. Then two faults in the reading of the lists were found. Words with signs that go by two names
+  had been lost, SA-RO on HT 9 among them, and some commodity signs had been taken for words. The figures above are the corrected ones. [verified] [headings.py](../../capabilities/headings.py)
+  Checks added after that do not settle it. Haghia Triada alone gives 1 in 100. Without the lists that repeat the entries of another list it is 1 in 16. [verified] [headings.yml](../../computed/headings.yml)
+  A separate count from Younger's own tables, which the report does not hold, gave 10 where chance gives 16, at about 1 in 15. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
+  The headings are not a closed set in any case. Ten of the 47 are entries somewhere, among them KA-PA, KU-NI-SU, QE-RA2-U, SA-MA and SA-RO. Seven head lists on two
+  tablets or more, A-DU on three. [verified] [headings.yml](../../computed/headings.yml)
+  So one word could serve both as a heading and as an entry, as the name of a place or a person might. Those that only head lists, and do so more than once, are A-DU, MA-KA-RI-TE,
+  RA-*164-TI, U-*34-SI and U-MI-NA-SI. They are the best candidates for words of another kind, which five words cannot prove. [inference]
+  Whether headings are another kind of word is [open]. New tablets would help most, since this count has used every heading that its rules can read whole. [inference]
+properties:
+  kind: structural
+  proponent: Younger, among others, who takes many headings for transaction words or places
+  standing: "[open]"
+links:
+  - target: ../inscription/ht-1.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-9.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-10.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-15.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-28.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-86.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-95-113bis.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-102.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-117.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../sign-sequence/ku-ni-su.yml
+    relationship: interprets
+    claim_tag: open
+  - target: ../hypothesis.ont.yml
+    relationship: instance-of
