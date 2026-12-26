@@ -1,0 +1,9 @@
+format_version: 1
+phase: ku-ro-all
+type: Assessment
+input:
+  commit: 7a7e4f544ecb0a93829f86b98495ad732619706d
+  manifest_sha256: 569e519785a3ef5867e06445069c56a31a6d5ce10178e5672466772aac3f7a8d
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2
