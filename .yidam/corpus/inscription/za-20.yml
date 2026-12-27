@@ -1,0 +1,29 @@
+class: inscription
+label: ZA 20
+description: |
+  A clay page tablet from Zakros, Heraklion Museum 1636, published in GORILA III, pages 192 to 193. Younger places it in room XVI A of the
+  palace with a query, and gives it to scribe 3 there. The context is LM IB. Its top and its foot are lost. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  SI-TE-TU has 1 and SI-TU, the next word, has 6. All the signs of both are clear. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  So one scribe wrote the two side by side as separate entries. They are two words, or two forms of one, and not two spellings
+  chosen at random. [inference]
+  KU-RA stands last, with 130. The readable amounts above it are 4, 1, 6, 12 and 3, which add to 26, and more stood above the
+  break. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger says that KU-RA looks like a totalling word here. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  With the top lost the sum cannot be tried. On the tablet ARKH 2, KU-RA is the first entry under a heading, with 5 of wine, and there it is no
+  total. [inference] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  siglum: ZA 20
+  period: LM IB
+  condition: fragmentary
+  content: "[lost above]; ]DU-RE?-ZA-SE-[ ]MI[ ]4; SI-TE-TU 1; SI-TU 6; TE-*123 12; RU-MA-TA-SE 3; KU-RA 130; [vacant]; [lost below] [verified]"
+links:
+  - target: ../site/zakros.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

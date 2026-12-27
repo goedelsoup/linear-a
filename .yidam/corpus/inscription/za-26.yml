@@ -1,0 +1,25 @@
+class: inscription
+label: ZA 26
+description: |
+  A clay page tablet from Zakros, Heraklion Museum 1652, published in GORILA III, pages 202 to 203. Where it was found is not known. Its foot is
+  lost. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It opens with SI-TE, whose SI is doubtful, then a divider and a second word that breaks off after DI-DI. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  What can be read below are sheep, with 13 on side a and 7 on side b, both after a break. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  SI-TE stands as a word of its own nowhere else on Younger's two pages, which were searched for it. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
+  So the only witness to that word is a doubtful one. [inference]
+properties:
+  siglum: ZA 26
+  period: LM IB
+  condition: fragmentary
+  content: "SI?-TE • DI-DI-[; ]OVISf 13; JA-KI[; ]KI?[; [lost below] // [lost above]; ]OVISf 7; [vacat]; [lost below] [verified]"
+links:
+  - target: ../site/zakros.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of
