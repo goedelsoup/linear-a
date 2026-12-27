@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/weigh-together.py
-input_state: a17913a61ef82f23be803be948512b2db427234be5a2fb65573aa0888df5b35a
+input_state: 0569a69dcd75f7fb22c0faa461fe48713fd29023c61700f19bbb6b64fc12fe04
 input:
-  commit: 1d64e69c48d27b275183f73d66884950b2a8b46e
+  commit: b2303f3175c9790fa367d6fcf9f76206c0aaad4a
   manifest_sha256: df09a184dc7fb9008a465fe327376d8321a8eca7308d43ea3bb5b90da008c4e5
   config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
   reads:
@@ -49,15 +49,15 @@ input:
   - path: .yidam/capabilities/weigh-together.py
     sha256: dabb64d89ac99f02643a52f8cd75005c45e99a194ceb58f033c11146457f78f7
   - path: .yidam/capabilities/word_lists.py
-    sha256: ed1551699a645477ae1d96d6c3bcb4a91a038d3391d392405ddd6dfe84a449a8
+    sha256: 7e1078077780bb164492de383813236e1c45f9fa10b3dfce8e9b0b4cf963167b
   - path: .yidam/computed/all-words.yml
     sha256: cf22191d02f16f03e7093f253eb4321da1b2a25b40e494378da3ae76dc8a7c63
   - path: .yidam/computed/anatolian.yml
-    sha256: 97cb3bd72a81310fd5f6023cc08cca4b96f56f89e118ce1a02097ef7633e8393
+    sha256: f496dd53c86ea1abe87ab0bc144c7d5a9e3d1bd1ce937c5ec03c86882c786569
   - path: .yidam/computed/d-series.yml
-    sha256: cf3c5558c78ee8952bf1964bf0d3eee6e615b0a1b8483c81939d33f434f1987e
+    sha256: 8481709928a4e6c2eb021a4e08e8f9fd7f82a5925a8308c6d508c26bc3277bc6
   - path: .yidam/computed/di-ki-endings.yml
-    sha256: 456da4b700468251eb5611998451d8fb88ee4a4ed1e1a2615b95471665aef2fe
+    sha256: dc1d9ffa27b8bd52cdfa6e93c6b0b0bf2ae50a401e5bbf1bdaac2217617c4b18
   - path: .yidam/computed/formula-order.yml
     sha256: 8bc435faa90169f9097bff406cdd56f8190c8648e404924e18f2254179161d0f
   - path: .yidam/computed/fraction-ranks.yml
@@ -65,19 +65,19 @@ input:
   - path: .yidam/computed/fraction-values.yml
     sha256: 7e1fb722bd7f6a46cac9d349853304916c657c2302ea2421c5be53c4661ecd8d
   - path: .yidam/computed/grain-word.yml
-    sha256: 71ceb30abb876e54643850546286ca186ac625cf1ed8ff069f0898cc52cd38fd
+    sha256: e0a343cc0062dfe39a869a5cda39d10d2aaf615f1bd2c081d05f78c207746499
   - path: .yidam/computed/headings.yml
-    sha256: 0e44315f6d237a5789f92ded79fb4a43e694f59ec93705cf8d02081e97fb97e5
+    sha256: fa86b69519c69ab7522439b8501b3f6a6f3f9dc090b10da0a42a4edcaeb32d5a
   - path: .yidam/computed/i-prefix.yml
-    sha256: 88960d681963fe4e7845cd77274572e0988a1ab54dd4ebab4642794e963a7f6a
+    sha256: 137011250c0ec2b76bf829babb7d635c67d26e5360bf634f75e7263acf02d638
   - path: .yidam/computed/j-prefix.yml
-    sha256: 01cc25f8492da9586fda2e283a7419302d6875d92fec627c7d4e359bbc6c377c
+    sha256: 5812eb06cb3483bd5234c23fb199b0c5e3aa2af73668891189ee0c84cc5c238c
   - path: .yidam/computed/knossos-labels.yml
-    sha256: 6e371185c078b1e59610cce554d69951503830352dc249d604c688c95e9364d0
+    sha256: 1b0aa72e8b9fed29976bac879039d609738515e7f96e5b6973d06a7ad0d0da69
   - path: .yidam/computed/knossos-words.yml
-    sha256: 998feeb91a9942091207dd14579f5ff293bdddaeab51addc8701f88d81a5043e
+    sha256: 398cd14ff0c0d9128bc1f64a04cde984b7fd9dd49c5061c25deda0ef3d5b3e1c
   - path: .yidam/computed/libation-verb.yml
-    sha256: 3c6766be87498cfe23a69c098938f949c7aad38d882eca8e03a866e03d7071c3
+    sha256: 14397d6bf92eaf8b9f8bca7353e508d06518cce8ffb144a1090b4e409710c50f
   - path: .yidam/computed/list-sums.yml
     sha256: 43baf4db96f2595e8869062d3c80c274bb53da66f072eaea8384ea75f8c0c838
   - path: .yidam/computed/luwian-syllables.yml
@@ -87,7 +87,7 @@ input:
   - path: .yidam/computed/lycian-names.yml
     sha256: 85d8ef694c260a6d79fe2a35620a61eaaaad41a58749f34074e319e6f4193e07
   - path: .yidam/computed/name-endings.yml
-    sha256: dc5070c912be94a6f7b6a1f0a22341e62f7704b772b3cd5a4e18584af0eda3d4
+    sha256: aa99ef42682afda280b29178f964a3a12245d147db2c11a51dea8230f29fd969
   - path: .yidam/computed/name-slot.yml
     sha256: b15bb39d113a655fd795b6db257a69d05661cdcca01392bd6659d1fc7a7cde4c
   - path: .yidam/computed/one-lists.yml
@@ -97,9 +97,9 @@ input:
   - path: .yidam/computed/place-names.yml
     sha256: c7647b0eee71a1acba60603ff6c712c25cbda3369283e41cf75db417ba9c6a81
   - path: .yidam/computed/plural.yml
-    sha256: 73255c3be144961c2bf6f87c9b8272bea5d742383fbd8f52849072b6bc2e04b6
+    sha256: 1cd90def5425162a66be20271b852b0d3406d28bfd1e03eb0f68d5a3c80fb38e
   - path: .yidam/computed/position-controls.yml
-    sha256: a7a1d9d4228d02bd022c5e7c9bb623fe21cd980d308d20c20385f094f5810517
+    sha256: ff195055f22c611ddd86112d65c186062aa569e2378ecaba504c93c61307ff53
   - path: .yidam/computed/positional-entropy.yml
     sha256: c9a4ba45dfa7f98fbc7ece0c0d13375e2ec45893738f436cb8cfad0a96326255
   - path: .yidam/computed/re-ru-endings.yml
@@ -111,11 +111,11 @@ input:
   - path: .yidam/computed/sign-frequency.yml
     sha256: 110d9014529a037af16240c3aa9fedfe97b01327887369b3fa271093a8143bed
   - path: .yidam/computed/vessel-names.yml
-    sha256: eacbf4a7fa3d413c44a5986bcd451be72a6f6335594a79820e6088b4ce8bd2a2
+    sha256: d7520f7ba8655bce37c492cb89a0f268f71774fad5b276fa3601ac3715cfd592
   - path: .yidam/computed/word-beginnings.yml
-    sha256: 3df8ace87c613ea54d1edccfcba75e3666892d587e3ee14853cfaf85b5623f05
+    sha256: 53ef949d61a5f0a90cde27c9197f7a203a73847b20801b0719a70b9f3941cfb0
 writes:
 - .yidam/computed/weigh-together.yml
 outputs:
 - path: .yidam/computed/weigh-together.yml
-  sha256: 02d72f2a7bcad3febb280d40330c0b9d2999c0ea5ef669e17c61bffea5959b6d
+  sha256: 1c6f356bf93ab9f33638af472004492cf8e096b33029ff17c3c50d7c97572400
