@@ -25,6 +25,12 @@ Beside them, and unable to pass a test:
 Known when the rules were made: the pair of TA-NA, that no words with three signs or more before the last swap TE and
 TI, the lists of entries in TE and TI in headings.yml, and that one tablet from Palaikastro has both endings. So
 `swap` and `place` are not blind. `vowel`, `fresh` and the count for Linear B are.
+Added after the first run, which found the pair of TA-NA and no other, and passed none of the three tests:
+  free    what `reach` left out: a word written once cannot show two spellings. If the ending were written TE or TI freely,
+          as often as the list has each, a word in n texts would show both by 1 - te^n - ti^n. `pairs_expected` is the sum
+          over the words in TE and TI, `none_or_one` how often no more than one would show both. TA-NA-TE and
+          TA-NA-TI are one word here
+  several  how many tablets have two words or more in TE or TI, to go with `together`
 Run with `yidam run te-or-ti`. The seeds are fixed, so the same sources give the same figures.
 """
 import collections
@@ -182,8 +188,27 @@ def place():
         "haghia_triada": {"te": tally["TE", True], "ti": tally["TI", True]}, "elsewhere": {"te": tally["TE", False], "ti": tally["TI", False]},
         "p": round(p, 4), "passes": p < MARK,
         "words": sorted(f"{'-'.join(w)}: {', '.join(sorted(s))}" for w, s in at.items()),
+        "several": sum(len(ws) > 1 for ws in texts.values()),
         "together": sorted(f"{name}: {', '.join(sorted('-'.join(w) for w in ws))}" for name, ws in texts.items() if len({w[-1] for w in ws}) == 2),
     }
+
+
+def free(words):
+    """How many words would show both endings if each writing had either by luck."""
+    mine = {w for w in words if w[-1] in ("TE", "TI")}
+    texts = collections.defaultdict(set)
+    for record in json.loads(wl.source("pyaegean-linear-a-inscriptions")):
+        for token in record["words"]:
+            if signs(token) in mine:
+                texts[signs(token)[:-1]].add(re.sub("[a-d]$", "", record["name"]))
+    te = sum(w[-1] == "TE" for w in mine) / len(mine)
+    times = {base: max(1, len(texts[base])) for base in {w[:-1] for w in mine}}
+    chances = [1 - te ** n - (1 - te) ** n for n in times.values()]
+    spread = [1.0]  # the chance of 0, 1, 2 ... words with both
+    for c in chances:
+        spread = [a * (1 - c) + b * c for a, b in zip(spread + [0], [0] + spread)]
+    return {"words": len(times), "in_two_texts_or_more": sum(n > 1 for n in times.values()), "pairs_expected": round(sum(chances), 2),
+            "none_or_one": round(sum(spread[:2]), 3), "which": ", ".join(f"{'-'.join(b)} {n}" for b, n in sorted(times.items()) if n > 1)}
 
 
 def linear_b_lists(size):
@@ -226,6 +251,7 @@ def main():
         "vowel_pairs": shown(words, near, swapped),
         "place": place(), "fresh": fresh(words),
         "every_vowel": {v.upper(): wl.summary(*each[v]) for v in pairs},
+        "free": free(words),
         "reach": {"swap_pairs_needed": needed, "swap": reach,
                   "vowel_in_linear_b": {"lists": DRAWS, "passes": round(passing / DRAWS, 3), "pairs_on_average": round(sum(o for o, _ in drawn) / DRAWS, 2),
                                         "chance_on_average": round(sum(sum(cs) / len(cs) for _, cs in drawn) / DRAWS, 2)}},
