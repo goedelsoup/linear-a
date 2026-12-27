@@ -19,7 +19,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 |---|---|---|---|---|---|---|
 | [affiliation-anatolian.yml](hypothesis/affiliation-anatolian.yml) | hypothesis | Minoan is an Anatolian language | 5 | 24v / 15i / 2o | — | 129 |
 | [affiliation-semitic.yml](hypothesis/affiliation-semitic.yml) | hypothesis | Minoan is a Semitic language | 4 | 40v / 18i / 2o | 0v / 0i / 1o | 171 |
-| [affiliation-unclassified.yml](hypothesis/affiliation-unclassified.yml) | hypothesis | Minoan belongs to no known language family | 8 | 22v / 11i / 2o | — | 110 |
+| [affiliation-unclassified.yml](hypothesis/affiliation-unclassified.yml) | hypothesis | Minoan belongs to no known language family | 8 | 22v / 14i / 2o | 0v / 0i / 7o | 127 |
 | [di-ki-te-is-dikte.yml](hypothesis/di-ki-te-is-dikte.yml) | hypothesis | DI-KI-TE names Mount Dikte | 8 | 28v / 17i / 3o | 0v / 0i / 7o | 143 |
 | [du-pu2-re-is-master.yml](hypothesis/du-pu2-re-is-master.yml) | hypothesis | DU-PU2-RE means master or lord | 7 | 8v / 2i / 2o | 0v / 0i / 6o | 49 |
 | [formula-second-word-is-a-name.yml](hypothesis/formula-second-word-is-a-name.yml) | hypothesis | The second word of the libation formula is the dedicant's name | 13 | 11v / 6i / 2o | 0v / 0i / 12o | 101 |
