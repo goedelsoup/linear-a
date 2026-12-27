@@ -28,6 +28,14 @@ And what a failure is worth. `reach` is how often the test would have passed if 
 in the case named. A test with a mark of 1 in 20 that fails makes the claim less likely by (1 - reach) / 0.95: near 1
 says nothing, and near 0 speaks strongly against it. That is worth only as much as the case named is like the claim.
 One question was added on 26 December 2026, after the first run with 37: the names by the lexicon, from knossos-labels.py.
+Five rows were added on 27 December 2026, from a-prefix.py and te-or-ti.py. Their figures had been seen, so where each row goes was
+decided by the words above and written down before the run:
+  A- in broken words, and the three tests of te-or-ti.py, are asked. The broken words are not the ones A- was noticed in, and that
+  -TI is a variant of -TE was claimed by Valerio. That E and I swap in general is no part of his claim, so it stands by itself
+  A- beside Linear B is noticed, since it counts the three pairs that raised the question. It has the greater of its two shares
+  The swap of TE and TI has no reach here. The one its calculator prints supposes that both spellings survive, which it says itself
+It could be told beforehand that `every_figure` would lose the words shared with Linear B. Their figure is the least that 10,000
+shuffles can give, and the mark falls below that once more than 500 figures are printed. That is the limit of the shuffles
 Run with `yidam run weigh-together`, or by hand from the repository root. Nothing in it is random.
 """
 import glob
@@ -70,6 +78,11 @@ QUESTIONS = [
      ("Linear B lists", "recur_control/passes_with_fewer")),
     ("headings end in TE or TI", "te-and-ti-mark-from", "asked", False, "headings", ["main/te_headings/p"], ("1 in 10 of them", "te_power/1_in_10")),
     ("entries of one list end alike", "te-and-ti-mark-from", "asked", False, "same-endings", ["pairs/p"], ("1 in 20 of the lists", "power/1_in_20/passes")),
+    ("A- in words not counted before", "initial-a-is-a-prefix", "asked", False, "a-prefix", ["fresh/a_pairs/p"],
+     ("as often as in the whole words", "fresh/reach/found")),
+    ("words swap TE and TI", "te-and-ti-mark-from", "asked", False, "te-or-ti", ["swap/p"], None),
+    ("TE and TI go by place", "te-and-ti-mark-from", "asked", False, "te-or-ti", ["place/p"], None),
+    ("words swap E and I at the end", None, "asked", False, "te-or-ti", ["vowel/p"], ("Linear B by tablets", "reach/vowel_in_linear_b/passes")),
     ("the second word of the formula on tablets", "formula-second-word-is-a-name", "asked", False, "name-slot", ["tests/first_word/tablet_words/exact/p"], None),
     ("Luwian words", "affiliation-anatolian", "asked", True, "anatolian", ["whole_words/luwian/p"], None),
     ("Lycian words", "affiliation-anatolian", "asked", True, "anatolian", ["whole_words/lycian/p"], None),
@@ -102,6 +115,8 @@ QUESTIONS = [
      ["tests/allowing_for_the_choice/best_two_endings_for_one_linear_b_sign/p"], None),
     ("J- as a prefix", "initial-j-is-a-prefix", "noticed", False, "j-prefix", ["tests/three_or_more_signs/*/j_pairs/p"], None),
     ("I- as a prefix", "initial-j-is-a-prefix", "noticed", False, "i-prefix", ["tests/on_three_or_more_signs/*/i_pairs/p"], None),
+    ("A- as a prefix, beside Linear B", "initial-a-is-a-prefix", "noticed", False, "a-prefix",
+     ["ordinary/linear_b/lists_with_a_sign_as_often", "ordinary/linear_b_by_tablets/lists_with_a_sign_as_often"], None),
     ("words with and without TE or TI", "te-and-ti-mark-from", "noticed", False, "headings", ["te_pairs/p"], None),
     ("a list with all entries alike, HT 104", "te-and-ti-mark-from", "noticed", False, "same-endings", ["alike/p"], None),
     ("one order of the formula", None, "noticed", False, "formula-order", ["whole_words_only/fixed_order/chance_that_one_order_fits"], None),
