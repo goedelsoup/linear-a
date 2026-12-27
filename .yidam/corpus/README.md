@@ -17,16 +17,16 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 -->
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
-| [affiliation-anatolian.yml](hypothesis/affiliation-anatolian.yml) | hypothesis | Minoan is an Anatolian language | 5 | 27v / 18i / 2o | 0v / 0i / 4o | 145 |
+| [affiliation-anatolian.yml](hypothesis/affiliation-anatolian.yml) | hypothesis | Minoan is an Anatolian language | 5 | 28v / 18i / 2o | 0v / 0i / 4o | 146 |
 | [affiliation-semitic.yml](hypothesis/affiliation-semitic.yml) | hypothesis | Minoan is a Semitic language | 10 | 42v / 21i / 2o | 0v / 0i / 9o | 196 |
 | [affiliation-unclassified.yml](hypothesis/affiliation-unclassified.yml) | hypothesis | Minoan belongs to no known language family | 8 | 24v / 14i / 2o | 0v / 0i / 7o | 127 |
 | [di-ki-te-is-dikte.yml](hypothesis/di-ki-te-is-dikte.yml) | hypothesis | DI-KI-TE names Mount Dikte | 8 | 28v / 17i / 3o | 0v / 0i / 7o | 143 |
 | [du-pu2-re-is-master.yml](hypothesis/du-pu2-re-is-master.yml) | hypothesis | DU-PU2-RE means master or lord | 7 | 8v / 2i / 2o | 0v / 0i / 6o | 49 |
 | [formula-second-word-is-a-name.yml](hypothesis/formula-second-word-is-a-name.yml) | hypothesis | The second word of the libation formula is the dedicant's name | 13 | 11v / 6i / 2o | 0v / 0i / 12o | 101 |
-| [fraction-signs-halve.yml](hypothesis/fraction-signs-halve.yml) | hypothesis | The fraction signs J, E and F are a half, a quarter and an eighth | 12 | 15v / 14i / 1o | 0v / 11i / 0o | 87 |
+| [fraction-signs-halve.yml](hypothesis/fraction-signs-halve.yml) | hypothesis | The fraction signs J, E and F are a half, a quarter and an eighth | 12 | 15v / 15i / 1o | 0v / 11i / 0o | 88 |
 | [headings-are-another-kind-of-word.yml](hypothesis/headings-are-another-kind-of-word.yml) | hypothesis | The words that head Linear A lists are of another kind than the words inside them | 13 | 13v / 3i / 2o | 0v / 0i / 12o | 71 |
 | [initial-a-is-a-prefix.yml](hypothesis/initial-a-is-a-prefix.yml) | hypothesis | An initial A- is a prefix | 7 | 13v / 10i / 2o | 0v / 0i / 6o | 52 |
-| [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- or I- is a prefix | 22 | 27v / 11i / 2o | 0v / 0i / 21o | 172 |
+| [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- or I- is a prefix | 22 | 27v / 11i / 2o | 0v / 0i / 21o | 173 |
 | [ki-ro-deficit.yml](hypothesis/ki-ro-deficit.yml) | hypothesis | KI-RO means "deficit" | 6 | 6v / 9i / 2o | 0v / 5i / 0o | 67 |
 | [ku-ni-su-is-emmer.yml](hypothesis/ku-ni-su-is-emmer.yml) | hypothesis | KU-NI-SU means "emmer" | 11 | 16v / 9i / 2o | 0v / 0i / 10o | 93 |
 | [ku-pa3-na-tu-is-a-plural.yml](hypothesis/ku-pa3-na-tu-is-a-plural.yml) | hypothesis | KU-PA3-NA-TU is the plural of KU-PA3-NU | 19 | 15v / 8i / 2o | 0v / 0i / 18o | 112 |
@@ -127,7 +127,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [kh-10.yml](inscription/kh-10.yml) | inscription | KH 10 | 3 | 4v / 0i / 0o | 2v / 0i / 0o | 22 |
 | [kh-16.yml](inscription/kh-16.yml) | inscription | KH 16 | 5 | 5v / 4i / 1o | 4v / 0i / 0o | 36 |
 | [kh-20.yml](inscription/kh-20.yml) | inscription | KH 20 | 3 | 3v / 1i / 0o | 2v / 0i / 0o | 22 |
-| [kh-7.yml](inscription/kh-7.yml) | inscription | KH 7 | 5 | 6v / 1i / 0o | 4v / 0i / 0o | 34 |
+| [kh-7.yml](inscription/kh-7.yml) | inscription | KH 7 | 5 | 6v / 2i / 0o | 4v / 0i / 0o | 35 |
 | [kh-zc-106.yml](inscription/kh-zc-106.yml) | inscription | KH Zc 106 | 5 | 7v / 2i / 1o | 1v / 1i / 2o | 37 |
 | [kn-wc-26.yml](inscription/kn-wc-26.yml) | inscription | KN Wc 26 | 3 | 3v / 0i / 0o | 2v / 0i / 0o | 20 |
 | [kn-za-10.yml](inscription/kn-za-10.yml) | inscription | KN Za 10 | 3 | 3v / 1i / 0o | 2v / 0i / 0o | 25 |
@@ -149,7 +149,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ph-wa-32.yml](inscription/ph-wa-32.yml) | inscription | PH Wa 32 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
 | [ph-wg-45.yml](inscription/ph-wg-45.yml) | inscription | PH Wg 45 | 3 | 4v / 0i / 0o | 1v / 1i / 0o | 22 |
 | [ph-zb-4.yml](inscription/ph-zb-4.yml) | inscription | PH Zb 4 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
-| [pk-1.yml](inscription/pk-1.yml) | inscription | PK 1 | 3 | 8v / 2i / 0o | 2v / 0i / 0o | 28 |
+| [pk-1.yml](inscription/pk-1.yml) | inscription | PK 1 | 3 | 8v / 3i / 0o | 2v / 0i / 0o | 29 |
 | [pk-za-10.yml](inscription/pk-za-10.yml) | inscription | PK Za 10 | 3 | 3v / 1i / 0o | 2v / 0i / 0o | 24 |
 | [pk-za-11.yml](inscription/pk-za-11.yml) | inscription | PK Za 11 | 5 | 4v / 0i / 0o | 3v / 1i / 0o | 34 |
 | [pk-za-12.yml](inscription/pk-za-12.yml) | inscription | PK Za 12 | 5 | 4v / 1i / 0o | 2v / 2i / 0o | 34 |
@@ -288,7 +288,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [box.yml](support/box.yml) | support | Box | 1 | 1v / 0i / 1o | — | 10 |
 | [cup.yml](support/cup.yml) | support | Cup | 1 | 1v / 1i / 0o | — | 12 |
 | [figurine.yml](support/figurine.yml) | support | Figurine | 1 | 2v / 0i / 0o | — | 10 |
-| [ivory-sceptre.yml](support/ivory-sceptre.yml) | support | Ivory sceptre | 1 | 2v / 1i / 0o | — | 12 |
+| [ivory-sceptre.yml](support/ivory-sceptre.yml) | support | Ivory sceptre | 1 | 2v / 1i / 0o | — | 14 |
 | [jar.yml](support/jar.yml) | support | Jar | 1 | 1v / 1i / 0o | — | 10 |
 | [ladle.yml](support/ladle.yml) | support | Ladle | 1 | 3v / 3i / 0o | — | 19 |
 | [libation-table.yml](support/libation-table.yml) | support | Libation table | 1 | 5v / 2i / 0o | — | 23 |
