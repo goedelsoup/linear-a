@@ -25,6 +25,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [formula-second-word-is-a-name.yml](hypothesis/formula-second-word-is-a-name.yml) | hypothesis | The second word of the libation formula is the dedicant's name | 13 | 11v / 6i / 2o | 0v / 0i / 12o | 101 |
 | [fraction-signs-halve.yml](hypothesis/fraction-signs-halve.yml) | hypothesis | The fraction signs J, E and F are a half, a quarter and an eighth | 7 | 13v / 12i / 1o | 0v / 6i / 0o | 68 |
 | [headings-are-another-kind-of-word.yml](hypothesis/headings-are-another-kind-of-word.yml) | hypothesis | The words that head Linear A lists are of another kind than the words inside them | 13 | 13v / 3i / 2o | 0v / 0i / 12o | 71 |
+| [initial-a-is-a-prefix.yml](hypothesis/initial-a-is-a-prefix.yml) | hypothesis | An initial A- is a prefix | 7 | 6v / 6i / 2o | 0v / 0i / 6o | 41 |
 | [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- or I- is a prefix | 22 | 27v / 11i / 2o | 0v / 0i / 21o | 172 |
 | [ki-ro-deficit.yml](hypothesis/ki-ro-deficit.yml) | hypothesis | KI-RO means "deficit" | 6 | 6v / 9i / 2o | 0v / 5i / 0o | 67 |
 | [ku-ni-su-is-emmer.yml](hypothesis/ku-ni-su-is-emmer.yml) | hypothesis | KU-NI-SU means "emmer" | 8 | 15v / 7i / 2o | 0v / 0i / 7o | 81 |
@@ -117,6 +118,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [io-za-9.yml](inscription/io-za-9.yml) | inscription | IO Za 9 | 5 | 3v / 1i / 0o | 2v / 2i / 0o | 32 |
 | [io-zb-10.yml](inscription/io-zb-10.yml) | inscription | IO Zb 10 | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 29 |
 | [kh-10.yml](inscription/kh-10.yml) | inscription | KH 10 | 3 | 4v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [kh-20.yml](inscription/kh-20.yml) | inscription | KH 20 | 3 | 3v / 1i / 0o | 2v / 0i / 0o | 22 |
 | [kh-7.yml](inscription/kh-7.yml) | inscription | KH 7 | 5 | 4v / 1i / 0o | 4v / 0i / 0o | 32 |
 | [kh-zc-106.yml](inscription/kh-zc-106.yml) | inscription | KH Zc 106 | 5 | 7v / 2i / 1o | 1v / 1i / 2o | 37 |
 | [kn-wc-26.yml](inscription/kn-wc-26.yml) | inscription | KN Wc 26 | 3 | 3v / 0i / 0o | 2v / 0i / 0o | 20 |
