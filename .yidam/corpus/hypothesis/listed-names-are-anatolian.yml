@@ -61,7 +61,17 @@ description: |
   Of Finkelberg's six elements only DARA is in the 40 names, in four of them. The other five are in none. [verified] [lycian-names.yml](../../computed/lycian-names.yml)
   This says next to nothing against the proposal, because 40 names are too few. If every entry were a name of the Hittite archives and the list 40 others from the same archives, whole names would
   never pass and stems 4 times in 100. The shared pairs pass 73 times, but they pass 46 times with no name among the entries at all. [verified] [lycian-names.yml](../../computed/lycian-names.yml)
-  So the names of Lycia cannot settle this at their present number. The names of Lycians written in Greek, which are many more, are not held here and could. [inference]
+  So the names in Lycian script cannot settle this at their present number. [inference]
+  The names of Lycia written in Greek are many more. They were tried on 26 December 2026, with the rules fixed before any was set beside a listed word. The figures are in [lycian-greek-names.yml](../../computed/lycian-greek-names.yml), and
+  `python3 .yidam/capabilities/lycian-greek-names.py` from the repository root writes them again. [verified]
+  The Lexicon of Greek Personal Names prints a name that is not Greek without an accent, so such names can be picked out by script. That gives 459 different names of three syllables or more. [verified] [LGPN persons](../../catalog/lgpn-persons-drouet.md), [lycian-greek-names.yml](../../computed/lycian-greek-names.yml)
+  Neither of two tests passes. None of the 155 entries is spelled as one of the names is, where chance gives 2.1. Twenty-five are the same but for the last syllable, where chance gives 29.4. [verified] [lycian-greek-names.yml](../../computed/lycian-greek-names.yml)
+  This time the test can see something. Put in place of the entries, the names of Caria, Pisidia or Cilicia Tracheia, neighbours of Lycia, pass at least 95 times in 100 by whole names. Words of Hittite, Hurrian, Hattic and
+  Akkadian pass at most 4 times. [verified] [lycian-greek-names.yml](../../computed/lycian-greek-names.yml)
+  So the listed words are not names of the kind that Lycia and its neighbours used in Greek and Roman times. If half of them were, the test would see it only 60 times in 100, and if a quarter were, 32 times. [inference] [lycian-greek-names.yml](../../computed/lycian-greek-names.yml)
+  It cannot reach far back. Names of the Hittite archives pass only 8 times in 100, though many of them are Anatolian. Of the 40 names in Lycian script, sure kin, two are found where chance gives 0.5, at 1 in 12. [verified] [lycian-greek-names.yml](../../computed/lycian-greek-names.yml)
+  Linear A is as old as the earliest of those archives or older. So names from its own time that were kin to the later names of Lycia could go unseen. [inference]
+  The proposal has lost the support it leaned on most, a likeness to the names of Lycia, and is not shown wrong by that. [inference]
   The test has limits. The collection of names that Finkelberg uses is not held here. The archives name people of many origins and do not say which. Names keep their case endings, d and t, k and g, and e and i
   are taken as one, and not every word before a number need be a name. [inference]
   These figures are from a recount of 25 December 2026. The first count had 125 words. It lacked the tablets of Zakros, which the file of texts
@@ -70,7 +80,7 @@ description: |
   A likeness of names would in any case show who was named, or whom they dealt with, and not what language the tablets
   are written in. [inference]
   So the names give no support to an Anatolian language that this test can see, and are not shown to be of any
-  other kind. The proposal stays [open]. A large collection of Lycian names, or matches of four signs and more, could still help it.
+  other kind. The proposal stays [open]. Matches of four signs and more could still help it. A larger list of late names could not do much more than this one did.
 properties:
   kind: language-affiliation
   candidate_language: Lycian or a close relative of it
