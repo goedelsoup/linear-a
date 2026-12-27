@@ -24,6 +24,7 @@ other entries have 1 was not known, and neither were the amounts of most words t
 Run with `yidam run one-lists`. The seeds are fixed, so the same sources give the same figures.
 """
 import collections
+import functools
 import importlib
 import json
 import math
@@ -69,6 +70,7 @@ def amounts():
     return found
 
 
+@functools.lru_cache(maxsize=None)
 def fisher(a, n, b, m):
     """The chance of `a` or more of the a + b hits among the first n of n + m words."""
     return sum(math.comb(n, k) * math.comb(m, a + b - k) for k in range(a, min(n, a + b) + 1)) / math.comb(n + m, a + b)

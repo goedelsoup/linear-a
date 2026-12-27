@@ -39,7 +39,7 @@ def test(group, known_rest, trials=10000):
         dealt = first[:]
         for places in where.values():
             pool = [first[i] for i in places]
-            rnd.shuffle(pool)
+            wl.shuffle(pool, rnd)
             for i, s in zip(places, pool):
                 dealt[i] = s
         shuffles.append(collections.Counter(dealt[i] for i in hits))

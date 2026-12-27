@@ -6,6 +6,7 @@ p and b are one and all the s-like sounds are one. A final -n may be missing, an
 feminine word. Linear A cannot write h, so words with h never match.
 """
 import collections
+import functools
 import hashlib
 import io
 import itertools
@@ -55,6 +56,7 @@ def of_name(word):
     return "".join(c for c, _ in parts), next((v for c, v in parts if c), None)
 
 
+@functools.lru_cache(maxsize=None)
 def forms(word, akkadian=True):
     """The (consonants, first vowel) a dictionary word may be written with, or none if it has an h."""
     w = unicodedata.normalize("NFC", re.sub("[\u0304\u0302]", "", unicodedata.normalize("NFD", word.lower())))

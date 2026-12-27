@@ -53,12 +53,11 @@ def grade(piece, name):
 
 def fits(word, by_bones, prefixes=PREFIXES):
     """name -> grade for every name the word begins with."""
-    found = {}
+    found, bare = {}, bones(word)
     for start in (0, 1) if word[0] in prefixes else (0,):
-        for n in range(3, len(word) - start + 1):
-            piece = word[start:start + n]
-            for name in by_bones.get(bones(piece), ()):
-                found[name] = min(found.get(name, 2), grade(piece, name))
+        for end in range(start + 3, len(word) + 1):
+            for name in by_bones.get(bare[start:end], ()):
+                found[name] = min(found.get(name, 2), grade(word[start:end], name))
     return found
 
 
@@ -74,6 +73,8 @@ def counts(words, names, prefixes=PREFIXES):
     by_bones, words_at, names_at, loose = index(names), [0] * 3, [set(), set(), set()], 0
     for w in words:
         found = fits(w, by_bones, prefixes)
+        if not found:
+            continue
         loose += min(found.values(), default=2) == 1
         for g in range(3):
             words_at[g] += any(f <= g for f in found.values())

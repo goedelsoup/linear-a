@@ -154,7 +154,7 @@ def groups_of(heads, entries):
 
 def deal(groups, rnd):
     """The headings of one shuffle: as many of each length as there are, any words of that length."""
-    return [w for pool, n in groups for w in rnd.sample(pool, n)]
+    return [w for pool, n in groups for w in wl.sample(pool, n, rnd)]
 
 
 def by_length(heads, entries):
@@ -166,11 +166,15 @@ def by_length(heads, entries):
     return out
 
 
-def chi(first, total, n, m):
-    """How unlike the rest the mix of signs in the first group is."""
-    got = collections.Counter(first)
+def chi(total, n, m):
+    """A function that tells how unlike the rest the mix of signs in the first group is."""
     share = n / (n + m)
-    return sum((got[s] - c * share) ** 2 / (c * share * (1 - share)) for s, c in total.items())
+    mix = [(s, c * share, c * share * (1 - share)) for s, c in total.items()]
+
+    def unlike(first):
+        got = collections.Counter(first).get
+        return sum([(got(s, 0) - mean) ** 2 / spread for s, mean, spread in mix])
+    return unlike
 
 
 def p_of(hits, shuffles):
@@ -182,17 +186,18 @@ def mixes(heads, entries, rnd, shuffles):
     groups, n, m = by_length(heads, entries), len(heads), len(entries)
     pool = heads + entries
     totals = {at: collections.Counter(w[at] for w in pool) for at in (0, -1)}
-    seen = {at: chi([w[at] for w in heads], totals[at], n, m) for at in totals}
+    unlike = {at: chi(totals[at], n, m) for at in totals}
+    seen = {at: unlike[at]([w[at] for w in heads]) for at in totals}
     hits = collections.Counter()
     for _ in range(shuffles):
         draw = deal(groups, rnd)
         for at in totals:
-            hits[at] += chi([w[at] for w in draw], totals[at], n, m) >= seen[at] - 1e-9
+            hits[at] += unlike[at]([w[at] for w in draw]) >= seen[at] - 1e-9
     lengths = [len(w) for w in pool]
     middle = sum(lengths) / len(lengths)
     gap = abs(sum(lengths[:n]) / n - middle)
     for _ in range(shuffles):
-        hits["length"] += abs(sum(rnd.sample(lengths, n)) / n - middle) >= gap - 1e-9
+        hits["length"] += abs(sum(wl.sample(lengths, n, rnd)) / n - middle) >= gap - 1e-9
     return {"first": p_of(hits[0], shuffles), "last": p_of(hits[-1], shuffles), "length": p_of(hits["length"], shuffles)}
 
 
@@ -205,7 +210,8 @@ def gaps(heads, entries, at):
 def te_headings(heads, entries, rnd, shuffles):
     ends = lambda ws: sum(w[-1] in FROM for w in ws)
     groups, seen = by_length(heads, entries), ends(heads)
-    trials = [ends(deal(groups, rnd)) for _ in range(shuffles)]
+    flags = [([w[-1] in FROM for w in pool], n) for pool, n in groups]
+    trials = [sum(deal(flags, rnd)) for _ in range(shuffles)]
     return {"headings_with": seen, "of": len(heads), "entries_with": ends(entries), "of_entries": len(entries),
             "chance_mean": round(sum(trials) / shuffles, 2), "p": p_of(sum(t >= seen for t in trials), shuffles)}
 
@@ -215,15 +221,15 @@ def recur(heads, entries, rnd, shuffles):
     head = sorted({(t.word, t.where) for t in heads})
     entry = sorted({(t.word, t.where) for t in entries} - set(head))
 
-    def count(chosen, rest):
-        on = collections.defaultdict(set)
-        for w, t in rest:
-            on[w].add(t)
-        return sum(bool(on[w] - {t}) for w, t in chosen)
-    pool, seen, trials = head + entry, count(head, entry), []
+    # No word is here twice from one tablet. So a chosen word stands among the rest on another tablet
+    # if it is here more often than it was chosen, and which tablets those are does not matter.
+    pool = [w for w, _ in head + entry]
+    often = collections.Counter(pool)
+    count = lambda chosen: sum(k for w, k in collections.Counter(chosen).items() if often[w] > k)
+    seen, trials = count(pool[:len(head)]), []
     for _ in range(shuffles):
-        rnd.shuffle(pool)
-        trials.append(count(pool[:len(head)], pool[len(head):]))
+        wl.shuffle(pool, rnd)
+        trials.append(count(pool[:len(head)]))
     mean = sum(trials) / shuffles
     return {"headings": len(head), "entries": len(entry), "seen": seen, "chance_mean": round(mean, 2),
             "p": p_of(sum(abs(t - mean) >= abs(seen - mean) - 1e-9 for t in trials), shuffles)}
@@ -236,14 +242,15 @@ def pairs(rnd, shuffles):
     lengths = collections.defaultdict(list)
     for w in words:
         lengths[len(w)].append(w)
-    trials = []
+    stems, trials = {n: [w[:-1] for w in ws] for n, ws in lengths.items()}, []
     for _ in range(shuffles):
         made = set()
         for ws in lengths.values():
             last = [w[-1] for w in ws]
-            rnd.shuffle(last)
-            made |= {(*w[:-1], s) for w, s in zip(ws, last)}
-        trials.append(len(found(made)))
+            wl.shuffle(last, rnd)
+            made.update(zip(stems[len(ws[0])], last))
+        # the words are held as (all but the last sign, last sign)
+        trials.append(sum(s in FROM and len(stem) > 1 and (stem[:-1], stem[-1]) in made for stem, s in made))
     stock = set(words)
     every = collections.Counter(w[-1] for w in words if len(w) > 2 and w[:-1] in stock)
     ending = collections.Counter(w[-1] for w in words if len(w) > 2)
@@ -304,7 +311,7 @@ def recur_control(n, seed):
             by[t.where][i].append(t)
     texts, rnd, fewer, more = sorted(by), random.Random(seed), 0, 0
     for _ in range(SAMPLES // 2):
-        rnd.shuffle(texts)
+        wl.shuffle(texts, rnd)
         h, e = [], []
         for where in texts:
             h, e = h + by[where][0], e + by[where][1]
@@ -322,7 +329,7 @@ def te_power(heads, entries, seed):
         passed = 0
         for _ in range(SAMPLES):
             # the headings are drawn from the entries, so that they differ in nothing else
-            pool = rnd.sample(entries, len(entries))
+            pool = wl.sample(entries, len(entries), rnd)
             made = [(*w[:-1], "TE") if rnd.random() < share else w for w in pool[:len(heads)]]
             passed += te_headings(made, pool[len(heads):], rnd, SAMPLE_SHUFFLES)["p"] < 0.025
         out[label] = passed / SAMPLES

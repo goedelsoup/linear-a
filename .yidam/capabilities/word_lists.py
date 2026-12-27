@@ -11,11 +11,18 @@ A word is a tuple of sign values in lower case, such as ("pa", "i", "to"). The r
   - only signs whose Linear B value is agreed (VALUES below), in both scripts;
   - each different word counts once, however often it is written;
   - a word is free of doubt if at least one whole occurrence has no sign marked doubtful.
+
+The chance tests shuffle and deal some hundred thousand times. shuffle, sample and front give what
+the random module gives, number for number, and only take less time over it.
 """
 import collections
+import functools
 import hashlib
 import html
+import itertools
 import json
+import math
+import operator
 import os
 import re
 import unicodedata
@@ -94,6 +101,112 @@ def _occurrences(texts):
     return found
 
 
+_TOP = {k: bytes(b >> (8 - k) for b in range(256)) for k in range(1, 9)}  # a byte -> its top k bits
+
+
+def _swaps(x, rnd, stop):
+    """Shuffle x from its last place down to place `stop`, as random.Random does it.
+
+    A random number of k bits is the top k bits of one 32-bit word. As many words are taken at once
+    as are needed at the least, so none is taken that would not have been.
+    """
+    bits, i = rnd.getrandbits, len(x) - 1
+    while i >= stop:
+        k = (i + 1).bit_length()
+        low = max(stop, (1 << (k - 1)) - 1)  # the last place whose number has k bits
+        while i - low > 6:
+            n = i - low + 1
+            words = bits(32 * n).to_bytes(4 * n, "little")
+            if k <= 8:
+                for j in words[3::4].translate(_TOP[k]):
+                    if j <= i:
+                        x[i], x[j] = x[j], x[i]
+                        i -= 1
+            else:
+                shift = 32 - k
+                for j in memoryview(words).cast("I"):
+                    j >>= shift
+                    if j <= i:
+                        x[i], x[j] = x[j], x[i]
+                        i -= 1
+        while i >= low:
+            j = bits(k)
+            while j > i:
+                j = bits(k)
+            x[i], x[j] = x[j], x[i]
+            i -= 1
+
+
+def shuffle(x, rnd):
+    """rnd.shuffle(x), with the same outcome and rnd left in the same state, in less time."""
+    _swaps(x, rnd, 1)
+
+
+def sample(population, k, rnd):
+    """rnd.sample(population, k), in the same way."""
+    n = len(population)
+    if n > 21 + (4 ** math.ceil(math.log(k * 3, 4)) if k > 5 else 0) or not 0 <= k <= n:
+        return rnd.sample(population, k)
+    pool = list(population)
+    _swaps(pool, rnd, n - k)
+    return pool[:n - k - 1 if k < n else None:-1]
+
+
+def front(population, m, rnd):
+    """The first m of rnd.sample(population, len(population)), with rnd left as that leaves it."""
+    n, pool = len(population), list(population)
+    m = min(m, n)
+    _swaps(pool, rnd, n - m)
+    bits, i = rnd.getrandbits, n - m - 1
+    while i >= 0:  # the rest is only counted off
+        k = (i + 1).bit_length()
+        low = (1 << (k - 1)) - 1
+        while i - low > 6:
+            n = i - low + 1
+            for j in memoryview(bits(32 * n).to_bytes(4 * n, "little")).cast("I"):
+                if j >> (32 - k) <= i:
+                    i -= 1
+        while i >= low:
+            if bits(k) <= i:
+                i -= 1
+    return pool[:-m - 1:-1]
+
+
+
+def dealer(words, onward=False):
+    """deal(rnd) -> the signs of the words dealt out again, first signs among first places, middle among middle, last among last.
+
+    A deal comes as columns: for each length of word, one row of signs for every place in the word.
+    Each deal starts from the words as they stand, or with `onward` from the deal before it.
+    """
+    firsts, middles, lasts = [w[0] for w in words], [s for w in words for s in w[1:-1]], [w[-1] for w in words]
+    at, places = 0, collections.defaultdict(lambda: ([], []))
+    for i, w in enumerate(words):
+        places[len(w)][0].append(i)
+        places[len(w)][1].append(at)
+        at += len(w) - 2
+    pick = lambda ix: operator.itemgetter(*ix) if len(ix) > 1 else lambda signs: (signs[ix[0]],)
+    plan = [(pick(which), [pick([a + j for a in starts]) for j in range(n - 2)]) for n, (which, starts) in places.items()]
+
+    def deal(rnd):
+        a, b, c = (firsts, middles, lasts) if onward else (firsts[:], middles[:], lasts[:])
+        for part in (a, b, c):
+            shuffle(part, rnd)
+        return [[end(a), *(m(b) for m in inner), end(c)] for end, inner in plan]
+    return deal
+
+
+def dealt_words(columns):
+    """The different words of a deal."""
+    return set(itertools.chain.from_iterable(zip(*signs) for signs in columns))
+
+
+def dealt_pairs(columns):
+    """The different pairs of signs that stand side by side in a deal."""
+    return set(itertools.chain.from_iterable(zip(a, b) for signs in columns for a, b in zip(signs, signs[1:])))
+
+
+@functools.lru_cache(maxsize=None)
 def consonant(sign):
     return "".join(c for c in sign if c not in "aeiou") or "vowel"
 

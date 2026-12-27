@@ -35,7 +35,6 @@ Run with `yidam run luwian-syllables`. The seeds are fixed, so the same sources 
 import collections
 import importlib
 import json
-import math
 import random
 import re
 import sys
@@ -90,8 +89,7 @@ def listed():
 def odds_of(words, rnd, size=SIZE):
     if len(words) <= size:
         return {p: 1.0 for p in names.stretches(words)}
-    count = collections.Counter(p for _ in range(200) for p in names.stretches(rnd.sample(words, size)))
-    return {p: c / 200 for p, c in count.items()}
+    return {p: c / 200 for p, c in names.odds_of(words, rnd, size).items()}
 
 
 def traded(words, rnd, same):
@@ -103,7 +101,7 @@ def traded(words, rnd, same):
         for i, s in enumerate(w):
             pools[place(i, len(w)), part(s)].append(s)
     for p in pools.values():
-        rnd.shuffle(p)
+        wl.shuffle(p, rnd)
     return {tuple(pools[place(i, len(w)), part(s)].pop() for i, s in enumerate(w)) for w in words}
 
 
@@ -112,11 +110,12 @@ def measure(job):
     label, words, odds, n, deal, skip = job
     rnd = random.Random(label)
 
-    def share(ws):
-        own = [p for p in names.stretches(ws) if not skip or not skip(p)]
-        return math.fsum(odds.get(p, 0) for p in own) / len(own)  # exact, whatever order the set comes in
-    again = {"signs": redealt_signs, "vowels_kept": lambda w, r: traded(w, r, 1), "consonants_kept": lambda w, r: traded(w, r, 0)}[deal]
-    here, dealt = share(words), [share(again(words, rnd)) for _ in range(n)]
+    def share(own):
+        return names.mean_odds([p for p in own if not skip(p)] if skip else own, odds)
+    signs_dealt = wl.dealer(words)
+    again = {"signs": lambda: wl.dealt_pairs(signs_dealt(rnd)), "vowels_kept": lambda: names.stretches(traded(words, rnd, 1)),
+             "consonants_kept": lambda: names.stretches(traded(words, rnd, 0))}[deal]
+    here, dealt = share(names.stretches(words)), [share(again()) for _ in range(n)]
     return label, here, sum(dealt) / n, (sum(d >= here - 1e-12 for d in dealt) + 1) / (n + 1)
 
 
@@ -149,7 +148,7 @@ def main():
         by = collections.defaultdict(list)
         for w in words:
             by[min(len(w), 5)].append(w)
-        return sorted(w for n, k in profile.items() for w in rnd.sample(by[n], min(k, len(by[n]))))
+        return sorted(w for n, k in profile.items() for w in wl.sample(by[n], min(k, len(by[n])), rnd))
 
     jobs = [("fresh", fresh, odds, SHUFFLES, "signs", None), ("first", old, odds, SHUFFLES, "signs", None)]
     jobs += [(k, ws, odds, SHUFFLES, "signs", None) for k, ws in kinds.items()]
@@ -165,7 +164,7 @@ def main():
     jobs += [("vowels_kept", old, odds, SHUFFLES, "vowels_kept", None), ("consonants_kept", old, odds, SHUFFLES, "consonants_kept", None),
              ("no_glides", old, odds, SHUFFLES, "signs", Skip())]
     for i in range(100):
-        once = {w[:2]: w for w in rnd.sample(luwian, len(luwian))}
+        once = {w[:2]: w for w in wl.sample(luwian, len(luwian), rnd)}
         jobs.append((f"stems {i}", old, odds_of(sorted(once.values()), rnd), 200, "signs", None))
     tablets = sorted(set().union(*first.values()))
     jobs += [(f"without {t}", sorted(w for w, on in first.items() if on != {t}), odds, 200, "signs", None) for t in tablets]
@@ -187,7 +186,7 @@ def main():
               "relatives": {n: shown(got[n]) for n in ("lycian", "palaic")}}
     dealt, own = [], names.stretches(old)
     for _ in range(500):
-        there = names.stretches(rnd.sample(sorted(redealt_signs(luwian, rnd)), SIZE))
+        there = names.stretches(wl.sample(sorted(redealt_signs(luwian, rnd)), SIZE, rnd))
         dealt.append(sum(p in there for p in own) / len(own))
     stems, out = group("stems", 100), [above(f"without {t}") for t in tablets]
     report["what_made_the_hint"] = {

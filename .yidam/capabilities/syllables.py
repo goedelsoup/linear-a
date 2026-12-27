@@ -10,6 +10,7 @@ language, so that no language is favoured:
   - as in Linear B, a consonant with no vowel after it is left out if it is l, m, n, r, s, w or y or
     ends the word. A k, p or t before another consonant takes the vowel of the next syllable.
 """
+import functools
 import hashlib
 import os
 import re
@@ -55,6 +56,27 @@ def _path(entry):
     return path, digest
 
 
+@functools.lru_cache(maxsize=None)
+def _word(body):
+    """(word, sign of class before it, whether the text is lost after it) for one written word.
+
+    The word is None where any of it is lost or it is not in syllables only. The last is None where
+    the word does not say.
+    """
+    lost = None
+    for d in re.findall(r"<del_(in|fin)/>", body):
+        lost = d == "in"
+    if "<del_" in body or "<gap" in body or re.search(r"<[sa]Gr", body):
+        return None, None, lost
+    before = re.match(r"(?:<[a-z_]+/>)*<d>([^<]*)</d>", body)
+    body = re.sub(r"<note.*?(/>|</note>)|<[^>]+>", "", re.sub(r"<d>.*?</d>", "", body), flags=re.S).replace("𒀹", "").strip().lower()
+    w = unicodedata.normalize("NFC", re.sub("[\u0300\u0301]", "", unicodedata.normalize("NFD", body)))
+    w = re.sub("[₀-₉ₓ]", "", w)
+    if not re.fullmatch(r"[abdegiklmnpqrstuwzšḫṣṭ]+(-[abdegiklmnpqrstuwzšḫṣṭ]+)*", w):
+        return None, None, lost
+    return "".join(re.sub(r"^i(?=[aeu])", "y", s) for s in w.split("-")), before and before[1], lost
+
+
 def _words(raw):
     """(language, word, sign of class before it) for each word of one TLHdig text in syllables only, with nothing
     restored or in doubt."""
@@ -69,19 +91,12 @@ def _words(raw):
             lost = t == "<del_in/>"
             continue
         head, body = re.match(r"(<w\b[^>]*>)(.*)</w>$", t, re.S).groups()
-        broken = lost or "<del_" in body or "<gap" in body
-        for d in re.findall(r"<del_(in|fin)/>", body):
-            lost = d == "in"
+        word, before, after = _word(body)
+        broken, lost = lost, lost if after is None else after
         mark = re.search(r'\blg="([^"]*)"', head)
         language = LANGUAGES.get(mark[1]) if mark and mark[1] else line
-        if broken or not language or re.search(r"<[sa]Gr", body):
-            continue
-        before = re.match(r"(?:<[a-z_]+/>)*<d>([^<]*)</d>", body)
-        body = re.sub(r"<note.*?(/>|</note>)|<[^>]+>", "", re.sub(r"<d>.*?</d>", "", body), flags=re.S).replace("𒀹", "").strip().lower()
-        w = unicodedata.normalize("NFC", re.sub("[\u0300\u0301]", "", unicodedata.normalize("NFD", body)))
-        w = re.sub("[₀-₉ₓ]", "", w)
-        if re.fullmatch(r"[abdegiklmnpqrstuwzšḫṣṭ]+(-[abdegiklmnpqrstuwzšḫṣṭ]+)*", w):
-            yield language, "".join(re.sub(r"^i(?=[aeu])", "y", s) for s in w.split("-")), before and before[1]
+        if word is not None and language and not broken:
+            yield language, word, before
 
 
 def _part(k):

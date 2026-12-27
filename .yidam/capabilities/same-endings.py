@@ -93,14 +93,14 @@ def dealer(lists):
         out = []
         for words, slots, n in plan:
             words = words[:]
-            rnd.shuffle(words)
+            wl.shuffle(words, rnd)
             held = [set() for _ in range(n)]
             for k, i in enumerate(slots):
-                tries = 0
-                while words[k] in held[i] and k + 1 < len(words) and tries < 50:
+                there, tries = held[i], 0
+                while words[k] in there and k + 1 < len(words) and tries < 50:
                     j = rnd.randrange(k + 1, len(words))
                     words[k], words[j], tries = words[j], words[k], tries + 1
-                held[i].add(words[k])
+                there.add(words[k])
             out += held
         return out
     return deal
@@ -111,7 +111,8 @@ def alike(lists, at=-1):
 
 
 def pairs(lists):
-    return sum(n * (n - 1) // 2 for ws in lists for n in collections.Counter(w[-1] for w in ws).values() if n > 1)
+    ends = [[w[-1] for w in ws] for ws in lists]
+    return sum(n * (n - 1) // 2 for e in ends if len(set(e)) < len(e) for n in collections.Counter(e).values() if n > 1)
 
 
 def once(lists, at=-1, akin=True, leave=()):

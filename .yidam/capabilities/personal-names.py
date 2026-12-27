@@ -41,7 +41,9 @@ Run with `yidam run personal-names`. The seeds are fixed, so the same sources gi
 """
 import collections
 import importlib
+import itertools
 import math
+import operator
 import random
 import re
 import sys
@@ -49,7 +51,7 @@ from multiprocessing import Pool
 
 sys.dont_write_bytecode = True  # a calculator may write only what it declares
 import word_lists as wl
-from anatolian import known, redealt_signs, value
+from anatolian import known, value
 from syllables import KINDS, spell, tlhdig
 
 SIZE, SHUFFLES = 800, 2000
@@ -72,21 +74,33 @@ def stretches(words):
     return {p for w in words for p in zip(w, w[1:])}
 
 
+def odds_of(words, rnd, size):
+    """pair -> in how many of 200 samples of the words it stands."""
+    each, count = [tuple(zip(w, w[1:])) for w in words], collections.Counter()
+    for _ in range(200):
+        count.update(set(itertools.chain.from_iterable(wl.sample(each, size, rnd))))
+    return count
+
+
+def mean_odds(own, odds):
+    return math.fsum(map(odds.get, own, itertools.repeat(0))) / len(own)  # exact, whatever order the set comes in
+
+
 def against(job):
     """The main test and the stretches for one set of words and one list."""
     ours, name, theirs = job
     rnd, held = random.Random(name), set(theirs)
-    odds = collections.Counter(p for _ in range(200) for p in stretches(rnd.sample(theirs, SIZE)))
+    odds = odds_of(theirs, rnd, SIZE)
 
-    def share(words):
-        own = stretches(words)
-        return sum(odds[p] for p in own) / 200 / len(own)
-    dealt = [redealt_signs(ours, rnd) for _ in range(SHUFFLES)]
+    def share(own):
+        return sum(map(odds.get, own, itertools.repeat(0))) / 200 / len(own)
+    deal = wl.dealer(ours)
+    dealt = [deal(rnd) for _ in range(SHUFFLES)]
     hits = sorted(set(ours) & held)
-    counts, shares = [len(d & held) for d in dealt], [share(d) for d in dealt]
+    counts, shares = [len(wl.dealt_words(d) & held) for d in dealt], [share(wl.dealt_pairs(d)) for d in dealt]
     whole = {"words": len(held), **wl.summary(len(hits), counts), "per_800": round(len(hits) * SIZE / len(held), 2),
              "chance_per_800": round(sum(counts) / SHUFFLES * SIZE / len(held), 2)}
-    here = share(ours)
+    here = share(stretches(ours))
     runs = {"share": round(here, 3), "chance": round(sum(shares) / SHUFFLES, 3), "p": round((sum(s >= here for s in shares) + 1) / (SHUFFLES + 1), 4)}
     return name, whole, runs, ["-".join(h) for h in hits], sorted(counts)[int(SHUFFLES * 0.95)]
 
@@ -94,25 +108,20 @@ def against(job):
 def above_chance(job):
     """How far the share of a set of words with Luwian stands above the mean of its own redealt signs."""
     label, words, odds, n = job
-    rnd = random.Random(label)
-
-    def share(ws):
-        own = stretches(ws)
-        return math.fsum(odds.get(p, 0) for p in own) / len(own)  # exact, whatever order the set comes in
-    here, dealt = share(words), [share(redealt_signs(words, rnd)) for _ in range(n)]
+    rnd, deal = random.Random(label), wl.dealer(words)
+    here, dealt = mean_odds(stretches(words), odds), [mean_odds(wl.dealt_pairs(deal(rnd)), odds) for _ in range(n)]
     return label, here, sum(dealt) / n, (sum(d >= here - 1e-12 for d in dealt) + 1) / (n + 1)
 
 
 def luwian_stretches(entries, rest, lists, linear_b):
     rnd = random.Random(2)
-    count = collections.Counter(p for _ in range(200) for p in stretches(rnd.sample(lists["luwian"], SIZE)))
-    odds = {p: c / 200 for p, c in count.items()}
+    odds = {p: c / 200 for p, c in odds_of(lists["luwian"], rnd, SIZE).items()}
     every, size = sorted({*entries, *rest}), len(entries)
     jobs = [(label, ws, odds, SHUFFLES) for label, ws in (("entries", entries), ("other_words_of_tablets", rest), ("both", every))]
     others = {**{n: lists[n] for n in ("persons", "hittite", "hurrian", "hattic", "akkadian")}, "linear_b": linear_b}
-    jobs += [(f"{n} {i}", sorted(rnd.sample(ws, size)), odds, 100) for n, ws in others.items() for i in range(200)]
+    jobs += [(f"{n} {i}", sorted(wl.sample(ws, size, rnd)), odds, 100) for n, ws in others.items() for i in range(200)]
     for i in range(500):
-        dealt = rnd.sample(every, len(every))
+        dealt = wl.sample(every, len(every), rnd)
         jobs += [(f"first {i}", sorted(dealt[:size]), odds, 100), (f"second {i}", sorted(dealt[size:]), odds, 100)]
     with Pool(6) as pool:
         got = {label: x for label, *x in pool.map(above_chance, jobs, chunksize=10)}
@@ -184,7 +193,7 @@ def main():
     groups = {"entries": entries, "other_words_of_tablets": rest, **lists}
     section = {l: {**{"-" + s.upper(): rate(ws, lambda w: w[-1] == s) for s in SUFFIXES}, "any": rate(ws, lambda w: w[-1] in SUFFIXES)} for l, ws in groups.items()}
     signs = sorted({s for w in entries for s in w})
-    mix = lambda words: {s: c / len(words) for s, c in collections.Counter(w[-1] for w in words).items()}
+    mix = lambda words: {s: c / len(words) for s, c in collections.Counter(map(operator.itemgetter(-1), words)).items()}
     ends, person_ends = mix(entries), mix(lists["persons"])
     total = lambda m, group: sum(m.get(s, 0) for s in group)
     tries = [rnd.sample(signs, 4) for _ in range(SHUFFLES)]
@@ -197,7 +206,7 @@ def main():
         scores, first = collections.defaultdict(list), collections.Counter()
         for _ in range(500):
             here = mix(rnd.choices(words, k=len(words)))
-            now = {l: sum(min(v, m.get(s, 0)) for s, v in here.items()) for l, m in ((l, mix(rnd.sample(ws, SIZE))) for l, ws in lists.items())}
+            now = {l: sum(min(v, m.get(s, 0)) for s, v in here.items()) for l, m in ((l, mix(wl.sample(ws, SIZE, rnd))) for l, ws in lists.items())}
             first[max(now, key=now.get)] += 1
             for l, v in now.items():
                 scores[l].append(v)

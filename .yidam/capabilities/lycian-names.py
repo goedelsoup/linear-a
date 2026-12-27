@@ -28,6 +28,7 @@ Run with `yidam run lycian-names`. The seeds are fixed, so the same sources give
 """
 import collections
 import importlib
+import operator
 import random
 import re
 import sys
@@ -89,16 +90,16 @@ def counter(names):
     """What counts (whole, stem, stretches) of a set of words against a list."""
     held, stems, runs = set(names), {n[:-1] for n in names}, pairs(names)
 
-    def counts(words):
-        own = pairs(words)
-        return sum(w in held for w in words), sum(w[:-1] in stems for w in words), len(own & runs) / len(own)
+    def counts(words, own=None):
+        own = own or pairs(words)
+        return sum(map(held.__contains__, words)), sum(map(stems.__contains__, map(operator.itemgetter(slice(None, -1)), words))), len(own & runs) / len(own)
     return counts
 
 
 def test(words, names, rnd, shuffles):
-    counts = counter(names)
+    counts, deal = counter(names), wl.dealer(words)
     here = counts(words)
-    dealt = [counts(redealt_signs(words, rnd)) for _ in range(shuffles)]
+    dealt = [counts(wl.dealt_words(d), wl.dealt_pairs(d)) for d in (deal(rnd) for _ in range(shuffles))]
     out = {}
     for i, label in enumerate(("whole", "stem", "stretches")):
         trials = [d[i] for d in dealt]
@@ -128,7 +129,7 @@ def main():
     here = above(names)
     report["others"] = {"lycian_names_above_chance": round(here, 4)}
     for label, ws in lists.items():
-        gaps = [above(rnd.sample(ws, size)) for _ in range(DRAWS)]
+        gaps = [above(wl.sample(ws, size, rnd)) for _ in range(DRAWS)]
         report["others"][label] = {"words": len(ws), "mean_above_chance": round(sum(gaps) / DRAWS, 4), "as_far_above": round(sum(g >= here for g in gaps) / DRAWS, 3)}
     for label in ("whole", "stem", "stretches"):
         ok = report["main"][label]["p"] < MARK
@@ -140,8 +141,8 @@ def main():
     for label, share in (("all", 1.0), ("half", 0.5), ("quarter", 0.25), ("none", 0.0)):
         rnd, passed, n = random.Random(label), collections.Counter(), round(share * len(ours))
         for _ in range(RUNS):
-            drawn = rnd.sample(lists["persons"], n + size)
-            words = sorted({*drawn[:n], *rnd.sample(lists["hittite"], len(ours) - n)})
+            drawn = wl.sample(lists["persons"], n + size, rnd)
+            words = sorted({*drawn[:n], *wl.sample(lists["hittite"], len(ours) - n, rnd)})
             for k, r in test(words, drawn[n:], rnd, RUN_SHUFFLES).items():
                 passed[k] += r["p"] < MARK
         report["power"][label] = {k: passed[k] / RUNS for k in ("whole", "stem", "stretches")}

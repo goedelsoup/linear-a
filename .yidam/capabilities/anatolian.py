@@ -33,8 +33,8 @@ pairs than Linear A has.
 Run with `yidam run anatolian`. The seeds are fixed, so the same sources give the same figures.
 """
 import collections
+import functools
 import glob
-import itertools
 import random
 import re
 import sys
@@ -53,12 +53,14 @@ SETS = {"finkelberg": ["Ti", "Ka", "Ta"], "soldani": ["Mi", "Si", "Ti"], "both":
 SIZE = 250
 
 
+@functools.lru_cache(maxsize=None)
 def value(sign):
     """The syllable of a Linear A sign as a string such as "Ti", or the sign itself."""
     v = of_sign(sign)
     return v[0].replace("D", "T") + v[1] if v else sign
 
 
+@functools.lru_cache(maxsize=None)
 def known(syllable):
     return bool(re.fullmatch("[KPTSRMNJW]?[aiu]", syllable))
 
@@ -87,10 +89,28 @@ def pairs(words, chosen=None):
     return sum(len(s) * (len(s) - 1) // 2 for s in stems.values())
 
 
+def shared_stems(words):
+    """The places in the list of the words that share a stem: no other word can be in a pair."""
+    stems = collections.defaultdict(list)
+    for i, w in enumerate(words):
+        stems[w[:-1]].append(i)
+    return [g for g in stems.values() if len(g) > 1]
+
+
+def pairs_with(stems, ends, chosen=None):
+    """`pairs` for words whose last syllables have been dealt out again as `ends`."""
+    total = 0
+    for g in stems:
+        found = {ends[i] for i in g}
+        n = len(found if chosen is None else found & chosen)
+        total += n * (n - 1) // 2
+    return total
+
+
 def redealt_ends(words, rnd):
     ends = [w[-1] for w in words]
-    rnd.shuffle(ends)
-    return {w[:-1] + (e,) for w, e in zip(words, ends)}
+    wl.shuffle(ends, rnd)
+    return ends
 
 
 def power(job):
@@ -98,31 +118,27 @@ def power(job):
     name, words, size, linear = job
     rnd, size = random.Random(name), min(size, len(words))
     seen, counts, few = collections.Counter(), collections.Counter(), collections.Counter()
+    sets = {label: set(chosen) for label, chosen in SETS.items()}
     for _ in range(100):
         sample = sorted(rnd.sample(words, size))
-        dealt = [redealt_ends(sample, rnd) for _ in range(100)]
+        dealt, stems = [redealt_ends(sample, rnd) for _ in range(100)], shared_stems(sample)
         for label, chosen in SETS.items():
             k = pairs(sample, chosen)
             counts[label] += k
             few[label] += k <= linear[label]
-            seen[label] += (sum(pairs(d, chosen) >= k for d in dealt) + 1) / 101 < 0.05
+            seen[label] += (sum(pairs_with(stems, d, sets[label]) >= k for d in dealt) + 1) / 101 < 0.05
     return name, {"words": size, **{f"pairs_{s}": round(counts[s] / 100, 1) for s in SETS}, **{f"found_{s}": round(seen[s] / 100, 2) for s in SETS},
                   **{f"samples_with_as_few_{s}": round(few[s] / 100, 2) for s in SETS}}
 
 
 def redealt_signs(words, rnd):
-    middles = [s for w in words for s in w[1:-1]]
-    firsts, lasts = [w[0] for w in words], [w[-1] for w in words]
-    for part in (firsts, middles, lasts):
-        rnd.shuffle(part)
-    rest = iter(middles)
-    return {(a, *itertools.islice(rest, len(w) - 2), z) for w, a, z in zip(words, firsts, lasts)}
+    return wl.dealt_words(wl.dealer(words)(rnd))
 
 
 def whole_words(job):
     name, words, linear = job
-    rnd, held = random.Random(name), set(words)
-    trials = [len(redealt_signs(linear, rnd) & held) for _ in range(2000)]
+    rnd, held, deal = random.Random(name), set(words), wl.dealer(linear)
+    trials = [len(wl.dealt_words(deal(rnd)) & held) for _ in range(2000)]
     hits = sorted(set(linear) & held)
     return name, {"words": len(held), **wl.summary(len(hits), trials)}, ["-".join(h) for h in hits]
 
@@ -185,11 +201,12 @@ def main():
 
     long_a, rnd = [w for w in linear if len(w) > 2], random.Random(3)
     shuffles, section = [redealt_ends(long_a, rnd) for _ in range(5000)], {}
+    stems, own = shared_stems(long_a), [w[-1] for w in long_a]
     for label, chosen in {**SETS, "any_endings": None}.items():
         k = pairs(long_a, chosen)
-        section[label] = wl.summary(k, [pairs(s, chosen) for s in shuffles])
+        section[label] = wl.summary(k, [pairs_with(stems, s, chosen and set(chosen)) for s in shuffles])
         if chosen:
-            tries = [pairs(long_a, set(rnd.sample(syllables, len(chosen)))) for _ in range(5000)]
+            tries = [pairs_with(stems, own, set(rnd.sample(syllables, len(chosen)))) for _ in range(5000)]
             section[label]["share_of_other_sets_with_as_many"] = round(sum(t >= k for t in tries) / 5000, 3)
     report["paired_endings"] = {"words": len(long_a), **section,
                                 "the_pairs": sorted(" / ".join("-".join(w) for w in g) for g in

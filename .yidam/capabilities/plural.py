@@ -25,7 +25,7 @@ Signs marked doubtful are allowed in words. Run with `yidam run plural`. The see
 """
 import collections
 import html
-import itertools
+import functools
 import random
 import re
 import sys
@@ -74,6 +74,7 @@ def both(words, numbers):
     return sum(len(s) == 2 for s in seen.values())
 
 
+@functools.lru_cache(maxsize=None)
 def parts(sign):
     m = re.fullmatch(r"([A-Z]?)([AEIOU])\d?", sign)
     return (m[1], m[2]) if m else (None, None)
@@ -100,11 +101,7 @@ def counts(words, series="T"):
 
 
 def redealt(words, rnd):
-    firsts, middles, lasts = [w[0] for w in words], [s for w in words for s in w[1:-1]], [w[-1] for w in words]
-    for p in (firsts, middles, lasts):
-        rnd.shuffle(p)
-    rest = iter(middles)
-    return {(a, *itertools.islice(rest, len(w) - 2), z) for w, a, z in zip(words, firsts, lasts)}
+    return wl.dealt_words(wl.dealer(words)(rnd))
 
 
 def main():
@@ -115,7 +112,7 @@ def main():
     values = {w: sorted(n for v, n in kept if v == w) for w in sorted(often)}
     rnd, trials = random.Random(1), []
     for _ in range(10000):
-        dealt = rnd.sample(numbers, len(numbers))
+        dealt = wl.sample(numbers, len(numbers), rnd)
         trials.append(both(*zip(*[(w, n) for w, n in zip(words, dealt) if w in often])))
     kinds = collections.Counter("both" if v[0] == 1 < v[-1] else "always_one" if v[-1] == 1 else "always_more" for v in values.values())
     report = {"entries": {"clean": len(rows), "with_1": numbers.count(1), "words": len(set(words)), "words_entered_twice_or_more": len(often)},

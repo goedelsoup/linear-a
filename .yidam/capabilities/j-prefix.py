@@ -37,24 +37,28 @@ def shuffled_at(group, place, rnd, trials):
         dealt = at[:]
         for places in where.values():
             pool = [at[i] for i in places]
-            rnd.shuffle(pool)
+            wl.shuffle(pool, rnd)
             for i, s in zip(places, pool):
                 dealt[i] = s
         yield dealt
 
 
-def swaps(rests, first):
-    """(sign, sign) -> how many remainders are found after both."""
-    seen = collections.defaultdict(set)
-    for r, s in zip(rests, first):
-        seen[r].add(s)
-    out = collections.Counter()
-    for found in seen.values():
-        for x in found:
-            for y in found:
-                if x < y:
+def swapper(rests):
+    """swaps(first): (sign, sign) -> how many remainders are found after both."""
+    places = collections.defaultdict(list)
+    for i, r in enumerate(rests):
+        places[r].append(i)
+    shared = [where for where in places.values() if len(where) > 1]  # a remainder found once has no pair
+
+    def swaps(first):
+        out = collections.Counter()
+        for where in shared:
+            found = sorted({first[i] for i in where})
+            for i, x in enumerate(found):
+                for y in found[i + 1:]:
                     out[x, y] += 1
-    return out
+        return out
+    return swaps
 
 
 def j_pairs(counts):
@@ -63,8 +67,9 @@ def j_pairs(counts):
 
 def test(group, rest, trials=10000):
     rests = [rest(w) for w in group]
-    seen = swaps(rests, [w[0] for w in group])
-    shuffles = [swaps(rests, first) for first in shuffled_at(group, 0, random.Random(5), trials)]
+    swaps = swapper(rests)
+    seen = swaps([w[0] for w in group])
+    shuffles = [swaps(first) for first in shuffled_at(group, 0, random.Random(5), trials)]
     j = [j_pairs(s) for s in shuffles]
     needed = next(n for n in range(1, 50) if sum(t >= n for t in j) / trials < 0.05)
     others = []
@@ -89,9 +94,10 @@ def inside(group, trials=4000):
     for place in range(1, longest):
         part = [w for w in group if len(w) > place]
         rests = [w[:place] + ("",) + w[place + 1:] for w in part]
-        seen += j_pairs(swaps(rests, [w[place] for w in part]))
+        swaps = swapper(rests)
+        seen += j_pairs(swaps([w[place] for w in part]))
         for i, dealt in enumerate(shuffled_at(part, place, random.Random(6 + place), trials)):
-            totals[i] += j_pairs(swaps(rests, dealt))
+            totals[i] += j_pairs(swaps(dealt))
     return wl.summary(seen, totals)
 
 

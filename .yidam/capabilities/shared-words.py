@@ -22,7 +22,7 @@ def redeal(words, rnd):
     middle = [s for w in words for s in w[1:-1]]
     last = [w[-1] for w in words]
     for signs in (first, middle, last):
-        rnd.shuffle(signs)
+        wl.shuffle(signs, rnd)
     pool = iter(middle)
     return [(first[i],) + tuple(next(pool) for _ in w[1:-1]) + (last[i],) for i, w in enumerate(words)]
 
@@ -32,10 +32,18 @@ def compare(a_words, b_words, trials):
     a_words, b_words = sorted(a_words), set(b_words)
     stems = {(w[:-1], wl.consonant(w[-1])) for w in b_words}
 
-    def score(words):
-        exact = sum(w in b_words for w in words)
-        near = sum(w not in b_words and (w[:-1], wl.consonant(w[-1])) in stems for w in words)
-        return exact, near
+    kind = {s: wl.consonant(s) for w in b_words | set(a_words) for s in w} | {s: wl.consonant(s) for s in wl.VALUES}
+
+    def score(columns):
+        """(the same, the same but for the last vowel) for words given as columns, one row of signs for each place."""
+        exact = sum(sum(map(b_words.__contains__, zip(*signs))) for signs in columns)
+        # every word of b_words has its own stem, so the words that are the same are counted here too
+        near = sum(sum(map(stems.__contains__, zip(zip(*signs[:-1]), map(kind.__getitem__, signs[-1])))) for signs in columns)
+        return exact, near - exact
+    by_length = collections.defaultdict(list)
+    for w in a_words:
+        by_length[len(w)].append(w)
+    own = [list(zip(*ws)) for ws in by_length.values()]
 
     freq = collections.Counter(s for w in a_words for s in w)
     signs = sorted(wl.VALUES, key=lambda v: (-freq[v], v))
@@ -45,16 +53,17 @@ def compare(a_words, b_words, trials):
         for i in range(-offset, len(signs), size):
             group = signs[max(i, 0):i + size]
             mixed = group[:]
-            rnd.shuffle(mixed)
+            wl.shuffle(mixed, rnd)
             swap.update(zip(group, mixed))
-        return [tuple(swap[s] for s in w) for w in a_words]
+        return [[tuple(map(swap.__getitem__, row)) for row in signs] for signs in own]
 
+    deal = wl.dealer(a_words)
     shuffles = {
         "similar_values": [score(trade(8)) for _ in range(trials)],
         "any_values": [score(trade(len(signs))) for _ in range(trials // 5)],
-        "redealt": [score(redeal(a_words, rnd)) for _ in range(trials)],
+        "redealt": [score(deal(rnd)) for _ in range(trials)],
     }
-    seen, report = score(a_words), {"linear_a_words": len(a_words), "linear_b_words": len(b_words)}
+    seen, report = score(own), {"linear_a_words": len(a_words), "linear_b_words": len(b_words)}
     for i, label in enumerate(("spelled_the_same", "same_but_last_vowel")):
         report[label] = {k: wl.summary(seen[i], [t[i] for t in v]) for k, v in shuffles.items()}
     return report
@@ -85,15 +94,21 @@ def sign_report(a_words, b_words):
 def best_by_chance(a_words, b_words, trials=400):
     """How many signs would fit best with their own value if the words were redealt."""
     rnd, a_words = random.Random(5), sorted(a_words)
-    values = sorted({s for w in b_words for s in w})
-    counts = []
+    # (place of a sign, the rest of the word) -> the values that make a Linear B word there
+    fitting = collections.defaultdict(list)
+    for w in b_words:
+        for i, v in enumerate(w):
+            fitting[i, w[:i] + w[i + 1:]].append(v)
+    values, counts = sorted({s for w in b_words for s in w}), []
     for _ in range(trials):
         fits = collections.defaultdict(collections.Counter)
         for w in redeal(a_words, rnd):
-            for sign in set(w):
-                for v in values:
-                    fits[sign][v] += tuple(v if s == sign else s for s in w) in b_words
-        counts.append(sum(all(hits[s] > n for v, n in hits.items() if v != s) for s, hits in fits.items()))
+            for i, sign in enumerate(w):
+                if w.count(sign) == 1:
+                    fits[sign].update(fitting.get((i, w[:i] + w[i + 1:]), ()))
+                elif w.index(sign) == i:
+                    fits[sign].update(v for v in values if tuple(v if s == sign else s for s in w) in b_words)
+        counts.append(sum(hits[s] > max((n for v, n in hits.items() if v != s), default=0) for s, hits in fits.items()))
     return counts
 
 

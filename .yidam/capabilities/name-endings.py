@@ -92,7 +92,7 @@ def compare(listed, others, people, against, rnd):
         a, b = [score(r) for r in listed], [score(r) for r in others]
         gap, pool, hits = mean(a) - mean(b), a + b, 0
         for _ in range(SHUFFLES):
-            rnd.shuffle(pool)
+            wl.shuffle(pool, rnd)
             hits += mean(pool[:len(a)]) - mean(pool[len(a):]) >= gap - 1e-12
         zero = mean([score(r, "against") for r in against])
         one = mean([score(r, "people") for r in people])
@@ -141,7 +141,7 @@ def differ(listed, others, at, rnd):
     seen, hits = chi(pool[:n]), 0
     gaps = {s: pool[:n].count(s) / n - pool[n:].count(s) / (len(pool) - n) for s in total}
     for _ in range(SHUFFLES):
-        rnd.shuffle(pool)
+        wl.shuffle(pool, rnd)
         hits += chi(pool[:n]) >= seen - 1e-9
     widest = sorted(gaps, key=lambda s: (-abs(gaps[s]), s))[:4]
     return {"p": round((hits + 1) / (SHUFFLES + 1), 4), "widest_gaps_in_100_words": ", ".join(f"{s} {round(100 * gaps[s]):+d}" for s in widest)}
