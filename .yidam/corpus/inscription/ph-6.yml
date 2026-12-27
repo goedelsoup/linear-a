@@ -1,0 +1,23 @@
+class: inscription
+label: PH 6
+description: |
+  A clay page tablet from vano XXVIII at Phaistos, in an MM II context, Heraklion Museum 1486, published in GORILA I, pages 292 to 293. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It has words and no numbers. A-RI stands beside I-NA-WA on the first line, alone on the third, and seems to be the end of the word on the fourth. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Three of its words begin with I-. Younger suggests that this is a prefix meaning "to" or "at", perhaps on names of places, and compares ZU-RI-NI-MA for one of them. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It is older than most texts held here. [inference]
+properties:
+  siglum: PH 6
+  period: MM II
+  condition: complete
+  content: "I-NA-WA A-RI; I-ZU-RI-NI-TA; A-RI; I-DA-PA3-I-SA-RI [verified]"
+links:
+  - target: ../site/phaistos.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of
