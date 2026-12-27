@@ -37,7 +37,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [libation-word-is-the-offering.yml](hypothesis/libation-word-is-the-offering.yml) | hypothesis | JA-SA-SA-RA-ME names the thing dedicated | 24 | 44v / 33i / 2o | 0v / 0i / 23o | 271 |
 | [linear-b-values-carry-over.yml](hypothesis/linear-b-values-carry-over.yml) | hypothesis | Linear B sound values carry over to Linear A | 34 | 31v / 30i / 3o | 0v / 22i / 11o | 280 |
 | [listed-names-are-anatolian.yml](hypothesis/listed-names-are-anatolian.yml) | hypothesis | The names listed on the tablets are Anatolian | 8 | 32v / 10i / 3o | 0v / 0i / 7o | 112 |
-| [listed-words-are-people.yml](hypothesis/listed-words-are-people.yml) | hypothesis | Linear A lists name people, and some of the names are still in use at Knossos | 20 | 23v / 16i / 3o | 0v / 0i / 19o | 146 |
+| [listed-words-are-people.yml](hypothesis/listed-words-are-people.yml) | hypothesis | Linear A lists name people, and some of the names are still in use at Knossos | 24 | 25v / 18i / 3o | 0v / 0i / 23o | 163 |
 | [other-fraction-values.yml](hypothesis/other-fraction-values.yml) | hypothesis | The fraction signs B, D, K and L2 are a fifth, a sixth, a tenth and a twentieth | 8 | 14v / 9i / 2o | 0v / 0i / 7o | 70 |
 | [po-to-ku-ro-grand-total.yml](hypothesis/po-to-ku-ro-grand-total.yml) | hypothesis | PO-TO-KU-RO means "grand total" | 6 | 9v / 8i / 0o | 0v / 5i / 0o | 58 |
 | [re-and-ru-answer-to-linear-b-ro.yml](hypothesis/re-and-ru-answer-to-linear-b-ro.yml) | hypothesis | Linear A words in -RE and -RU answer to Linear B words in -ro | 25 | 6v / 13i / 2o | 0v / 0i / 24o | 130 |
@@ -46,7 +46,9 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ap-za-2.yml](inscription/ap-za-2.yml) | inscription | AP Za 2 | 4 | 4v / 1i / 0o | 3v / 0i / 0o | 31 |
 | [ar-zf-1.yml](inscription/ar-zf-1.yml) | inscription | AR Zf 1 | 4 | 4v / 0i / 0o | 3v / 0i / 0o | 26 |
 | [ar-zf-2.yml](inscription/ar-zf-2.yml) | inscription | AR Zf 2 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 25 |
+| [arkh-4.yml](inscription/arkh-4.yml) | inscription | ARKH 4 | 3 | 3v / 1i / 0o | 2v / 0i / 0o | 22 |
 | [cr-zg-4.yml](inscription/cr-zg-4.yml) | inscription | CR Zg 4 | 3 | 3v / 0i / 1o | 2v / 0i / 0o | 24 |
+| [go-2.yml](inscription/go-2.yml) | inscription | GO 2 | 3 | 4v / 1i / 0o | 2v / 0i / 0o | 23 |
 | [ht-1.yml](inscription/ht-1.yml) | inscription | HT 1 | 6 | 4v / 1i / 0o | 5v / 0i / 0o | 43 |
 | [ht-10.yml](inscription/ht-10.yml) | inscription | HT 10 | 5 | 3v / 0i / 0o | 4v / 0i / 0o | 34 |
 | [ht-100.yml](inscription/ht-100.yml) | inscription | HT 100 | 4 | 4v / 2i / 0o | 3v / 0i / 0o | 34 |
@@ -160,6 +162,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [tl-za-1.yml](inscription/tl-za-1.yml) | inscription | TL Za 1 | 8 | 4v / 2i / 0o | 4v / 3i / 0o | 49 |
 | [vry-za-1.yml](inscription/vry-za-1.yml) | inscription | VRY Za 1 | 5 | 3v / 1i / 0o | 4v / 0i / 0o | 32 |
 | [za-10.yml](inscription/za-10.yml) | inscription | ZA 10 | 5 | 3v / 0i / 0o | 4v / 0i / 0o | 34 |
+| [za-14.yml](inscription/za-14.yml) | inscription | ZA 14 | 3 | 4v / 0i / 0o | 2v / 0i / 0o | 22 |
 | [za-15.yml](inscription/za-15.yml) | inscription | ZA 15 | 4 | 5v / 1i / 0o | 3v / 0i / 0o | 34 |
 | [za-20.yml](inscription/za-20.yml) | inscription | ZA 20 | 3 | 5v / 2i / 0o | 2v / 0i / 0o | 29 |
 | [za-26.yml](inscription/za-26.yml) | inscription | ZA 26 | 3 | 5v / 1i / 0o | 2v / 0i / 0o | 25 |
@@ -245,7 +248,9 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [te-ja-re.yml](sign-sequence/te-ja-re.yml) | sign-sequence | TE-JA-RE | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 28 |
 | [u-na-ka-na-si.yml](sign-sequence/u-na-ka-na-si.yml) | sign-sequence | U-NA-KA-NA-SI | 1 | 3v / 0i / 1o | — | 19 |
 | [apodoulou.yml](site/apodoulou.yml) | site | Apodoulou | 1 | 1v / 0i / 0o | — | 11 |
+| [archanes.yml](site/archanes.yml) | site | Archanes | 1 | 3v / 0i / 0o | — | 11 |
 | [arkalokhori.yml](site/arkalokhori.yml) | site | Arkalokhori | 1 | 1v / 0i / 0o | — | 10 |
+| [gournia.yml](site/gournia.yml) | site | Gournia | 1 | 1v / 0i / 0o | — | 10 |
 | [haghia-triada.yml](site/haghia-triada.yml) | site | Haghia Triada | 1 | 3v / 2i / 0o | — | 19 |
 | [iouktas.yml](site/iouktas.yml) | site | Iouktas | 1 | 1v / 0i / 0o | — | 10 |
 | [khania.yml](site/khania.yml) | site | Khania | 1 | 1v / 0i / 0o | — | 10 |

@@ -1,0 +1,11 @@
+class: site
+label: Archanes
+description: |
+  Younger lists the texts with the prefix ARKH under Arkhanes, and gives the findspot of tablets 1 to 6 as Kapetanaki Street, in an LM IB context. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It is not Arkalokhori, which has the prefix AR. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  TL Za 1 is from [Troullos](troullos.yml), a part of Archanes that Younger lists apart. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  site_code: ARKH
+links:
+  - target: ../site.ont.yml
+    relationship: instance-of
