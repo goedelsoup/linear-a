@@ -1,0 +1,24 @@
+class: sign-sequence
+label: KU-RA
+description: |
+  A word of two signs on two tablets. On [ZA 20](../inscription/za-20.yml) it has 130 after much smaller entries, and on [ARKH 2](../inscription/arkh-2.yml) it is an entry with 5 of wine. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It differs from [KU-RO](ku-ro.yml), the word for a sum, only in the vowel of its last sign. [inference]
+  Whether it is [a second word for a total](../hypothesis/ku-ra-is-a-total.yml) is [open].
+properties:
+  transliteration: KU-RA
+  sign_count: 2
+  register: administrative
+links:
+  - target: ../sign/ab-81.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ../sign/ab-60.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: sigla-sign-list
+  - target: ku-ro.yml
+    relationship: varies-with
+    claim_tag: open
+  - target: ../sign-sequence.ont.yml
+    relationship: instance-of

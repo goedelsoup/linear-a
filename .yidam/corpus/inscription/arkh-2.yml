@@ -1,0 +1,27 @@
+class: inscription
+label: ARKH 2
+description: |
+  A clay page tablet from Kapetanaki Street at Archanes, in an LM IB context, Heraklion Museum 1673, published in GORILA III, pages 6 to 7. Its foot is lost. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  SI-DA-TE heads it. KU-RA is the first entry, with 5 of wine, and three more words follow with 12, 6 and 4. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Schoep, as Younger reports, classes it as perhaps a list of people. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  siglum: ARKH 2
+  period: LM IB
+  condition: fragmentary
+  content: "SI-DA-TE; KU-RA VINb 5; A-SI-DA-TO-I 12; ZU-*301-SE-DE-QIf?-*118 6; A-SU-PU-WA 4; RU-MI?-[; ]vest.[; [lost below] [verified]"
+links:
+  - target: ../site/archanes.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/ku-ra.yml
+    relationship: attests
+    preservation: whole
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

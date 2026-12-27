@@ -50,7 +50,7 @@ Fields per entry: entry, type, description, whether it was obtained, its artifac
 | [sigla-browse-corpus.md](sigla-browse-corpus.md) | database | The SigLA page listing every document in the database, grouped by site. | yes | 1 | 1 | 0 |
 | [sigla-home.md](sigla-home.md) | database | The front page of the SigLA database, recording its address, authors and licence. | yes | 1 | 0 | 0 |
 | [sigla-ht-13.md](sigla-ht-13.md) | database | The SigLA record of tablet HT 13, with its dimensions, period and a sign-by-sign reading. | yes | 1 | 3 | 0 |
-| [sigla-sign-list.md](sigla-sign-list.md) | database | The sign list of the SigLA palaeographical database, giving each Linear A sign its number and conventional reading. | yes | 1 | 61 | 0 |
+| [sigla-sign-list.md](sigla-sign-list.md) | database | The sign list of the SigLA palaeographical database, giving each Linear A sign its number and conventional reading. | yes | 1 | 62 | 0 |
 | [soldani-libation-formula.md](soldani-libation-formula.md) | document | A 2012 article in Italian in Pasiphae VI that reads the libation formula as a prayer to a male sky god. It takes the recurring word as gift or offering, compares it with Lycian, and rejects the goddess reading. | yes | 1 | 6 | 0 |
 | [strabo-on-dikte.md](strabo-on-dikte.md) | document | Two passages of Strabo, in H. L. Jones's translation of 1924, that put Mount Dikte in the far east of Crete and the temple of Diktaian Zeus at Praisos, against Aratus, who put it near Ida. | yes | — | 1 | 0 |
 | [thomas-libation-formula-morphology.md](thomas-libation-formula-morphology.md) | document | A 2020 Kadmos article on the grammar of the libation formula, which names who proposed the deity reading of its third word and argues against it. | yes | 1 | 2 | 0 |
@@ -62,8 +62,8 @@ Fields per entry: entry, type, description, whether it was obtained, its artifac
 | [wikipedia-petsofas.md](wikipedia-petsofas.md) | document | The English Wikipedia article on the Petsofas peak sanctuary, at one pinned revision. | yes | 1 | 1 | 0 |
 | [woudhuizen-minoan-luwian-semitic.md](woudhuizen-minoan-luwian-semitic.md) | document | A 2016 monograph offering its own decipherment of the Cretan scripts, read here for what it reports Platon and Palmer to have said of the libation word, and for its rejection of Finkelberg's Lycian reading. | yes | 1 | 5 | 0 |
 | [younger-ht-texts.md](younger-ht-texts.md) | document | John Younger's transcription of the Linear A documents from Haghia Triada, with findspots and commentary. | yes | 1 | 104 | 0 |
-| [younger-linear-a-index.md](younger-linear-a-index.md) | document | The introduction to John Younger's Linear A website, covering chronology, sign values, vocabulary, the libation formula and grammar. | yes | 1 | 64 | 0 |
-| [younger-other-texts.md](younger-other-texts.md) | document | John Younger's transcription of the Linear A documents from every site but Haghia Triada, with object types, findspots and commentary. | yes | 1 | 151 | 0 |
+| [younger-linear-a-index.md](younger-linear-a-index.md) | document | The introduction to John Younger's Linear A website, covering chronology, sign values, vocabulary, the libation formula and grammar. | yes | 1 | 65 | 0 |
+| [younger-other-texts.md](younger-other-texts.md) | document | John Younger's transcription of the Linear A documents from every site but Haghia Triada, with object types, findspots and commentary. | yes | 1 | 154 | 0 |
 | [younger-religious-texts.md](younger-religious-texts.md) | document | John Younger's table of the Linear A inscriptions that carry the libation formula, aligned word by word. | yes | 1 | 23 | 0 |
 | [younger-review-of-companion-to-linear-b.md](younger-review-of-companion-to-linear-b.md) | document | John Younger's 2012 review in the American Journal of Archaeology, used here for its report of Hiller's chapter on Mycenaean religion, which puts the worship of Diktaian Zeus on Fp 1 in the palace at Knossos. | yes | — | 1 | 0 |
 
