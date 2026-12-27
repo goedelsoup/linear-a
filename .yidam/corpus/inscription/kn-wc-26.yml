@@ -1,0 +1,20 @@
+class: inscription
+label: KN Wc 26
+description: |
+  A clay roundel that Younger lists under Knossos, now in a private collection in Norway, published in GORILA II, page 84. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It has RU-JA on one side and NI-PI on the other, and one seal impression, of a papyrus. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  siglum: KN Wc 26
+  condition: complete
+  content: "RU-JA // NI-PI [verified]"
+links:
+  - target: ../site/knossos.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/roundel.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

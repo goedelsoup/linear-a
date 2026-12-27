@@ -1,0 +1,22 @@
+class: inscription
+label: KH 10
+description: |
+  A clay page tablet from Khania, in an LM IB context, published in GORILA III, pages 36 to 37. Its top is lost. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  QA-*118 follows I-PA-SA-JA after a divider, without a number, and A-KI-PI-E-TE with 90 of grain comes next. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger compares QA-*118 with the I-QA-*118 of [HT 44](ht-44.yml) and [HT 131](ht-131.yml). [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  siglum: KH 10
+  period: LM IB
+  condition: fragmentary
+  content: "[lost above]; ]2?; ]vest.[ 1/2?; GRA 10; I-PA-SA-JA? QA-*118; A-KI-PI-E-TE GRA 90 [verified]"
+links:
+  - target: ../site/khania.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of
