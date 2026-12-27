@@ -1,0 +1,32 @@
+id: challenged-by
+summary: A hypothesis can now link a text that counts against it, by `challenged-by`, and three class descriptions say what their nodes hold
+context: |
+  The review class-review-2026-12 recommended four changes and changed no class. The elector asked
+  for all four on 27 December 2026.
+  The proposals record of 15 December 2026 set aside hypothesis contradicted-by inscription "until
+  a case needs it". The review found the cases. `rests-on` was carrying texts that fail the check a
+  proposal sets, so a query for what a reading rests on also returned what tells against it.
+decision: |
+  1. hypothesis challenged-by inscription is declared, on both classes. It is for a text that the
+  hypothesis itself says counts against the proposal, or that fails a check the proposal sets.
+  - It says that the text weighs against the proposal, not that the text refutes it.
+  - A text that only fails to decide is not a challenge.
+  - A text may have both links where it does both. HT 118 has one exact total and one that is not.
+  - Its claim tag is no firmer than the standing of the hypothesis. On an open proposal it is open,
+  because what the text weighs depends on a reading that is itself open.
+
+  2. sign-sequence no longer says "recurring", and says why a sequence is entered.
+
+  3. hypothesis names its four kinds, and `kind` defines each.
+
+  4. `conventional_value` on sign covers the fraction signs, whose letter is a name and not a sound.
+rationale: |
+  The name is challenged-by and not contradicted-by, because none of the cases is a contradiction.
+  A scribe may add wrongly, a name may be left out of a prayer, and a sign may be read otherwise.
+  It is a relationship and not a qualifier on rests-on, because a text that tells against a reading
+  is not something the reading rests on, whatever is written beside the link. With a qualifier every
+  query for the evidence would need a condition, and one without it would go on answering wrongly.
+  The hypothesis must say why. A link with no sentence behind it would be a judgment nobody could
+  check.
+  No property is added, removed or made required, so no node had to be migrated. The links that
+  move are a revision of the hypotheses and are committed apart from this.

@@ -1,8 +1,9 @@
 class: sign-sequence
 label: Sign-sequence
 description: |
-  A recurring group of signs, written in conventional transliteration. It is the nearest
-  thing to a word that the undeciphered text offers.
+  A group of signs that the texts write as one unit, in conventional transliteration. It is
+  the nearest thing to a word that the undeciphered text offers. One is entered because it recurs,
+  because a hypothesis turns on it, or because Linear B has the same word or nearly the same.
 properties:
   - name: transliteration
     type: string
