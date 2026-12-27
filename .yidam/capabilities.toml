@@ -583,6 +583,7 @@ run    = ["python3", ".yidam/capabilities/weigh-together.py"]
 reads  = [
   ".yidam/capabilities/weigh-together.py",
   ".yidam/capabilities/word_lists.py",
+  ".yidam/computed/a-prefix.yml",
   ".yidam/computed/all-words.yml",
   ".yidam/computed/anatolian.yml",
   ".yidam/computed/d-series.yml",
@@ -613,6 +614,7 @@ reads  = [
   ".yidam/computed/same-endings.yml",
   ".yidam/computed/shared-words.yml",
   ".yidam/computed/sign-frequency.yml",
+  ".yidam/computed/te-or-ti.yml",
   ".yidam/computed/vessel-names.yml",
   ".yidam/computed/word-beginnings.yml",
 ]
