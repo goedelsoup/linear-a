@@ -17,7 +17,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 -->
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
-| [affiliation-anatolian.yml](hypothesis/affiliation-anatolian.yml) | hypothesis | Minoan is an Anatolian language | 5 | 23v / 15i / 2o | — | 127 |
+| [affiliation-anatolian.yml](hypothesis/affiliation-anatolian.yml) | hypothesis | Minoan is an Anatolian language | 5 | 24v / 15i / 2o | — | 129 |
 | [affiliation-semitic.yml](hypothesis/affiliation-semitic.yml) | hypothesis | Minoan is a Semitic language | 4 | 40v / 18i / 2o | 0v / 0i / 1o | 171 |
 | [affiliation-unclassified.yml](hypothesis/affiliation-unclassified.yml) | hypothesis | Minoan belongs to no known language family | 8 | 22v / 11i / 2o | — | 110 |
 | [di-ki-te-is-dikte.yml](hypothesis/di-ki-te-is-dikte.yml) | hypothesis | DI-KI-TE names Mount Dikte | 8 | 28v / 17i / 3o | 0v / 0i / 7o | 143 |
@@ -35,7 +35,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [libation-word-is-a-verb.yml](hypothesis/libation-word-is-a-verb.yml) | hypothesis | The libation word is an Akkadian verb, "sets aright" | 9 | 18v / 15i / 2o | — | 86 |
 | [libation-word-is-the-offering.yml](hypothesis/libation-word-is-the-offering.yml) | hypothesis | JA-SA-SA-RA-ME names the thing dedicated | 20 | 42v / 30i / 2o | — | 230 |
 | [linear-b-values-carry-over.yml](hypothesis/linear-b-values-carry-over.yml) | hypothesis | Linear B sound values carry over to Linear A | 34 | 27v / 29i / 3o | 0v / 10i / 2o | 249 |
-| [listed-names-are-anatolian.yml](hypothesis/listed-names-are-anatolian.yml) | hypothesis | The names listed on the tablets are Anatolian | 8 | 27v / 7i / 2o | 0v / 0i / 7o | 102 |
+| [listed-names-are-anatolian.yml](hypothesis/listed-names-are-anatolian.yml) | hypothesis | The names listed on the tablets are Anatolian | 8 | 32v / 10i / 2o | 0v / 0i / 7o | 112 |
 | [listed-words-are-people.yml](hypothesis/listed-words-are-people.yml) | hypothesis | Linear A lists name people, and some of the names are still in use at Knossos | 20 | 16v / 13i / 1o | 0v / 19i / 0o | 128 |
 | [other-fraction-values.yml](hypothesis/other-fraction-values.yml) | hypothesis | The fraction signs B, D, K and L2 are a fifth, a sixth, a tenth and a twentieth | 7 | 14v / 9i / 2o | 0v / 0i / 6o | 67 |
 | [po-to-ku-ro-grand-total.yml](hypothesis/po-to-ku-ro-grand-total.yml) | hypothesis | PO-TO-KU-RO means "grand total" | 5 | 8v / 6i / 0o | 0v / 1i / 0o | 45 |
@@ -256,7 +256,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [sherd.yml](support/sherd.yml) | support | Sherd | 1 | 1v / 0i / 1o | — | 10 |
 | [tablet.yml](support/tablet.yml) | support | Tablet | 1 | 0v / 2i / 0o | — | 12 |
 | [wall-plaster.yml](support/wall-plaster.yml) | support | Wall plaster | 1 | 1v / 1i / 0o | — | 11 |
-| [what-the-tests-leave-standing.yml](synthesis/what-the-tests-leave-standing.yml) | synthesis | What the tests leave standing, December 2026 | 25 | 20v / 24i / 1o | 0v / 6i / 18o | 184 |
+| [what-the-tests-leave-standing.yml](synthesis/what-the-tests-leave-standing.yml) | synthesis | What the tests leave standing, December 2026 | 25 | 20v / 25i / 1o | 0v / 6i / 18o | 186 |
 <!-- /REGEN -->
 
 ## Semantic index status
