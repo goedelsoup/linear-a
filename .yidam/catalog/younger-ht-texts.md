@@ -36,7 +36,7 @@ which added HT 1, 15, 30+77, 34, 37, 55 and 93, and for the words shared with Li
 added HT 28, 47, 97, 115 and 120, and for the words in -RE and -RU that Linear B has with -ro,
 which added HT 8, 10, 29, 86 and 95+113bis. Every word on the page was then extracted by script with its
 marks for doubt and breakage. On 27 December 2026 the entries for HT 3, 7, 17, 19, 26, 42+59, 49, 106, Zb 160 and
-Wc 3024 were read, and then those for HT 44, 96, 98 and 103. The note under HT Wc 3004 was read too. The
+Wc 3024 were read, and then those for HT 44, 96, 98 and 103. The note under HT Wc 3004 was read too. So was the entry for HT 6, and those for HT 13, 85, 102 and 122 were read again. The
 rest was not read through.
 
 ## What it establishes
