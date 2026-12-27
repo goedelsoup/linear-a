@@ -1,0 +1,9 @@
+format_version: 1
+phase: listed-words-open
+type: Assessment
+input:
+  commit: 4b2b0ff2574d3b45a45b627a0488705043382f15
+  manifest_sha256: 7fc492bcf46cb8da78616098a6c33aca07801fc37b190d0494e9b0147cabcd79
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2
