@@ -90,6 +90,10 @@ description: |
   A accounts for much of the difference. I also favours the beginning, while JA occurs more
   often at the end. A common opening could reflect spelling or the sounds allowed there.
   The counts alone cannot show that adding the sign changes a word's meaning. [inference]
+  The texts behind the longer I- words were read on 27 December 2026. The I- of I-TI-TI-KU-NI on [HT 96](../inscription/ht-96.yml) is itself doubtful. TI-TI-KU is whole on ZA Zb 3. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
+  I-ZU-RI-NI-TA is whole on [PH 6](../inscription/ph-6.yml), but ZU-RI-NI-MA is on one sherd, [KN Zb 52](../inscription/kn-zb-52.yml), where RI is doubtful and Younger allows ZU-U-NI-MA. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  So each of the two pairs that the looser count adds to I-DA-MA-TE hangs on one doubtful sign, and if either falls the count has two pairs and not three. [inference]
+  PH 6 has three words in I- on four lines. Younger takes them for the prefix. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
   Whether J- and I- are one prefix, or prefixes at all, and what they mean is [open].
 properties:
   kind: structural
@@ -124,6 +128,18 @@ links:
     relationship: rests-on
     claim_tag: open
   - target: ../inscription/ky-za-2.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-96.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/za-zb-3.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ph-6.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/kn-zb-52.yml
     relationship: rests-on
     claim_tag: open
   - target: ../hypothesis.ont.yml

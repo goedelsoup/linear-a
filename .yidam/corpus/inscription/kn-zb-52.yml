@@ -1,0 +1,21 @@
+class: inscription
+label: KN Zb 52
+description: |
+  A potsherd in the Knossos Stratigraphical Museum, from an MM IIIB to LM IA context. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It has one word, ZU-RI-NI-MA, with RI doubtful. Younger allows ZU-U-NI-MA instead. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  siglum: KN Zb 52
+  period: MM IIIB-LM IA
+  condition: fragmentary
+  content: "ZU-RI?-NI-MA [verified]"
+links:
+  - target: ../site/knossos.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/sherd.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

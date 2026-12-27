@@ -1,0 +1,24 @@
+class: inscription
+label: HT 96
+description: |
+  A clay page tablet from room 7 of the Casa del Lebete at Haghia Triada, Heraklion Museum 1329, published in GORILA I, pages 156 to 157. Its foot is lost. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Three words head side a without a number, I-TI-TI-KU-NI, A-PA-RA-NE and A-*123-TE. The first sign of the first word is doubtful. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  A-PA-RA-NE also heads side b, and all its signs are sure in both places. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Younger sets beside the first word the TI-TI-KU of [ZA Zb 3](za-zb-3.yml). [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Capital letters after a number are fraction signs left unconverted. [inference]
+properties:
+  siglum: HT 96
+  period: LM IB
+  condition: fragmentary
+  content: "I?-TI-TI-KU-NI A-PA-RA-NE A-*123-TE; SI-MI-TA GRA 5; RU-SA 4; *323 *317 1; PI-TA-RA 1; *323 *344 1; ]KU-MA-RO [.]? TE? FIC 20; ]FIC 2; [lost below] // A-PA-RA-NE; QA-*118-RA-RE I+[?] GRA 40 1/2? 1/4; OLE+U 4; FIC 2 K; [vacant]; [lost below] [verified]"
+links:
+  - target: ../site/haghia-triada.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of
