@@ -240,7 +240,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [i-pi-na-ma.yml](sign-sequence/i-pi-na-ma.yml) | sign-sequence | I-PI-NA-MA | 1 | 3v / 0i / 1o | — | 17 |
 | [i-ta-ja.yml](sign-sequence/i-ta-ja.yml) | sign-sequence | I-TA-JA | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 29 |
 | [ja-di-ki-te-te.yml](sign-sequence/ja-di-ki-te-te.yml) | sign-sequence | JA-DI-KI-TE-TE | 6 | 3v / 2i / 1o | 4v / 1i / 0o | 39 |
-| [ja-di-ki-tu.yml](sign-sequence/ja-di-ki-tu.yml) | sign-sequence | JA-DI-KI-TU | 2 | 8v / 4i / 2o | 0v / 1i / 0o | 41 |
+| [ja-di-ki-tu.yml](sign-sequence/ja-di-ki-tu.yml) | sign-sequence | JA-DI-KI-TU | 2 | 9v / 5i / 2o | 0v / 1i / 0o | 43 |
 | [ja-sa-sa-ra-me.yml](sign-sequence/ja-sa-sa-ra-me.yml) | sign-sequence | JA-SA-SA-RA-ME | 3 | 3v / 0i / 1o | 2v / 0i / 0o | 27 |
 | [ka-sa-ru.yml](sign-sequence/ka-sa-ru.yml) | sign-sequence | KA-SA-RU | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 28 |
 | [ki-da-ro.yml](sign-sequence/ki-da-ro.yml) | sign-sequence | KI-DA-RO | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 28 |
