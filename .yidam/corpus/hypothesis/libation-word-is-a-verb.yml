@@ -60,6 +60,11 @@ description: |
   The verb is written in the scribes' lists used here, but the form ušeššer is not among its forms there. [verified] [libation-verb.yml](../../computed/libation-verb.yml)
   The rules find 65 in 100 of the forms with a prefix in those lists under their own verb. [verified] [libation-verb.yml](../../computed/libation-verb.yml)
   A likeness of this kind is therefore no evidence for the reading, nor against it. The vowels and the place of the word are what speak against it. [inference]
+  Gordon's page was read again on 27 December 2026. He says the word stands on five inscribed
+  religious objects from different places, and he names none of them. [verified] [Gordon 1957b](../../catalog/gordon-akkadian-tablets.md)
+  So the links to PR Za 1 and IO Za 2 are this corpus's choice, one text for each spelling. Both are
+  tagged open: they show that the two spellings exist, and not that they are two persons of a verb.
+  [inference]
   Whether the word is a verb at all is [open].
 properties:
   kind: lexical-reading
@@ -69,20 +74,28 @@ properties:
 links:
   - target: ../sign-sequence/a-sa-sa-ra-me.yml
     relationship: interprets
+    claim_tag: open
   - target: ../sign-sequence/ja-sa-sa-ra-me.yml
     relationship: interprets
+    claim_tag: open
   - target: affiliation-semitic.yml
     relationship: depends-on
+    claim_tag: open
   - target: linear-b-values-carry-over.yml
     relationship: depends-on
+    claim_tag: open
   - target: libation-word-is-a-divine-name.yml
     relationship: competes-with
+    claim_tag: open
   - target: libation-word-is-the-offering.yml
     relationship: competes-with
+    claim_tag: open
   - target: ../inscription/pr-za-1.yml
     relationship: rests-on
+    claim_tag: open
   - target: ../inscription/io-za-2.yml
     relationship: rests-on
+    claim_tag: open
   - target: ../inscription/pr-za-1.yml
     relationship: challenged-by
     claim_tag: open
