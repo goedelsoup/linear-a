@@ -1,0 +1,9 @@
+format_version: 1
+phase: zakros-5
+type: Extraction
+input:
+  commit: 191236d3cba31afa7c81717b381f86551a99d535
+  manifest_sha256: 07424dc596d0b88e91320587202a74c0c03b6b754d5c68d83e43638593149c9a
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2
