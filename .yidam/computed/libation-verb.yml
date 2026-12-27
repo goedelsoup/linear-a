@@ -2,15 +2,15 @@
 verbs: {any_verb: 778, fitting: 51}
 real_words: 59
 strict:
-  any_verb: {made_up_4_signs: 0.4213, made_up_5_signs: 0.1323, made_up_6_signs: 0.0275, real_matching: 18, real_share: 0.305, libation_word_matches: true}
-  fitting: {made_up_4_signs: 0.1007, made_up_5_signs: 0.0272, made_up_6_signs: 0.0051, real_matching: 2, real_share: 0.034, libation_word_matches: true}
+  any_verb: {made_up_4_signs: 0.4223, made_up_5_signs: 0.1333, made_up_6_signs: 0.0279, real_matching: 18, real_share: 0.305, libation_word_matches: true}
+  fitting: {made_up_4_signs: 0.1009, made_up_5_signs: 0.0275, made_up_6_signs: 0.0051, real_matching: 2, real_share: 0.034, libation_word_matches: true}
 gordon:
-  any_verb: {made_up_4_signs: 0.8082, made_up_5_signs: 0.4677, made_up_6_signs: 0.1468, real_matching: 40, real_share: 0.678, libation_word_matches: true}
-  fitting: {made_up_4_signs: 0.296, made_up_5_signs: 0.1275, made_up_6_signs: 0.032, real_matching: 13, real_share: 0.22, libation_word_matches: true}
+  any_verb: {made_up_4_signs: 0.8082, made_up_5_signs: 0.4698, made_up_6_signs: 0.1484, real_matching: 40, real_share: 0.678, libation_word_matches: true}
+  fitting: {made_up_4_signs: 0.2964, made_up_5_signs: 0.1284, made_up_6_signs: 0.0325, real_matching: 13, real_share: 0.22, libation_word_matches: true}
 loose:
-  any_verb: {made_up_4_signs: 0.8481, made_up_5_signs: 0.5402, made_up_6_signs: 0.2019, real_matching: 42, real_share: 0.712, libation_word_matches: true}
-  fitting: {made_up_4_signs: 0.3701, made_up_5_signs: 0.1764, made_up_6_signs: 0.0514, real_matching: 13, real_share: 0.22, libation_word_matches: true}
-main: {chance: 0.1275, passes: false}
+  any_verb: {made_up_4_signs: 0.8474, made_up_5_signs: 0.5414, made_up_6_signs: 0.2032, real_matching: 42, real_share: 0.712, libation_word_matches: true}
+  fitting: {made_up_4_signs: 0.3699, made_up_5_signs: 0.177, made_up_6_signs: 0.0519, real_matching: 13, real_share: 0.22, libation_word_matches: true}
+main: {chance: 0.1284, passes: false}
 verbs_the_word_matches:
   - "azāru: help"
   - "ašāru: muster"
