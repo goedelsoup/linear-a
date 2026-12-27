@@ -1,0 +1,9 @@
+format_version: 1
+phase: shorter-i-words
+type: Extraction
+input:
+  commit: f686c0f22b14502927522b2ff93f71cb72149db1
+  manifest_sha256: df09a184dc7fb9008a465fe327376d8321a8eca7308d43ea3bb5b90da008c4e5
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2
