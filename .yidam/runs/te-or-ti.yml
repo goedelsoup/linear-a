@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/te-or-ti.py
-input_state: 637c214861488cfa0dca192daf6523034678de3fd82236522ffe8a01c51f365e
+input_state: 2e961b74ada88a9198a5024942058fb9518065b7dd0faf2de58b9ae5f25a91ed
 input:
-  commit: e7bef5441a8d9cbba4c5c994dd26f8a4cf22d2fb
+  commit: 855be46d09cffd6488319e1d7faa5c7d98af67da
   manifest_sha256: 47e6a7566f80051a7e369256b1b2cde098f08a9d8b4b912c8e7ddb39f655efee
   config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
   reads:
@@ -23,7 +23,7 @@ input:
   - path: .yidam/capabilities/printed_words.py
     sha256: 26b0ac748bb30f303d3e2051c35eb974c25c15946621b8a016399467786f4a67
   - path: .yidam/capabilities/te-or-ti.py
-    sha256: bf8198f28f12fbe1604da49b750fce470122e959af611f8f0acb494daf9da4e0
+    sha256: 404b2063ba34f8d7d5c7d9234b456928fd250578be4c46796f9df260d082c88f
   - path: .yidam/capabilities/word_lists.py
     sha256: 7e1078077780bb164492de383813236e1c45f9fa10b3dfce8e9b0b4cf963167b
   - path: .yidam/catalog/damos-linear-b-corpus.md
@@ -311,4 +311,4 @@ writes:
 - .yidam/computed/te-or-ti.yml
 outputs:
 - path: .yidam/computed/te-or-ti.yml
-  sha256: e5d38fe6d6ca861b38623e3ad9311f77aff5fb6e164f0d91311bf79b358cc418
+  sha256: b39b2880547fbe527b46463e4e60d7c9212dc434b9a8370b92d6a34a310b1643

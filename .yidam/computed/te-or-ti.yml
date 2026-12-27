@@ -46,6 +46,7 @@ place:
     - "TA2-TI-TE: PK"
     - "TI-MA-RU-WI-TE: PYR"
     - "WI-RA-RE-MI-TE: ZA"
+  several: 6
   together:
     - "HT117: DA-NE-KU-TI, KO-SA-I-TI, MA-KA-RI-TE"
     - "HT98: DA-RU-NE-TE, TA-NA-TI"
@@ -69,6 +70,7 @@ every_vowel:
   IO: {observed: 0, chance_mean: 0.08, chance_most: 3, p: 1.0, shuffles: 20000}
   IU: {observed: 0, chance_mean: 0.2, chance_most: 4, p: 1.0, shuffles: 20000}
   OU: {observed: 1, chance_mean: 0.12, chance_most: 3, p: 0.1098, shuffles: 20000}
+free: {words: 48, in_two_texts_or_more: 5, pairs_expected: 3.62, none_or_one: 0.007, which: "I-DA-MA 2, MA-KA-RI 2, MI-NU 3, SI-RU 7, TA-NA 5"}
 reach:
   swap_pairs_needed: 2
   swap: {1_in_20: 0.734, 1_in_10: 0.968, 1_in_5: 1.0}
