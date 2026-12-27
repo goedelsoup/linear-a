@@ -11,6 +11,18 @@ description: |
   The first five amounts add to 78 and a half and the last four to 17, which Younger matches to
   the two lines. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
   So the totals are half a unit short of the entries. [inference]
+  Younger gives it to ZA Scribe 5. [ZA 4](za-4.yml) and [ZA 5](za-5.yml) are given to Scribe 1, and their room to XVI A with a question mark. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  The three were read side by side on 27 December 2026, by eye and with no count against chance. [inference]
+  Five words are on more than one of them. Ib-NU-MA-RE and SI-PI-KI are on all three, QE-SI-ZU-E and KA-DI on ZA 4 and here, and SA-MI-DA-E on ZA 5 and here. A search of both of Younger's pages found none of the five on any other text. [verified] [Younger, other texts](../../catalog/younger-other-texts.md), [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  The four that ZA 4 shares with this tablet come in the same order on both: QE-SI-ZU-E, Ib-NU-MA-RE, SI-PI-KI, KA-DI. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  ZA 5 does not keep the order throughout. SA-MI-DA-E is on its front, before Ib-NU-MA-RE and SI-PI-KI on its back, and here it follows them. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  So the lists seem to draw on one group of parties, taken in a partly settled order, and two scribes wrote them. What set the order, such as a route, a rank or an older list, does not show. [inference]
+  The parties do not go with one sort of wine. Ib-NU-MA-RE and SI-PI-KI stand here under ME and wine, and on ZA 5 most likely under wine with SU added. [inference] [Younger, other texts](../../catalog/younger-other-texts.md)
+  The amounts on ZA 4 and here are 4 and 57 for QE-SI-ZU-E, 13 and 6 for Ib-NU-MA-RE, 5 and 2 and a half for SI-PI-KI, and 3 and 3 for KA-DI. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger takes the 3 of KA-DI as owed on ZA 4 and paid here. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  The other three do not bear that out. None has the same amount twice, and QE-SI-ZU-E would have paid 57 on a debt of 4. A-TI-RU and E-*82, with 4 and 50 on ZA 4, are not here at all. [inference] [Younger, other texts](../../catalog/younger-other-texts.md)
+  So that this tablet settles the debts of ZA 4 rests on KA-DI alone, and 3 is a small amount that others have too. Whether KA-DI paid a debt here is [open].
+  Younger's note on PK 1 cites MI-ZA-SE from this tablet as A-MI-ZA-SE, which the text printed here does not have. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
 properties:
   siglum: ZA 15
   period: LM IB

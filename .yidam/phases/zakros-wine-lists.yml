@@ -1,0 +1,9 @@
+format_version: 1
+phase: zakros-wine-lists
+type: Investigation
+input:
+  commit: 0f9f6fa5f24a3fec09baba569055ebf5cabc34f4
+  manifest_sha256: 07424dc596d0b88e91320587202a74c0c03b6b754d5c68d83e43638593149c9a
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2
