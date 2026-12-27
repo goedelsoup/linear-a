@@ -34,7 +34,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [libation-word-is-a-divine-name.yml](hypothesis/libation-word-is-a-divine-name.yml) | hypothesis | A-SA-SA-RA-ME names a goddess | 14 | 38v / 29i / 2o | 0v / 0i / 6o | 212 |
 | [libation-word-is-a-verb.yml](hypothesis/libation-word-is-a-verb.yml) | hypothesis | The libation word is an Akkadian verb, "sets aright" | 11 | 19v / 15i / 2o | 0v / 0i / 2o | 93 |
 | [libation-word-is-the-offering.yml](hypothesis/libation-word-is-the-offering.yml) | hypothesis | JA-SA-SA-RA-ME names the thing dedicated | 24 | 42v / 30i / 2o | 0v / 0i / 5o | 243 |
-| [linear-b-values-carry-over.yml](hypothesis/linear-b-values-carry-over.yml) | hypothesis | Linear B sound values carry over to Linear A | 34 | 28v / 29i / 3o | 0v / 10i / 2o | 251 |
+| [linear-b-values-carry-over.yml](hypothesis/linear-b-values-carry-over.yml) | hypothesis | Linear B sound values carry over to Linear A | 34 | 31v / 30i / 3o | 0v / 22i / 11o | 280 |
 | [listed-names-are-anatolian.yml](hypothesis/listed-names-are-anatolian.yml) | hypothesis | The names listed on the tablets are Anatolian | 8 | 32v / 10i / 3o | 0v / 0i / 7o | 112 |
 | [listed-words-are-people.yml](hypothesis/listed-words-are-people.yml) | hypothesis | Linear A lists name people, and some of the names are still in use at Knossos | 20 | 23v / 16i / 3o | 0v / 0i / 19o | 146 |
 | [other-fraction-values.yml](hypothesis/other-fraction-values.yml) | hypothesis | The fraction signs B, D, K and L2 are a fifth, a sixth, a tenth and a twentieth | 8 | 14v / 9i / 2o | 0v / 0i / 7o | 70 |
