@@ -1,0 +1,9 @@
+format_version: 1
+phase: weigh-together
+type: Synthesis
+input:
+  commit: 2936b2afa82e961edd50f8fa97cbc09b34680cbf
+  manifest_sha256: c8f7fe9ee5f84d0b2db33b8a926f2e95c70cf183411efd7cf2139e1b521112cd
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2
