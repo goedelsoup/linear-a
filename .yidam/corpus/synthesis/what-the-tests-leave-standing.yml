@@ -48,6 +48,9 @@ description: |
   set. Their signs and length show nothing, and there are too few of them to tell. [verified] [headings.yml](../../computed/headings.yml)
   [TE and TI as "from"](../hypothesis/te-and-ti-mark-from.yml). Headings do not end so more often than entries. Five words are found with and without the ending, where chance
   gives 2.0, and four of the five were known before the count. [verified] [headings.yml](../../computed/headings.yml)
+  All three entries of HT 104 end in TI, which chance gives some list or other 1 time in 76, but the tablet was noticed first and counted afterwards. [inference] [same-endings.yml](../../computed/same-endings.yml)
+  In the other lists two entries end alike 31 times where chance gives 20.7. That passed its mark at 1 in 67 and drops to 1 in 17 once repeated pairs and forms of one word are left out.
+  So entries of one list may tend to end alike, as they plainly do in Linear B, whatever the ending means. [inference] [same-endings.yml](../../computed/same-endings.yml)
   [The second word of the formula as a name](../hypothesis/formula-second-word-is-a-name.yml). None of eight such words is on a tablet, but names would give only 0.6 such matches. [verified] [name-slot.yml](../../computed/name-slot.yml)
   The recurring word of the formula as [a goddess](../hypothesis/libation-word-is-a-divine-name.yml), [the gift](../hypothesis/libation-word-is-the-offering.yml) or [a verb](../hypothesis/libation-word-is-a-verb.yml). Its place is after
   the opening word. That gives a verb no help, and suits the one given to as well as the thing given. [inference] [formula-order.yml](../../computed/formula-order.yml)
