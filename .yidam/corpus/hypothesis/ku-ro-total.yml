@@ -64,6 +64,8 @@ description: |
   Nor does it hang on the values of the fractions. Without any sum that has a fraction, 8 of 13 whole sums are exact and 11 come within one. If J were 1/4 and
   E 1/2, 15 of 17 would still come within one. The exact sum of HT 104 does need J to be a half. [verified] [fraction-values.yml](../../computed/fraction-values.yml)
   That value has [a node of its own](fraction-signs-halve.yml). [inference]
+  Younger thinks that KU-RA, the last word of [ZA 20](../inscription/za-20.yml) with 130, looks like a totalling word too. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  The top of that tablet is lost, so its sum cannot be tried, and KU-RA is an ordinary entry on ARKH 2. It neither helps nor harms the reading of KU-RO. [inference] [Younger, other texts](../../catalog/younger-other-texts.md)
   The standing stays an inference after both counts, on much wider evidence. That KU-RO marks a
   sum is now shown list by list; that the word itself means "total" is still concluded from
   its use. [inference]
