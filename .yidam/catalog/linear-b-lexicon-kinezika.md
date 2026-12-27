@@ -11,6 +11,12 @@ location:
   - kind: url
     value: https://linear-b.kinezika.com/lexicon.html
     description: the web page that the file seems to be a copy of
+artifacts:
+  - sha256: 2900ac8b178e145d903dd5bbf1c6bcee0217c6b64615f004cdb4695eaf7da033
+    bytes: 619170
+    media_type: text/plain
+    retrieved: 2026-12-27
+    from: 0
 ---
 
 # Linear B Lexicon, kinezika.com
