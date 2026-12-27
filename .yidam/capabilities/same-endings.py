@@ -23,6 +23,15 @@ Two checks are fixed with the rules:
                noticed as well
   ti_alone     where TI stands by itself on tablets, directly before a number or not, which is what the other reading
                of HT 104 needs
+Added after the first run, in which `alike` had p 0.0132 and `pairs` had 31 against 20.7, p 0.0148. The list of the pairs
+showed that some are one pair of words on two or three lists, and some are two forms of one word, as TA-NA-TE and
+A-TA-NA-TE on ZA 10. Neither says anything of an ending with a use. These checks can take the result back, not add to it:
+  each_once    `pairs`, but the same two words count once, on however many lists they stand together
+  not_akin     `pairs`, but two words that agree in their last two signs do not count
+  both         the two together
+  no_ti        `both`, without pairs in TI, since some of these may be the commodity sign
+  haghia_triada  `both`, on the lists of Haghia Triada alone
+  first_signs  `both`, but for the first signs of words. If these agree as much, it is not a matter of endings
 What was known before: HT 104, and that 22 of 255 entries end in TE or TI, from headings.py. That KU-PA3-NU and
 KU-PA3-NA-TU share lists was known. No other list had been looked at for its endings.
 Run with `yidam run same-endings`. The seeds are fixed, so the same sources give the same figures.
@@ -38,7 +47,7 @@ import word_lists as wl
 from headings import BROKEN, NUMBER, SUMS, linear_b_lists, read, spelled, whole_words
 from printed_words import on_tablet
 
-SHUFFLES, SAMPLES, SAMPLE_SHUFFLES = 20000, 100, 400
+SHUFFLES, SAMPLES, SAMPLE_SHUFFLES, CHECK_SHUFFLES = 20000, 100, 400, 10000
 MARK, NOTICED = 0.025, "HT104"
 
 
@@ -105,6 +114,35 @@ def pairs(lists):
     return sum(n * (n - 1) // 2 for ws in lists for n in collections.Counter(w[-1] for w in ws).values() if n > 1)
 
 
+def once(lists, at=-1, akin=True, leave=()):
+    """Different pairs of words that stand on one list and agree in the sign at one end, but not in the sign next to it."""
+    found, by = set(), -2 if at else 1
+    for ws in lists:
+        groups = collections.defaultdict(list)
+        for w in ws:
+            groups[w[at]].append(w)
+        for sign, g in groups.items():
+            if len(g) > 1 and sign not in leave:
+                found |= {(a, b) for a in g for b in g if a < b and (akin or a[by] != b[by])}
+    return len(found)
+
+
+def not_akin(lists):
+    return sum(once([ws], akin=False) for ws in lists)
+
+
+def pairs_checks(lists):
+    both = lambda ls: once(ls, akin=False)
+    here = [x for x in lists if x[0] == "Haghia Triada"]
+    plan = {"each_once": (lists, once), "not_akin": (lists, not_akin), "both": (lists, both), "no_ti": (lists, lambda ls: once(ls, akin=False, leave={"TI"})),
+            "haghia_triada": (here, both), "first_signs": (lists, lambda ls: once(ls, at=0, akin=False))}
+    out = {}
+    for i, (name, (ls, count)) in enumerate(plan.items()):
+        out[name] = tested(ls, count, random.Random(31 + i), CHECK_SHUFFLES)
+        del out[name]["passes"]
+    return out
+
+
 def tested(lists, count, rnd, shuffles):
     deal = dealer(lists)
     out = wl.summary(count([ws for *_, ws in lists]), [count(deal(rnd)) for _ in range(shuffles)])
@@ -164,6 +202,7 @@ def main():
         "sizes": ", ".join(f"{n} entries: {k}" for n, k in sorted(sizes.items())),
         "alike": tested(lists, alike, random.Random(1), SHUFFLES),
         "pairs": tested(others, pairs, random.Random(2), SHUFFLES),
+        "pairs_checks": pairs_checks(others),
         "of_three": of_three(lists),
         "power": power(others, 11),
         "control": control(len(lists), 21),
