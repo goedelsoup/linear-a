@@ -594,6 +594,7 @@ reads  = [
   ".yidam/computed/headings.yml",
   ".yidam/computed/i-prefix.yml",
   ".yidam/computed/j-prefix.yml",
+  ".yidam/computed/knossos-labels.yml",
   ".yidam/computed/knossos-words.yml",
   ".yidam/computed/libation-verb.yml",
   ".yidam/computed/list-sums.yml",
