@@ -1,0 +1,9 @@
+format_version: 1
+phase: lycian-greek-names
+type: Assessment
+input:
+  commit: 79062c66d787ef337c40893ced4cb31917b58a46
+  manifest_sha256: 72e3293bfc7ffce1d000dce2bd920ccd4161f904cf7a8d4e34a1ba14aa4c4324
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2
