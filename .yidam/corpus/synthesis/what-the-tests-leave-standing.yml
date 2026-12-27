@@ -29,6 +29,8 @@ description: |
   [Anatolian names](../hypothesis/listed-names-are-anatolian.yml). Six listed words match personal names of the Hittite archives, where chance gives 6.6. A likeness to Luwian syllables that
   nobody had predicted was gone in 98 fresh words, in a test that real Luwian passes 90 times in 100. [verified] [personal-names.yml](../../computed/personal-names.yml), [luwian-syllables.yml](../../computed/luwian-syllables.yml)
   Forty names from the epitaphs of Lycia match no listed word, but forty are too few to show a likeness if there were one. [inference] [lycian-names.yml](../../computed/lycian-names.yml)
+  Of 459 names of Lycia written in Greek none is a listed word either, where chance gives 2.1. That test knows the names of Lycia's neighbours at least 95 times in 100, but those of the Hittite archives only 8 times, so it
+  speaks against late Lycian names and not against older kin. [inference] [lycian-greek-names.yml](../../computed/lycian-greek-names.yml)
   [Semitic](../hypothesis/affiliation-semitic.yml). Three of the five vessel names of HT 31 match an Akkadian vessel word, as made-up names would 1 time in 8. [verified] [vessel-names.yml](../../computed/vessel-names.yml)
   [The plural in KU-PA3-NA-TU](../hypothesis/ku-pa3-na-tu-is-a-plural.yml), the best piece of Semitic grammar offered. The numbers beside the two words follow the kind of list they
   stand in. [inference] [plural.yml](../../computed/plural.yml)
@@ -78,8 +80,8 @@ description: |
   Failure means more in some tests than in others. The counts of shared words and of Luwian syllables were shown able to find a likeness that is there. The test
   for Finkelberg's verb endings finds them in only 13 of 100 samples of real Luwian, so finding none in Linear A says little. [verified] [anatolian.yml](../../computed/anatolian.yml), [luwian-syllables.yml](../../computed/luwian-syllables.yml)
 
-  Four things would move this most. The full publication of the ivory sceptre from Knossos would test the fractions and give fresh words. An index of the names at Knossos would test the people on other grounds than the layout of the tablets. A large collection of Lycian names, such as those written in
-  Greek, would test the Anatolian case where forty names could not. New Linear A texts would supply the fresh words that most of the undecided proposals lack. [inference]
+  Four things would move this most. The full publication of the ivory sceptre from Knossos would test the fractions and give fresh words. An index of the names at Knossos would test the people on other grounds than the layout of the tablets. A list of personal names from western or southern
+  Anatolia of Linear A's own time would test the Anatolian case, since names of Greek and Roman times do not reach back so far. New Linear A texts would supply the fresh words that most of the undecided proposals lack. [inference]
   Which language Linear A records is [open].
 properties:
   as_of: 2026-12-26
