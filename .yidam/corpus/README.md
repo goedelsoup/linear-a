@@ -17,21 +17,21 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 -->
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
-| [affiliation-anatolian.yml](hypothesis/affiliation-anatolian.yml) | hypothesis | Minoan is an Anatolian language | 5 | 26v / 18i / 2o | 0v / 0i / 4o | 145 |
+| [affiliation-anatolian.yml](hypothesis/affiliation-anatolian.yml) | hypothesis | Minoan is an Anatolian language | 5 | 27v / 18i / 2o | 0v / 0i / 4o | 145 |
 | [affiliation-semitic.yml](hypothesis/affiliation-semitic.yml) | hypothesis | Minoan is a Semitic language | 4 | 40v / 18i / 2o | 0v / 0i / 1o | 171 |
-| [affiliation-unclassified.yml](hypothesis/affiliation-unclassified.yml) | hypothesis | Minoan belongs to no known language family | 8 | 22v / 14i / 2o | 0v / 0i / 7o | 127 |
+| [affiliation-unclassified.yml](hypothesis/affiliation-unclassified.yml) | hypothesis | Minoan belongs to no known language family | 8 | 24v / 14i / 2o | 0v / 0i / 7o | 127 |
 | [di-ki-te-is-dikte.yml](hypothesis/di-ki-te-is-dikte.yml) | hypothesis | DI-KI-TE names Mount Dikte | 8 | 28v / 17i / 3o | 0v / 0i / 7o | 143 |
 | [du-pu2-re-is-master.yml](hypothesis/du-pu2-re-is-master.yml) | hypothesis | DU-PU2-RE means master or lord | 7 | 8v / 2i / 2o | 0v / 0i / 6o | 49 |
 | [formula-second-word-is-a-name.yml](hypothesis/formula-second-word-is-a-name.yml) | hypothesis | The second word of the libation formula is the dedicant's name | 13 | 11v / 6i / 2o | 0v / 0i / 12o | 101 |
 | [fraction-signs-halve.yml](hypothesis/fraction-signs-halve.yml) | hypothesis | The fraction signs J, E and F are a half, a quarter and an eighth | 7 | 13v / 12i / 1o | 0v / 6i / 0o | 68 |
 | [headings-are-another-kind-of-word.yml](hypothesis/headings-are-another-kind-of-word.yml) | hypothesis | The words that head Linear A lists are of another kind than the words inside them | 13 | 13v / 3i / 2o | 0v / 0i / 12o | 71 |
-| [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- or I- is a prefix | 11 | 21v / 8i / 2o | 0v / 0i / 10o | 128 |
+| [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- or I- is a prefix | 11 | 22v / 8i / 2o | 0v / 0i / 10o | 130 |
 | [ki-ro-deficit.yml](hypothesis/ki-ro-deficit.yml) | hypothesis | KI-RO means "deficit" | 6 | 6v / 9i / 2o | 0v / 5i / 0o | 67 |
 | [ku-ni-su-is-emmer.yml](hypothesis/ku-ni-su-is-emmer.yml) | hypothesis | KU-NI-SU means "emmer" | 8 | 15v / 7i / 2o | 0v / 0i / 7o | 81 |
 | [ku-pa3-na-tu-is-a-plural.yml](hypothesis/ku-pa3-na-tu-is-a-plural.yml) | hypothesis | KU-PA3-NA-TU is the plural of KU-PA3-NU | 14 | 14v / 5i / 2o | 0v / 0i / 13o | 93 |
 | [ku-ro-semitic-cognate.yml](hypothesis/ku-ro-semitic-cognate.yml) | hypothesis | KU-RO is cognate with Semitic kl, "whole" | 4 | 23v / 13i / 3o | 0v / 0i / 3o | 100 |
 | [ku-ro-total.yml](hypothesis/ku-ro-total.yml) | hypothesis | KU-RO means "total" | 22 | 17v / 15i / 0o | 0v / 21i / 0o | 140 |
-| [libation-word-is-a-divine-name.yml](hypothesis/libation-word-is-a-divine-name.yml) | hypothesis | A-SA-SA-RA-ME names a goddess | 14 | 39v / 32i / 2o | 0v / 0i / 13o | 229 |
+| [libation-word-is-a-divine-name.yml](hypothesis/libation-word-is-a-divine-name.yml) | hypothesis | A-SA-SA-RA-ME names a goddess | 14 | 41v / 32i / 2o | 0v / 0i / 13o | 229 |
 | [libation-word-is-a-verb.yml](hypothesis/libation-word-is-a-verb.yml) | hypothesis | The libation word is an Akkadian verb, "sets aright" | 11 | 20v / 16i / 2o | 0v / 0i / 10o | 106 |
 | [libation-word-is-the-offering.yml](hypothesis/libation-word-is-the-offering.yml) | hypothesis | JA-SA-SA-RA-ME names the thing dedicated | 24 | 44v / 33i / 2o | 0v / 0i / 23o | 271 |
 | [linear-b-values-carry-over.yml](hypothesis/linear-b-values-carry-over.yml) | hypothesis | Linear B sound values carry over to Linear A | 34 | 31v / 30i / 3o | 0v / 22i / 11o | 280 |
@@ -141,7 +141,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [pk-za-4.yml](inscription/pk-za-4.yml) | inscription | PK Za 4 | 4 | 4v / 1i / 1o | 2v / 1i / 0o | 30 |
 | [pk-za-8.yml](inscription/pk-za-8.yml) | inscription | PK Za 8 | 8 | 4v / 2i / 0o | 2v / 5i / 0o | 47 |
 | [pl-zf-1.yml](inscription/pl-zf-1.yml) | inscription | PL Zf 1 | 4 | 4v / 1i / 0o | 2v / 1i / 0o | 31 |
-| [por-zg-1.yml](inscription/por-zg-1.yml) | inscription | POR Zg 1 | 4 | 8v / 1i / 1o | 2v / 0i / 1o | 34 |
+| [por-zg-1.yml](inscription/por-zg-1.yml) | inscription | POR Zg 1 | 4 | 8v / 2i / 1o | 2v / 0i / 1o | 35 |
 | [pr-za-1.yml](inscription/pr-za-1.yml) | inscription | PR Za 1 | 5 | 3v / 1i / 0o | 4v / 0i / 0o | 35 |
 | [ps-za-2.yml](inscription/ps-za-2.yml) | inscription | PS Za 2 | 4 | 3v / 2i / 0o | 2v / 1i / 0o | 31 |
 | [sy-za-1.yml](inscription/sy-za-1.yml) | inscription | SY Za 1 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 27 |

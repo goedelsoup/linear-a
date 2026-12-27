@@ -11,7 +11,7 @@ description: |
   of one word is [open]. On [PK Za 15](../inscription/pk-za-15.yml) the writing runs on after
   TE-TE into DU?-PU2-RE. The cut there is inferred from [DU-PU2-RE](du-pu2-re.yml) standing
   separately elsewhere. [inference]
-  The [endings count](../../computed/di-ki-endings.yml) takes the 544 distinct spellings of two
+  The [endings count](../../computed/di-ki-endings.yml) takes the 543 distinct spellings of two
   signs or more in the whole-word list, allowing doubtful signs. Run
   `python3 .yidam/capabilities/di-ki-endings.py` from the repository root to repeat it.
   Of these, 29 end in TE and 12 in TU. Only SI has both endings. Only *312-TE-TE on side a of [HT 26](../inscription/ht-26.yml)

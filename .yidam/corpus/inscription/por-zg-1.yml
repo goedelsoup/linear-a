@@ -11,6 +11,8 @@ description: |
   Those reasons bring the text closer to the formula by assuming that it belongs there. [inference]
   Younger too expects *325 to stand for the ending, ME or MA-NA. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
   Which reading is right is [open]. The content below is Younger's.
+  The link to A-SA-SA-RA-ME rests on the other reading and carries no grade of preservation, because
+  the word does not stand in Younger's text, whose last sign is *325. [inference]
 properties:
   siglum: POR Zg 1
   period: LM IIIA
@@ -27,7 +29,6 @@ links:
     source: younger-other-texts
   - target: ../sign-sequence/a-sa-sa-ra-me.yml
     relationship: attests
-    preservation: doubtful
     claim_tag: open
     source: ferrara-archanes-formula
   - target: ../inscription.ont.yml
