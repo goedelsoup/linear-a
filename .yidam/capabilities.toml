@@ -549,3 +549,29 @@ reads  = [
 ]
 writes = [".yidam/computed/same-endings.yml"]
 verb   = "compute"
+
+# Whether the words listed on Linear A tablets look like the names of Lycia as Greek inscriptions write them.
+[capability.lycian-greek-names]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/lycian-greek-names.py"]
+reads  = [
+  ".yidam/capabilities/akkadian.py",
+  ".yidam/capabilities/anatolian.py",
+  ".yidam/capabilities/formula_words.py",
+  ".yidam/capabilities/lycian-greek-names.py",
+  ".yidam/capabilities/lycian-names.py",
+  ".yidam/capabilities/name-slot.py",
+  ".yidam/capabilities/personal-names.py",
+  ".yidam/capabilities/printed_words.py",
+  ".yidam/capabilities/syllables.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/corpus/inscription/*.yml",
+  ".yidam/catalog/descot21-lycian-concordance.md",
+  ".yidam/catalog/lgpn-persons-drouet.md",
+  ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
+  ".yidam/catalog/tlhdig.md",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/lycian-greek-names.yml"]
+verb   = "compute"

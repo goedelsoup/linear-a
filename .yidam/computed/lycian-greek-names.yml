@@ -1,0 +1,80 @@
+# Written by .yidam/capabilities/lycian-greek-names.py, which states the rules. Do not edit.
+# Syllables are written with d as T, e as i, o as u and l as R.
+names_without_accent: 634
+people: 1832
+names: 459
+entries: 155
+main:
+  whole: {observed: 0, chance_mean: 2.11, p: 1.0, passes: false}
+  stem: {observed: 25, chance_mean: 29.41, p: 0.8739, passes: false}
+others:
+  hittite: {words: 12186, whole_mean: 1.23, whole_as_many: 1.0, stem_mean: 25.52, stem_as_many: 0.58}
+  luwian: {words: 837, whole_mean: 0.52, whole_as_many: 1.0, stem_mean: 24.0, stem_as_many: 0.42}
+  hurrian: {words: 3678, whole_mean: 2.54, whole_as_many: 1.0, stem_mean: 37.62, stem_as_many: 1.0}
+  hattic: {words: 1248, whole_mean: 1.21, whole_as_many: 1.0, stem_mean: 36.23, stem_as_many: 0.99}
+  akkadian: {words: 2804, whole_mean: 2.49, whole_as_many: 1.0, stem_mean: 41.41, stem_as_many: 1.0}
+  greek_names_of_lycia: {words: 1501, whole_mean: 2.41, whole_as_many: 1.0, stem_mean: 22.98, stem_as_many: 0.33}
+  persons: {words: 1233, whole_mean: 2.1, whole_as_many: 1.0, stem_mean: 34.96, stem_as_many: 0.99}
+reach:
+  caria: {words: 240, whole: 1.0, stem: 0.95}
+  pisidia: {words: 230, whole: 1.0, stem: 0.99}
+  cilicia_tracheia: {words: 285, whole: 0.95, stem: 0.94}
+  persons_of_the_hittite_archives: {words: 1233, whole: 0.08, stem: 0.08}
+  hittite: {words: 12186, whole: 0.03, stem: 0.01}
+  luwian: {words: 837, whole: 0.0, stem: 0.0}
+  hurrian: {words: 3678, whole: 0.04, stem: 0.03}
+  hattic: {words: 1248, whole: 0.02, stem: 0.05}
+  akkadian: {words: 2804, whole: 0.01, stem: 0.02}
+  greek_names_of_lycia: {words: 1501, whole: 0.02, stem: 0.03}
+names_in_lycian_script:
+  names: 40
+  whole: {observed: 2, chance_mean: 0.49, p: 0.0839}
+  stem: {observed: 10, chance_mean: 6.43, p: 0.0621}
+mixed:
+  half: {whole: 0.6, stem: 0.53}
+  quarter: {whole: 0.32, stem: 0.22}
+  tenth: {whole: 0.1, stem: 0.05}
+checks:
+  neighbours:
+    names: 811
+    whole: {observed: 2, chance_mean: 4.04, p: 0.9209}
+    stem: {observed: 61, chance_mean: 54.64, p: 0.11}
+  each_twice:
+    names: 161
+    whole: {observed: 0, chance_mean: 0.94, p: 1.0}
+    stem: {observed: 11, chance_mean: 15.4, p: 0.926}
+elements:
+  ARA: {names: "4 of 459", greek_names_of_lycia: "2 of 1501", entries: "3 of 155"}
+  KUKA/U: {names: "1 of 459", greek_names_of_lycia: "1 of 1501", entries: "1 of 155"}
+  DARA/E/O: {names: "17 of 459", greek_names_of_lycia: "56 of 1501", entries: "11 of 155"}
+  SEME: {names: "3 of 459", greek_names_of_lycia: "6 of 1501", entries: "0 of 155"}
+  NARE/O: {names: "3 of 459", greek_names_of_lycia: "2 of 1501", entries: "2 of 155"}
+  NATU/O: {names: "1 of 459", greek_names_of_lycia: "3 of 1501", entries: "2 of 155"}
+  any: {names: "29 of 459", greek_names_of_lycia: "70 of 1501", entries: "17 of 155"}
+whole_matches: []
+stem_matches:
+  - "Ki-Ni-Ma: Κνιλλα"
+  - "Ki-Ri-Ta: Γελλεμις, Κιληνδος, Κερεας"
+  - "Ki-Ti-Ni: Κενδηβας, Κεδδηβης, Κεδηβης, Κενδεβης, Κενδηβης, Κενθηβης, Κενδεας"
+  - "Ku-Ma-Ju: Κορματις"
+  - "Ma-Ti-Ti: Ματιλας, Μαθιας"
+  - "Na-Ta-Ri: Ναταιος"
+  - "Pa-Si-Ja: Πασεμη"
+  - "Pa-Ta-Ni: Παρτασις"
+  - "Pa-Ta-Ta: Παρτασις"
+  - "Pi-Ta-Ja: Πιδασις"
+  - "Sa-Ra-Ra: Σαλαμας"
+  - "Si-Pi-Ki: Σιρβιννας"
+  - "Ta-Ta-Ri: Ταταρους, Τανδασις"
+  - "Ta-Ti-Ti: Τατια, Τατιον"
+  - "Ti-Ri-Na: Δερειμις, Τεριας"
+  - "Ti-Ti-Ru: Τεδισβης"
+  - "Tu-Mi-Ti: Τομισας"
+  - "a-Ki-Ru: Ακετας"
+  - "a-Mi-Ta: Αμια, Αμμια"
+  - "a-Mi-Ta-u: Αρμιδατας"
+  - "a-Ri-Pa: Αλινης"
+  - "a-Ri-Su: Αλινης"
+  - "a-Ti-Ru: Αρτειμας, Αρτιμας, Αδεμις, Αρτειμης, Αρτιμης, Αδιος"
+  - "i-Tu-Ti: Ενδυομις, Ινδουτος"
+  - "u-Ri-Wi: Ορειος"
