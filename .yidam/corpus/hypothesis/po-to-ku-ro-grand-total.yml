@@ -27,6 +27,13 @@ description: |
   Gordon in his letter of May 1958 says he was never satisfied with the reading. [verified] [Gordon 1958](../../catalog/gordon-correspondence-1958.md)
   Pope counts one occurrence where this corpus has two. Which tablets he knew in 1958 is
   not known here. [inference]
+  Both tablets were read again on 27 December 2026. Younger's note on HT 122 gives the figure as
+  65 and 31 and 1. A single entry, KU-DA 1, stands after the first KU-RO figure. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  If that entry was counted, the grand total is exact. Younger does not say so, and the 7 is
+  doubtful, so the sum neither proves the reading nor counts much against it. [inference]
+  The links to the word, to HT 122 and to KU-RO as a total are tagged as inferences. What carries the
+  reading is the place of the word, last on the tablet after two KU-RO figures and with a number near
+  their sum. [inference]
 properties:
   kind: lexical-reading
   proponent: Palmer 1995, as cited by Younger
@@ -34,13 +41,16 @@ properties:
 links:
   - target: ../sign-sequence/po-to-ku-ro.yml
     relationship: interprets
+    claim_tag: inference
   - target: ../inscription/ht-122.yml
     relationship: rests-on
+    claim_tag: inference
   - target: ../inscription/ht-131.yml
     relationship: rests-on
     claim_tag: inference
   - target: ku-ro-total.yml
     relationship: depends-on
+    claim_tag: inference
   - target: ../inscription/ht-122.yml
     relationship: challenged-by
     claim_tag: inference
