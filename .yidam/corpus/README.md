@@ -29,7 +29,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- or I- is a prefix | 22 | 27v / 11i / 2o | 0v / 0i / 21o | 172 |
 | [ki-ro-deficit.yml](hypothesis/ki-ro-deficit.yml) | hypothesis | KI-RO means "deficit" | 6 | 6v / 9i / 2o | 0v / 5i / 0o | 67 |
 | [ku-ni-su-is-emmer.yml](hypothesis/ku-ni-su-is-emmer.yml) | hypothesis | KU-NI-SU means "emmer" | 8 | 15v / 7i / 2o | 0v / 0i / 7o | 81 |
-| [ku-pa3-na-tu-is-a-plural.yml](hypothesis/ku-pa3-na-tu-is-a-plural.yml) | hypothesis | KU-PA3-NA-TU is the plural of KU-PA3-NU | 14 | 14v / 5i / 2o | 0v / 0i / 13o | 93 |
+| [ku-pa3-na-tu-is-a-plural.yml](hypothesis/ku-pa3-na-tu-is-a-plural.yml) | hypothesis | KU-PA3-NA-TU is the plural of KU-PA3-NU | 19 | 15v / 8i / 2o | 0v / 0i / 18o | 112 |
 | [ku-ro-semitic-cognate.yml](hypothesis/ku-ro-semitic-cognate.yml) | hypothesis | KU-RO is cognate with Semitic kl, "whole" | 4 | 23v / 13i / 3o | 0v / 0i / 3o | 100 |
 | [ku-ro-total.yml](hypothesis/ku-ro-total.yml) | hypothesis | KU-RO means "total" | 22 | 17v / 15i / 0o | 0v / 21i / 0o | 140 |
 | [libation-word-is-a-divine-name.yml](hypothesis/libation-word-is-a-divine-name.yml) | hypothesis | A-SA-SA-RA-ME names a goddess | 14 | 41v / 32i / 2o | 0v / 0i / 13o | 229 |
@@ -53,6 +53,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ht-10.yml](inscription/ht-10.yml) | inscription | HT 10 | 5 | 3v / 0i / 0o | 4v / 0i / 0o | 34 |
 | [ht-100.yml](inscription/ht-100.yml) | inscription | HT 100 | 4 | 4v / 2i / 0o | 3v / 0i / 0o | 34 |
 | [ht-102.yml](inscription/ht-102.yml) | inscription | HT 102 | 4 | 5v / 1i / 0o | 3v / 0i / 0o | 34 |
+| [ht-103.yml](inscription/ht-103.yml) | inscription | HT 103 | 3 | 4v / 0i / 0o | 2v / 0i / 0o | 22 |
 | [ht-104.yml](inscription/ht-104.yml) | inscription | HT 104 | 5 | 6v / 1i / 0o | 4v / 0i / 0o | 40 |
 | [ht-106.yml](inscription/ht-106.yml) | inscription | HT 106 | 3 | 5v / 1i / 0o | 2v / 0i / 0o | 28 |
 | [ht-109.yml](inscription/ht-109.yml) | inscription | HT 109 | 4 | 5v / 0i / 0o | 3v / 0i / 0o | 32 |
@@ -105,6 +106,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ht-95-113bis.yml](inscription/ht-95-113bis.yml) | inscription | HT 95+113bis | 5 | 3v / 0i / 0o | 4v / 0i / 0o | 34 |
 | [ht-96.yml](inscription/ht-96.yml) | inscription | HT 96 | 3 | 5v / 1i / 0o | 2v / 0i / 0o | 24 |
 | [ht-97.yml](inscription/ht-97.yml) | inscription | HT 97 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
+| [ht-wc-3024.yml](inscription/ht-wc-3024.yml) | inscription | HT Wc 3024 | 3 | 3v / 1i / 0o | 2v / 0i / 0o | 22 |
 | [ht-zb-160.yml](inscription/ht-zb-160.yml) | inscription | HT Zb 160 | 4 | 5v / 2i / 0o | 3v / 0i / 0o | 29 |
 | [ht-zd-157-156.yml](inscription/ht-zd-157-156.yml) | inscription | HT Zd 157+156 | 6 | 6v / 2i / 0o | 5v / 0i / 0o | 41 |
 | [io-za-12.yml](inscription/io-za-12.yml) | inscription | IO Za 12 | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 28 |
