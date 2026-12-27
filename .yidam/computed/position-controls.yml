@@ -17,32 +17,32 @@ curated_against_matched_words:
     initial: {tokens: 36, distinct: 17, bits: 3.683542}
     medial: {tokens: 56, distinct: 26, bits: 4.459427}
     final: {tokens: 36, distinct: 15, bits: 3.558369}
-  sign_position_information: {observed_bits: 0.937639, mean_control_bits: 0.749047, at_least_as_extreme: 32}
-  initial_minus_final: {observed_bits: 0.125173, mean_control_bits: -0.229555, at_least_as_extreme: 3726}
+  sign_position_information: {observed_bits: 0.937639, mean_control_bits: 0.748944, at_least_as_extreme: 27}
+  initial_minus_final: {observed_bits: 0.125173, mean_control_bits: -0.230229, at_least_as_extreme: 3722}
 whole_shuffled:
-  words: 544
+  words: 543
   positions:
-    initial: {tokens: 544, distinct: 64, bits: 5.177112}
-    medial: {tokens: 686, distinct: 67, bits: 5.467579}
-    final: {tokens: 544, distinct: 69, bits: 5.523672}
-  sign_position_information: {observed_bits: 0.251954, mean_control_bits: 0.082233, at_least_as_extreme: 0}
-  initial_minus_final: {observed_bits: -0.34656, mean_control_bits: -0.001332, at_least_as_extreme: 0}
+    initial: {tokens: 543, distinct: 64, bits: 5.177361}
+    medial: {tokens: 682, distinct: 67, bits: 5.467645}
+    final: {tokens: 543, distinct: 69, bits: 5.525819}
+  sign_position_information: {observed_bits: 0.251154, mean_control_bits: 0.082433, at_least_as_extreme: 0}
+  initial_minus_final: {observed_bits: -0.348457, mean_control_bits: -0.000474, at_least_as_extreme: 0}
 three_or_more_shuffled:
-  words: 395
+  words: 394
   positions:
-    initial: {tokens: 395, distinct: 56, bits: 4.967473}
-    medial: {tokens: 686, distinct: 67, bits: 5.467579}
-    final: {tokens: 395, distinct: 60, bits: 5.293978}
-  sign_position_information: {observed_bits: 0.282433, mean_control_bits: 0.086121, at_least_as_extreme: 0}
-  initial_minus_final: {observed_bits: -0.326504, mean_control_bits: 0.001323, at_least_as_extreme: 1}
+    initial: {tokens: 394, distinct: 56, bits: 4.96744}
+    medial: {tokens: 682, distinct: 67, bits: 5.467645}
+    final: {tokens: 394, distinct: 60, bits: 5.297086}
+  sign_position_information: {observed_bits: 0.281506, mean_control_bits: 0.086661, at_least_as_extreme: 0}
+  initial_minus_final: {observed_bits: -0.329645, mean_control_bits: -0.001206, at_least_as_extreme: 0}
 excluding_words_with_A_post_hoc:
-  words: 464
+  words: 463
   positions:
-    initial: {tokens: 464, distinct: 63, bits: 5.341803}
-    medial: {tokens: 519, distinct: 62, bits: 5.393667}
-    final: {tokens: 464, distinct: 66, bits: 5.495702}
-  sign_position_information: {observed_bits: 0.225468, mean_control_bits: 0.098568, at_least_as_extreme: 0}
-  initial_minus_final: {observed_bits: -0.153899, mean_control_bits: -0.000584, at_least_as_extreme: 223}
+    initial: {tokens: 463, distinct: 63, bits: 5.342946}
+    medial: {tokens: 515, distinct: 62, bits: 5.392787}
+    final: {tokens: 463, distinct: 66, bits: 5.49841}
+  sign_position_information: {observed_bits: 0.224463, mean_control_bits: 0.098952, at_least_as_extreme: 0}
+  initial_minus_final: {observed_bits: -0.155463, mean_control_bits: 0.001122, at_least_as_extreme: 198}
 whole_by_sign:
   "*118": {initial: 0, medial: 2, final: 4}
   "*188": {initial: 2, medial: 0, final: 2}
@@ -76,10 +76,10 @@ whole_by_sign:
   "*86": {initial: 3, medial: 0, final: 1}
   "A": {initial: 75, medial: 5, final: 4}
   "AU": {initial: 1, medial: 2, final: 0}
-  "DA": {initial: 29, medial: 33, final: 9}
+  "DA": {initial: 29, medial: 32, final: 9}
   "DE": {initial: 2, medial: 9, final: 5}
   "DI": {initial: 9, medial: 21, final: 9}
-  "DU": {initial: 11, medial: 14, final: 7}
+  "DU": {initial: 11, medial: 13, final: 7}
   "E": {initial: 4, medial: 3, final: 5}
   "I": {initial: 30, medial: 26, final: 10}
   "JA": {initial: 24, medial: 15, final: 31}
@@ -100,18 +100,18 @@ whole_by_sign:
   "NU": {initial: 4, medial: 13, final: 8}
   "NWA": {initial: 0, medial: 1, final: 0}
   "O": {initial: 5, medial: 2, final: 1}
-  "PA": {initial: 17, medial: 13, final: 8}
+  "PA": {initial: 16, medial: 13, final: 8}
   "PA3": {initial: 6, medial: 6, final: 2}
   "PI": {initial: 10, medial: 9, final: 4}
   "PO": {initial: 1, medial: 3, final: 1}
   "PU": {initial: 3, medial: 1, final: 2}
-  "PU2": {initial: 0, medial: 4, final: 2}
+  "PU2": {initial: 0, medial: 3, final: 2}
   "PU3": {initial: 1, medial: 3, final: 0}
   "QA": {initial: 15, medial: 5, final: 2}
   "QE": {initial: 12, medial: 4, final: 5}
   "RA": {initial: 4, medial: 28, final: 20}
   "RA2": {initial: 1, medial: 3, final: 9}
-  "RE": {initial: 3, medial: 18, final: 27}
+  "RE": {initial: 3, medial: 18, final: 26}
   "RI": {initial: 9, medial: 21, final: 9}
   "RO": {initial: 2, medial: 6, final: 16}
   "RU": {initial: 8, medial: 16, final: 17}
@@ -119,7 +119,7 @@ whole_by_sign:
   "SE": {initial: 5, medial: 10, final: 17}
   "SI": {initial: 18, medial: 17, final: 14}
   "SU": {initial: 5, medial: 14, final: 7}
-  "TA": {initial: 17, medial: 39, final: 19}
+  "TA": {initial: 17, medial: 38, final: 19}
   "TA2": {initial: 2, medial: 1, final: 5}
   "TE": {initial: 8, medial: 14, final: 29}
   "TI": {initial: 8, medial: 24, final: 27}
