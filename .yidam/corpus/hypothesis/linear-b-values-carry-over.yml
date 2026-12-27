@@ -164,6 +164,14 @@ description: |
   These comparisons give no independent reason to change [DI](../sign/ab-07.yml) to TI. [inference]
   All the results here were weighed together on 26 December 2026. Among 38 questions asked, the shared words still stand, and would among 500. DA stands
   too, and would fall if there were 59 questions or more. DI and the place names fall short. [verified] [weigh-together.yml](../../computed/weigh-together.yml)
+  Each link from here to a sign says how sure its value is, by one rule. It was written on 27 December 2026 with the report below already read, so it sorts what was known and tests nothing. A link is an inference
+  if Younger gives the value as certain or possible after Godart 1984, and if the count without doubtful signs has a word that matches with that
+  value and no other value does better. All other links are open. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md), [shared-words.yml](../../computed/shared-words.yml)
+  Twelve pass: A, DA, I, JA, KI, PA, PI, RA, RO, SU, TA and TE. Six of these pass only by a tie, since another value does as well: JA, KI, PA, PI, RA
+  and SU. [inference]
+  Two values that Godart calls certain do not pass. SE has no match once doubtful signs are left out, and RI has one where another value has
+  two. [verified] [shared-words.yml](../../computed/shared-words.yml)
+  KA, KU, MA, NE, PO, TI and TO are on neither of his lists. KA, MA, NE and TI each match in one word, which is too little to grade them by. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md), [shared-words.yml](../../computed/shared-words.yml)
   How far DE, DI and DU carry over remains [open]. DO has no eligible example. [verified] [d-series count](../../computed/d-series.yml)
 properties:
   kind: sound-value
@@ -177,46 +185,67 @@ links:
     claim_tag: open
   - target: ../sign/ab-81.yml
     relationship: assigns-value-to
+    claim_tag: open
   - target: ../sign/ab-02.yml
     relationship: assigns-value-to
+    claim_tag: inference
   - target: ../sign/ab-08.yml
     relationship: assigns-value-to
+    claim_tag: inference
   - target: ../sign/ab-11.yml
     relationship: assigns-value-to
+    claim_tag: open
   - target: ../sign/ab-05.yml
     relationship: assigns-value-to
+    claim_tag: open
   - target: ../sign/ab-57.yml
     relationship: assigns-value-to
+    claim_tag: inference
   - target: ../sign/ab-01.yml
     relationship: assigns-value-to
+    claim_tag: inference
   - target: ../sign/ab-03.yml
     relationship: assigns-value-to
+    claim_tag: inference
   - target: ../sign/ab-04.yml
     relationship: assigns-value-to
+    claim_tag: inference
   - target: ../sign/ab-09.yml
     relationship: assigns-value-to
+    claim_tag: open
   - target: ../sign/ab-24.yml
     relationship: assigns-value-to
+    claim_tag: open
   - target: ../sign/ab-28.yml
     relationship: assigns-value-to
+    claim_tag: inference
   - target: ../sign/ab-37.yml
     relationship: assigns-value-to
+    claim_tag: open
   - target: ../sign/ab-39.yml
     relationship: assigns-value-to
+    claim_tag: inference
   - target: ../sign/ab-53.yml
     relationship: assigns-value-to
+    claim_tag: open
   - target: ../sign/ab-58.yml
     relationship: assigns-value-to
+    claim_tag: inference
   - target: ../sign/ab-59.yml
     relationship: assigns-value-to
+    claim_tag: inference
   - target: ../sign/ab-60.yml
     relationship: assigns-value-to
+    claim_tag: inference
   - target: ../sign/ab-67.yml
     relationship: assigns-value-to
+    claim_tag: inference
   - target: ../sign/ab-77.yml
     relationship: assigns-value-to
+    claim_tag: open
   - target: ../sign/ab-80.yml
     relationship: assigns-value-to
+    claim_tag: open
   - target: ../inscription/ht-28.yml
     relationship: rests-on
     claim_tag: inference
