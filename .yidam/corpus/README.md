@@ -25,7 +25,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [formula-second-word-is-a-name.yml](hypothesis/formula-second-word-is-a-name.yml) | hypothesis | The second word of the libation formula is the dedicant's name | 13 | 11v / 6i / 2o | 0v / 0i / 12o | 101 |
 | [fraction-signs-halve.yml](hypothesis/fraction-signs-halve.yml) | hypothesis | The fraction signs J, E and F are a half, a quarter and an eighth | 7 | 13v / 12i / 1o | 0v / 6i / 0o | 68 |
 | [headings-are-another-kind-of-word.yml](hypothesis/headings-are-another-kind-of-word.yml) | hypothesis | The words that head Linear A lists are of another kind than the words inside them | 13 | 13v / 3i / 2o | 0v / 0i / 12o | 71 |
-| [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- or I- is a prefix | 11 | 22v / 8i / 2o | 0v / 0i / 10o | 130 |
+| [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- or I- is a prefix | 15 | 25v / 9i / 2o | 0v / 0i / 14o | 146 |
 | [ki-ro-deficit.yml](hypothesis/ki-ro-deficit.yml) | hypothesis | KI-RO means "deficit" | 6 | 6v / 9i / 2o | 0v / 5i / 0o | 67 |
 | [ku-ni-su-is-emmer.yml](hypothesis/ku-ni-su-is-emmer.yml) | hypothesis | KU-NI-SU means "emmer" | 8 | 15v / 7i / 2o | 0v / 0i / 7o | 81 |
 | [ku-pa3-na-tu-is-a-plural.yml](hypothesis/ku-pa3-na-tu-is-a-plural.yml) | hypothesis | KU-PA3-NA-TU is the plural of KU-PA3-NU | 14 | 14v / 5i / 2o | 0v / 0i / 13o | 93 |
@@ -99,6 +99,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ht-93.yml](inscription/ht-93.yml) | inscription | HT 93 | 5 | 4v / 1i / 0o | 4v / 0i / 0o | 37 |
 | [ht-94.yml](inscription/ht-94.yml) | inscription | HT 94 | 5 | 5v / 2i / 0o | 4v / 0i / 0o | 40 |
 | [ht-95-113bis.yml](inscription/ht-95-113bis.yml) | inscription | HT 95+113bis | 5 | 3v / 0i / 0o | 4v / 0i / 0o | 34 |
+| [ht-96.yml](inscription/ht-96.yml) | inscription | HT 96 | 3 | 5v / 1i / 0o | 2v / 0i / 0o | 24 |
 | [ht-97.yml](inscription/ht-97.yml) | inscription | HT 97 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
 | [ht-zb-160.yml](inscription/ht-zb-160.yml) | inscription | HT Zb 160 | 4 | 5v / 2i / 0o | 3v / 0i / 0o | 29 |
 | [ht-zd-157-156.yml](inscription/ht-zd-157-156.yml) | inscription | HT Zd 157+156 | 6 | 6v / 2i / 0o | 5v / 0i / 0o | 41 |
@@ -118,6 +119,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [kh-zc-106.yml](inscription/kh-zc-106.yml) | inscription | KH Zc 106 | 5 | 7v / 2i / 1o | 1v / 1i / 2o | 37 |
 | [kn-za-10.yml](inscription/kn-za-10.yml) | inscription | KN Za 10 | 3 | 3v / 1i / 0o | 2v / 0i / 0o | 25 |
 | [kn-zb-5.yml](inscription/kn-zb-5.yml) | inscription | KN Zb 5 | 3 | 3v / 0i / 0o | 2v / 0i / 0o | 23 |
+| [kn-zb-52.yml](inscription/kn-zb-52.yml) | inscription | KN Zb 52 | 3 | 3v / 0i / 0o | 2v / 0i / 0o | 21 |
 | [kn-zc-7.yml](inscription/kn-zc-7.yml) | inscription | KN Zc 7 | 3 | 4v / 1i / 0o | 2v / 0i / 0o | 26 |
 | [kn-zg-57.yml](inscription/kn-zg-57.yml) | inscription | KN Zg 57 | 3 | 6v / 1i / 0o | 2v / 0i / 0o | 27 |
 | [kn-zg-58.yml](inscription/kn-zg-58.yml) | inscription | KN Zg 58 | 3 | 5v / 0i / 1o | 2v / 0i / 0o | 26 |
@@ -126,6 +128,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ma-zb-8.yml](inscription/ma-zb-8.yml) | inscription | MA Zb 8 | 4 | 4v / 1i / 0o | 2v / 0i / 1o | 27 |
 | [pe-1.yml](inscription/pe-1.yml) | inscription | PE 1 | 4 | 4v / 1i / 0o | 3v / 0i / 0o | 27 |
 | [ph-31.yml](inscription/ph-31.yml) | inscription | PH(?) 31 | 4 | 6v / 0i / 1o | 3v / 0i / 0o | 37 |
+| [ph-6.yml](inscription/ph-6.yml) | inscription | PH 6 | 3 | 4v / 1i / 0o | 2v / 0i / 0o | 23 |
 | [ph-wa-32.yml](inscription/ph-wa-32.yml) | inscription | PH Wa 32 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
 | [ph-wg-45.yml](inscription/ph-wg-45.yml) | inscription | PH Wg 45 | 3 | 4v / 0i / 0o | 1v / 1i / 0o | 22 |
 | [ph-zb-4.yml](inscription/ph-zb-4.yml) | inscription | PH Zb 4 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
