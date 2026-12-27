@@ -49,6 +49,9 @@ The names of every other region of the Greek world.
 
 ## Defects
 
+It files the people of Laodikeia on Lykos under Lycia, though the city lay in Phrygia. In the middle it has a run of 17,128 empty bytes, which a
+reader must drop. Some names carry a question mark. The tests here leave out that city and those names.
+
 It is a copy made by a third party, and was not checked here against the printed volume, because the Lexicon's own search
 site did not answer on 26 December 2026.
 
