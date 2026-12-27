@@ -42,7 +42,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [other-fraction-values.yml](hypothesis/other-fraction-values.yml) | hypothesis | The fraction signs B, D, K and L2 are a fifth, a sixth, a tenth and a twentieth | 8 | 14v / 9i / 2o | 0v / 0i / 7o | 70 |
 | [po-to-ku-ro-grand-total.yml](hypothesis/po-to-ku-ro-grand-total.yml) | hypothesis | PO-TO-KU-RO means "grand total" | 6 | 9v / 8i / 0o | 0v / 5i / 0o | 58 |
 | [re-and-ru-answer-to-linear-b-ro.yml](hypothesis/re-and-ru-answer-to-linear-b-ro.yml) | hypothesis | Linear A words in -RE and -RU answer to Linear B words in -ro | 25 | 6v / 13i / 2o | 0v / 0i / 24o | 130 |
-| [te-and-ti-mark-from.yml](hypothesis/te-and-ti-mark-from.yml) | hypothesis | TE, by itself or as an ending -TE or -TI, means "from" | 10 | 17v / 9i / 2o | 0v / 0i / 9o | 77 |
+| [te-and-ti-mark-from.yml](hypothesis/te-and-ti-mark-from.yml) | hypothesis | TE, by itself or as an ending -TE or -TI, means "from" | 14 | 18v / 13i / 2o | 0v / 0i / 13o | 94 |
 | [ap-za-1.yml](inscription/ap-za-1.yml) | inscription | AP Za 1 | 3 | 4v / 1i / 0o | 2v / 0i / 0o | 25 |
 | [ap-za-2.yml](inscription/ap-za-2.yml) | inscription | AP Za 2 | 4 | 4v / 1i / 0o | 3v / 0i / 0o | 31 |
 | [ar-zf-1.yml](inscription/ar-zf-1.yml) | inscription | AR Zf 1 | 4 | 4v / 0i / 0o | 3v / 0i / 0o | 26 |
