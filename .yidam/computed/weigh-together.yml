@@ -1,0 +1,91 @@
+# Written by .yidam/capabilities/weigh-together.py, which states the rules. Do not edit.
+calculators: 31
+figures_printed: 428
+asked: 37
+noticed: 9
+asked_questions:
+  lists add up to KU-RO: {p: 1e-10, holm: 3.7e-09, share: 1.55e-08, room: 500000000, stands: true, stands_by_share: true, from: "list-sums"}
+  words spelled as in Linear B: {p: 0.0001, holm: 0.0036, share: 0.00777, room: 500, stands: true, stands_by_share: true, from: "shared-words"}
+  signs keep to places in the word: {p: 0.0002, holm: 0.007, share: 0.0104, room: 250, stands: true, stands_by_share: true, from: "position-controls"}
+  the value DA: {p: 0.0009, holm: 0.0306, share: 0.035, room: 55, stands: true, stands_by_share: true, from: "d-series"}
+  Cretan place names: {p: 0.003, holm: 0.099, share: 0.0933, room: 16, stands: false, stands_by_share: false, from: "place-names"}
+  KU-RO and a word for all: {p: 0.0098, holm: 0.314, share: 0.254, room: 5, stands: false, stands_by_share: false, from: "all-words"}
+  listed words that recur are people: {p: 0.0135, holm: 0.418, share: 0.288, room: 3, stands: false, stands_by_share: false, from: "knossos-words"}
+  entries of one list end alike: {p: 0.0148, holm: 0.444, share: 0.288, room: 3, stands: false, stands_by_share: false, from: "same-endings"}
+  the value DI: {p: 0.0207, holm: 0.6, share: 0.345, room: 2, stands: false, stands_by_share: false, from: "d-series"}
+  headings are seldom entries: {p: 0.0222, holm: 0.622, share: 0.345, room: 2, stands: false, stands_by_share: false, from: "headings"}
+  beginnings change more than in Linear B: {p: 0.0395, holm: 1.0, share: 0.558, room: 1, stands: false, stands_by_share: false, from: "word-beginnings"}
+  few words stand with 1 and with more: {p: 0.0517, holm: 1.0, share: 0.67, room: 0, stands: false, stands_by_share: false, from: "plural"}
+  Luwian last syllables: {p: 0.087, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "anatolian"}
+  Gordon's verb in the formula: {p: 0.128, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "libation-verb"}
+  vessel names of HT 31: {p: 0.132, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "vessel-names"}
+  listed words begin as names do: {p: 0.142, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "name-endings"}
+  words counted as 1 are people, last vowel free: {p: 0.191, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "one-lists"}
+  the other fraction signs: {p: 0.221, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "fraction-ranks"}
+  names of Lycia in Lycian, stretches: {p: 0.266, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "lycian-names"}
+  Lycian last syllables: {p: 0.3, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "anatolian"}
+  headings are longer or shorter: {p: 0.364, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "headings"}
+  listed words end as names do: {p: 0.425, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "name-endings"}
+  headings end otherwise: {p: 0.481, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "headings"}
+  headings end in TE or TI: {p: 0.483, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "headings"}
+  words counted as 1 are people, spelled whole: {p: 0.489, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "one-lists"}
+  names of Lycia in Lycian, stem: {p: 0.533, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "lycian-names"}
+  headings begin otherwise: {p: 0.572, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "headings"}
+  names of the Hittite archives: {p: 0.672, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "personal-names"}
+  names of Lycia in Greek, stem: {p: 0.874, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "lycian-greek-names"}
+  Luwian syllables in fresh words: {p: 0.912, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "luwian-syllables"}
+  Soldani's verb endings: {p: 0.913, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "anatolian"}
+  Lycian words: {p: 0.914, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "anatolian"}
+  Luwian words: {p: 0.997, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "anatolian"}
+  the second word of the formula on tablets: {p: 1.0, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "name-slot"}
+  Finkelberg's verb endings: {p: 1.0, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "anatolian"}
+  names of Lycia in Lycian, whole: {p: 1.0, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "lycian-names"}
+  names of Lycia in Greek, whole: {p: 1.0, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "lycian-greek-names"}
+noticed_patterns:
+  KU-PA3-NU and KU-PA3-NA-TU: {p: 0.0107, times_544: 1.0, stands: false, from: "plural"}
+  a list with all entries alike, HT 104: {p: 0.0132, times_544: 1.0, stands: false, from: "same-endings"}
+  -RE and -RU for -ro: {p: 0.0215, times_544: 1.0, stands: false, from: "re-ru-endings"}
+  words with and without TE or TI: {p: 0.0414, times_544: 1.0, stands: false, from: "headings"}
+  one order of the formula: {p: 0.0417, times_544: 1.0, stands: false, from: "formula-order"}
+  DI-KI-TE and Dikte: {p: 0.0846, times_544: 1.0, stands: false, from: "place-names"}
+  J- as a prefix: {p: 0.186, times_544: 1.0, stands: false, from: "j-prefix"}
+  I- as a prefix: {p: 0.251, times_544: 1.0, stands: false, from: "i-prefix"}
+  KU-NI-SU and emmer: {p: 0.924, times_544: 1.0, stands: false, from: "grain-word"}
+every_figure: {mark: 0.000117, stand: "lists add up to KU-RO, words spelled as in Linear B"}
+by_hypothesis:
+  ku-ro-total: {tests: 1, smallest_times_tests: 1e-10, holm: 1.5e-09, stands: true}
+  signs keep to places in the word: {tests: 1, smallest_times_tests: 0.0002, holm: 0.0028, stands: true}
+  linear-b-values-carry-over: {tests: 4, smallest_times_tests: 0.0004, holm: 0.0052, stands: true}
+  ku-ro-semitic-cognate: {tests: 1, smallest_times_tests: 0.0098, holm: 0.118, stands: false}
+  te-and-ti-mark-from: {tests: 2, smallest_times_tests: 0.0296, holm: 0.326, stands: false}
+  affiliation-unclassified: {tests: 1, smallest_times_tests: 0.0395, holm: 0.395, stands: false}
+  ku-pa3-na-tu-is-a-plural: {tests: 1, smallest_times_tests: 0.0517, holm: 0.465, stands: false}
+  listed-words-are-people: {tests: 5, smallest_times_tests: 0.0675, holm: 0.54, stands: false}
+  headings-are-another-kind-of-word: {tests: 4, smallest_times_tests: 0.0888, holm: 0.622, stands: false}
+  libation-word-is-a-verb: {tests: 1, smallest_times_tests: 0.128, holm: 0.765, stands: false}
+  affiliation-semitic: {tests: 1, smallest_times_tests: 0.132, holm: 0.765, stands: false}
+  other-fraction-values: {tests: 1, smallest_times_tests: 0.221, holm: 0.882, stands: false}
+  affiliation-anatolian: {tests: 7, smallest_times_tests: 0.609, holm: 1.0, stands: false}
+  formula-second-word-is-a-name: {tests: 1, smallest_times_tests: 1.0, holm: 1.0, stands: false}
+  listed-names-are-anatolian: {tests: 6, smallest_times_tests: 1.0, holm: 1.0, stands: false}
+few_or_many:
+  all: {questions: 37, under_1_in_20: 11, luck_gives: 1.85}
+  a_particular_language: {questions: 17, under_1_in_20: 1, luck_gives: 0.85}
+  the_rest: {questions: 20, under_1_in_20: 10, luck_gives: 1.0}
+what_a_failure_is_worth:
+  Luwian syllables in fresh words: {case: "Luwian", reach: 0.9, factor: 0.105}
+  listed words end as names do: {case: "half are names", reach: 0.843, factor: 0.165}
+  names of Lycia in Lycian, stretches: {case: "all are such names", reach: 0.73, factor: 0.284}
+  names of Lycia in Greek, whole: {case: "half are such names", reach: 0.6, factor: 0.421}
+  names of Lycia in Greek, stem: {case: "half are such names", reach: 0.53, factor: 0.495}
+  words counted as 1 are people, last vowel free: {case: "three in four among them", reach: 0.453, factor: 0.576}
+  headings end in TE or TI: {case: "1 in 10 of them", reach: 0.315, factor: 0.721}
+  words counted as 1 are people, spelled whole: {case: "three in four among them", reach: 0.266, factor: 0.773}
+  Finkelberg's verb endings: {case: "Luwian", reach: 0.13, factor: 0.916}
+  headings end otherwise: {case: "Linear B lists", reach: 0.09, factor: 0.958}
+  listed words begin as names do: {case: "half are names", reach: 0.08, factor: 0.968}
+  Soldani's verb endings: {case: "Luwian", reach: 0.04, factor: 1.01}
+  names of Lycia in Lycian, stem: {case: "all are such names", reach: 0.04, factor: 1.01}
+  headings are longer or shorter: {case: "Linear B lists", reach: 0.035, factor: 1.02}
+  headings begin otherwise: {case: "Linear B lists", reach: 0.015, factor: 1.04}
+  names of Lycia in Lycian, whole: {case: "all are such names", reach: 0.0, factor: 1.05}
