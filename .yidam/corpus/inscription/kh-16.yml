@@ -1,0 +1,36 @@
+class: inscription
+label: KH 16
+description: |
+  A clay page tablet from Khania, in an LM IB context, published in GORILA III, pages 46 to 47. Its foot is lost and all its lines are broken. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger gives it to KH Scribe 1, and with Schoep classes it among lists of mixed commodities. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  The only word with more than its first sign left is U-TA-I-SI, before *303 with the added sign D. The clay is broken before the word, so it may have been longer, and the amount after it is lost. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  [KH 7](kh-7.yml) has U-TA-I-SE before the same sign, with J. No sign of either word is marked doubtful, and Younger gives KH 7 to another hand, KH Scribe 2. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  The two may be one word whose last sign two scribes wrote differently. In a note on another text Younger cites both places as U-TA-I-SE, without saying why. [inference] [Younger, other texts](../../catalog/younger-other-texts.md)
+  KH 9, by Scribe 1 as well, has ]I-SI before the same sign with J. It could be the same word again, and then that scribe would have written -SI twice. Its beginning is lost, so this cannot be shown. [inference] [Younger, other texts](../../catalog/younger-other-texts.md)
+  The shared goods prove little, since *303 with D stands five more times on KH 7, beside other words. [inference] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Whether U-TA-I-SI and U-TA-I-SE are one word is [open].
+  Capital letters after a number or a sign for goods are fraction signs left unconverted. [inference]
+properties:
+  siglum: KH 16
+  period: LM IB
+  condition: fragmentary
+  content: "]22 (first figure doubtful); *303 K L2[; ]U-TA-I-SI *303+D [; ]J; TA-[; [lost below] [verified]"
+links:
+  - target: ../site/khania.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign/a-708.yml
+    relationship: bears
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign/a-709-2.yml
+    relationship: bears
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

@@ -1,0 +1,9 @@
+format_version: 1
+phase: khania-16
+type: Extraction
+input:
+  commit: fb81ac645047c1c85069e975b44bd107ff87b121
+  manifest_sha256: 47e6a7566f80051a7e369256b1b2cde098f08a9d8b4b912c8e7ddb39f655efee
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2
