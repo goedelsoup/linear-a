@@ -33,7 +33,8 @@ The Wayback Machine capture of 22 December 2023, as HTML. Sections 8 (decipherme
 opening of 7a (chronology). The list of epigraphical conventions was read on 24 December 2026, and with it the
 two lists of words shared with Linear B: those spelled the same and those that are very similar. The entries for DI-KI-TE, TU-RI-SA and
 DU-PU2-RE in the lists of place names and other words were found by a search and read then too.
-So was section 13c, on prefixes, with its report of Duhoux 1997.
+So was section 13c, on prefixes, with its report of Duhoux 1997. The entry for the sign *303 in the list of logograms was
+read on 27 December 2026.
 
 ## What it establishes
 

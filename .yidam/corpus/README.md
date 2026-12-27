@@ -27,8 +27,8 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [headings-are-another-kind-of-word.yml](hypothesis/headings-are-another-kind-of-word.yml) | hypothesis | The words that head Linear A lists are of another kind than the words inside them | 11 | 12v / 2i / 2o | 0v / 0i / 10o | 62 |
 | [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- or I- is a prefix | 11 | 20v / 8i / 2o | 0v / 0i / 10o | 127 |
 | [ki-ro-deficit.yml](hypothesis/ki-ro-deficit.yml) | hypothesis | KI-RO means "deficit" | 6 | 6v / 9i / 2o | 0v / 5i / 0o | 67 |
-| [ku-ni-su-is-emmer.yml](hypothesis/ku-ni-su-is-emmer.yml) | hypothesis | KU-NI-SU means "emmer" | 8 | 14v / 6i / 2o | 0v / 0i / 7o | 78 |
-| [ku-pa3-na-tu-is-a-plural.yml](hypothesis/ku-pa3-na-tu-is-a-plural.yml) | hypothesis | KU-PA3-NA-TU is the plural of KU-PA3-NU | 11 | 12v / 5i / 2o | 0v / 0i / 10o | 81 |
+| [ku-ni-su-is-emmer.yml](hypothesis/ku-ni-su-is-emmer.yml) | hypothesis | KU-NI-SU means "emmer" | 8 | 15v / 7i / 2o | 0v / 0i / 7o | 81 |
+| [ku-pa3-na-tu-is-a-plural.yml](hypothesis/ku-pa3-na-tu-is-a-plural.yml) | hypothesis | KU-PA3-NA-TU is the plural of KU-PA3-NU | 13 | 13v / 5i / 2o | 0v / 0i / 12o | 89 |
 | [ku-ro-semitic-cognate.yml](hypothesis/ku-ro-semitic-cognate.yml) | hypothesis | KU-RO is cognate with Semitic kl, "whole" | 4 | 21v / 11i / 3o | — | 88 |
 | [ku-ro-total.yml](hypothesis/ku-ro-total.yml) | hypothesis | KU-RO means "total" | 22 | 16v / 14i / 0o | 0v / 21i / 0o | 138 |
 | [libation-word-is-a-divine-name.yml](hypothesis/libation-word-is-a-divine-name.yml) | hypothesis | A-SA-SA-RA-ME names a goddess | 12 | 38v / 29i / 2o | 0v / 0i / 4o | 206 |
@@ -51,6 +51,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ht-100.yml](inscription/ht-100.yml) | inscription | HT 100 | 4 | 4v / 2i / 0o | 3v / 0i / 0o | 34 |
 | [ht-102.yml](inscription/ht-102.yml) | inscription | HT 102 | 4 | 5v / 1i / 0o | 3v / 0i / 0o | 34 |
 | [ht-104.yml](inscription/ht-104.yml) | inscription | HT 104 | 5 | 6v / 1i / 0o | 4v / 0i / 0o | 40 |
+| [ht-106.yml](inscription/ht-106.yml) | inscription | HT 106 | 3 | 5v / 1i / 0o | 2v / 0i / 0o | 28 |
 | [ht-109.yml](inscription/ht-109.yml) | inscription | HT 109 | 4 | 5v / 0i / 0o | 3v / 0i / 0o | 32 |
 | [ht-11.yml](inscription/ht-11.yml) | inscription | HT 11 | 4 | 5v / 0i / 0o | 3v / 0i / 0o | 34 |
 | [ht-110.yml](inscription/ht-110.yml) | inscription | HT 110 | 4 | 4v / 1i / 1o | 3v / 0i / 0o | 34 |
@@ -71,16 +72,20 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ht-27-48.yml](inscription/ht-27-48.yml) | inscription | HT 27+48 | 4 | 4v / 1i / 0o | 3v / 0i / 0o | 33 |
 | [ht-28.yml](inscription/ht-28.yml) | inscription | HT 28 | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 29 |
 | [ht-29.yml](inscription/ht-29.yml) | inscription | HT 29 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
+| [ht-3.yml](inscription/ht-3.yml) | inscription | HT 3 | 4 | 5v / 1i / 0o | 3v / 0i / 0o | 31 |
 | [ht-30-77.yml](inscription/ht-30-77.yml) | inscription | HT 30+77 | 4 | 5v / 2i / 0o | 3v / 0i / 0o | 36 |
 | [ht-31.yml](inscription/ht-31.yml) | inscription | HT 31 | 3 | 4v / 2i / 0o | 2v / 0i / 0o | 29 |
 | [ht-34.yml](inscription/ht-34.yml) | inscription | HT 34 | 4 | 5v / 2i / 0o | 3v / 0i / 0o | 35 |
 | [ht-37.yml](inscription/ht-37.yml) | inscription | HT 37 | 4 | 4v / 1i / 0o | 3v / 0i / 0o | 32 |
 | [ht-39.yml](inscription/ht-39.yml) | inscription | HT 39 | 4 | 4v / 0i / 0o | 3v / 0i / 0o | 31 |
 | [ht-40-76.yml](inscription/ht-40-76.yml) | inscription | HT 40+76 | 4 | 5v / 0i / 0o | 3v / 0i / 0o | 33 |
+| [ht-42-59.yml](inscription/ht-42-59.yml) | inscription | HT 42+59 | 4 | 5v / 0i / 1o | 2v / 0i / 1o | 31 |
 | [ht-46.yml](inscription/ht-46.yml) | inscription | HT 46 | 4 | 4v / 0i / 0o | 3v / 0i / 0o | 31 |
 | [ht-47.yml](inscription/ht-47.yml) | inscription | HT 47 | 5 | 3v / 0i / 0o | 4v / 0i / 0o | 34 |
+| [ht-49.yml](inscription/ht-49.yml) | inscription | HT 49 | 4 | 6v / 1i / 0o | 3v / 0i / 0o | 32 |
 | [ht-55.yml](inscription/ht-55.yml) | inscription | HT 55 | 4 | 4v / 0i / 0o | 3v / 0i / 0o | 30 |
 | [ht-67.yml](inscription/ht-67.yml) | inscription | HT 67 | 4 | 4v / 0i / 0o | 3v / 0i / 0o | 31 |
+| [ht-7.yml](inscription/ht-7.yml) | inscription | HT 7 | 3 | 6v / 1i / 0o | 2v / 0i / 0o | 27 |
 | [ht-74.yml](inscription/ht-74.yml) | inscription | HT 74 | 4 | 4v / 0i / 0o | 3v / 0i / 0o | 30 |
 | [ht-8.yml](inscription/ht-8.yml) | inscription | HT 8 | 4 | 4v / 1i / 0o | 3v / 0i / 0o | 32 |
 | [ht-85.yml](inscription/ht-85.yml) | inscription | HT 85 | 4 | 4v / 0i / 0o | 3v / 0i / 0o | 32 |

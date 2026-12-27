@@ -12,9 +12,11 @@ description: |
   Both halves of the argument were tested in December 2026. The figures are in [plural.yml](../../computed/plural.yml), and
   `python3 .yidam/capabilities/plural.py` from the repository root writes them again. [verified]
   The numbers do not bear it out. KU-PA3-NU has 109 on HT 1. Pope explains that by the heading, which would name
-  the thing counted. On HT 3 he has 1, and Younger reads 3, with a break after it and another before the word. [verified] [Pope 1958](../../catalog/pope-language-of-linear-a.md), [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  the thing counted. On [HT 3](../inscription/ht-3.yml) he has 1, and Younger reads 3, with a break after it and another before the word. [verified] [Pope 1958](../../catalog/pope-language-of-linear-a.md), [Younger, HT texts](../../catalog/younger-ht-texts.md)
   On HT 88, HT 117 and HT 122 most entries are 1, whatever the word: 5 of the 6 others, all 16, and 8 of 13. On HT 119
   none of the others is 1. On HT 88 the one exception is in another list of the tablet. [verified] [plural.yml](../../computed/plural.yml), [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  [HT 49](../inscription/ht-49.yml) is the same. Both other entries that the report counts there are 1, and so is every other number
+  that can be read in the part with KU-PA3-NU. [verified] [plural.yml](../../computed/plural.yml), [Younger, HT texts](../../catalog/younger-ht-texts.md)
   So 1 goes with the lists that hold KU-PA3-NU, and more than 1 with those that hold KU-PA3-NA-TU. The contrast
   would arise without any plural. [inference]
   Other words do not change with the number. Of 30 words entered twice or more, 13 stand spelled alike both before 1 and
@@ -74,7 +76,13 @@ links:
   - target: linear-b-values-carry-over.yml
     relationship: depends-on
     claim_tag: open
+  - target: ../inscription/ht-49.yml
+    relationship: rests-on
+    claim_tag: open
   - target: ../inscription/ht-1.yml
+    relationship: challenged-by
+    claim_tag: open
+  - target: ../inscription/ht-3.yml
     relationship: challenged-by
     claim_tag: open
   - target: ../hypothesis.ont.yml
