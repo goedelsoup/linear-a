@@ -16,72 +16,72 @@ looser_pairs:
   - "I-ZU-RI-NI-TA / ZU-RI-NI-MA"
 tests:
   on_three_or_more_signs:
-    words: 170
+    words: 169
     words_in_i: 13
     words_that_add_a_sign_to_another: 4
-    i_pairs: {observed: 1, chance_mean: 0.27, chance_most: 3, p: 0.2514, shuffles: 10000}
+    i_pairs: {observed: 1, chance_mean: 0.28, chance_most: 3, p: 0.2569, shuffles: 10000}
     pairs_needed_for_p_below_0.05: 2
     p_that_some_sign_is_as_rare_as_i: 1.0
-    p_that_some_sign_is_as_rare_as_the_best: {best: "A-", p: 0.1073}
+    p_that_some_sign_is_as_rare_as_the_best: {best: "A-", p: 0.0851}
     added_signs:
-      - "A-: 3, by chance 0.76, p 0.0225"
-      - "I-: 1, by chance 0.27, p 0.2513"
+      - "A-: 3, by chance 0.76, p 0.0205"
+      - "I-: 1, by chance 0.28, p 0.2568"
   without_i_da_ma_te:
-    words: 169
+    words: 168
     words_in_i: 12
     words_that_add_a_sign_to_another: 3
-    i_pairs: {observed: 0, chance_mean: 0.18, chance_most: 3, p: 1.0, shuffles: 10000}
+    i_pairs: {observed: 0, chance_mean: 0.17, chance_most: 2, p: 1.0, shuffles: 10000}
     pairs_needed_for_p_below_0.05: 2
     p_that_some_sign_is_as_rare_as_i: 1.0
-    p_that_some_sign_is_as_rare_as_the_best: {best: "A-", p: 0.0317}
+    p_that_some_sign_is_as_rare_as_the_best: {best: "A-", p: 0.0296}
     added_signs:
-      - "A-: 3, by chance 0.60, p 0.0061"
+      - "A-: 3, by chance 0.58, p 0.0065"
   on_two_or_more_signs:
-    words: 395
+    words: 394
     words_in_i: 23
     words_that_add_a_sign_to_another: 31
-    i_pairs: {observed: 4, chance_mean: 1.47, chance_most: 7, p: 0.0484, shuffles: 10000}
+    i_pairs: {observed: 4, chance_mean: 1.47, chance_most: 6, p: 0.0453, shuffles: 10000}
     pairs_needed_for_p_below_0.05: 4
-    p_that_some_sign_is_as_rare_as_i: 0.6191
-    p_that_some_sign_is_as_rare_as_the_best: {best: "PI-", p: 0.3455}
+    p_that_some_sign_is_as_rare_as_i: 0.5761
+    p_that_some_sign_is_as_rare_as_the_best: {best: "PI-", p: 0.3095}
     added_signs:
-      - "PI-: 3, by chance 0.72, p 0.0270"
-      - "I-: 4, by chance 1.47, p 0.0483"
-      - "TU-: 2, by chance 0.51, p 0.0827"
-      - "SI-: 3, by chance 1.20, p 0.1038"
-      - "A-: 6, by chance 3.53, p 0.1171"
-      - "KE-: 1, by chance 0.12, p 0.1186"
-      - "NA-: 1, by chance 0.12, p 0.1212"
-      - "KA-: 3, by chance 1.37, p 0.1466"
-      - "*86-: 1, by chance 0.16, p 0.1600"
-      - "O-: 1, by chance 0.19, p 0.1790"
-      - "TA-: 1, by chance 0.64, p 0.5015"
-      - "QE-: 1, by chance 0.85, p 0.5980"
-      - "U-: 1, by chance 1.05, p 0.6765"
-      - "KI-: 1, by chance 1.44, p 0.7903"
-      - "KU-: 1, by chance 1.74, p 0.8500"
-      - "DA-: 1, by chance 1.96, p 0.8857"
+      - "PI-: 3, by chance 0.73, p 0.0240"
+      - "I-: 4, by chance 1.47, p 0.0452"
+      - "TU-: 2, by chance 0.52, p 0.0891"
+      - "SI-: 3, by chance 1.20, p 0.1039"
+      - "A-: 6, by chance 3.51, p 0.1177"
+      - "KE-: 1, by chance 0.12, p 0.1195"
+      - "NA-: 1, by chance 0.12, p 0.1202"
+      - "KA-: 3, by chance 1.37, p 0.1470"
+      - "*86-: 1, by chance 0.17, p 0.1612"
+      - "O-: 1, by chance 0.19, p 0.1814"
+      - "TA-: 1, by chance 0.64, p 0.4941"
+      - "QE-: 1, by chance 0.83, p 0.5937"
+      - "U-: 1, by chance 1.03, p 0.6707"
+      - "KI-: 1, by chance 1.45, p 0.7888"
+      - "KU-: 1, by chance 1.75, p 0.8479"
+      - "DA-: 1, by chance 1.96, p 0.8769"
   same_start:
-    words: 165
+    words: 164
     words_in_i: 13
     words_that_add_a_sign_to_another: 8
-    i_pairs: {observed: 3, chance_mean: 0.63, chance_most: 5, p: 0.017, shuffles: 10000}
+    i_pairs: {observed: 3, chance_mean: 0.64, chance_most: 5, p: 0.0179, shuffles: 10000}
     pairs_needed_for_p_below_0.05: 3
-    p_that_some_sign_is_as_rare_as_i: 0.1673
-    p_that_some_sign_is_as_rare_as_the_best: {best: "I-", p: 0.1673}
+    p_that_some_sign_is_as_rare_as_i: 0.162
+    p_that_some_sign_is_as_rare_as_the_best: {best: "I-", p: 0.162}
     added_signs:
-      - "I-: 3, by chance 0.63, p 0.0169"
-      - "A-: 4, by chance 1.85, p 0.0824"
-      - "WI-: 1, by chance 0.19, p 0.1741"
+      - "I-: 3, by chance 0.64, p 0.0178"
+      - "A-: 4, by chance 1.85, p 0.0851"
+      - "WI-: 1, by chance 0.20, p 0.1805"
   same_start_without_i_da_ma_te:
-    words: 164
+    words: 163
     words_in_i: 12
     words_that_add_a_sign_to_another: 7
-    i_pairs: {observed: 2, chance_mean: 0.51, chance_most: 5, p: 0.0831, shuffles: 10000}
+    i_pairs: {observed: 2, chance_mean: 0.51, chance_most: 4, p: 0.0856, shuffles: 10000}
     pairs_needed_for_p_below_0.05: 3
-    p_that_some_sign_is_as_rare_as_i: 0.7216
-    p_that_some_sign_is_as_rare_as_the_best: {best: "A-", p: 0.5261}
+    p_that_some_sign_is_as_rare_as_i: 0.7836
+    p_that_some_sign_is_as_rare_as_the_best: {best: "A-", p: 0.5334}
     added_signs:
-      - "A-: 4, by chance 1.61, p 0.0519"
-      - "I-: 2, by chance 0.51, p 0.0830"
-      - "WI-: 1, by chance 0.17, p 0.1626"
+      - "A-: 4, by chance 1.64, p 0.0551"
+      - "I-: 2, by chance 0.51, p 0.0855"
+      - "WI-: 1, by chance 0.17, p 0.1596"
