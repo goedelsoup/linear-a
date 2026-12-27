@@ -1,0 +1,41 @@
+class: hypothesis
+label: An initial A- is a prefix
+description: |
+  The proposal that some Linear A words are other words with A- put before them. Younger writes of A-KU-MI-NA on ZA 10 as KU-MI-NA prefixed by A-, and lists some words as having a prefix "J/A-". [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  It is kept apart from [the proposal for J- and I-](initial-j-is-a-prefix.yml), which has a meaning, "to" or "at". For A- none is offered in what was read. [inference]
+  It came up here by itself in a count made for I-. A- is the sign added most often to words of three signs or more. It makes three pairs where chance gives 0.76, and some sign does as well about 9 times in 100. [verified] [i-prefix.yml](../../computed/i-prefix.yml)
+  So the count does not show a prefix, and it was not made to test this one. [inference]
+  The three pairs were read on 27 December 2026, and all six words are whole and sure. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
+  A-PA-RA-NE stands at the head of both sides of [HT 96](../inscription/ht-96.yml), and [PA-RA-NE](../sign-sequence/pa-ra-ne.yml) is an entry on both sides of HT 115, a tablet from another room of the same house. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  A-SI-KI-RA is on [KH 20](../inscription/kh-20.yml) at Khania and SI-KI-RA on HT 8 at Haghia Triada, with different goods. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
+  A-TA-NA-TE and TA-NA-TE are both entries on side a of ZA 10, with 1 and 2. A scribe who lists both means two things by them. [inference] [Younger, other texts](../../catalog/younger-other-texts.md)
+  So in one pair the A- goes with a different place in the list, in one with a different place and other goods, and in one with a different entry. No single use of A- shows. [inference]
+  The base of Younger's own example is not found alone. KU-MI-NA occurs in KU-MI-NA-QE and in A-DU-KU-MI-NA, which is also on ZA 10. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  The libation word is found as A-SA-SA-RA-ME and as JA-SA-SA-RA-ME, and never without either sign. There A- looks like part of the word. [inference]
+  A occurs first in 75 of 543 spellings and seldom elsewhere, so some words will differ by an A- through accident. [inference] [position controls](../../computed/position-controls.yml)
+  Whether A- is a prefix is [open]. A new pair, or a word used both ways in one kind of list, would help it.
+properties:
+  kind: structural
+  proponent: Younger, for A-KU-MI-NA
+  standing: "[open]"
+links:
+  - target: ../sign-sequence/pa-ra-ne.yml
+    relationship: interprets
+    claim_tag: open
+  - target: ../inscription/ht-96.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-115.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/kh-20.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-8.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/za-10.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../hypothesis.ont.yml
+    relationship: instance-of
