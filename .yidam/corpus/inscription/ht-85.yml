@@ -9,6 +9,19 @@ description: |
   The seven entries on side a, 12, 12, 6, 24, 5, 3 and 4, add to 66, and 66 follows KU-RO. The
   clay is broken between the word and the number, so a larger figure is not ruled out by the
   text alone. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Younger takes the names of side a for places that send men, and those of side b for people in charge of them. Two reasons are given. The 66 men make 11 sets of six, and side b has 11 entries of 1. And the names of side a recur often on other tablets, those of side b less. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md), [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  The case was checked on 27 December 2026 by reading, with no count against chance. [inference]
+  The first reason has some weight. Every number on side a is above 1 and every one on side b is 1, so the sides do list different things, groups and single items. That they answer to each other rests on the two elevens. The first four numbers divide by six, and 5, 3 and 4 only do so together. [inference] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  But a group can be named for the person who leads it as well as for its place. So this parts groups from single people, and not places from people. [inference]
+  The second reason does not hold up. Of side a, DA-RE is whole on four other tablets, DA-RI-DA and DA-SI-*118 on three each, PA3-NI, U-*325-ZA and KU-ZU-NI on one each, and TE-KE on none. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
+  Of side b, MA-DI is on four others, TE-TU and QA-*310-I on two each, KI-RE-TA2, ME-ZA and WA-DU-NI-MI on one each, and QE-KA and RE-DI-SE on none. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
+  So the two sides overlap. Younger gives [HT 122](ht-122.yml) as another place of PA3-NI, but the text printed there does not have it. HT 102 does. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md), [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  A name that recurs need not be a place either, since a person of some standing would recur too. [inference]
+  Names of the two sides also stand together elsewhere with the same use. [HT 10](ht-10.yml) has DA-RI-DA, U-*325-ZA and DA-RE with ME-ZA, [HT 13](ht-13.yml) has DA-SI-*118 and KU-ZU-NI with TE-TU, and HT 122 has DA-SI-*118, DA-RI-DA and DA-RE with QA-*310-I. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Younger's comments on those tablets do not keep to the split. MA-DI is counted among place names on [HT 97](ht-97.yml), and HT 122, with QA-*310-I in it, is called probably a list of places. Both words are on side b here. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md), [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  One name of side a has a separate argument. Younger compares KU-ZU-NI with Linear B ku-do-ni-ja, a place, but only with a perhaps. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  So HT 85 shows groups on one side and single items on the other. Whether its names are of places or of people is [open].
+  TE-KE may be the TE-KI of HT 13 and HT 122. On HT 13 it stands beside KU-ZU-NI, as TE-KE does here, and HT 122 is given to the same scribe as this tablet, HT Scribe 9. That would be E and I changing places at the end of a word. It was noticed and not tested. [inference] [Younger, HT texts](../../catalog/younger-ht-texts.md)
 properties:
   siglum: HT 85
   period: LM IB
