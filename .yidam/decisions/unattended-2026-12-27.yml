@@ -1,0 +1,65 @@
+id: unattended-2026-12-27
+summary: Unattended research rounds on the inscriptions behind the open readings, until 2 January 2027.
+context: |
+  The corpus holds 24 hypotheses, of which 19 are open. The synthesis of 26 December 2026 finds that
+  nothing that stands points to a language. It also finds that a pattern noticed first and counted
+  afterwards is worth little until fresh words bear it out, and that most undecided proposals lack them.
+  Some texts that the hypotheses and sign-sequences already discuss have no node of their own, so no
+  query can reach them. 73 of the 254 links that hypotheses write to other nodes carry no claim tag.
+  Most entries on Younger's two pages of texts have been searched by script and not read.
+decision: |
+  Phases of the types listed below may land on the baseline without asking, inside these limits.
+  Nothing here lets a run change how a hypothesis stands.
+rationale: |
+  A pilot of standing authority. It ends on its date, and a sample of what lands is audited.
+  Assessment is allowed because it is the usual kind of phase here, 38 of 65 so far. Leaving it out would
+  compare one kind of work with another. New chance tests are left out because each one added after the
+  figures were seen makes the weighing of 26 December harder to trust.
+mandate:
+  scope: >-
+    Read and record the inscriptions that bear on the open hypotheses, from sources already in the
+    catalog, and say on each link how sure it is. New tests, new sources and any verdict on a language
+    are out.
+  order:
+    - >-
+      Texts that a hypothesis or sign-sequence discusses and that have no inscription node. HT 3, 7, 17, 19,
+      26a, 42, 49, 106 and Zb 160; ZA 7, 20 and 26; KN Zb 5; PH Wg 45; KH Zc 106; POR Zg 1. Three to five
+      in a phase. Skip one if no source in the catalog prints its text, and say so.
+    - >-
+      Links from a hypothesis that carry no claim tag. Start with linear-b-values-carry-over (21),
+      libation-word-is-the-offering (18) and libation-word-is-a-verb (8). One hypothesis in a phase. Read
+      the source again before tagging a link.
+    - >-
+      Entries on Younger's two pages that nobody has read through and that print a word some
+      sign-sequence node already holds. A search by script suggests about ten, among them HT 44, PH 2,
+      ZA 9 and KN Zf 13. Check each one on the page first.
+    - >-
+      Nothing after these. When they are done, stop and say so.
+  phases: [Extraction, Investigation, Assessment]
+  until: 2027-01-02
+  stop_at:
+    rounds: 12
+    proposed: 10
+  never:
+    - >-
+      Change the `standing` of a hypothesis, or edit the synthesis node. Propose the change, with the text
+      that calls for it.
+    - >-
+      Write a new chance test, or change a calculator. Propose the test instead, with its rules and its
+      mark fixed before anything is counted.
+    - >-
+      Run `yidam run`, even when `yidam cycle` names it as the next act. The calculators read the inscription
+      files, so new texts will put their reports out of date. Say in the hand-back which reports are.
+    - >-
+      Download a source that is not in the catalog. Propose it, with its address, size and licence.
+    - >-
+      Try again to obtain Davis and Valério 2020. Three sites refused it on 25 December 2026.
+    - >-
+      Copy a whole licensed text or dataset into the repository. Younger's pages and the word file stay in
+      the local cache.
+    - >-
+      Enter a doubtful or broken sign as a sure one. Keep the marks the source prints.
+    - >-
+      Add a node for a text that no hypothesis or sign-sequence needs.
+    - >-
+      Touch the branch backlog_prioritization or its worktree.
