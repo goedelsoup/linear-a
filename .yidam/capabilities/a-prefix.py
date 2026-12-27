@@ -17,14 +17,23 @@ not been counted. The rules were fixed before either was, when only the number o
             `a_alone` is the same for the sign a, which is the smaller question, since A- was not chosen beforehand.
 The fresh words are few, so `reach` says what the first count could have found. If A- were added in them as often as
 in the whole words, the three pairs would be matched by `pairs_expected`, in proportion to how many comparisons there
-are of each kind. `found` is how often as many as the mark needs would then turn up, by Poisson.
+are of each kind. `none_at_all` is how often not one of them would then turn up, by Poisson.
+Changed after the first run, which found no fresh pair of any sign, and three pairs in 0.0025 of the lists of Linear B:
+  reach      the first run took one pair to be enough for the mark. That was wrong. It followed only from there being no
+             pair to shuffle. If every pair found were one of A-, `pairs_needed` of them would be so rare by its share of
+             the first signs, and `found` is how often as many would turn up. The count itself is as it was
+  tablets    a second way to draw from Linear B, added since single words drawn at random from a long list may lose the
+             words that belong together. Whole tablets are drawn until they hold as many words. Lengths are as they fall.
+             The mark stays with the first way, and holds firmly only if this way passes it too
 Run with `yidam run a-prefix`. The seeds are fixed, so the same sources give the same figures.
 """
 import collections
+import json
 import math
 import random
 import re
 import sys
+import unicodedata
 
 sys.dont_write_bytecode = True  # a calculator may write only what it declares
 import word_lists as wl
@@ -72,22 +81,22 @@ def fresh(words, broken):
             for i, s in zip(places, pool):
                 dealt[i] = s
         counts.append(sum(dealt[i] == "A" for i in hits))
-    needed = next(n for n in range(len(hits) + 2) if sum(c >= n for c in counts) < SHUFFLES / 20)
     a_words = [cut for w, cut in group if w[0] == "A"]
     cut_bases = sum(cut for _, cut in bases)
     old = a_words.count(False) * (len(bases) - cut_bases)
     new = a_words.count(False) * cut_bases + a_words.count(True) * len(bases)
-    expected = 3 * new / old
+    expected, a_share = 3 * new / old, len(a_words) / len(group)
+    needed = next(n for n in range(1, 99) if a_share ** n < 0.05)
+    pairs = wl.summary(sum(first[i] == "A" for i in hits), counts)
     show = lambda w, cut: "-".join(w) + ("[" if cut else "")
     cut_of = dict(bases)
     return {
         "pieces": len(broken), "longer_words": len(group), "of_them_in_a": len(a_words), "pieces_among_these": a_words.count(True),
         "words_to_match": len(bases), "pieces_to_match": cut_bases,
         "words_that_add_a_sign_to_another": len(hits),
-        "a_pairs": wl.summary(sum(first[i] == "A" for i in hits), counts),
-        "pairs_needed": needed,
-        "borne_out": sum(first[i] == "A" for i in hits) >= needed,
-        "reach": {"pairs_expected": round(expected, 2), "found": round(1 - sum(math.exp(-expected) * expected ** k / math.factorial(k) for k in range(needed)), 3)},
+        "a_pairs": pairs,
+        "borne_out": pairs["p"] < 0.05,
+        "reach": {"pairs_expected": round(expected, 2), "none_at_all": round(math.exp(-expected), 3), "pairs_needed": needed, "found": round(1 - sum(math.exp(-expected) * expected ** k / math.factorial(k) for k in range(needed)), 3)},
         "all_pairs": sorted(f"{show(*group[i])} / {', '.join(show(b, cut_of[b]) for b in met[i])}" for i in hits),
     }
 
@@ -96,6 +105,34 @@ def added(words):
     """first sign -> how many whole words it makes out of others of three signs or more that begin with a consonant."""
     base = {w for w in words if len(w) > 2 and w[0].upper() not in VOWELS}
     return collections.Counter(w[0] for w in words if w[1:] in base)
+
+
+def tablets(held):
+    """The words of three signs or more on each text of Linear B, by the rules of word_lists.linear_b."""
+    out = []
+    for doc in json.loads(wl.source("damos-linear-b-corpus"))["documents"]:
+        text = re.sub("[⌞⌟⌜⌝'\"?±~]", "", unicodedata.normalize("NFD", doc["content"])).replace("\xa0", " ").replace(wl.DOT, "")
+        here = {tuple(token.strip(".:").split("-")) for token in re.split(r"[\s,/;|•↓→]+", text)}
+        out.append(sorted(w for w in here if len(w) > 2 and w in held))
+    return [ws for ws in out if ws]
+
+
+def by_tablets(size, most):
+    held = tablets(wl.linear_b())
+    rnd, seen, took = random.Random("tablets"), [], 0
+    for _ in range(DRAWS):
+        words = set()
+        for ws in rnd.sample(held, len(held)):
+            words.update(ws)
+            took += 1
+            if len(words) >= size:
+                break
+        seen.append(added(words))
+    return {"tablets_in_all": len(held), "tablets_drawn_on_average": round(took / DRAWS),
+            "lists_with_a_sign_as_often": round(sum(max(c.values(), default=0) >= most for c in seen) / DRAWS, 4),
+            "a_alone": round(sum(c["a"] >= most for c in seen) / DRAWS, 4),
+            "pairs_of_a_on_average": round(sum(c["a"] for c in seen) / DRAWS, 2),
+            "pairs_of_all_signs_on_average": round(sum(sum(c.values()) for c in seen) / DRAWS, 2)}
 
 
 def ordinary(words):
@@ -120,7 +157,9 @@ def ordinary(words):
             "pairs_of_all_signs_on_average": round(sum(sum(c.values()) for c in seen) / DRAWS, 2),
             "signs_that_did_it_most": ", ".join(f"{s}- {n}" for s, n in signs_with.most_common(4)),
         }
+    out["linear_b_by_tablets"] = by_tablets(out["words"], most)
     out["out_of_the_ordinary"] = out["linear_b"]["lists_with_a_sign_as_often"] < 0.05
+    out["by_tablets_too"] = out["linear_b_by_tablets"]["lists_with_a_sign_as_often"] < 0.05
     return out
 
 
