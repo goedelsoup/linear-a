@@ -1,0 +1,11 @@
+class: support
+label: Vase
+description: |
+  A clay vessel that is not given as a pithos. KN Zb 5 is one, tall and without handles, which Younger calls a vase or jar. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It is kept apart from [the jar](jar.yml), which is of stone. [inference]
+properties:
+  material: clay
+  function: "Unknown. Younger does not say what KN Zb 5 held. [open]"
+links:
+  - target: ../support.ont.yml
+    relationship: instance-of

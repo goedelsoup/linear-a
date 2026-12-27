@@ -1,0 +1,28 @@
+class: inscription
+label: HT 26
+description: |
+  A clay page tablet from magazine 59 of the Villa at Haghia Triada, Heraklion Museum 35, published in GORILA I, pages 46 to
+  47. Its foot is lost. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Each side opens with the sign of a vessel marked KE. On side a the word *312-TE-TE follows it, and on side b the sign for a
+  man. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Younger says that this vessel sign, *406, is on no other document, but he prints it without KE on [HT 93](ht-93.yml) too. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Three words follow on side a with 21, 15 and 5 or more. Side b has broken entries with smaller numbers. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Every sign of *312-TE-TE is clear and a divider stands on each side of it. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  So the word is whole, and TE-TE ends it as it ends the DI-KI words of the libation texts. Here it stands among vessels and
+  men, in an account. [inference]
+properties:
+  siglum: HT 26
+  period: LM IB
+  condition: fragmentary
+  content: "*406VAS+KE *312-TE-TE; TA-TI 21; MI-KI-SE-NA 15; U-NU-QIf 5[; [lost below] // *406VAS+KE VIR 9?; ]-RO-NI 3; KA-U-ZU-NI 4; KI+ME 12; I?-*308? 2?[; *188?-*86 7?[; [lost below] [verified]"
+links:
+  - target: ../site/haghia-triada.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

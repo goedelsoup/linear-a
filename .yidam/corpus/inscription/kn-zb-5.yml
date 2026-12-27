@@ -1,0 +1,23 @@
+class: inscription
+label: KN Zb 5
+description: |
+  A tall clay vessel without handles from the south-west basement at Knossos, Heraklion Museum 2600, published
+  in GORILA IV, page 76. The context is MM III B. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It has one word, A-TU-RI-SI-TI, with its RI doubtful, and a raised stroke after it. Younger takes the stroke as a hint that a
+  second word was to follow. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  siglum: KN Zb 5
+  period: MM IIIB
+  condition: complete
+  content: "A-TU-RI?-SI-TI • [verified]"
+links:
+  - target: ../site/knossos.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/vase.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

@@ -6,6 +6,8 @@ description: |
   comparing the word with tabarna or labarna, a title of the Hittite kings. [verified] [Valério 2015](../../catalog/valerio-du-pu2-re-revisited.md)
   Valério took it back in 2015. The later article finds no independent ground for tying any
   Anatolian word to DU-PU2-RE, and no basis for the meaning "master". [verified] [Valério 2015](../../catalog/valerio-du-pu2-re-revisited.md)
+  The pithos [HT Zb 160](../inscription/ht-zb-160.yml) was part of the case. Younger reports that Valério in 2007 read its PA-TA-DA DU-PU2-RE as
+  "Patada the master". [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
   The reading is still quoted from the 2007 version. Younger gives "lord" or "master" for the word,
   and Soldani builds "lord of Dikte" on it. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md), [Soldani 2012](../../catalog/soldani-libation-formula.md)
   Neither gives a ground for the meaning beyond Valério's, so it now has none that this corpus
@@ -35,6 +37,9 @@ links:
     relationship: rests-on
     claim_tag: open
   - target: ../inscription/ko-za-1.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-zb-160.yml
     relationship: rests-on
     claim_tag: open
   - target: linear-b-values-carry-over.yml

@@ -40,8 +40,8 @@ The formula texts of the table not yet held were then extracted: AP Za 1, AR Zf 
 of the formula, and the four libation tables that have one and are not in the table were extracted
 too: IO Za 14 and PK Za 10, 20 and 27. KN Ze 44, the last text in the table, was left out.
 Younger takes it for a mason's mark, and the block is lost.
-Every word on the page was then extracted by script with its marks for doubt and breakage. The
-rest was not read through.
+Every word on the page was then extracted by script with its marks for doubt and breakage. On 27 December 2026 the
+entry for KN Zb 5 was read. The rest was not read through.
 
 ## What it establishes
 

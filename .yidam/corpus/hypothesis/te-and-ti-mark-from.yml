@@ -4,8 +4,10 @@ description: |
   The proposal that the ending -TE, with a variant -TI, means "from" or "of", and that the sign TE standing alone after a heading means the same. Younger takes it from Valério 2007 and
   calls it demonstrated. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
   Valério's article of 2007 was not read here. In 2015 its author took back the reading "master" for DU-PU2-RE from the same article, and did not take back Dikte. [verified] [Valério 2015](../../catalog/valerio-du-pu2-re-revisited.md)
-  Younger's examples are DA-KU-SE-NE-TI, I-DU-TI and PA-DA-SU-TI on HT 104, RI-RU-MA-TI on PH(?) 31 beside RI-RU-MA on HT 118, a word on KN Zb 5, and
+  Younger's examples are DA-KU-SE-NE-TI, I-DU-TI and PA-DA-SU-TI on HT 104, RI-RU-MA-TI on PH(?) 31 beside RI-RU-MA on HT 118, A-TU-RI-SI-TI on [KN Zb 5](../inscription/kn-zb-5.yml), and
   the words with DI-KI-TE-TE. For I-DU-TI and PA-DA-SU-TI he has to suppose the shorter word. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  The word on KN Zb 5 is a poor example. He sets it beside TU-RI-SA on [KO Za 1](../inscription/ko-za-1.yml), but his own text of that base has TU-RU-SA. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md), [Younger, other texts](../../catalog/younger-other-texts.md)
+  So the two words differ in two signs in the middle as well as in the A- and the -TI, and RI is doubtful on the vase. [inference]
   Two things that would follow were tested on 26 December 2026, with the marks set at 1 in 40 before counting. Neither passes. The figures are in [headings.yml](../../computed/headings.yml), and
   `python3 .yidam/capabilities/headings.py` from the repository root writes them again. [verified]
   If the ending says where goods come from, as TE after a heading is said to, it might be commoner in headings than in entries. It is not. Five of 47 headings end in TE or TI
@@ -36,7 +38,7 @@ description: |
   TI does stand by itself directly before a number seven times on tablets, but never between a whole word and its number. So that reading is possible and has no
   clear parallel in the texts as they are divided now. [inference] [same-endings.yml](../../computed/same-endings.yml)
   An ending with a use remains the simpler reading of HT 104. It does not say that the use is "from". [inference]
-  The sign TE by itself is another matter from the ending. It follows eight whole headings on nine tablets, and only one of them, RA-*164-TI on HT 17 and HT 19, ends in TI. [verified] [headings.yml](../../computed/headings.yml)
+  The sign TE by itself is another matter from the ending. It follows eight whole headings on nine tablets, and only one of them, RA-*164-TI on [HT 17](../inscription/ht-17.yml) and [HT 19](../inscription/ht-19.yml), ends in TI. [verified] [headings.yml](../../computed/headings.yml)
   If both meant "from", that heading would say it twice. [inference]
   Whether TE or TI means "from" is [open].
 properties:
@@ -55,6 +57,15 @@ links:
     claim_tag: open
   - target: ../inscription/ph-31.yml
     relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/kn-zb-5.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-17.yml
+    relationship: challenged-by
+    claim_tag: open
+  - target: ../inscription/ht-19.yml
+    relationship: challenged-by
     claim_tag: open
   - target: ../sign-sequence/i-ja-te.yml
     relationship: interprets

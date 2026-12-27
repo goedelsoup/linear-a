@@ -21,10 +21,10 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [affiliation-semitic.yml](hypothesis/affiliation-semitic.yml) | hypothesis | Minoan is a Semitic language | 4 | 40v / 18i / 2o | 0v / 0i / 1o | 171 |
 | [affiliation-unclassified.yml](hypothesis/affiliation-unclassified.yml) | hypothesis | Minoan belongs to no known language family | 8 | 22v / 11i / 2o | — | 110 |
 | [di-ki-te-is-dikte.yml](hypothesis/di-ki-te-is-dikte.yml) | hypothesis | DI-KI-TE names Mount Dikte | 8 | 28v / 17i / 3o | 0v / 0i / 7o | 143 |
-| [du-pu2-re-is-master.yml](hypothesis/du-pu2-re-is-master.yml) | hypothesis | DU-PU2-RE means master or lord | 6 | 7v / 2i / 2o | 0v / 0i / 5o | 44 |
+| [du-pu2-re-is-master.yml](hypothesis/du-pu2-re-is-master.yml) | hypothesis | DU-PU2-RE means master or lord | 7 | 8v / 2i / 2o | 0v / 0i / 6o | 49 |
 | [formula-second-word-is-a-name.yml](hypothesis/formula-second-word-is-a-name.yml) | hypothesis | The second word of the libation formula is the dedicant's name | 13 | 11v / 6i / 2o | 0v / 0i / 12o | 101 |
 | [fraction-signs-halve.yml](hypothesis/fraction-signs-halve.yml) | hypothesis | The fraction signs J, E and F are a half, a quarter and an eighth | 7 | 13v / 12i / 1o | 0v / 6i / 0o | 68 |
-| [headings-are-another-kind-of-word.yml](hypothesis/headings-are-another-kind-of-word.yml) | hypothesis | The words that head Linear A lists are of another kind than the words inside them | 11 | 12v / 2i / 2o | 0v / 0i / 10o | 62 |
+| [headings-are-another-kind-of-word.yml](hypothesis/headings-are-another-kind-of-word.yml) | hypothesis | The words that head Linear A lists are of another kind than the words inside them | 13 | 13v / 3i / 2o | 0v / 0i / 12o | 71 |
 | [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- or I- is a prefix | 11 | 20v / 8i / 2o | 0v / 0i / 10o | 127 |
 | [ki-ro-deficit.yml](hypothesis/ki-ro-deficit.yml) | hypothesis | KI-RO means "deficit" | 6 | 6v / 9i / 2o | 0v / 5i / 0o | 67 |
 | [ku-ni-su-is-emmer.yml](hypothesis/ku-ni-su-is-emmer.yml) | hypothesis | KU-NI-SU means "emmer" | 8 | 15v / 7i / 2o | 0v / 0i / 7o | 81 |
@@ -40,7 +40,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [other-fraction-values.yml](hypothesis/other-fraction-values.yml) | hypothesis | The fraction signs B, D, K and L2 are a fifth, a sixth, a tenth and a twentieth | 8 | 14v / 9i / 2o | 0v / 0i / 7o | 70 |
 | [po-to-ku-ro-grand-total.yml](hypothesis/po-to-ku-ro-grand-total.yml) | hypothesis | PO-TO-KU-RO means "grand total" | 6 | 8v / 6i / 0o | 0v / 2i / 0o | 48 |
 | [re-and-ru-answer-to-linear-b-ro.yml](hypothesis/re-and-ru-answer-to-linear-b-ro.yml) | hypothesis | Linear A words in -RE and -RU answer to Linear B words in -ro | 25 | 6v / 13i / 2o | 0v / 0i / 24o | 130 |
-| [te-and-ti-mark-from.yml](hypothesis/te-and-ti-mark-from.yml) | hypothesis | TE, by itself or as an ending -TE or -TI, means "from" | 7 | 16v / 8i / 2o | 0v / 0i / 6o | 66 |
+| [te-and-ti-mark-from.yml](hypothesis/te-and-ti-mark-from.yml) | hypothesis | TE, by itself or as an ending -TE or -TI, means "from" | 10 | 17v / 9i / 2o | 0v / 0i / 9o | 77 |
 | [ap-za-1.yml](inscription/ap-za-1.yml) | inscription | AP Za 1 | 3 | 4v / 1i / 0o | 2v / 0i / 0o | 25 |
 | [ap-za-2.yml](inscription/ap-za-2.yml) | inscription | AP Za 2 | 4 | 4v / 1i / 0o | 3v / 0i / 0o | 31 |
 | [ar-zf-1.yml](inscription/ar-zf-1.yml) | inscription | AR Zf 1 | 4 | 4v / 0i / 0o | 3v / 0i / 0o | 26 |
@@ -68,7 +68,10 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ht-130.yml](inscription/ht-130.yml) | inscription | HT 130 | 4 | 4v / 0i / 0o | 3v / 0i / 0o | 31 |
 | [ht-131.yml](inscription/ht-131.yml) | inscription | HT 131 | 4 | 5v / 1i / 0o | 3v / 0i / 0o | 36 |
 | [ht-15.yml](inscription/ht-15.yml) | inscription | HT 15 | 4 | 5v / 1i / 0o | 3v / 0i / 0o | 34 |
+| [ht-17.yml](inscription/ht-17.yml) | inscription | HT 17 | 3 | 5v / 0i / 0o | 2v / 0i / 0o | 26 |
+| [ht-19.yml](inscription/ht-19.yml) | inscription | HT 19 | 4 | 5v / 1i / 0o | 3v / 0i / 0o | 31 |
 | [ht-25.yml](inscription/ht-25.yml) | inscription | HT 25 | 4 | 5v / 1i / 0o | 3v / 0i / 0o | 35 |
+| [ht-26.yml](inscription/ht-26.yml) | inscription | HT 26 | 3 | 6v / 1i / 0o | 2v / 0i / 0o | 28 |
 | [ht-27-48.yml](inscription/ht-27-48.yml) | inscription | HT 27+48 | 4 | 4v / 1i / 0o | 3v / 0i / 0o | 33 |
 | [ht-28.yml](inscription/ht-28.yml) | inscription | HT 28 | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 29 |
 | [ht-29.yml](inscription/ht-29.yml) | inscription | HT 29 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
@@ -97,6 +100,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ht-94.yml](inscription/ht-94.yml) | inscription | HT 94 | 5 | 5v / 2i / 0o | 4v / 0i / 0o | 40 |
 | [ht-95-113bis.yml](inscription/ht-95-113bis.yml) | inscription | HT 95+113bis | 5 | 3v / 0i / 0o | 4v / 0i / 0o | 34 |
 | [ht-97.yml](inscription/ht-97.yml) | inscription | HT 97 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
+| [ht-zb-160.yml](inscription/ht-zb-160.yml) | inscription | HT Zb 160 | 4 | 5v / 2i / 0o | 3v / 0i / 0o | 29 |
 | [ht-zd-157-156.yml](inscription/ht-zd-157-156.yml) | inscription | HT Zd 157+156 | 6 | 6v / 2i / 0o | 5v / 0i / 0o | 41 |
 | [io-za-12.yml](inscription/io-za-12.yml) | inscription | IO Za 12 | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 28 |
 | [io-za-14.yml](inscription/io-za-14.yml) | inscription | IO Za 14 | 4 | 3v / 1i / 0o | 2v / 1i / 0o | 25 |
@@ -112,6 +116,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [io-zb-10.yml](inscription/io-zb-10.yml) | inscription | IO Zb 10 | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 29 |
 | [kh-7.yml](inscription/kh-7.yml) | inscription | KH 7 | 5 | 4v / 1i / 0o | 4v / 0i / 0o | 32 |
 | [kn-za-10.yml](inscription/kn-za-10.yml) | inscription | KN Za 10 | 3 | 3v / 1i / 0o | 2v / 0i / 0o | 25 |
+| [kn-zb-5.yml](inscription/kn-zb-5.yml) | inscription | KN Zb 5 | 3 | 3v / 0i / 0o | 2v / 0i / 0o | 23 |
 | [kn-zc-7.yml](inscription/kn-zc-7.yml) | inscription | KN Zc 7 | 3 | 4v / 1i / 0o | 2v / 0i / 0o | 26 |
 | [kn-zg-57.yml](inscription/kn-zg-57.yml) | inscription | KN Zg 57 | 3 | 6v / 1i / 0o | 2v / 0i / 0o | 27 |
 | [kn-zg-58.yml](inscription/kn-zg-58.yml) | inscription | KN Zg 58 | 3 | 5v / 0i / 1o | 2v / 0i / 0o | 26 |
@@ -260,6 +265,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [seal.yml](support/seal.yml) | support | Seal | 1 | 1v / 0i / 0o | — | 10 |
 | [sherd.yml](support/sherd.yml) | support | Sherd | 1 | 1v / 0i / 1o | — | 10 |
 | [tablet.yml](support/tablet.yml) | support | Tablet | 1 | 0v / 2i / 0o | — | 12 |
+| [vase.yml](support/vase.yml) | support | Vase | 1 | 1v / 1i / 1o | — | 11 |
 | [wall-plaster.yml](support/wall-plaster.yml) | support | Wall plaster | 1 | 1v / 1i / 0o | — | 11 |
 | [what-the-tests-leave-standing.yml](synthesis/what-the-tests-leave-standing.yml) | synthesis | What the tests leave standing, December 2026 | 25 | 27v / 28i / 1o | 0v / 5i / 19o | 207 |
 <!-- /REGEN -->
