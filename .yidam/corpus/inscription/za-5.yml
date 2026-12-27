@@ -1,0 +1,33 @@
+class: inscription
+label: ZA 5
+description: |
+  A clay page tablet from the palace at Zakros, in an LM IB context, Heraklion Museum 1616, published in GORILA III, pages 152 to 155. Younger gives the room as XVI A, with a question mark, and the hand as ZA Scribe 1. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Side a is headed by QIf-*118 and the sign for wine with SU added. KI-NI-MA has 7 and O-TA-NI-ZA-SE 6. Then SA-MI-DA-E stands before a break, and little can be read below it. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Side b has three words with numbers and no sign for goods, and the rest of it is blank. MA-KA-I-TA is the last, with a doubtful 3. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Schoep, as Younger reports, classes the tablet as a list of a single commodity. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Ib-NU-MA-RE and SI-PI-KI, the first two words of side b, are neighbours in the same order on [ZA 4](za-4.yml) and [ZA 15](za-15.yml), which are lists of wine too. The first has 20 here, 13 on ZA 4 and 6 on ZA 15. The second has 1 and a doubtful half here, 5 on ZA 4 and 2 and a half on ZA 15, where its second sign is doubtful. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  SA-MI-DA-E is on ZA 15 as well, with 4. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  So side b most likely goes on with the wine of side a, and the tablets name the same parties more than once. [inference] [Younger, other texts](../../catalog/younger-other-texts.md)
+  In a note on another text Younger calls O-TA-NI-ZA-SE a probable place name of the east end of Crete. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  MA-KA-I-TA is also the last word of [PK 1](pk-1.yml), from Palaikastro. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  The half is the fraction sign J, taken at its usual value. [inference]
+properties:
+  siglum: ZA 5
+  period: LM IB
+  condition: fragmentary
+  content: "QIf-*118 VINa+SU; KI-NI-MA 7; O-TA-NI-ZA-SE? 6; SA-MI-DA-E[; ]vest.[; [lines lost]; ]vest.[; [line lost]; ]vest.[ // Ib-NU-MA-RE 20; SI-PI-KI 1 1/2?; MA-KA-I-TA 3?; [vacant] [verified]"
+links:
+  - target: ../site/zakros.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign/a-707.yml
+    relationship: bears
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of
