@@ -40,7 +40,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [other-fraction-values.yml](hypothesis/other-fraction-values.yml) | hypothesis | The fraction signs B, D, K and L2 are a fifth, a sixth, a tenth and a twentieth | 7 | 14v / 9i / 2o | 0v / 0i / 6o | 67 |
 | [po-to-ku-ro-grand-total.yml](hypothesis/po-to-ku-ro-grand-total.yml) | hypothesis | PO-TO-KU-RO means "grand total" | 5 | 8v / 6i / 0o | 0v / 1i / 0o | 45 |
 | [re-and-ru-answer-to-linear-b-ro.yml](hypothesis/re-and-ru-answer-to-linear-b-ro.yml) | hypothesis | Linear A words in -RE and -RU answer to Linear B words in -ro | 25 | 6v / 13i / 2o | 0v / 0i / 24o | 130 |
-| [te-and-ti-mark-from.yml](hypothesis/te-and-ti-mark-from.yml) | hypothesis | TE, by itself or as an ending -TE or -TI, means "from" | 7 | 8v / 5i / 2o | 0v / 0i / 6o | 49 |
+| [te-and-ti-mark-from.yml](hypothesis/te-and-ti-mark-from.yml) | hypothesis | TE, by itself or as an ending -TE or -TI, means "from" | 7 | 16v / 8i / 2o | 0v / 0i / 6o | 66 |
 | [ap-za-1.yml](inscription/ap-za-1.yml) | inscription | AP Za 1 | 3 | 4v / 1i / 0o | 2v / 0i / 0o | 25 |
 | [ap-za-2.yml](inscription/ap-za-2.yml) | inscription | AP Za 2 | 4 | 4v / 1i / 0o | 3v / 0i / 0o | 31 |
 | [ar-zf-1.yml](inscription/ar-zf-1.yml) | inscription | AR Zf 1 | 4 | 4v / 0i / 0o | 3v / 0i / 0o | 26 |
@@ -50,7 +50,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ht-10.yml](inscription/ht-10.yml) | inscription | HT 10 | 5 | 3v / 0i / 0o | 4v / 0i / 0o | 34 |
 | [ht-100.yml](inscription/ht-100.yml) | inscription | HT 100 | 4 | 4v / 2i / 0o | 3v / 0i / 0o | 34 |
 | [ht-102.yml](inscription/ht-102.yml) | inscription | HT 102 | 4 | 5v / 1i / 0o | 3v / 0i / 0o | 34 |
-| [ht-104.yml](inscription/ht-104.yml) | inscription | HT 104 | 5 | 4v / 1i / 0o | 4v / 0i / 0o | 38 |
+| [ht-104.yml](inscription/ht-104.yml) | inscription | HT 104 | 5 | 6v / 1i / 0o | 4v / 0i / 0o | 40 |
 | [ht-109.yml](inscription/ht-109.yml) | inscription | HT 109 | 4 | 5v / 0i / 0o | 3v / 0i / 0o | 32 |
 | [ht-11.yml](inscription/ht-11.yml) | inscription | HT 11 | 4 | 5v / 0i / 0o | 3v / 0i / 0o | 34 |
 | [ht-110.yml](inscription/ht-110.yml) | inscription | HT 110 | 4 | 4v / 1i / 1o | 3v / 0i / 0o | 34 |
@@ -256,7 +256,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [sherd.yml](support/sherd.yml) | support | Sherd | 1 | 1v / 0i / 1o | — | 10 |
 | [tablet.yml](support/tablet.yml) | support | Tablet | 1 | 0v / 2i / 0o | — | 12 |
 | [wall-plaster.yml](support/wall-plaster.yml) | support | Wall plaster | 1 | 1v / 1i / 0o | — | 11 |
-| [what-the-tests-leave-standing.yml](synthesis/what-the-tests-leave-standing.yml) | synthesis | What the tests leave standing, December 2026 | 25 | 20v / 22i / 1o | 0v / 6i / 18o | 181 |
+| [what-the-tests-leave-standing.yml](synthesis/what-the-tests-leave-standing.yml) | synthesis | What the tests leave standing, December 2026 | 25 | 20v / 24i / 1o | 0v / 6i / 18o | 184 |
 <!-- /REGEN -->
 
 ## Semantic index status

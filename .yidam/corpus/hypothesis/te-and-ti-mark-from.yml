@@ -18,7 +18,24 @@ description: |
   That falls short, and it flatters the proposal. Two of the five are the examples it was made from, and two more were known here before the count. JA does as well as an added
   sign, with five words. [inference] [headings.yml](../../computed/headings.yml)
   HT 104 is the better argument. All three of its entries end in -TI, though two of them are partly doubtful. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
-  That looks like an ending with a use, and it was not counted here. It does not say that the use is "from". [inference]
+  How often chance gives such a list was counted on 26 December 2026, with the rules fixed before the count. The figures are in [same-endings.yml](../../computed/same-endings.yml), and
+  `python3 .yidam/capabilities/same-endings.py` from the repository root writes them again. [verified]
+  There are 54 lists with three different entries or more that can be read. HT 104 is the only one whose entries all end alike. If the words are dealt out again among the lists,
+  one such list or more turns up 1 time in 76. [verified] [same-endings.yml](../../computed/same-endings.yml)
+  Three words drawn from the lists of Haghia Triada end alike 1 time in 830, and all in TI about 1 time in 3,800. But HT 104 was picked out because it looked odd, so these figures say how
+  rare the tablet is and are no test. Entries that all began alike would have been noticed too, and one or the other comes 1 time in 31. [inference] [same-endings.yml](../../computed/same-endings.yml)
+  The other 53 lists were the fresh test. Two entries of one list end in the same sign 31 times, where chance gives 20.7, at 1 in 67. That passes the mark of 1 in 40 set
+  beforehand. [verified] [same-endings.yml](../../computed/same-endings.yml)
+  It weakens when looked at. Some pairs are the same two words on several lists, as DI-DE-RU and SA-RU are, and some look like two forms of one word, as TA-NA-TE and A-TA-NA-TE on ZA 10. Without these there
+  are 25 against 18.2, at 1 in 17. These checks were added after the first run. [verified] [same-endings.yml](../../computed/same-endings.yml)
+  A separate count from Younger's tables, which the report does not hold, gave 18 against 11.1 for Haghia Triada by the stricter count, at 1 in 36. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  First signs show nothing of the kind, with 30 against 29.6. The lists of Linear B show it strongly for last signs, with 733 against 376, and samples of them as small as this always do. [verified] [same-endings.yml](../../computed/same-endings.yml)
+  So the entries of one Linear A list may tend to end alike, as those of Linear B do, though more weakly. That would fit endings that go with the kind of thing listed. It is a hint, not a finding. [inference]
+  It is little help to TE and TI in particular. Without pairs in TI the stricter count is 20 against 16.8, at 1 in 4. Five of the 31 pairs end in TI, three of them on HT 97. [verified] [same-endings.yml](../../computed/same-endings.yml)
+  Younger notes at each entry of HT 104 that TI could be a sign for a commodity, set after a shorter word. All three would then end alike because one thing is counted. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  TI does stand by itself directly before a number seven times on tablets, but never between a whole word and its number. So that reading is possible and has no
+  clear parallel in the texts as they are divided now. [inference] [same-endings.yml](../../computed/same-endings.yml)
+  An ending with a use remains the simpler reading of HT 104. It does not say that the use is "from". [inference]
   The sign TE by itself is another matter from the ending. It follows eight whole headings on nine tablets, and only one of them, RA-*164-TI on HT 17 and HT 19, ends in TI. [verified] [headings.yml](../../computed/headings.yml)
   If both meant "from", that heading would say it twice. [inference]
   Whether TE or TI means "from" is [open].

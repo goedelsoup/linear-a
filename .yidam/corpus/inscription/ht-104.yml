@@ -11,6 +11,8 @@ description: |
   [Younger, HT texts](../../catalog/younger-ht-texts.md)
   The halves are the fraction sign J. Of the KU-RO sums it is the only one that shows J [to be a half](../hypothesis/fraction-signs-halve.yml), as 94 and
   two J make 95. [inference] [fraction-values.yml](../../computed/fraction-values.yml)
+  Every entry ends in TI. Younger notes at each that TI could instead be a sign for a commodity, after DA-KU-SE-NE, I-DU and PA-DA-SU. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Chance gives a list whose entries all end alike [about 1 time in 76](../hypothesis/te-and-ti-mark-from.yml). [verified] [same-endings.yml](../../computed/same-endings.yml)
 properties:
   siglum: HT 104
   period: LM IB
