@@ -29,7 +29,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ki-ro-deficit.yml](hypothesis/ki-ro-deficit.yml) | hypothesis | KI-RO means "deficit" | 6 | 6v / 9i / 2o | 0v / 5i / 0o | 67 |
 | [ku-ni-su-is-emmer.yml](hypothesis/ku-ni-su-is-emmer.yml) | hypothesis | KU-NI-SU means "emmer" | 8 | 15v / 7i / 2o | 0v / 0i / 7o | 81 |
 | [ku-pa3-na-tu-is-a-plural.yml](hypothesis/ku-pa3-na-tu-is-a-plural.yml) | hypothesis | KU-PA3-NA-TU is the plural of KU-PA3-NU | 14 | 14v / 5i / 2o | 0v / 0i / 13o | 93 |
-| [ku-ro-semitic-cognate.yml](hypothesis/ku-ro-semitic-cognate.yml) | hypothesis | KU-RO is cognate with Semitic kl, "whole" | 4 | 21v / 11i / 3o | — | 88 |
+| [ku-ro-semitic-cognate.yml](hypothesis/ku-ro-semitic-cognate.yml) | hypothesis | KU-RO is cognate with Semitic kl, "whole" | 4 | 23v / 13i / 3o | 0v / 0i / 3o | 100 |
 | [ku-ro-total.yml](hypothesis/ku-ro-total.yml) | hypothesis | KU-RO means "total" | 22 | 17v / 15i / 0o | 0v / 21i / 0o | 140 |
 | [libation-word-is-a-divine-name.yml](hypothesis/libation-word-is-a-divine-name.yml) | hypothesis | A-SA-SA-RA-ME names a goddess | 14 | 39v / 32i / 2o | 0v / 0i / 13o | 229 |
 | [libation-word-is-a-verb.yml](hypothesis/libation-word-is-a-verb.yml) | hypothesis | The libation word is an Akkadian verb, "sets aright" | 11 | 20v / 16i / 2o | 0v / 0i / 10o | 106 |
