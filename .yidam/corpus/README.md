@@ -23,7 +23,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [di-ki-te-is-dikte.yml](hypothesis/di-ki-te-is-dikte.yml) | hypothesis | DI-KI-TE names Mount Dikte | 8 | 28v / 17i / 3o | 0v / 0i / 7o | 143 |
 | [du-pu2-re-is-master.yml](hypothesis/du-pu2-re-is-master.yml) | hypothesis | DU-PU2-RE means master or lord | 7 | 8v / 2i / 2o | 0v / 0i / 6o | 49 |
 | [formula-second-word-is-a-name.yml](hypothesis/formula-second-word-is-a-name.yml) | hypothesis | The second word of the libation formula is the dedicant's name | 13 | 11v / 6i / 2o | 0v / 0i / 12o | 101 |
-| [fraction-signs-halve.yml](hypothesis/fraction-signs-halve.yml) | hypothesis | The fraction signs J, E and F are a half, a quarter and an eighth | 7 | 13v / 12i / 1o | 0v / 6i / 0o | 68 |
+| [fraction-signs-halve.yml](hypothesis/fraction-signs-halve.yml) | hypothesis | The fraction signs J, E and F are a half, a quarter and an eighth | 12 | 15v / 14i / 1o | 0v / 11i / 0o | 87 |
 | [headings-are-another-kind-of-word.yml](hypothesis/headings-are-another-kind-of-word.yml) | hypothesis | The words that head Linear A lists are of another kind than the words inside them | 13 | 13v / 3i / 2o | 0v / 0i / 12o | 71 |
 | [initial-a-is-a-prefix.yml](hypothesis/initial-a-is-a-prefix.yml) | hypothesis | An initial A- is a prefix | 7 | 6v / 6i / 2o | 0v / 0i / 6o | 41 |
 | [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- or I- is a prefix | 22 | 27v / 11i / 2o | 0v / 0i / 21o | 172 |
@@ -138,8 +138,12 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ky-za-2.yml](inscription/ky-za-2.yml) | inscription | KY Za 2 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 27 |
 | [ma-zb-8.yml](inscription/ma-zb-8.yml) | inscription | MA Zb 8 | 4 | 4v / 1i / 0o | 2v / 0i / 1o | 27 |
 | [pe-1.yml](inscription/pe-1.yml) | inscription | PE 1 | 4 | 4v / 1i / 0o | 3v / 0i / 0o | 27 |
+| [ph-12.yml](inscription/ph-12.yml) | inscription | PH 12 | 3 | 4v / 1i / 0o | 2v / 0i / 0o | 23 |
+| [ph-13.yml](inscription/ph-13.yml) | inscription | PH 13 | 3 | 4v / 1i / 0o | 2v / 0i / 0o | 23 |
+| [ph-22.yml](inscription/ph-22.yml) | inscription | PH 22 | 3 | 4v / 2i / 0o | 2v / 0i / 0o | 24 |
 | [ph-31.yml](inscription/ph-31.yml) | inscription | PH(?) 31 | 4 | 6v / 0i / 1o | 3v / 0i / 0o | 37 |
 | [ph-6.yml](inscription/ph-6.yml) | inscription | PH 6 | 3 | 4v / 1i / 0o | 2v / 0i / 0o | 23 |
+| [ph-9.yml](inscription/ph-9.yml) | inscription | PH 9 | 3 | 3v / 1i / 0o | 2v / 0i / 0o | 22 |
 | [ph-wa-32.yml](inscription/ph-wa-32.yml) | inscription | PH Wa 32 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
 | [ph-wg-45.yml](inscription/ph-wg-45.yml) | inscription | PH Wg 45 | 3 | 4v / 0i / 0o | 1v / 1i / 0o | 22 |
 | [ph-zb-4.yml](inscription/ph-zb-4.yml) | inscription | PH Zb 4 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
