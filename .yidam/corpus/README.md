@@ -38,7 +38,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [listed-names-are-anatolian.yml](hypothesis/listed-names-are-anatolian.yml) | hypothesis | The names listed on the tablets are Anatolian | 8 | 32v / 10i / 3o | 0v / 0i / 7o | 112 |
 | [listed-words-are-people.yml](hypothesis/listed-words-are-people.yml) | hypothesis | Linear A lists name people, and some of the names are still in use at Knossos | 20 | 23v / 16i / 3o | 0v / 0i / 19o | 146 |
 | [other-fraction-values.yml](hypothesis/other-fraction-values.yml) | hypothesis | The fraction signs B, D, K and L2 are a fifth, a sixth, a tenth and a twentieth | 8 | 14v / 9i / 2o | 0v / 0i / 7o | 70 |
-| [po-to-ku-ro-grand-total.yml](hypothesis/po-to-ku-ro-grand-total.yml) | hypothesis | PO-TO-KU-RO means "grand total" | 6 | 8v / 6i / 0o | 0v / 2i / 0o | 48 |
+| [po-to-ku-ro-grand-total.yml](hypothesis/po-to-ku-ro-grand-total.yml) | hypothesis | PO-TO-KU-RO means "grand total" | 6 | 9v / 8i / 0o | 0v / 5i / 0o | 58 |
 | [re-and-ru-answer-to-linear-b-ro.yml](hypothesis/re-and-ru-answer-to-linear-b-ro.yml) | hypothesis | Linear A words in -RE and -RU answer to Linear B words in -ro | 25 | 6v / 13i / 2o | 0v / 0i / 24o | 130 |
 | [te-and-ti-mark-from.yml](hypothesis/te-and-ti-mark-from.yml) | hypothesis | TE, by itself or as an ending -TE or -TI, means "from" | 10 | 17v / 9i / 2o | 0v / 0i / 9o | 77 |
 | [ap-za-1.yml](inscription/ap-za-1.yml) | inscription | AP Za 1 | 3 | 4v / 1i / 0o | 2v / 0i / 0o | 25 |
@@ -66,7 +66,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ht-127.yml](inscription/ht-127.yml) | inscription | HT 127 | 4 | 5v / 2i / 0o | 3v / 0i / 0o | 35 |
 | [ht-13.yml](inscription/ht-13.yml) | inscription | HT 13 | 5 | 5v / 0i / 1o | 4v / 0i / 0o | 36 |
 | [ht-130.yml](inscription/ht-130.yml) | inscription | HT 130 | 4 | 4v / 0i / 0o | 3v / 0i / 0o | 31 |
-| [ht-131.yml](inscription/ht-131.yml) | inscription | HT 131 | 4 | 5v / 1i / 0o | 3v / 0i / 0o | 36 |
+| [ht-131.yml](inscription/ht-131.yml) | inscription | HT 131 | 4 | 5v / 2i / 0o | 3v / 0i / 0o | 38 |
 | [ht-15.yml](inscription/ht-15.yml) | inscription | HT 15 | 4 | 5v / 1i / 0o | 3v / 0i / 0o | 34 |
 | [ht-17.yml](inscription/ht-17.yml) | inscription | HT 17 | 3 | 5v / 0i / 0o | 2v / 0i / 0o | 26 |
 | [ht-19.yml](inscription/ht-19.yml) | inscription | HT 19 | 4 | 5v / 1i / 0o | 3v / 0i / 0o | 31 |
