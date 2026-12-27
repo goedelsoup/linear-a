@@ -35,6 +35,9 @@ description: |
   The case of MI-NU-TE is weaker than it looks, because *303 is a grain as well. Younger says so after Palmer 1995, and that it acts like the
   Linear B sign *121, which he gives as wheat with a reference to Schoep 2002. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
   So HT 106 shows the word with another grain and not with other goods. [inference]
+  Three of these tablets were linked on 27 December 2026 as counting against the reading. On HT 123+124 SA-RU has 16 of olives, on HT 94 it has 1 in the list under KI-RO, and on HT 1 QE-RA2-U has 197 beside KI-RO. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  They weigh only through the set. None of them has KU-NI-SU, and a grain could be listed once among names. [inference]
+  HT 106 is not linked, because its goods are a grain, and neither is HT 7, which shows only what two words under the heading of HT 10 are. [inference]
   Taken together, the six still look like people or places that give or receive grain, and KU-NI-SU is one of
   them. [inference]
   Younger holds the same, takes it for a place name, and cites Hooker, Duhoux and Schoep for
@@ -75,6 +78,15 @@ links:
     relationship: challenged-by
     claim_tag: open
   - target: ../inscription/ht-95-113bis.yml
+    relationship: challenged-by
+    claim_tag: open
+  - target: ../inscription/ht-1.yml
+    relationship: challenged-by
+    claim_tag: open
+  - target: ../inscription/ht-94.yml
+    relationship: challenged-by
+    claim_tag: open
+  - target: ../inscription/ht-123-124.yml
     relationship: challenged-by
     claim_tag: open
   - target: ../hypothesis.ont.yml
