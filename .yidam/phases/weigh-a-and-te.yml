@@ -1,0 +1,9 @@
+format_version: 1
+phase: weigh-a-and-te
+type: Assessment
+input:
+  commit: 01e5ce0a2fcd12f3b6f017cfb0917978983fbf63
+  manifest_sha256: 47e6a7566f80051a7e369256b1b2cde098f08a9d8b4b912c8e7ddb39f655efee
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2
