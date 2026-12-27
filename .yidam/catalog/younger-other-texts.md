@@ -41,7 +41,7 @@ of the formula, and the four libation tables that have one and are not in the ta
 too: IO Za 14 and PK Za 10, 20 and 27. KN Ze 44, the last text in the table, was left out.
 Younger takes it for a mason's mark, and the block is lost.
 Every word on the page was then extracted by script with its marks for doubt and breakage. On 27 December 2026 the
-entries for KN Zb 5, ZA 7, 20 and 26, ARKH 2, PH Wg 45 and POR Zc 1 were read, and both pages were searched for SI-TE and KU-RA. The entries for PH 6 and KN Zb 52 were read too. So were those for KH 10 and KN Wc 26. The rest was not read through.
+entries for KN Zb 5, ZA 7, 20 and 26, ARKH 2, PH Wg 45 and POR Zc 1 were read, and both pages were searched for SI-TE and KU-RA. The entries for PH 6 and KN Zb 52 were read too. So were those for KH 10 and KN Wc 26. So was that for KH 20. The rest was not read through.
 
 ## What it establishes
 
