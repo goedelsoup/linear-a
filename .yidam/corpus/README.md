@@ -25,7 +25,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [formula-second-word-is-a-name.yml](hypothesis/formula-second-word-is-a-name.yml) | hypothesis | The second word of the libation formula is the dedicant's name | 13 | 11v / 6i / 2o | 0v / 0i / 12o | 101 |
 | [fraction-signs-halve.yml](hypothesis/fraction-signs-halve.yml) | hypothesis | The fraction signs J, E and F are a half, a quarter and an eighth | 12 | 15v / 14i / 1o | 0v / 11i / 0o | 87 |
 | [headings-are-another-kind-of-word.yml](hypothesis/headings-are-another-kind-of-word.yml) | hypothesis | The words that head Linear A lists are of another kind than the words inside them | 13 | 13v / 3i / 2o | 0v / 0i / 12o | 71 |
-| [initial-a-is-a-prefix.yml](hypothesis/initial-a-is-a-prefix.yml) | hypothesis | An initial A- is a prefix | 7 | 6v / 6i / 2o | 0v / 0i / 6o | 41 |
+| [initial-a-is-a-prefix.yml](hypothesis/initial-a-is-a-prefix.yml) | hypothesis | An initial A- is a prefix | 7 | 12v / 11i / 2o | 0v / 0i / 6o | 52 |
 | [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- or I- is a prefix | 22 | 27v / 11i / 2o | 0v / 0i / 21o | 172 |
 | [ki-ro-deficit.yml](hypothesis/ki-ro-deficit.yml) | hypothesis | KI-RO means "deficit" | 6 | 6v / 9i / 2o | 0v / 5i / 0o | 67 |
 | [ku-ni-su-is-emmer.yml](hypothesis/ku-ni-su-is-emmer.yml) | hypothesis | KU-NI-SU means "emmer" | 11 | 16v / 9i / 2o | 0v / 0i / 10o | 93 |
