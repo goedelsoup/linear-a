@@ -661,3 +661,20 @@ reads  = [
 ]
 writes = [".yidam/computed/a-prefix.yml"]
 verb   = "compute"
+
+# Whether Linear A words swap -TE for -TI, and -E for -I after any consonant, more often than chance.
+[capability.te-or-ti]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/te-or-ti.py"]
+reads  = [
+  ".yidam/capabilities/printed_words.py",
+  ".yidam/capabilities/te-or-ti.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/corpus/inscription/*.yml",
+  ".yidam/catalog/damos-linear-b-corpus.md",
+  ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/te-or-ti.yml"]
+verb   = "compute"
