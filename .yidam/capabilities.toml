@@ -531,3 +531,21 @@ reads  = [
 ]
 writes = [".yidam/computed/lycian-names.yml"]
 verb   = "compute"
+
+# How often chance gives a Linear A list where every entry ends in the same sign, as on HT 104.
+[capability.same-endings]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/same-endings.py"]
+reads  = [
+  ".yidam/capabilities/headings.py",
+  ".yidam/capabilities/printed_words.py",
+  ".yidam/capabilities/same-endings.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/corpus/inscription/*.yml",
+  ".yidam/catalog/damos-linear-b-corpus.md",
+  ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/same-endings.yml"]
+verb   = "compute"
