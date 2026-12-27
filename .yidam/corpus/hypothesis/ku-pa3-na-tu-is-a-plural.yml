@@ -36,6 +36,10 @@ description: |
   With any vowel after the T there are still two pairs, where chance gives 1.2. [verified] [plural.yml](../../computed/plural.yml)
   Pope's second pair, DA-KU-SE-NE and DA-KU-SE-NE-TI, adds a sign and changes nothing. Six words pair so, where chance gives
   4.8. All three entries of HT 104 end in TI, and Younger allows that it is a commodity sign there. [verified] [plural.yml](../../computed/plural.yml), [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  DA-KU-SE-NE is on [HT 103](../inscription/ht-103.yml), next to HT 104 in the edition. It has 1 once, and once a break and then a doubtful 6 and a half. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  If that number is its own, the word without -TI does not keep to 1 either. [inference]
+  The tablets behind the other pairs were linked on 27 December 2026. HT 9 counts against the plural, since A-RU, which would be the singular, has 4 and a quarter there. [inference] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  So does the roundel [HT Wc 3024](../inscription/ht-wc-3024.yml), a little. If -TU closed a plural, nothing should follow it, and there ME does. But ME is doubtful, and it may be a word of its own. [inference]
   Pope's own doubt has gone. He had read a name kupa3nato in Linear B at Knossos. Younger now compares only ku-pa-nu-we-to,
   on As 1517. [verified] [Pope 1958](../../catalog/pope-language-of-linear-a.md), [Younger, introduction](../../catalog/younger-linear-a-index.md)
   The test has limits. Two words that share a beginning are few to judge by, the lists give 243 clean entries in
@@ -87,6 +91,21 @@ links:
     relationship: challenged-by
     claim_tag: open
   - target: ../inscription/ht-3.yml
+    relationship: challenged-by
+    claim_tag: open
+  - target: ../inscription/ht-104.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-103.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-103.yml
+    relationship: challenged-by
+    claim_tag: open
+  - target: ../inscription/ht-9.yml
+    relationship: challenged-by
+    claim_tag: open
+  - target: ../inscription/ht-wc-3024.yml
     relationship: challenged-by
     claim_tag: open
   - target: ../hypothesis.ont.yml
