@@ -22,6 +22,9 @@ description: |
   tablets or more, A-DU on three. [verified] [headings.yml](../../computed/headings.yml)
   So one word could serve both as a heading and as an entry, as the name of a place or a person might. Those that only head lists, and do so more than once, are A-DU, MA-KA-RI-TE,
   RA-*164-TI, U-*34-SI and U-MI-NA-SI. They are the best candidates for words of another kind, which five words cannot prove. [inference]
+  RA-*164-TI is the weakest of them. Its two tablets, [HT 17](../inscription/ht-17.yml) and [HT 19](../inscription/ht-19.yml), are from one room, and
+  Younger gives both to one scribe. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  They also share the word that follows the heading, so they look like one record in two parts and show one use of it more than two. [inference]
   Whether headings are another kind of word is [open]. New tablets would help most, since this count has used every heading that its rules can read whole. [inference]
 properties:
   kind: structural
@@ -38,6 +41,12 @@ links:
     relationship: rests-on
     claim_tag: open
   - target: ../inscription/ht-15.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-17.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-19.yml
     relationship: rests-on
     claim_tag: open
   - target: ../inscription/ht-28.yml

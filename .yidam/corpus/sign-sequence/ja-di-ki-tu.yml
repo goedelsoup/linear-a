@@ -14,7 +14,7 @@ description: |
   The [endings count](../../computed/di-ki-endings.yml) takes the 544 distinct spellings of two
   signs or more in the whole-word list, allowing doubtful signs. Run
   `python3 .yidam/capabilities/di-ki-endings.py` from the repository root to repeat it.
-  Of these, 29 end in TE and 12 in TU. Only SI has both endings. Only *312-TE-TE on HT 26a
+  Of these, 29 end in TE and 12 in TU. Only SI has both endings. Only *312-TE-TE on side a of [HT 26](../inscription/ht-26.yml)
   ends in TE-TE, and neither *312-TE nor *312-TU occurs. [verified] [Younger, HT](../../catalog/younger-ht-texts.md), [word list](../../catalog/pyaegean-linear-a-inscriptions.md)
   I-JA and SI-RU each occur with and without a final TE. SI-TE also occurs with a further TU.
   [verified] [endings count](../../computed/di-ki-endings.yml)
