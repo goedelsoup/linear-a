@@ -1,29 +1,32 @@
 # Written by .yidam/capabilities/weigh-together.py, which states the rules. Do not edit.
-calculators: 32
-figures_printed: 485
-asked: 38
-noticed: 9
+calculators: 34
+figures_printed: 503
+asked: 42
+noticed: 10
 asked_questions:
-  lists add up to KU-RO: {p: 1e-10, holm: 3.8e-09, share: 1.61e-08, room: 500000000, stands: true, stands_by_share: true, from: "list-sums"}
-  words spelled as in Linear B: {p: 0.0001, holm: 0.0037, share: 0.00803, room: 500, stands: true, stands_by_share: true, from: "shared-words"}
-  signs keep to places in the word: {p: 0.0002, holm: 0.0072, share: 0.0107, room: 250, stands: true, stands_by_share: true, from: "position-controls"}
-  the value DA: {p: 0.0009, holm: 0.0315, share: 0.0361, room: 55, stands: true, stands_by_share: true, from: "d-series"}
-  Cretan place names: {p: 0.003, holm: 0.102, share: 0.0964, room: 16, stands: false, stands_by_share: false, from: "place-names"}
-  KU-RO and a word for all: {p: 0.0098, holm: 0.323, share: 0.262, room: 5, stands: false, stands_by_share: false, from: "all-words"}
-  listed words that recur are people: {p: 0.0135, holm: 0.432, share: 0.297, room: 3, stands: false, stands_by_share: false, from: "knossos-words"}
-  entries of one list end alike: {p: 0.0148, holm: 0.459, share: 0.297, room: 3, stands: false, stands_by_share: false, from: "same-endings"}
-  the value DI: {p: 0.0207, holm: 0.621, share: 0.357, room: 2, stands: false, stands_by_share: false, from: "d-series"}
-  headings are seldom entries: {p: 0.0222, holm: 0.644, share: 0.357, room: 2, stands: false, stands_by_share: false, from: "headings"}
-  beginnings change more than in Linear B: {p: 0.04, holm: 1.0, share: 0.584, room: 1, stands: false, stands_by_share: false, from: "word-beginnings"}
-  few words stand with 1 and with more: {p: 0.0517, holm: 1.0, share: 0.692, room: 0, stands: false, stands_by_share: false, from: "plural"}
+  lists add up to KU-RO: {p: 1e-10, holm: 4.2e-09, share: 1.82e-08, room: 500000000, stands: true, stands_by_share: true, from: "list-sums"}
+  words spelled as in Linear B: {p: 0.0001, holm: 0.0041, share: 0.00909, room: 500, stands: true, stands_by_share: true, from: "shared-words"}
+  signs keep to places in the word: {p: 0.0002, holm: 0.008, share: 0.0121, room: 250, stands: true, stands_by_share: true, from: "position-controls"}
+  the value DA: {p: 0.0009, holm: 0.0351, share: 0.0409, room: 55, stands: true, stands_by_share: true, from: "d-series"}
+  Cretan place names: {p: 0.003, holm: 0.114, share: 0.109, room: 16, stands: false, stands_by_share: false, from: "place-names"}
+  KU-RO and a word for all: {p: 0.0098, holm: 0.363, share: 0.297, room: 5, stands: false, stands_by_share: false, from: "all-words"}
+  listed words that recur are people: {p: 0.0135, holm: 0.486, share: 0.336, room: 3, stands: false, stands_by_share: false, from: "knossos-words"}
+  entries of one list end alike: {p: 0.0148, holm: 0.518, share: 0.336, room: 3, stands: false, stands_by_share: false, from: "same-endings"}
+  the value DI: {p: 0.0207, holm: 0.704, share: 0.403, room: 2, stands: false, stands_by_share: false, from: "d-series"}
+  headings are seldom entries: {p: 0.0222, holm: 0.733, share: 0.403, room: 2, stands: false, stands_by_share: false, from: "headings"}
+  beginnings change more than in Linear B: {p: 0.04, holm: 1.0, share: 0.661, room: 1, stands: false, stands_by_share: false, from: "word-beginnings"}
+  few words stand with 1 and with more: {p: 0.0517, holm: 1.0, share: 0.783, room: 0, stands: false, stands_by_share: false, from: "plural"}
   Luwian last syllables: {p: 0.087, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "anatolian"}
+  words swap TE and TI: {p: 0.122, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "te-or-ti"}
   Gordon's verb in the formula: {p: 0.128, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "libation-verb"}
   vessel names of HT 31: {p: 0.132, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "vessel-names"}
   listed words begin as names do: {p: 0.147, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "name-endings"}
+  TE and TI go by place: {p: 0.147, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "te-or-ti"}
   listed words that recur are names to scholars: {p: 0.181, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "knossos-labels"}
   words counted as 1 are people, last vowel free: {p: 0.191, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "one-lists"}
   the other fraction signs: {p: 0.221, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "fraction-ranks"}
   names of Lycia in Lycian, stretches: {p: 0.266, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "lycian-names"}
+  words swap E and I at the end: {p: 0.288, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "te-or-ti"}
   Lycian last syllables: {p: 0.3, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "anatolian"}
   headings are longer or shorter: {p: 0.364, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "headings"}
   listed words end as names do: {p: 0.421, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "name-endings"}
@@ -38,11 +41,13 @@ asked_questions:
   Luwian syllables in fresh words: {p: 0.912, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "luwian-syllables"}
   Soldani's verb endings: {p: 0.913, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "anatolian"}
   Luwian words: {p: 0.998, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "anatolian"}
+  A- in words not counted before: {p: 1.0, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "a-prefix"}
   the second word of the formula on tablets: {p: 1.0, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "name-slot"}
   Finkelberg's verb endings: {p: 1.0, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "anatolian"}
   names of Lycia in Lycian, whole: {p: 1.0, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "lycian-names"}
   names of Lycia in Greek, whole: {p: 1.0, holm: 1.0, share: 1.0, room: 0, stands: false, stands_by_share: false, from: "lycian-greek-names"}
 noticed_patterns:
+  A- as a prefix, beside Linear B: {p: 0.0025, times_544: 1.0, stands: false, from: "a-prefix"}
   KU-PA3-NU and KU-PA3-NA-TU: {p: 0.01, times_544: 1.0, stands: false, from: "plural"}
   a list with all entries alike, HT 104: {p: 0.0132, times_544: 1.0, stands: false, from: "same-endings"}
   -RE and -RU for -ro: {p: 0.0215, times_544: 1.0, stands: false, from: "re-ru-endings"}
@@ -52,27 +57,29 @@ noticed_patterns:
   J- as a prefix: {p: 0.18, times_544: 1.0, stands: false, from: "j-prefix"}
   I- as a prefix: {p: 0.257, times_544: 1.0, stands: false, from: "i-prefix"}
   KU-NI-SU and emmer: {p: 0.925, times_544: 1.0, stands: false, from: "grain-word"}
-every_figure: {mark: 0.000103, stand: "lists add up to KU-RO, words spelled as in Linear B"}
+every_figure: {mark: 9.94e-05, stand: "lists add up to KU-RO"}
 by_hypothesis:
-  ku-ro-total: {tests: 1, smallest_times_tests: 1e-10, holm: 1.5e-09, stands: true}
-  signs keep to places in the word: {tests: 1, smallest_times_tests: 0.0002, holm: 0.0028, stands: true}
-  linear-b-values-carry-over: {tests: 4, smallest_times_tests: 0.0004, holm: 0.0052, stands: true}
-  ku-ro-semitic-cognate: {tests: 1, smallest_times_tests: 0.0098, holm: 0.118, stands: false}
-  te-and-ti-mark-from: {tests: 2, smallest_times_tests: 0.0296, holm: 0.326, stands: false}
-  affiliation-unclassified: {tests: 1, smallest_times_tests: 0.04, holm: 0.4, stands: false}
-  ku-pa3-na-tu-is-a-plural: {tests: 1, smallest_times_tests: 0.0517, holm: 0.465, stands: false}
-  listed-words-are-people: {tests: 6, smallest_times_tests: 0.081, holm: 0.648, stands: false}
-  headings-are-another-kind-of-word: {tests: 4, smallest_times_tests: 0.0888, holm: 0.648, stands: false}
-  libation-word-is-a-verb: {tests: 1, smallest_times_tests: 0.128, holm: 0.77, stands: false}
-  affiliation-semitic: {tests: 1, smallest_times_tests: 0.132, holm: 0.77, stands: false}
-  other-fraction-values: {tests: 1, smallest_times_tests: 0.221, holm: 0.882, stands: false}
+  ku-ro-total: {tests: 1, smallest_times_tests: 1e-10, holm: 1.7e-09, stands: true}
+  signs keep to places in the word: {tests: 1, smallest_times_tests: 0.0002, holm: 0.0032, stands: true}
+  linear-b-values-carry-over: {tests: 4, smallest_times_tests: 0.0004, holm: 0.006, stands: true}
+  ku-ro-semitic-cognate: {tests: 1, smallest_times_tests: 0.0098, holm: 0.137, stands: false}
+  affiliation-unclassified: {tests: 1, smallest_times_tests: 0.04, holm: 0.52, stands: false}
+  ku-pa3-na-tu-is-a-plural: {tests: 1, smallest_times_tests: 0.0517, holm: 0.62, stands: false}
+  te-and-ti-mark-from: {tests: 4, smallest_times_tests: 0.0592, holm: 0.651, stands: false}
+  listed-words-are-people: {tests: 6, smallest_times_tests: 0.081, holm: 0.81, stands: false}
+  headings-are-another-kind-of-word: {tests: 4, smallest_times_tests: 0.0888, holm: 0.81, stands: false}
+  libation-word-is-a-verb: {tests: 1, smallest_times_tests: 0.128, holm: 1.0, stands: false}
+  affiliation-semitic: {tests: 1, smallest_times_tests: 0.132, holm: 1.0, stands: false}
+  other-fraction-values: {tests: 1, smallest_times_tests: 0.221, holm: 1.0, stands: false}
+  words swap E and I at the end: {tests: 1, smallest_times_tests: 0.288, holm: 1.0, stands: false}
   affiliation-anatolian: {tests: 7, smallest_times_tests: 0.609, holm: 1.0, stands: false}
+  initial-a-is-a-prefix: {tests: 1, smallest_times_tests: 1.0, holm: 1.0, stands: false}
   formula-second-word-is-a-name: {tests: 1, smallest_times_tests: 1.0, holm: 1.0, stands: false}
   listed-names-are-anatolian: {tests: 6, smallest_times_tests: 1.0, holm: 1.0, stands: false}
 few_or_many:
-  all: {questions: 38, under_1_in_20: 11, luck_gives: 1.9}
+  all: {questions: 42, under_1_in_20: 11, luck_gives: 2.1}
   a_particular_language: {questions: 17, under_1_in_20: 1, luck_gives: 0.85}
-  the_rest: {questions: 21, under_1_in_20: 10, luck_gives: 1.05}
+  the_rest: {questions: 25, under_1_in_20: 10, luck_gives: 1.25}
 what_a_failure_is_worth:
   Luwian syllables in fresh words: {case: "Luwian", reach: 0.9, factor: 0.105}
   listed words end as names do: {case: "half are names", reach: 0.855, factor: 0.153}
@@ -85,6 +92,8 @@ what_a_failure_is_worth:
   Finkelberg's verb endings: {case: "Luwian", reach: 0.21, factor: 0.832}
   listed words begin as names do: {case: "half are names", reach: 0.11, factor: 0.937}
   headings end otherwise: {case: "Linear B lists", reach: 0.09, factor: 0.958}
+  words swap E and I at the end: {case: "Linear B by tablets", reach: 0.062, factor: 0.987}
+  A- in words not counted before: {case: "as often as in the whole words", reach: 0.058, factor: 0.992}
   Soldani's verb endings: {case: "Luwian", reach: 0.05, factor: 1.0}
   names of Lycia in Lycian, stem: {case: "all are such names", reach: 0.04, factor: 1.01}
   headings are longer or shorter: {case: "Linear B lists", reach: 0.035, factor: 1.02}
