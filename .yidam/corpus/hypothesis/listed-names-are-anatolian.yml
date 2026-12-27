@@ -52,8 +52,17 @@ description: |
   the many forms of one Luwian word. [verified] [luwian-syllables.yml](../../computed/luwian-syllables.yml)
   So no single cause was found for it, and the likeliest is chance, since it was picked out after the fact and
   fails on new words. It is no evidence for Luwian. [inference]
-  The test has limits. Lycian names, which Finkelberg leans on most, were not tested, because the collection she uses is not
-  held here. The archives name people of many origins and do not say which. Names keep their case endings, d and t, k and g, and e and i
+  Names from Lycia itself were tried on 26 December 2026, with the rules fixed first. The figures are in [lycian-names.yml](../../computed/lycian-names.yml), and
+  `python3 .yidam/capabilities/lycian-names.py` from the repository root writes them again. [verified]
+  The epitaphs of Lycia follow one pattern, "this tomb NAME built, son of NAME", so names can be picked out by their place. That gives 40 different names of three syllables or more. [verified] [lycian-names.yml](../../computed/lycian-names.yml), [Lycian concordance](../../catalog/descot21-lycian-concordance.md)
+  None of three tests passes. No entry of the 155 is spelled as one of the names is, where chance gives 0.1. Four are the same but for the last syllable, where chance gives 3.8.
+  Pairs of neighbouring syllables are shared at 14 in 100, as chance does 1 time in 4. [verified] [lycian-names.yml](../../computed/lycian-names.yml)
+  Lists of 40 Hurrian words share as much with the entries 68 times in 100, and lists of 40 Akkadian words 41 times. [verified] [lycian-names.yml](../../computed/lycian-names.yml)
+  Of Finkelberg's six elements only DARA is in the 40 names, in four of them. The other five are in none. [verified] [lycian-names.yml](../../computed/lycian-names.yml)
+  This says next to nothing against the proposal, because 40 names are too few. If every entry were a name of the Hittite archives and the list 40 others from the same archives, whole names would
+  never pass and stems 4 times in 100. The shared pairs pass 73 times, but they pass 46 times with no name among the entries at all. [verified] [lycian-names.yml](../../computed/lycian-names.yml)
+  So the names of Lycia cannot settle this at their present number. The names of Lycians written in Greek, which are many more, are not held here and could. [inference]
+  The test has limits. The collection of names that Finkelberg uses is not held here. The archives name people of many origins and do not say which. Names keep their case endings, d and t, k and g, and e and i
   are taken as one, and not every word before a number need be a name. [inference]
   These figures are from a recount of 25 December 2026. The first count had 125 words. It lacked the tablets of Zakros, which the file of texts
   calls stone vessels, and one word more, and it gave 5 personal names where chance gave 5.7. No conclusion changed. [verified] [word list](../../catalog/pyaegean-linear-a-inscriptions.md), [personal-names.yml](../../computed/personal-names.yml)
@@ -61,7 +70,7 @@ description: |
   A likeness of names would in any case show who was named, or whom they dealt with, and not what language the tablets
   are written in. [inference]
   So the names give no support to an Anatolian language that this test can see, and are not shown to be of any
-  other kind. The proposal stays [open]. Names from Lycia itself, or matches of four signs and more, could still help it.
+  other kind. The proposal stays [open]. A large collection of Lycian names, or matches of four signs and more, could still help it.
 properties:
   kind: language-affiliation
   candidate_language: Lycian or a close relative of it

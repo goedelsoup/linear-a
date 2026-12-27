@@ -1,0 +1,76 @@
+# Written by .yidam/capabilities/lycian-names.py, which states the rules. Do not edit.
+# Syllables are written with d as T, e as i, o as u and l as R.
+names: 40
+entries: 155
+main:
+  whole: {observed: 0, chance_mean: 0.1301, p: 1.0, passes: false}
+  stem: {observed: 4, chance_mean: 3.7537, p: 0.5333, passes: false}
+  stretches: {observed: 0.1441, chance_mean: 0.1363, p: 0.2664, passes: false}
+others:
+  lycian_names_above_chance: 0.0087
+  persons: {words: 1233, mean_above_chance: 0.0033, as_far_above: 0.35}
+  other_lycian_words: {words: 334, mean_above_chance: 0.0083, as_far_above: 0.48}
+  hittite: {words: 12186, mean_above_chance: 0.0064, as_far_above: 0.427}
+  luwian: {words: 837, mean_above_chance: 0.0114, as_far_above: 0.53}
+  hurrian: {words: 3678, mean_above_chance: 0.0154, as_far_above: 0.68}
+  hattic: {words: 1248, mean_above_chance: 0.0137, as_far_above: 0.63}
+  akkadian: {words: 2804, mean_above_chance: 0.0058, as_far_above: 0.413}
+power:
+  all: {whole: 0.0, stem: 0.04, stretches: 0.73}
+  half: {whole: 0.0, stem: 0.03, stretches: 0.575}
+  quarter: {whole: 0.0, stem: 0.025, stretches: 0.515}
+  none: {whole: 0.01, stem: 0.025, stretches: 0.46}
+elements:
+  ARA: {names: "0 of 40", other_lycian_words: "9 of 334", entries: "3 of 155"}
+  KUKA/U: {names: "0 of 40", other_lycian_words: "0 of 334", entries: "1 of 155"}
+  DARA/E/O: {names: "4 of 40", other_lycian_words: "9 of 334", entries: "11 of 155"}
+  SEME: {names: "0 of 40", other_lycian_words: "6 of 334", entries: "0 of 155"}
+  NARE/O: {names: "0 of 40", other_lycian_words: "1 of 334", entries: "2 of 155"}
+  NATU/O: {names: "0 of 40", other_lycian_words: "0 of 334", entries: "2 of 155"}
+  any: {names: "4 of 40", other_lycian_words: "24 of 334", entries: "17 of 155"}
+matches:
+  - "Si-Pi-Ki: sebEla"
+  - "Si-Ti-Ja: sedetti"
+  - "Si-Ti-Tu: sedetti"
+  - "Ti-Ti-Ru: tettMpe"
+names_used:
+  - "xakbiya: Ka-Ki-Pi-Ja"
+  - "qarNnaxa: Ka-Na-Ka"
+  - "xNtanobe: Ka-Ta-Nu-Pi"
+  - "katamla: Ka-Ta-Ra"
+  - "xNtlapa: Ka-Ta-Ra-Pa"
+  - "xssENziya: Ki-Si-Si-Ja"
+  - "xopriya: Ku-Pi-Ri-Ja"
+  - "xzzobeze: Ku-Su-Pi-Si"
+  - "sxxotrazi: Ku-Ta-Ra-Si"
+  - "medemodi: Mi-Ti-Mu-Ti"
+  - "pddAxNta: Pa-Ta-Ka-Ta"
+  - "padrAma: Pa-Ta-Ra-Ma"
+  - "sbikaza: Pi-Ka-Sa"
+  - "pigesere: Pi-Ki-Si-Ri"
+  - "pEmodiya: Pi-Mu-Ti-Ja"
+  - "pttlezEi: Pi-Ti-Ri-Si"
+  - "pomaza: Pu-Ma-Sa"
+  - "pNnote: Pu-Nu-Ti"
+  - "polenyda: Pu-Ri-Ta"
+  - "pssore: Pu-Su-Ri"
+  - "hanadaza: Sa-Na-Ta-Sa"
+  - "sebEla: Si-Pi-Ra"
+  - "sideriya: Si-Ti-Ri-Ja"
+  - "sedetti: Si-Ti-Ti"
+  - "horttweti: Su-Ti-Wi-Ti"
+  - "ddaqasa: Ta-Ka-Sa"
+  - "tMpeime: Ti-Pi-Mi"
+  - "trbbEnime: Ti-Pi-Ni-Mi"
+  - "telexozi: Ti-Ri-Ku-Si"
+  - "hNtihAma: Ti-Sa-Ma"
+  - "tettMpe: Ti-Ti-Pi"
+  - "tewinezEi: Ti-Wi-Ni-Si"
+  - "iyamara: i-Ja-Ma-Ra"
+  - "exeteiya: i-Ki-Ti-Ja"
+  - "ipresida, ipresidah: i-Pi-Ri-Si-Ta"
+  - "erzesinobe: i-Si-Si-Nu-Pi"
+  - "ehtEme: i-Ti-Mi"
+  - "erteliyese: i-Ti-Ri-Ji-Si"
+  - "opazi: u-Pa-Si"
+  - "owata: u-Wa-Ta"

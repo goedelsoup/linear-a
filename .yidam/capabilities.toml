@@ -489,3 +489,45 @@ reads  = [
 ]
 writes = [".yidam/computed/headings.yml"]
 verb   = "compute"
+
+# How often a made-up word, with the freedom Gordon takes, matches an Akkadian verb as the libation word does.
+[capability.libation-verb]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/libation-verb.py"]
+reads  = [
+  ".yidam/capabilities/akkadian.py",
+  ".yidam/capabilities/libation-verb.py",
+  ".yidam/capabilities/printed_words.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/corpus/inscription/*.yml",
+  ".yidam/catalog/oracc-dcclt.md",
+  ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/libation-verb.yml"]
+verb   = "compute"
+
+# Whether the words listed on Linear A tablets look like the names of people in the epitaphs of Lycia.
+[capability.lycian-names]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/lycian-names.py"]
+reads  = [
+  ".yidam/capabilities/akkadian.py",
+  ".yidam/capabilities/anatolian.py",
+  ".yidam/capabilities/formula_words.py",
+  ".yidam/capabilities/lycian-names.py",
+  ".yidam/capabilities/name-slot.py",
+  ".yidam/capabilities/personal-names.py",
+  ".yidam/capabilities/printed_words.py",
+  ".yidam/capabilities/syllables.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/corpus/inscription/*.yml",
+  ".yidam/catalog/descot21-lycian-concordance.md",
+  ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
+  ".yidam/catalog/tlhdig.md",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/lycian-names.yml"]
+verb   = "compute"
