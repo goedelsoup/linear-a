@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/a-prefix.py
-input_state: 76bb1cf45e962e1bc12303eaf32412716a5b3c8bc65373ccf04942435fdfc7df
+input_state: cb96d7af4af41b49da2621fade65a38968606a2276725fea3555465df97c465e
 input:
-  commit: 6887b59d8f277c47104320dd1c225fe9bfee9135
+  commit: 9d4413e57b916c0b004cc7e8c3f9c379defbdd9d
   manifest_sha256: de085d48a05c2bfc419cb6ca0a00aeea0cbacc9481fe3c753324c72826da7db9
   config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
   reads:
@@ -23,7 +23,7 @@ input:
   - .yidam/catalog/younger-other-texts.md
   files:
   - path: .yidam/capabilities/a-prefix.py
-    sha256: 4792f7c36e37f11785f66a5cb9702e87c0c0a4fbe69b17cacbe1369cbc5305d3
+    sha256: 92a6c81fdcc15cdd3b6f9d724209c5dc164bca9044653e4d1b7c974941defad8
   - path: .yidam/capabilities/printed_words.py
     sha256: 26b0ac748bb30f303d3e2051c35eb974c25c15946621b8a016399467786f4a67
   - path: .yidam/capabilities/syllables.py
@@ -317,4 +317,4 @@ writes:
 - .yidam/computed/a-prefix.yml
 outputs:
 - path: .yidam/computed/a-prefix.yml
-  sha256: 120cb8f3c801c03080817ee23eaef8c62121cc0c6070cfd858b133156bb7e4d6
+  sha256: 09fce54c214d8d96a3280868c3ec4e6f3f7dac552ef01c353a8f89a59fad61c9

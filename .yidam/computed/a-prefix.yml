@@ -8,9 +8,8 @@ fresh:
   pieces_to_match: 35
   words_that_add_a_sign_to_another: 0
   a_pairs: {observed: 0, chance_mean: 0.0, chance_most: 0, p: 1.0, shuffles: 10000}
-  pairs_needed: 1
   borne_out: false
-  reach: {pairs_expected: 0.87, found: 0.581}
+  reach: {pairs_expected: 0.87, none_at_all: 0.419, pairs_needed: 3, found: 0.058}
   all_pairs: []
 ordinary:
   words: 394
@@ -18,4 +17,6 @@ ordinary:
   most_pairs_of_one_sign: 3
   linear_b: {words_in_all: 3228, enough_of_every_length: true, lists_with_a_sign_as_often: 0.0025, a_alone: 0.0025, pairs_of_a_on_average: 0.22, pairs_of_all_signs_on_average: 1.09, signs_that_did_it_most: "a- 5"}
   hattic: {words_in_all: 1302, enough_of_every_length: true, lists_with_a_sign_as_often: 0.1555, a_alone: 0.0515, pairs_of_a_on_average: 0.87, pairs_of_all_signs_on_average: 6.08, signs_that_did_it_most: "a- 103, Ti- 85, Ka- 73, i- 36"}
+  linear_b_by_tablets: {tablets_in_all: 2157, tablets_drawn_on_average: 160, lists_with_a_sign_as_often: 0.001, a_alone: 0.0005, pairs_of_a_on_average: 0.18, pairs_of_all_signs_on_average: 1.05}
   out_of_the_ordinary: true
+  by_tablets_too: true
