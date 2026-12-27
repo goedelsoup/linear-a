@@ -1,0 +1,22 @@
+class: inscription
+label: KH 20
+description: |
+  A clay page tablet from Khania, in an LM IB context, published in GORILA III, pages 52 to 53. Its top is lost. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  A-SI-KI-RA stands before *303 with the added sign E. A second word, broken at its start, has the same sign and figs. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Capital letters after a number are fraction signs left unconverted. [inference]
+properties:
+  siglum: KH 20
+  period: LM IB
+  condition: fragmentary
+  content: "[lost above]; ]vest.[; A-SI-KI-RA *303?+E [; ]B?; vacat[ ]vacat; ]DU?-RE-ZA *303+E 1/2; FIC 1/4; [vacant] [verified]"
+links:
+  - target: ../site/khania.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of
