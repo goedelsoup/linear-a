@@ -1,7 +1,8 @@
 class: synthesis
 label: What the tests leave standing, December 2026
 description: |
-  What the evidence leaves standing of the twenty-four hypotheses held here, as they were read on 26 December 2026. No new test was made for it.
+  What the evidence leaves standing of the twenty-four hypotheses held here, as they were read on 26 December 2026. It was made without a new test, and then
+  the results were weighed against the number of tests made.
   Six of the twenty-four stand as inferences and eighteen are open. None is settled. [inference]
   In short, what stands says how the script and the accounts work. Nothing yet shows what language Linear A records. [inference]
 
@@ -12,7 +13,8 @@ description: |
   how the signs are shuffled, and never more than 9. That grades no single sign. Only A, I, TA and TE stand out by themselves, a separate test favours DA, and KU and PO are in none
   of the eleven words. [verified] [shared-words.yml](../../computed/shared-words.yml), [d-series.yml](../../computed/d-series.yml), [DAMOS](../../catalog/damos-linear-b-corpus.md)
   [The lists name people](../hypothesis/listed-words-are-people.yml). Of 16 listed words that recur at Knossos, eleven are people there, which chance matches would give 1 time in 70.
-  Three of the five checks made afterwards fall short, and the match needs a loose spelling. [verified] [knossos-words.yml](../../computed/knossos-words.yml), [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  Three of the five checks made afterwards fall short, the match needs a loose spelling, and it does not stand once all tests are allowed for. It is held on the weaker ground
+  that so many listed words recur at Knossos at all. [verified] [knossos-words.yml](../../computed/knossos-words.yml), [DAMOS](../../catalog/damos-linear-b-corpus.md)
   [KI-RO marks one part of a whole](../hypothesis/ki-ro-deficit.yml), on the four tablets that can show it, one of which counts only if KI there is short for KI-RO. Whether that part was owed, withheld or left over cannot be told. [inference] [Younger, HT texts](../../catalog/younger-ht-texts.md)
   [PO-TO-KU-RO sums the totals above it](../hypothesis/po-to-ku-ro-grand-total.yml). This is the weakest of the six. It rests on HT 122, which is out by one. [inference] [Younger, HT texts](../../catalog/younger-ht-texts.md)
   [J, E and F as a half, a quarter and an eighth](../hypothesis/fraction-signs-halve.yml). One sum, HT 104, is exact only if J is a half. On a plaster graffito 1, 1 J, 2 E and
@@ -22,6 +24,7 @@ description: |
   Until it is, the argument from order is provisional. [inference]
   One more pattern held. The five words of the libation formula keep one order on all five texts that have two or more of them whole, which chance gives
   4 times in 100. It is an order of words, and it does not say what they mean. [verified] [formula-order.yml](../../computed/formula-order.yml)
+  The order was noticed first and does not stand once that is allowed for. [verified] [weigh-together.yml](../../computed/weigh-together.yml)
 
   For other proposals the evidence that was offered did no better than chance. That removes a reason to believe them and does not show them wrong. [inference]
   [Anatolian](../hypothesis/affiliation-anatolian.yml). The last syllables of Linear A words are as near to Hurrian and Akkadian as to Luwian and Lycian. Three words are spelled as a Luwian
@@ -75,8 +78,22 @@ description: |
   Third, the arguments for a language have mostly failed in one way. They match one syllable, or two or three consonants, and unrelated languages supply such matches as well. Chadwick asked for a high
   standard for that reason in 1959. [inference] [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md)
   Fourth, a pattern noticed first and counted afterwards is worth little until fresh words bear it out. The Luwian likeness failed on them, and -RE and -RU have had none. [inference]
-  The rules of the tests are this corpus's own, and many tests were made, so a result near 1 in 20 could be luck. The sums and the sound values are far beyond that. The people and the order of the formula are not so far. [inference]
 
+  Many tests were made, and some should pass by luck. So the results were weighed together, 37 questions that were asked and nine patterns that were noticed in the texts first. The rules
+  were fixed before the sum was done, but every figure had been seen, so they are not blind. [verified] [weigh-together.yml](../../computed/weigh-together.yml)
+  Four results stand when the chance of even one false find among all 37 is kept under 1 in 20. They are the KU-RO sums, the words spelled as in Linear B, the value DA, and that signs keep to
+  certain places in a word. The first two stand even against all 428 figures the calculators print. DA is close to the mark. [verified] [weigh-together.yml](../../computed/weigh-together.yml)
+  Seven more are under 1 in 20 by themselves and fall short together. They are the Cretan place names, KU-RO beside words for "all", the people at Knossos, entries of one list that end alike,
+  the value DI, headings that are seldom entries, and changed beginnings. [verified] [weigh-together.yml](../../computed/weigh-together.yml)
+  Eleven of the 37 are under 1 in 20, where luck gives about two. So some of the seven may be real, but nothing says which, and several rest on the same matches with Knossos. [inference] [weigh-together.yml](../../computed/weigh-together.yml)
+  None of the nine noticed patterns stands under the harsh rule set for them, the order of the formula and the endings -RE and -RU among them. Such a pattern may be real all the same. It needs fresh
+  words. [inference] [weigh-together.yml](../../computed/weigh-together.yml)
+  Of the 17 questions about a particular language one is under 1 in 20, about as many as luck gives. It is KU-RO beside words for "all", which can be borrowed. Of the other 20 questions
+  ten are. [verified] [weigh-together.yml](../../computed/weigh-together.yml)
+  So nothing that stands points to a language. [inference]
+
+  A failure is worth something only if the test could have passed. The strongest is that of the Luwian syllables in fresh words, which makes a likeness to Luwian of the kind the test knows about a tenth
+  as likely as before. Finkelberg's and Soldani's endings, the Lycian names whole or by their stems, and most tests of headings say almost nothing by failing. [verified] [weigh-together.yml](../../computed/weigh-together.yml)
   Failure means more in some tests than in others. The counts of shared words and of Luwian syllables were shown able to find a likeness that is there. The test
   for Finkelberg's verb endings finds them in only 13 of 100 samples of real Luwian, so finding none in Linear A says little. [verified] [anatolian.yml](../../computed/anatolian.yml), [luwian-syllables.yml](../../computed/luwian-syllables.yml)
 
