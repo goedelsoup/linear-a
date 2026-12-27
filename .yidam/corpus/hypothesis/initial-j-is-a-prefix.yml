@@ -31,8 +31,9 @@ description: |
   Younger's notes name them without the break, and that had made a second pair out of the libation
   word. The shuffle for the looser count had split words of one family. [verified]
   A third fix came later. SA-SA-RA-ME, a piece of the libation word, was taken out of the list. It moved
-  these figures a little and no conclusion. E-TA2-QE, on the sealing PH Wg 45, was then put back,
+  these figures a little and no conclusion. E-TA2-QE, on [PH Wg 45](../inscription/ph-wg-45.yml), was then put back,
   which moved them less. [verified]
+  Younger calls the reading of that word very doubtful, and all three of its signs are marked so. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
   The other half of the proposal is I- before a consonant, as in I-DA-MA-TE beside DA-MA-TE. It was
   counted in the same way, with the rules fixed first. The figures are in
   [i-prefix.yml](../../computed/i-prefix.yml), and `python3 .yidam/capabilities/i-prefix.py` writes
