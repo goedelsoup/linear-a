@@ -30,6 +30,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ki-ro-deficit.yml](hypothesis/ki-ro-deficit.yml) | hypothesis | KI-RO means "deficit" | 6 | 6v / 9i / 2o | 0v / 5i / 0o | 67 |
 | [ku-ni-su-is-emmer.yml](hypothesis/ku-ni-su-is-emmer.yml) | hypothesis | KU-NI-SU means "emmer" | 8 | 15v / 7i / 2o | 0v / 0i / 7o | 81 |
 | [ku-pa3-na-tu-is-a-plural.yml](hypothesis/ku-pa3-na-tu-is-a-plural.yml) | hypothesis | KU-PA3-NA-TU is the plural of KU-PA3-NU | 19 | 15v / 8i / 2o | 0v / 0i / 18o | 112 |
+| [ku-ra-is-a-total.yml](hypothesis/ku-ra-is-a-total.yml) | hypothesis | KU-RA marks a total on ZA 20 | 4 | 1v / 5i / 2o | 0v / 0i / 3o | 26 |
 | [ku-ro-semitic-cognate.yml](hypothesis/ku-ro-semitic-cognate.yml) | hypothesis | KU-RO is cognate with Semitic kl, "whole" | 4 | 23v / 13i / 3o | 0v / 0i / 3o | 100 |
 | [ku-ro-total.yml](hypothesis/ku-ro-total.yml) | hypothesis | KU-RO means "total" | 22 | 17v / 15i / 0o | 0v / 21i / 0o | 140 |
 | [libation-word-is-a-divine-name.yml](hypothesis/libation-word-is-a-divine-name.yml) | hypothesis | A-SA-SA-RA-ME names a goddess | 14 | 41v / 32i / 2o | 0v / 0i / 13o | 229 |
@@ -46,6 +47,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ap-za-2.yml](inscription/ap-za-2.yml) | inscription | AP Za 2 | 4 | 4v / 1i / 0o | 3v / 0i / 0o | 31 |
 | [ar-zf-1.yml](inscription/ar-zf-1.yml) | inscription | AR Zf 1 | 4 | 4v / 0i / 0o | 3v / 0i / 0o | 26 |
 | [ar-zf-2.yml](inscription/ar-zf-2.yml) | inscription | AR Zf 2 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 25 |
+| [arkh-2.yml](inscription/arkh-2.yml) | inscription | ARKH 2 | 4 | 4v / 0i / 0o | 3v / 0i / 0o | 27 |
 | [arkh-4.yml](inscription/arkh-4.yml) | inscription | ARKH 4 | 3 | 3v / 1i / 0o | 2v / 0i / 0o | 22 |
 | [cr-zg-4.yml](inscription/cr-zg-4.yml) | inscription | CR Zg 4 | 3 | 3v / 0i / 1o | 2v / 0i / 0o | 24 |
 | [go-2.yml](inscription/go-2.yml) | inscription | GO 2 | 3 | 4v / 1i / 0o | 2v / 0i / 0o | 23 |
@@ -166,7 +168,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [za-10.yml](inscription/za-10.yml) | inscription | ZA 10 | 5 | 3v / 0i / 0o | 4v / 0i / 0o | 34 |
 | [za-14.yml](inscription/za-14.yml) | inscription | ZA 14 | 3 | 4v / 0i / 0o | 2v / 0i / 0o | 22 |
 | [za-15.yml](inscription/za-15.yml) | inscription | ZA 15 | 4 | 5v / 1i / 0o | 3v / 0i / 0o | 34 |
-| [za-20.yml](inscription/za-20.yml) | inscription | ZA 20 | 3 | 5v / 2i / 0o | 2v / 0i / 0o | 29 |
+| [za-20.yml](inscription/za-20.yml) | inscription | ZA 20 | 4 | 5v / 2i / 0o | 3v / 0i / 0o | 34 |
 | [za-26.yml](inscription/za-26.yml) | inscription | ZA 26 | 3 | 5v / 1i / 0o | 2v / 0i / 0o | 25 |
 | [za-4.yml](inscription/za-4.yml) | inscription | ZA 4 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
 | [za-7.yml](inscription/za-7.yml) | inscription | ZA 7 | 3 | 4v / 1i / 0o | 2v / 0i / 0o | 24 |
@@ -238,6 +240,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ku-ni-su.yml](sign-sequence/ku-ni-su.yml) | sign-sequence | KU-NI-SU | 4 | 2v / 0i / 0o | 3v / 0i / 0o | 27 |
 | [ku-pa3-na-tu.yml](sign-sequence/ku-pa3-na-tu.yml) | sign-sequence | KU-PA3-NA-TU | 6 | 3v / 0i / 1o | 4v / 1i / 0o | 36 |
 | [ku-pa3-nu.yml](sign-sequence/ku-pa3-nu.yml) | sign-sequence | KU-PA3-NU | 4 | 3v / 0i / 1o | 3v / 0i / 0o | 28 |
+| [ku-ra.yml](sign-sequence/ku-ra.yml) | sign-sequence | KU-RA | 4 | 1v / 1i / 1o | 2v / 0i / 1o | 24 |
 | [ku-ro.yml](sign-sequence/ku-ro.yml) | sign-sequence | KU-RO | 3 | 6v / 0i / 0o | 2v / 0i / 0o | 28 |
 | [pa-i-to.yml](sign-sequence/pa-i-to.yml) | sign-sequence | PA-I-TO | 4 | 3v / 2i / 0o | 3v / 0i / 0o | 32 |
 | [pa-ja-re.yml](sign-sequence/pa-ja-re.yml) | sign-sequence | PA-JA-RE | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
