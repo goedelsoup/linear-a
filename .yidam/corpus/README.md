@@ -28,7 +28,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [initial-a-is-a-prefix.yml](hypothesis/initial-a-is-a-prefix.yml) | hypothesis | An initial A- is a prefix | 7 | 6v / 6i / 2o | 0v / 0i / 6o | 41 |
 | [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- or I- is a prefix | 22 | 27v / 11i / 2o | 0v / 0i / 21o | 172 |
 | [ki-ro-deficit.yml](hypothesis/ki-ro-deficit.yml) | hypothesis | KI-RO means "deficit" | 6 | 6v / 9i / 2o | 0v / 5i / 0o | 67 |
-| [ku-ni-su-is-emmer.yml](hypothesis/ku-ni-su-is-emmer.yml) | hypothesis | KU-NI-SU means "emmer" | 8 | 15v / 7i / 2o | 0v / 0i / 7o | 81 |
+| [ku-ni-su-is-emmer.yml](hypothesis/ku-ni-su-is-emmer.yml) | hypothesis | KU-NI-SU means "emmer" | 11 | 16v / 9i / 2o | 0v / 0i / 10o | 93 |
 | [ku-pa3-na-tu-is-a-plural.yml](hypothesis/ku-pa3-na-tu-is-a-plural.yml) | hypothesis | KU-PA3-NA-TU is the plural of KU-PA3-NU | 19 | 15v / 8i / 2o | 0v / 0i / 18o | 112 |
 | [ku-ra-is-a-total.yml](hypothesis/ku-ra-is-a-total.yml) | hypothesis | KU-RA marks a total on ZA 20 | 4 | 1v / 5i / 2o | 0v / 0i / 3o | 26 |
 | [ku-ro-semitic-cognate.yml](hypothesis/ku-ro-semitic-cognate.yml) | hypothesis | KU-RO is cognate with Semitic kl, "whole" | 4 | 23v / 13i / 3o | 0v / 0i / 3o | 100 |
