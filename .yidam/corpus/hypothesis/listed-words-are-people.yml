@@ -16,7 +16,7 @@ description: |
   ki-ke-ro, KI-DA-RO beside qi-ta-ro, KU-RE-JU beside ko-ri-jo, ME-KI-DI beside me-ki-ti, PA-RA-NE, QA-QA-RU beside qa-qa-ro, and
   SI-DA-RO beside si-ta-ro. Eight stand before the slash on sheep tablets, two before the sign for one man on As 604 and As 1519, and
   pa-ra-ne at the head of Vc 7616. [verified] [knossos-words.yml](../../computed/knossos-words.yml), [DAMOS](../../catalog/damos-linear-b-corpus.md)
-  Linear A words that are not before a number behave otherwise. Of 185 only one matches a person and three match places,
+  Linear A words that are not before a number behave otherwise. Of 184 only one matches a person and three match places,
   SE-TO-I-JA, SU-KI-RI-TA and WI-NA-DU. If being listed made no difference, so many people among the listed words would come about 1 time in
   900. [verified] [knossos-words.yml](../../computed/knossos-words.yml)
   So a listed word that recurs at Knossos is more often a person than anything else, and being listed is what makes the difference. [inference]
@@ -35,7 +35,7 @@ description: |
   The other 141 listed words do not recur, and the test says nothing directly about them. Goods and places can stand
   before a number too. [inference]
   A second test on 25 December 2026 left the 16 words out and asked whether the other 141 listed words begin and end as names of people at
-  Knossos do, and do so more than the 178 other Linear A words. The mark was again set before counting, and neither half
+  Knossos do, and do so more than the 177 other Linear A words. The mark was again set before counting, and neither half
   passes: 1 in 7 for first syllables and 2 in 5 for last ones. [verified] [name-endings.yml](../../computed/name-endings.yml)
   So the proposal gains nothing from the words that do not recur, and it still rests on the 16 that do. [inference] [name-endings.yml](../../computed/name-endings.yml)
   That is weak evidence against it, because the test could see little. People and ordinary words at Knossos begin nearly alike, so even if
@@ -44,7 +44,7 @@ description: |
   or -so, while a third of the listed words end in -NA, in -SE or -SI, or in T or D with E or I. [verified] [name-endings.yml](../../computed/name-endings.yml)
   A Cretan name may have been given a new ending in Linear B, and then its last syllable is no guide. Comparing the last consonants
   alone, which was tried afterwards, shows no difference either. [inference] [name-endings.yml](../../computed/name-endings.yml)
-  Listed words do begin differently from the other Linear A words, with fewer in A-, JA- and I- or E-, at about 1 in 370. Among words of tablets alone it is 1
+  Listed words do begin differently from the other Linear A words, with fewer in A-, JA- and I- or E-, at about 1 in 560. Among words of tablets alone it is 1
   in 11, so the words of offerings may make the difference. [inference] [name-endings.yml](../../computed/name-endings.yml)
   A third test on the same day took up the lists that set 1 beside every word, which are easily read as lists of single people. If only those
   named people, the words with 1 should match people at Knossos more often than the words with other amounts. The marks were again set before
@@ -67,7 +67,7 @@ description: |
   Nor would a pass have been independent. Chadwick and Ventris went by the place on the tablet too: of 300 words that stand as people, 296 are names to them. For
   two of the thirteen the lexicon even points to the Linear A word. [inference] [knossos-labels.yml](../../computed/knossos-labels.yml), [Linear B Lexicon](../../catalog/linear-b-lexicon-kinezika.md)
   With the labelled words of every site there are 14 names among 16 matches, 1 in 39, which would have passed. That was set as a check and not as the test. [verified] [knossos-labels.yml](../../computed/knossos-labels.yml)
-  The plainest contrast is again that of the lists. Names are matched by 13 of 157 listed words and by 2 of 185 others, about 1 time in 900 if being listed made no difference. Three of the others
+  The plainest contrast is again that of the lists. Names are matched by 13 of 157 listed words and by 2 of 184 others, about 1 time in 900 if being listed made no difference. Three of the others
   match places. [verified] [knossos-labels.yml](../../computed/knossos-labels.yml)
   That contrast was known from the first count and is seen here in much the same words, so it is not new evidence. [inference]
   All the results here were weighed together on 26 December 2026. Among 38 questions asked, 1 in 70 is no longer rare: the chance that luck alone gives a result
