@@ -71,6 +71,15 @@ description: |
   would not make the language Semitic. [inference]
   It takes the sound of both signs for granted. If KU or RO sounded otherwise in Linear A, the match is gone. [inference]
   Weighed with the 37 other questions asked here, a chance of 1 in 100 does not stand: luck would give a result as strong somewhere about 1 time in 3. [verified] [weigh-together.yml](../../computed/weigh-together.yml)
+  Gordon 1957, Pope 1958, Chadwick 1959 and Gordon's letter were read again on 27 December 2026 for the
+  links below. Gordon himself makes the match depend on the first sign: it "becomes likely" if the
+  sign is rightly identified with Linear B ku. [verified] [Gordon 1957](../../catalog/gordon-notes-on-minoan-linear-a.md)
+  By the rule used in [the carried-over values](linear-b-values-carry-over.yml) the value RO is an inference and KU is open. So the
+  match rests on the weaker of its two signs, and the link to those values is tagged open. [inference]
+  That KU-RO marks a total is the better founded of the two things it needs, and Chadwick calls the
+  meaning clear from usage alone. [verified] [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md)
+  The links to the word and to that reading are open all the same, since they are no firmer than the
+  proposal they belong to. [inference]
   It stays [open], and what leans in its favour is slight. The same word for "all" in a text that is not an account, or a second Semitic word used in the accounts, would
   help it. Whether the likeness is kinship, a loan or an accident is [open].
 properties:
@@ -80,9 +89,12 @@ properties:
 links:
   - target: ../sign-sequence/ku-ro.yml
     relationship: interprets
+    claim_tag: open
   - target: ku-ro-total.yml
     relationship: depends-on
+    claim_tag: open
   - target: linear-b-values-carry-over.yml
     relationship: depends-on
+    claim_tag: open
   - target: ../hypothesis.ont.yml
     relationship: instance-of
