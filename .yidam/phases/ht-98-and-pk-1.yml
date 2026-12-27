@@ -1,0 +1,9 @@
+format_version: 1
+phase: ht-98-and-pk-1
+type: Extraction
+input:
+  commit: 3549cc5aabaa5cf523a7faac9b89b3bd3e49cf63
+  manifest_sha256: 07424dc596d0b88e91320587202a74c0c03b6b754d5c68d83e43638593149c9a
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2

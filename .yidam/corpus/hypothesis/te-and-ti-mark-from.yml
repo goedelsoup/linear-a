@@ -38,7 +38,7 @@ description: |
   TI does stand by itself directly before a number seven times on tablets, but never between a whole word and its number. So that reading is possible and has no
   clear parallel in the texts as they are divided now. [inference] [same-endings.yml](../../computed/same-endings.yml)
   An ending with a use remains the simpler reading of HT 104. It does not say that the use is "from". [inference]
-  One more pair bears on the variant. TA-NA-TI is on HT 7, HT 10, HT 49 and HT 98, all from Haghia Triada, and TA-NA-TE is on [ZA 10](../inscription/za-10.yml) at Zakros. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
+  One more pair bears on the variant. TA-NA-TI is on HT 7, HT 10, HT 49 and [HT 98](../inscription/ht-98.yml), all from Haghia Triada, and TA-NA-TE is on [ZA 10](../inscription/za-10.yml) at Zakros. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
   That is what one ending written -TI in one place and -TE in another would give. It was noticed on 27 December 2026, and then counted, as told below. [inference]
   It is just as well one word whose last vowel varied. TA-NA by itself is not on either page, so nothing shows that TI or TE was added. [inference] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
   [HT 97](../inscription/ht-97.yml) has three entries in TI, KA-NU-TI, NA-TI and TA-TI, among others that end otherwise. It speaks for an ending with a use, if for anything, and not for "from". [inference] [Younger, HT texts](../../catalog/younger-ht-texts.md)
@@ -49,8 +49,11 @@ description: |
   A word written once cannot show two spellings, and only five of the 48 are in two texts or more. If each writing had TE or TI by luck, 3.6 words would still be expected to show both, and one or none would do so 7 times in 1,000. [verified] [te-or-ti.yml](../../computed/te-or-ti.yml)
   So the scribes did not write either as they pleased. This was worked out after the first run, and it leans on the libation word SI-RU-TE, which has TE on all seven of its texts. [inference] [te-or-ti.yml](../../computed/te-or-ti.yml)
   One ending spelled by the habit of a place is not shown either. On tablets 8 of 15 words have TI at Haghia Triada and 4 of 16 elsewhere, which is the direction supposed, but chance gives as wide a gap 1 time in 7. [verified] [te-or-ti.yml](../../computed/te-or-ti.yml)
-  Three of the six tablets that have two such words have both endings, HT 98, HT 117 and PK 1. HT 98 has TA-NA-TI on one side and DA-RU-NE-TE on the other. [verified] [te-or-ti.yml](../../computed/te-or-ti.yml), [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Three of the six tablets that have two such words have both endings, [HT 98](../inscription/ht-98.yml), [HT 117](../inscription/ht-117.yml) and [PK 1](../inscription/pk-1.yml). HT 98 has TA-NA-TI on one side and DA-RU-NE-TE on the other. [verified] [te-or-ti.yml](../../computed/te-or-ti.yml), [Younger, HT texts](../../catalog/younger-ht-texts.md)
   A scribe who writes both on one tablet is hardly spelling one ending by a local habit. [inference]
+  The three were read again on 27 December 2026, and they are not equally good. On HT 117 the word in -TE is in the heading and the two in -TI are entries. On HT 98 they are on two sides, and no scribe is named. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  PK 1 is the clearest. MA-TI-ZA-I-TE and MA-TE-TI are neighbours in one list, each with 1. A second word in -TI there, SI-[.]-NE-TI, has lost a sign, so the count left it out. [verified] [Younger, other texts](../../catalog/younger-other-texts.md), [te-or-ti.yml](../../computed/te-or-ti.yml)
+  So one list has both endings in the same use. That speaks against a spelling by habit. It does not show that they mean two things, and it says nothing of "from". [inference]
   Broken words with their end whole were counted too. They give no pair of TE and TI, where chance gives 0.09, so that says nothing. [verified] [te-or-ti.yml](../../computed/te-or-ti.yml)
   They do give one of SE and SI. U-TA-I-SE is on [KH 7](../inscription/kh-7.yml) and ]U-TA-I-SI on [KH 16](../inscription/kh-16.yml), both from Khania, and both before the sign *303+D. No sign of either is marked doubtful. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
   Younger lists both places under U-TA-I-SE. The tablets are by two scribes. If the word is one, E and I could change places at the end of a word from one hand to another. One pair is within chance, at 1 in 5. [inference] [te-or-ti.yml](../../computed/te-or-ti.yml), [Younger, other texts](../../catalog/younger-other-texts.md)
@@ -102,6 +105,15 @@ links:
     claim_tag: open
   - target: ../inscription/ht-97.yml
     relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-98.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-98.yml
+    relationship: challenged-by
+    claim_tag: open
+  - target: ../inscription/pk-1.yml
+    relationship: challenged-by
     claim_tag: open
   - target: ../hypothesis.ont.yml
     relationship: instance-of

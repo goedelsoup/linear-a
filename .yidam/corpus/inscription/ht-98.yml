@@ -1,0 +1,35 @@
+class: inscription
+label: HT 98
+description: |
+  A clay page tablet from room 7 of the Casa del Lebete at Haghia Triada, Heraklion Museum 1331, published in GORILA I, pages 160 to 161. Its top is lost. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Side a has five whole words, each with an amount less than one. TA-NA-TI is the first of them. Side b has wine and then DA-RU-NE-TE, with an amount that is doubtful. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  So the tablet has a word in -TI and a word in -TE, both whole, both with no sign in doubt, and both with an amount after them. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  They stand on two sides, and Younger names no scribe. That one hand wrote both, or that the two sides are one list, is not shown. [inference] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  The amounts on side a are parts of a unit, so people are not what is counted there. What is counted is lost with the top. [inference]
+  On [HT 7](ht-7.yml) TA-NA-TI has 1 in a list headed by the sign for a man, and on [HT 10](ht-10.yml) it has 9 and a quarter. It is also on [HT 49](ht-49.yml), its first sign doubtful there. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  TE-*301 is also on [HT 8](ht-8.yml), whose next entry is QA-*310-I with the same amount as TE-*301 has here. KA-RI-*310-I here has the same last two signs. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  The amounts are given with J as a half and E as a quarter, as is usual. K is a fraction sign left unconverted. [inference]
+properties:
+  siglum: HT 98
+  period: LM IB
+  condition: fragmentary
+  content: "[lost above]; ]-DE? 1[; ]TU? 1; TA-NA-TI 3/4; DI-RE-DI-NA 1/2; TE-*301 3/4; RO-KE 1/2; KA-RI-*310-I 1/4 // ]*188?[; ]VINa 3/4; DA-RU-NE-TE K+[?] (amount doubtful) [verified]"
+links:
+  - target: ../site/haghia-triada.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../sign/a-707.yml
+    relationship: bears
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../sign/a-704.yml
+    relationship: bears
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of
