@@ -1,0 +1,54 @@
+# Written by .yidam/capabilities/same-endings.py, which states the rules. Do not edit.
+lists: 54
+entries: 289
+sites: "Arkhalkhori 1, Haghia Triada 42, Palaikastro 1, Petras 1, Phaistos 1, Zakros 8"
+sizes: "3 entries: 14, 4 entries: 7, 5 entries: 13, 6 entries: 10, 7 entries: 4, 8 entries: 2, 10 entries: 1, 12 entries: 1, 13 entries: 1, 15 entries: 1"
+alike: {observed: 1, chance_mean: 0.01, chance_most: 2, p: 0.0132, shuffles: 20000, passes: true}
+pairs: {observed: 31, chance_mean: 20.74, chance_most: 39, p: 0.0148, shuffles: 20000, passes: true}
+pairs_checks:
+  each_once: {observed: 29, chance_mean: 20.59, chance_most: 40, p: 0.0355, shuffles: 10000}
+  not_akin: {observed: 27, chance_mean: 18.26, chance_most: 35, p: 0.0246, shuffles: 10000}
+  both: {observed: 25, chance_mean: 18.18, chance_most: 38, p: 0.0574, shuffles: 10000}
+  no_ti: {observed: 20, chance_mean: 16.82, chance_most: 36, p: 0.2301, shuffles: 10000}
+  haghia_triada: {observed: 19, chance_mean: 13.17, chance_most: 29, p: 0.0685, shuffles: 10000}
+  first_signs: {observed: 30, chance_mean: 29.59, chance_most: 47, p: 0.4859, shuffles: 10000}
+of_three: {words: 156, end_alike: 0.00121, end_in_ti: 0.000266, words_in_ti: 11, commonest: "NA 12, RU 11, TI 11, RE 9, JA 7, NI 6"}
+power:
+  1_in_20: {lists: 3, passes: 0.99}
+  1_in_10: {lists: 5, passes: 1.0}
+  1_in_5: {lists: 11, passes: 1.0}
+control:
+  lists: 220
+  entries: 1361
+  sample_size: 54
+  samples_passing_alike: 0.04
+  samples_passing_pairs: 1.0
+  whole_alike: {observed: 2, chance_mean: 0.57, chance_most: 4, p: 0.1119, shuffles: 1000, passes: false}
+  whole_pairs: {observed: 733, chance_mean: 376.39, chance_most: 460, p: 0.001, shuffles: 1000, passes: true}
+either_end: {observed: 1, chance_mean: 0.03, chance_most: 3, p: 0.0319, shuffles: 20000, passes: false}
+ti_alone: {times: 10, before_a_number: 7, between_word_and_number: 0, where: "HT119 TI+number, HT154. TI+number, MA1c TI, MA2b TI+number, MA2b TI, PH16b word+TI, PH30 TI+number, PK3 TI+number, ZA12a TI+number, ZA12b TI+number"}
+alike_lists:
+  - "HT104: DA-KU-SE-NE-TI, I-DU-TI, PA-DA-SU-TI"
+pairs_by_sign: "RE 6, TI 5, RU 4, TE 3, TU 2, *188 1, DA 1, E 1, JA 1, MA 1, NA 1, NI 1, NU 1, SU 1, TA 1, ZA 1"
+pairs_in:
+  - "HT10a: DA-RI-DA, SA-MA, DA-RE, *305-RU, U-*325-ZA, ME-ZA"
+  - "HT10b: TA-RI-NA, DA-RE, KA-SA-RU, *312-TA, TA-NA-TI, U-TI"
+  - "HT117a: TU-JU-MA, U-DI-MI, KU-RA-MU, DA-MI-NU, KU-PA3-NU, KU-KU-DA-RA, NA-DA-RE, TE-JA-RE, MI-RU-TA-RA-RE, KI-DA-RO, MA-RU, U-SU, KO-SA-I-TI, DA-NE-KU-TI, MI-TU"
+  - "HT119: JA-*345, KO-JA, *327-JU, RI-MI-SI, *306-TU, KU-PA3-NA-TU"
+  - "HT122a: DA-SI-*118, KU-DA, DA-RI-DA, PA-DE, QA-*310-I, TE-KI, PA-TA-NE, KU-PA3-NU, *324-DI-RA, JA-MI-DA-RE, SI-DA-RE, *306-TU, U-DE-ZA"
+  - "HT6b: DA-KI, DU-DA-MA, SA-MA, WA-DU-NI-MI, PA3-NI-NA, RA-TI-SE"
+  - "HT7a: DU-JA, I-RU-JA, DA-RE, TA-NA-TI, TE-TU"
+  - "HT85a: DA-SI-*118, DA-RI-DA, TE-KE, PA3-NI, KU-ZU-NI, DA-RE, U-*325-ZA"
+  - "HT86a: DI-DE-RU, SA-RU, MI-NU-TE, QA-RA2-WA"
+  - "HT88: KA-JU, KI-KI-NA, KU-PA3-NU, KU-PA3-PA3, PA-JA-RE, DA-TA-RE, SA-MA-RO, RE-ZA"
+  - "HT8b: PA3-*188, SU-PU2-*188, QA-*310-I, KA-PA, PA-JA-RE"
+  - "HT94b: DE-DI, TU-MA, PA-TA-NE, KE-KI-RU, SA-RU"
+  - "HT95a: DA-ME, DI-DE-RU, SA-RU, KU-NI-SU, MI-NU-TE, QE-RA2-U"
+  - "HT95b: DA-ME, DI-DE-RU, SA-RU, KU-NI-SU, MI-NU-TE, QE-RA2-U"
+  - "HT97a: MA-DI, NA-TI, KA-NU-TI, TA-TI, PA-I-TO"
+  - "PK1: O-TE-JA, NI-MI, O-KA-MI-ZA-SI-I-NA, KA-QA, TA2-TA-RE, TU-SU, RA-NA-TU-SU, MA-KA-I-TA, MA-TI-ZA-I-TE, TA2-TI-TE, MA-TE-TI, A-DU-ZA"
+  - "ZA10a: A-KU-MI-NA, A-DU-KU-MI-NA, DU-RE-ZA-SE, DA-I-PI-TA, TA-NA-TE, A-TA-NA-TE, A-MI-DA-U"
+  - "ZA10b: WA-*362, U-*49, A-DE, SA-MA, PA-JA-RE, RA2-RO-RE, A-MI-TA, MA-KI-DE-TE, KA-KU-NE-TE, MA-ZA"
+  - "ZA15a: SA-MI-DA-E, QE-SI-ZU-E, SI-PI-KI, JA-SA-MU, *28B-NU-MA-RE, I-TI-NI-SA, MI-ZA-SE"
+  - "ZA20: KU-RA, RU-MA-TA-SE, SI-TU, SI-TE-TU"
+  - "ZA8: TA-I-NU-MA-PA, KA-I-RO, MA-KA-I-SE, A-RI-NI-TA, DA-I-PI-TA"
