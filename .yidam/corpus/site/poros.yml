@@ -1,0 +1,9 @@
+class: site
+label: Poros
+description: |
+  Younger lists the texts with the prefix POR under Poros Herakleiou. POR Zg 1, a painted figurine, is one. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  site_code: POR
+links:
+  - target: ../site.ont.yml
+    relationship: instance-of

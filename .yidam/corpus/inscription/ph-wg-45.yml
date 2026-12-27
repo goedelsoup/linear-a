@@ -1,0 +1,22 @@
+class: inscription
+label: PH Wg 45
+description: |
+  A clay document from Vano 25 at Phaistos, Heraklion Museum 1535, published in GORILA II, page 96. The context is MM II. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger lists it among miscellaneous "roundels", in quotation marks. It was PH Wc 45 until Hallager reclassified it in 1996. [verified] [Younger, other texts](../../catalog/younger-other-texts.md), [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  It has one word, E-TA2-QE. All three signs are marked as doubtful, and Younger adds that the reading is very doubtful. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  siglum: PH Wg 45
+  period: MM II
+  condition: complete
+  content: "E?-TA2?-QE? [verified]"
+links:
+  - target: ../site/phaistos.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/roundel.yml
+    relationship: inscribed-on
+    claim_tag: inference
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of
