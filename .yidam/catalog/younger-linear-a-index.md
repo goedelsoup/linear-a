@@ -34,7 +34,8 @@ opening of 7a (chronology). The list of epigraphical conventions was read on 24 
 two lists of words shared with Linear B: those spelled the same and those that are very similar. The entries for DI-KI-TE, TU-RI-SA and
 DU-PU2-RE in the lists of place names and other words were found by a search and read then too.
 So was section 13c, on prefixes, with its report of Duhoux 1997. The entry for the sign *303 in the list of logograms was
-read on 27 December 2026.
+read on 27 December 2026. So were section 10c, on place names, the comment on HT 85, and the notes on *66 and on E-*82, and the page was searched for
+the words of HT 98, PK 1, ZA 4, ZA 5 and ZA 15.
 
 ## What it establishes
 

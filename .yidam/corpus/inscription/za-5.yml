@@ -9,6 +9,13 @@ description: |
   SA-MI-DA-E is on ZA 15 as well, with 4. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
   So side b most likely goes on with the wine of side a, and the tablets name the same parties more than once. [inference] [Younger, other texts](../../catalog/younger-other-texts.md)
   In a note on another text Younger calls O-TA-NI-ZA-SE a probable place name of the east end of Crete. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  That remark was checked on 27 December 2026. It is made in passing, in a note on TA-NI-KA, and no reason is given. O-TA-NI-ZA-SE is not in Younger's list of place names, nor anywhere else in the introduction. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  The reason may be a likeness to Itanos, a town of the far east of Crete, and to the place u-ta-no in Linear B. But the list gives Itanos to I-TI-NI-SA, on [ZA 15](za-15.yml). Both words can hardly be that name. [inference] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  O-TA-NI fits u-ta-no in its consonants and in one whole sign, and I-TI-NI in its consonants only. A-TA-NA-TE, on [ZA 10](za-10.yml), fits as well as the first. [verified] [place-names.yml](../../computed/place-names.yml)
+  Seven Linear A words fit a Cretan place name no better than O-TA-NI does, where chance gives 3.4 or 3.5, at 1 in 19 or 1 in 12. So about half of such fits should be accidents. [verified] [place-names.yml](../../computed/place-names.yml)
+  The end of the word leaves something over. Four whole words end in -ZA-SE, all on tablets of Zakros: this one, TU-MI-TI-ZA-SE on [ZA 14](za-14.yml), MI-ZA-SE on ZA 15 and DU-RE-ZA-SE on ZA 10. In the last Younger takes -SE for an added ending. [verified] [Younger, other texts](../../catalog/younger-other-texts.md), [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  So even if O-TA-NI is a place, the whole word could name a person or a group from it. [inference]
+  Whether O-TA-NI-ZA-SE is a place name is [open], and nothing read here argues for it.
   MA-KA-I-TA is also the last word of [PK 1](pk-1.yml), from Palaikastro. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
   The half is the fraction sign J, taken at its usual value. [inference]
 properties:
