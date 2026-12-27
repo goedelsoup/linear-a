@@ -642,3 +642,22 @@ reads  = [
 ]
 writes = [".yidam/computed/knossos-labels.yml"]
 verb   = "compute"
+
+# Whether A- is added to words that were not counted before, and whether three such pairs are out of the ordinary.
+[capability.a-prefix]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/a-prefix.py"]
+reads  = [
+  ".yidam/capabilities/a-prefix.py",
+  ".yidam/capabilities/printed_words.py",
+  ".yidam/capabilities/syllables.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/corpus/inscription/*.yml",
+  ".yidam/catalog/damos-linear-b-corpus.md",
+  ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
+  ".yidam/catalog/tlhdig.md",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+]
+writes = [".yidam/computed/a-prefix.yml"]
+verb   = "compute"
