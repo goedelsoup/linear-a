@@ -110,6 +110,18 @@ description: |
   older Hittite archives only 8 times. [verified] [lycian-greek-names.yml](../../computed/lycian-greek-names.yml)
   The evidence offered for an Anatolian language is therefore no better than an unrelated language would
   supply, so far as it can be counted. It is not shown to be wrong. [inference]
+  The two texts linked here were read again beside Finkelberg on 27 December 2026.
+  TL Za 1 is one of her examples of the opening word. She divides A-TA-I-*301-WA-JA into a noun and a
+  chain of particles, and says that if the sentence is Anatolian it is hard to avoid concluding that
+  it has no verb. [verified] [Finkelberg 1990](../../catalog/finkelberg-libation-vessels.md)
+  So the fullest text of the formula gives her the particles and no verb ending. [inference]
+  PK Za 11 has U-NA-RU-KA-NA-TI where other texts have a form in -SI. She calls it unique, and suggests
+  that it may be a third person singular in -ti. [verified] [Finkelberg 1990](../../catalog/finkelberg-libation-vessels.md)
+  All the signs of that word are sure on Younger's page. [Younger, other texts](../../catalog/younger-other-texts.md)
+  One word in one text shows the ending there, and the count above finds -TI or -DI about as common
+  everywhere else. [inference]
+  Both links are therefore tagged open. The link to the Semitic proposal is open as well, because
+  Chadwick allows both to hold if the tablets and the religious texts are in two languages. [inference]
   Whether any Anatolian reading survives those objections is [open].
 properties:
   kind: language-affiliation
@@ -119,11 +131,15 @@ properties:
 links:
   - target: linear-b-values-carry-over.yml
     relationship: depends-on
+    claim_tag: open
   - target: ../inscription/tl-za-1.yml
     relationship: rests-on
+    claim_tag: open
   - target: ../inscription/pk-za-11.yml
     relationship: rests-on
+    claim_tag: open
   - target: affiliation-semitic.yml
     relationship: competes-with
+    claim_tag: open
   - target: ../hypothesis.ont.yml
     relationship: instance-of
