@@ -94,6 +94,11 @@ description: |
   I-ZU-RI-NI-TA is whole on [PH 6](../inscription/ph-6.yml), but ZU-RI-NI-MA is on one sherd, [KN Zb 52](../inscription/kn-zb-52.yml), where RI is doubtful and Younger allows ZU-U-NI-MA. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
   So each of the two pairs that the looser count adds to I-DA-MA-TE hangs on one doubtful sign, and if either falls the count has two pairs and not three. [inference]
   PH 6 has three words in I- on four lines. Younger takes them for the prefix. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  The three pairs that two-sign words add were read as well. I-QA-*118 is the best of them. It heads lists of nearly the same goods on [HT 44](../inscription/ht-44.yml) and HT 131, and QA-*118 stands without a number on
+  [KH 10](../inscription/kh-10.yml). [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
+  I-RU-JA is an entry on HT 7, and RU-JA is one side of the roundel [KN Wc 26](../inscription/kn-wc-26.yml). All their signs are sure, and nothing but the spelling joins them. [inference] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
+  I-TA-JA is on HT 28. TA-JA is known only from the graffito HT Zd 157+156, where it is partly doubtful and where Olivier read it as the number five. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  That pair is weak, and the count needs all four pairs to come below 1 in 20, so without it I- is not above chance here either. [inference] [i-prefix.yml](../../computed/i-prefix.yml)
   Whether J- and I- are one prefix, or prefixes at all, and what they mean is [open].
 properties:
   kind: structural
@@ -140,6 +145,27 @@ links:
     relationship: rests-on
     claim_tag: open
   - target: ../inscription/kn-zb-52.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-44.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-131.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/kh-10.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-7.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/kn-wc-26.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-28.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-zd-157-156.yml
     relationship: rests-on
     claim_tag: open
   - target: ../hypothesis.ont.yml

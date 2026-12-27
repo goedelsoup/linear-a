@@ -1,0 +1,22 @@
+class: inscription
+label: HT 44
+description: |
+  A clay page tablet from magazine 59 of the Villa at Haghia Triada, Heraklion Museum 38, published in GORILA I, pages 84 to 85. Its foot is lost. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  I-QA-*118 heads side a, over grain, oil, olives, figs and wine. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Younger notes that the word recurs only on [HT 131](ht-131.yml), over almost the same goods. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+properties:
+  siglum: HT 44
+  period: LM IB
+  condition: fragmentary
+  content: "I-QA-*118 GRA+[?] [; ]OLE+KI 3; OLE+U 5[; OLE+RA 5; OLIV 1?[; ]FIC 1; VINa[; [vacant]; [lost below] // ]-JA? TE GRA+F [; ]5; FIC[; ]VINa? 75; ]18; ]10; ]vacat; [lost below] [verified]"
+links:
+  - target: ../site/haghia-triada.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of
