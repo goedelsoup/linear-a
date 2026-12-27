@@ -169,6 +169,16 @@ description: |
   Linear A words of four signs finds a match in the same way. [verified] [anatolian.yml](../../computed/anatolian.yml)
   The match also has a fitting sense, a title for a goddess, which the count leaves out. Its consonants alone
   say nothing about the language. [inference]
+  Two texts linked here as support were read again on 27 December 2026. Of PK Za 4 Rosen says that
+  the end of the word is damaged, and that there is much space before and after it, which suggests to
+  her that it was the only word on the cup (page 38). [verified] [Rosen 2026](../../catalog/rosen-cups-jars-and-cult.md)
+  Younger prints the text as broken after RA and says nothing of the space. [Younger, other texts](../../catalog/younger-other-texts.md)
+  If she is right, the cup is the best witness to the word standing alone. That suits a name, and it
+  also suits a word for a gift. [inference]
+  IO Za 16 has the logogram *123, which Younger calls AROM, directly before the word. [Younger, other texts](../../catalog/younger-other-texts.md)
+  If the logogram names the thing given, the word after it is more likely the one given to. The table
+  is broken just before the logogram, so what the sign belongs to is not shown. [inference]
+  Every link here is tagged open, no firmer than the reading. [inference]
   Whether the word is a name is [open].
 properties:
   kind: lexical-reading
@@ -178,10 +188,13 @@ properties:
 links:
   - target: ../sign-sequence/a-sa-sa-ra-me.yml
     relationship: interprets
+    claim_tag: open
   - target: ../sign-sequence/ja-sa-sa-ra-me.yml
     relationship: interprets
+    claim_tag: open
   - target: ../inscription/pk-za-4.yml
     relationship: rests-on
+    claim_tag: open
   - target: ../inscription/kh-zc-106.yml
     relationship: rests-on
     claim_tag: open
@@ -190,12 +203,16 @@ links:
     claim_tag: open
   - target: ../hypothesis/linear-b-values-carry-over.yml
     relationship: depends-on
+    claim_tag: open
   - target: ../hypothesis/libation-word-is-the-offering.yml
     relationship: competes-with
+    claim_tag: open
   - target: ../hypothesis/libation-word-is-a-verb.yml
     relationship: competes-with
+    claim_tag: open
   - target: ../inscription/io-za-16.yml
     relationship: rests-on
+    claim_tag: open
   - target: ../inscription/pk-za-11.yml
     relationship: challenged-by
     claim_tag: open
