@@ -124,8 +124,9 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [io-za-9.yml](inscription/io-za-9.yml) | inscription | IO Za 9 | 5 | 3v / 1i / 0o | 2v / 2i / 0o | 32 |
 | [io-zb-10.yml](inscription/io-zb-10.yml) | inscription | IO Zb 10 | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 29 |
 | [kh-10.yml](inscription/kh-10.yml) | inscription | KH 10 | 3 | 4v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [kh-16.yml](inscription/kh-16.yml) | inscription | KH 16 | 5 | 5v / 4i / 1o | 4v / 0i / 0o | 36 |
 | [kh-20.yml](inscription/kh-20.yml) | inscription | KH 20 | 3 | 3v / 1i / 0o | 2v / 0i / 0o | 22 |
-| [kh-7.yml](inscription/kh-7.yml) | inscription | KH 7 | 5 | 4v / 1i / 0o | 4v / 0i / 0o | 32 |
+| [kh-7.yml](inscription/kh-7.yml) | inscription | KH 7 | 5 | 6v / 1i / 0o | 4v / 0i / 0o | 34 |
 | [kh-zc-106.yml](inscription/kh-zc-106.yml) | inscription | KH Zc 106 | 5 | 7v / 2i / 1o | 1v / 1i / 2o | 37 |
 | [kn-wc-26.yml](inscription/kn-wc-26.yml) | inscription | KN Wc 26 | 3 | 3v / 0i / 0o | 2v / 0i / 0o | 20 |
 | [kn-za-10.yml](inscription/kn-za-10.yml) | inscription | KN Za 10 | 3 | 3v / 1i / 0o | 2v / 0i / 0o | 25 |
