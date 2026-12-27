@@ -1,0 +1,9 @@
+format_version: 1
+phase: knossos-labels
+type: Assessment
+input:
+  commit: 8cde3733bd9d10f60039c59ca213a78acb08055e
+  manifest_sha256: 7fc492bcf46cb8da78616098a6c33aca07801fc37b190d0494e9b0147cabcd79
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2

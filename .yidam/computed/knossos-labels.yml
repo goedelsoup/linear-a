@@ -1,0 +1,198 @@
+# Written by .yidam/capabilities/knossos-labels.py, which states the rules. Do not edit.
+lexicon_words: 2346
+knossos_words: {all: 1302, in_the_lexicon: 969, places: 58, people: 614, other: 297}
+agreement:
+  people by place: {places: 0, people: 296, other: 4, not in the lexicon: 37}
+  places by place: {places: 25, people: 0, other: 3, not in the lexicon: 2}
+  vocabulary by place: {places: 1, people: 52, other: 67, not in the lexicon: 29}
+  unplaced by place: {places: 32, people: 266, other: 223, not in the lexicon: 265}
+main:
+  entries: 157
+  matches:
+    all: {observed: 15, chance_mean: 4.14, chance_most: 13, p: 0.0002, shuffles: 5000}
+    places: {knossos_words: 58, observed: 1, chance_mean: 0.27, chance_most: 3, p: 0.2374, shuffles: 5000}
+    people: {knossos_words: 591, observed: 13, chance_mean: 3.02, chance_most: 9, p: 0.0002, shuffles: 5000}
+    other: {knossos_words: 287, observed: 1, chance_mean: 0.86, chance_most: 6, p: 0.5843, shuffles: 5000}
+  kinds:
+    people: {matches: 15, of_the_kind: 13, share: 0.867, share_among_chance_matches: 0.728, p_chance_matches: 0.1806, share_among_words_of_the_lengths: 0.663, p_words_of_the_lengths: 0.0756, shown: false}
+    places: {matches: 15, of_the_kind: 1, share: 0.067, share_among_chance_matches: 0.065, p_chance_matches: 0.6304, share_among_words_of_the_lengths: 0.074, p_words_of_the_lengths: 0.6831, shown: false}
+  power: {people_needed_to_pass: 15, matches_beyond_chance: 11, all_of_them_people: 0.284, half_of_them_people: 0.0, three_in_four_people: 0.011}
+  the_matches:
+    - "PA-I-TO: pa-i-to, places"
+    - "A-KI-RO: a-qi-ru, people"
+    - "A-TI-RU: a-ti-ro, people"
+    - "DA-I-PI-TA: da-i-pi-ta, people"
+    - "DI-DE-RU: di-de-ro, people"
+    - "KA-PO-RU: ka-pu-ro, people"
+    - "KA-SA-RU: ka-sa-ro, people"
+    - "KE-KI-RU: qi-qe-ro, people"
+    - "KI-DA-RO: ki-da-ro, people"
+    - "KU-RE-JU: ko-ri-jo, people"
+    - "ME-KI-DI: me-ki-ti, people"
+    - "QA-QA-RU: qa-qa-ro, people"
+    - "RI-KA-TA: re-ka-ta, people"
+    - "SI-DA-RO: si-ta-ro, people"
+    - "KI-RE-TA2: ki-ri-ta, other"
+every_site:
+  entries: 157
+  matches:
+    all: {observed: 16, chance_mean: 6.4, chance_most: 19, p: 0.0008, shuffles: 5000}
+    places: {knossos_words: 173, observed: 1, chance_mean: 0.6, chance_most: 5, p: 0.4519, shuffles: 5000}
+    people: {knossos_words: 972, observed: 14, chance_mean: 3.95, chance_most: 11, p: 0.0002, shuffles: 5000}
+    other: {knossos_words: 631, observed: 1, chance_mean: 1.86, chance_most: 8, p: 0.8538, shuffles: 5000}
+  kinds:
+    people: {matches: 16, of_the_kind: 14, share: 0.875, share_among_chance_matches: 0.617, p_chance_matches: 0.0259, share_among_words_of_the_lengths: 0.605, p_words_of_the_lengths: 0.0188, shown: true}
+    places: {matches: 16, of_the_kind: 1, share: 0.062, share_among_chance_matches: 0.093, p_chance_matches: 0.7922, share_among_words_of_the_lengths: 0.093, p_words_of_the_lengths: 0.7867, shown: false}
+  power: {people_needed_to_pass: 14, matches_beyond_chance: 10, all_of_them_people: 0.601, half_of_them_people: 0.004, three_in_four_people: 0.097}
+  the_matches:
+    - "PA-I-TO: pa-i-to, places"
+    - "A-KI-RO: a-qi-ru, people"
+    - "A-TI-RU: a-ti-ro, people"
+    - "DA-I-PI-TA: da-i-pi-ta, people"
+    - "DI-DE-RU: di-de-ro, people"
+    - "KA-PO-RU: ka-pu-ro, people"
+    - "KA-SA-RU: ka-sa-ro, people"
+    - "KE-KI-RU: qi-qe-ro, people"
+    - "KI-DA-RO: ki-da-ro, people"
+    - "KU-RE-JU: ko-ri-jo, people"
+    - "KU-ZU-NI: ko-so-ne, people"
+    - "ME-KI-DI: me-ki-ti, people"
+    - "QA-QA-RU: qa-qa-ro, people"
+    - "RI-KA-TA: re-ka-ta, people"
+    - "SI-DA-RO: si-ta-ro, people"
+    - "KI-RE-TA2: ki-ri-ta, other"
+last_vowel:
+  entries: 157
+  matches:
+    all: {observed: 25, chance_mean: 12.56, chance_most: 26, p: 0.0008, shuffles: 5000}
+    places: {knossos_words: 58, observed: 2, chance_mean: 1.37, chance_most: 6, p: 0.3945, shuffles: 5000}
+    people: {knossos_words: 576, observed: 21, chance_mean: 8.96, chance_most: 21, p: 0.0004, shuffles: 5000}
+    other: {knossos_words: 269, observed: 2, chance_mean: 2.23, chance_most: 8, p: 0.6667, shuffles: 5000}
+  kinds:
+    people: {matches: 25, of_the_kind: 21, share: 0.84, share_among_chance_matches: 0.713, p_chance_matches: 0.1202, share_among_words_of_the_lengths: 0.676, p_words_of_the_lengths: 0.0551, shown: false}
+    places: {matches: 25, of_the_kind: 2, share: 0.08, share_among_chance_matches: 0.109, p_chance_matches: 0.7775, share_among_words_of_the_lengths: 0.078, p_words_of_the_lengths: 0.594, shown: false}
+  power: {people_needed_to_pass: 23, matches_beyond_chance: 12, all_of_them_people: 0.235, half_of_them_people: 0.0, three_in_four_people: 0.017}
+  the_matches:
+    - "KA-RO-NA: ka-ru-no, places"
+    - "PA-I-TO: pa-i-to, places"
+    - "A-KI-RO: a-qi-ru, people"
+    - "A-RA-NA-RE: a-ra-na-ro, people"
+    - "A-TI-RU: a-de-ra2, people"
+    - "DA-I-PI-TA: da-i-pi-ta, people"
+    - "DA-TA-RE: ta-ta-ro, people"
+    - "DI-DE-RU: di-de-ro, people"
+    - "KA-PO-RU: ka-pu-ro, people"
+    - "KA-SA-RU: ka-sa-ro, people"
+    - "KE-KI-RU: qi-qe-ro, people"
+    - "KI-DA-RO: ki-da-ro, people"
+    - "KU-NI-TE: ku-ni-ta, people"
+    - "KU-RE-JU: ko-ri-jo, people"
+    - "KU-RU-KU: ku-ru-ka, people"
+    - "ME-KI-DI: me-ki-ti, people"
+    - "PA-JA-RE: pa-ja-ro, people"
+    - "QA-QA-RU: qa-qa-ro, people"
+    - "QA-RA2-WA: qa-ra2-wo, people"
+    - "QA-TI-JU: qa-ti-ja, people"
+    - "RI-KA-TA: re-ka-ta, people"
+    - "SI-DA-RE: si-ta-ro, people"
+    - "SI-DA-RO: si-ta-ro, people"
+    - "TA-NA-TE: ta-na-to, people"
+    - "TA-NA-TI: ta-na-to, people"
+    - "TA2-TA-RE: ta-ta-ro, people"
+    - "DI-RI-NA: te-re-no, other"
+    - "KI-RE-TA2: ki-ri-ta, other"
+only_people:
+  entries: 157
+  matches:
+    all: {observed: 15, chance_mean: 4.11, chance_most: 11, p: 0.0002, shuffles: 5000}
+    places: {knossos_words: 58, observed: 1, chance_mean: 0.27, chance_most: 4, p: 0.2406, shuffles: 5000}
+    people: {knossos_words: 587, observed: 13, chance_mean: 2.98, chance_most: 10, p: 0.0002, shuffles: 5000}
+    other: {knossos_words: 291, observed: 1, chance_mean: 0.85, chance_most: 7, p: 0.5819, shuffles: 5000}
+  kinds:
+    people: {matches: 15, of_the_kind: 13, share: 0.867, share_among_chance_matches: 0.726, p_chance_matches: 0.1821, share_among_words_of_the_lengths: 0.659, p_words_of_the_lengths: 0.0713, shown: false}
+    places: {matches: 15, of_the_kind: 1, share: 0.067, share_among_chance_matches: 0.066, p_chance_matches: 0.6455, share_among_words_of_the_lengths: 0.073, p_words_of_the_lengths: 0.6873, shown: false}
+  power: {people_needed_to_pass: 15, matches_beyond_chance: 11, all_of_them_people: 0.268, half_of_them_people: 0.0, three_in_four_people: 0.012}
+  the_matches:
+    - "PA-I-TO: pa-i-to, places"
+    - "A-KI-RO: a-qi-ru, people"
+    - "A-TI-RU: a-ti-ro, people"
+    - "DA-I-PI-TA: da-i-pi-ta, people"
+    - "DI-DE-RU: di-de-ro, people"
+    - "KA-PO-RU: ka-pu-ro, people"
+    - "KA-SA-RU: ka-sa-ro, people"
+    - "KE-KI-RU: qi-qe-ro, people"
+    - "KI-DA-RO: ki-da-ro, people"
+    - "KU-RE-JU: ko-ri-jo, people"
+    - "ME-KI-DI: me-ki-ti, people"
+    - "QA-QA-RU: qa-qa-ro, people"
+    - "RI-KA-TA: re-ka-ta, people"
+    - "SI-DA-RO: si-ta-ro, people"
+    - "KI-RE-TA2: ki-ri-ta, other"
+no_doubt:
+  entries: 157
+  matches:
+    all: {observed: 15, chance_mean: 4.09, chance_most: 14, p: 0.0002, shuffles: 5000}
+    places: {knossos_words: 58, observed: 1, chance_mean: 0.26, chance_most: 4, p: 0.2294, shuffles: 5000}
+    people: {knossos_words: 541, observed: 13, chance_mean: 2.84, chance_most: 12, p: 0.0002, shuffles: 5000}
+    other: {knossos_words: 337, observed: 1, chance_mean: 0.99, chance_most: 6, p: 0.6327, shuffles: 5000}
+  kinds:
+    people: {matches: 15, of_the_kind: 13, share: 0.867, share_among_chance_matches: 0.693, p_chance_matches: 0.1146, share_among_words_of_the_lengths: 0.613, p_words_of_the_lengths: 0.0332, shown: false}
+    places: {matches: 15, of_the_kind: 1, share: 0.067, share_among_chance_matches: 0.064, p_chance_matches: 0.6339, share_among_words_of_the_lengths: 0.073, p_words_of_the_lengths: 0.6791, shown: false}
+  power: {people_needed_to_pass: 14, matches_beyond_chance: 11, all_of_them_people: 0.638, half_of_them_people: 0.001, three_in_four_people: 0.061}
+  the_matches:
+    - "PA-I-TO: pa-i-to, places"
+    - "A-KI-RO: a-qi-ru, people"
+    - "A-TI-RU: a-ti-ro, people"
+    - "DA-I-PI-TA: da-i-pi-ta, people"
+    - "DI-DE-RU: di-de-ro, people"
+    - "KA-PO-RU: ka-pu-ro, people"
+    - "KA-SA-RU: ka-sa-ro, people"
+    - "KE-KI-RU: qi-qe-ro, people"
+    - "KI-DA-RO: ki-da-ro, people"
+    - "KU-RE-JU: ko-ri-jo, people"
+    - "ME-KI-DI: me-ki-ti, people"
+    - "QA-QA-RU: qa-qa-ro, people"
+    - "RI-KA-TA: re-ka-ta, people"
+    - "SI-DA-RO: si-ta-ro, people"
+    - "KI-RE-TA2: ki-ri-ta, other"
+not_by_place:
+  entries: 157
+  matches:
+    all: {observed: 8, chance_mean: 2.68, chance_most: 10, p: 0.0038, shuffles: 5000}
+    places: {knossos_words: 58, observed: 1, chance_mean: 0.27, chance_most: 3, p: 0.2416, shuffles: 5000}
+    people: {knossos_words: 312, observed: 6, chance_mean: 1.59, chance_most: 9, p: 0.0038, shuffles: 5000}
+    other: {knossos_words: 283, observed: 1, chance_mean: 0.82, chance_most: 6, p: 0.5715, shuffles: 5000}
+  kinds:
+    people: {matches: 8, of_the_kind: 6, share: 0.75, share_among_chance_matches: 0.594, p_chance_matches: 0.3046, share_among_words_of_the_lengths: 0.506, p_words_of_the_lengths: 0.1533, shown: false}
+    places: {matches: 8, of_the_kind: 1, share: 0.125, share_among_chance_matches: 0.101, p_chance_matches: 0.5771, share_among_words_of_the_lengths: 0.108, p_words_of_the_lengths: 0.5999, shown: false}
+  power: {people_needed_to_pass: 8, matches_beyond_chance: 5, all_of_them_people: 0.213, half_of_them_people: 0.006, three_in_four_people: 0.05}
+  the_matches:
+    - "PA-I-TO: pa-i-to, places"
+    - "A-KI-RO: a-qi-ru, people"
+    - "DA-I-PI-TA: da-i-pi-ta, people"
+    - "KA-PO-RU: ka-pu-ro, people"
+    - "KE-KI-RU: qi-qe-ro, people"
+    - "KI-DA-RO: ki-da-ro, people"
+    - "RI-KA-TA: re-ka-ta, people"
+    - "KI-RE-TA2: ki-ri-ta, other"
+others:
+  entries: 185
+  matches:
+    all: {observed: 6, chance_mean: 3.64, chance_most: 13, p: 0.1518, shuffles: 5000}
+    places: {knossos_words: 58, observed: 3, chance_mean: 0.25, chance_most: 3, p: 0.0026, shuffles: 5000}
+    people: {knossos_words: 591, observed: 2, chance_mean: 2.56, chance_most: 9, p: 0.7391, shuffles: 5000}
+    other: {knossos_words: 287, observed: 1, chance_mean: 0.83, chance_most: 5, p: 0.5747, shuffles: 5000}
+  kinds:
+    people: {matches: 6, of_the_kind: 2, share: 0.333, share_among_chance_matches: 0.702, p_chance_matches: 0.9885, share_among_words_of_the_lengths: 0.659, p_words_of_the_lengths: 0.9789, shown: false}
+    places: {matches: 6, of_the_kind: 3, share: 0.5, share_among_chance_matches: 0.069, p_chance_matches: 0.0056, share_among_words_of_the_lengths: 0.069, p_words_of_the_lengths: 0.005, shown: true}
+  power: {people_needed_to_pass: null, matches_beyond_chance: 2, all_of_them_people: 0.0, half_of_them_people: 0.0, three_in_four_people: 0.0}
+  the_matches:
+    - "SE-TO-I-JA: se-to-i-ja, places"
+    - "SU-KI-RI-TA: su-ki-ri-ta, places"
+    - "WI-NA-DU: wi-na-to, places"
+    - "DA-NA-TU: ta-na-to, people"
+    - "I-TA-JA: i-ta-ja, people"
+    - "KI-RI-TA2: ki-ri-ta, other"
+listed_or_not: {people_listed: 13, of_entries: 157, people_not_listed: 2, of_others: 185, p_people: 0.00113}
+matches_not_in_the_lexicon:
+  - "PA-RA-NE: pa-ra-ne"

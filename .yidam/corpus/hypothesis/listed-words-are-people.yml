@@ -58,15 +58,27 @@ description: |
   HT 117 and 8 on HT 39, as people who give or receive goods would. [inference] [one-lists.yml](../../computed/one-lists.yml)
   Davis and Valério wrote on such lists in 2020. Their chapter could not be opened, so it is not known here whether they pair the same
   words. [open]
-  All the results here were weighed together on 26 December 2026. Among 37 questions asked, 1 in 70 is no longer rare: the chance that luck alone gives a result
-  as strong as this somewhere among those not yet explained is about 2 in 5. Counting all five tests of this proposal together gives 1 in 15 at best. [verified] [weigh-together.yml](../../computed/weigh-together.yml)
+  A fourth test on 26 December 2026 took another judge, a lexicon that mostly gives the glossary of Chadwick and Ventris. It has 15 of the 16 words. Thirteen are names of people there, PA-I-TO is a
+  place, and ki-ri-ta beside KI-RE-TA2 is barley or a word that describes cloth. It lacks pa-ra-ne. [verified] [knossos-labels.yml](../../computed/knossos-labels.yml), [Linear B Lexicon](../../catalog/linear-b-lexicon-kinezika.md)
+  Three words that no tablet here shows to be people are names to them: da-i-pi-ta, ka-pu-ro beside KA-PO-RU, and re-ka-ta beside RI-KA-TA. [verified] [knossos-labels.yml](../../computed/knossos-labels.yml)
+  Yet the test falls short, by the mark set before. Six in ten of the labelled words of Knossos are names, and 73 in 100 of the matches made by chance are. So 13 of 15 comes about 1 time in 6 against
+  chance matches, and 1 in 13 against words of the same lengths. All 15 would have been needed. [verified] [knossos-labels.yml](../../computed/knossos-labels.yml)
+  The test could see little. If every match beyond chance were a person it would pass 28 times in 100, so its failure is hardly evidence against the proposal. [verified] [knossos-labels.yml](../../computed/knossos-labels.yml)
+  Nor would a pass have been independent. Chadwick and Ventris went by the place on the tablet too: of 300 words that stand as people, 296 are names to them. For
+  two of the thirteen the lexicon even points to the Linear A word. [inference] [knossos-labels.yml](../../computed/knossos-labels.yml), [Linear B Lexicon](../../catalog/linear-b-lexicon-kinezika.md)
+  With the labelled words of every site there are 14 names among 16 matches, 1 in 39, which would have passed. That was set as a check and not as the test. [verified] [knossos-labels.yml](../../computed/knossos-labels.yml)
+  The plainest contrast is again that of the lists. Names are matched by 13 of 157 listed words and by 2 of 185 others, about 1 time in 900 if being listed made no difference. Three of the others
+  match places. [verified] [knossos-labels.yml](../../computed/knossos-labels.yml)
+  That contrast was known from the first count and is seen here in much the same words, so it is not new evidence. [inference]
+  All the results here were weighed together on 26 December 2026. Among 38 questions asked, 1 in 70 is no longer rare: the chance that luck alone gives a result
+  as strong as this somewhere among those not yet explained is about 2 in 5. Counting all six tests of this proposal together gives 1 in 12 at best. [verified] [weigh-together.yml](../../computed/weigh-together.yml)
   So by its own test the proposal does not stand. In its favour, listed words recur at Knossos far beyond chance, and of the words not before a number only
   one matches a person. But the first shows that words were shared and not of what kind, and the second was among the checks made afterwards. [inference]
   Nothing here tells what language Linear A is. Names pass from one language to another, and
   these stand in Greek records at Knossos. [inference]
   The standing was an inference until 26 December 2026 and is now [open]. No text and no count changed. What changed is that the number of tests made was allowed for. That does not
   show the proposal wrong. [inference]
-  More listed words, or an index that sorts the Knossos words by other means, would be a fair test of it. Beginnings and endings
+  A second judge of the Knossos words has now been tried and could not settle it, since there are too few matches. More listed words would be a fair test of it. Beginnings and endings
   are not. [inference]
 properties:
   kind: structural

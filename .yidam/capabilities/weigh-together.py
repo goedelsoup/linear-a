@@ -27,6 +27,7 @@ Three more views, none of which can make a result stand:
 And what a failure is worth. `reach` is how often the test would have passed if the claim were true, as its calculator measured it
 in the case named. A test with a mark of 1 in 20 that fails makes the claim less likely by (1 - reach) / 0.95: near 1
 says nothing, and near 0 speaks strongly against it. That is worth only as much as the case named is like the claim.
+One question was added on 26 December 2026, after the first run with 37: the names by the lexicon, from knossos-labels.py.
 Run with `yidam run weigh-together`, or by hand from the repository root. Nothing in it is random.
 """
 import glob
@@ -48,6 +49,8 @@ QUESTIONS = [
     ("Cretan place names", "linear-b-values-carry-over", "asked", False, "place-names",
      ["bennet/words_fitting_exact/made_up_words/p", "bennet/words_fitting_exact/other_names/p"], None),
     ("listed words that recur are people", "listed-words-are-people", "asked", False, "knossos-words",
+     ["main/kinds/people/p_chance_matches", "main/kinds/people/p_words_of_the_lengths"], ("three in four are people", "main/power/three_in_four_people")),
+    ("listed words that recur are names to scholars", "listed-words-are-people", "asked", False, "knossos-labels",
      ["main/kinds/people/p_chance_matches", "main/kinds/people/p_words_of_the_lengths"], ("three in four are people", "main/power/three_in_four_people")),
     ("listed words begin as names do", "listed-words-are-people", "asked", False, "name-endings", ["main/first/p"], ("half are names", "power/half/first")),
     ("listed words end as names do", "listed-words-are-people", "asked", False, "name-endings", ["main/last/p"], ("half are names", "power/half/last")),
