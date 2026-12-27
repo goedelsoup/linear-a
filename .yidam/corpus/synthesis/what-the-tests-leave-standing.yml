@@ -40,6 +40,8 @@ description: |
   [The lists name people](../hypothesis/listed-words-are-people.yml). Of 16 listed words that recur at Knossos, eleven are people there, which chance matches would give 1 time in 70.
   Three of the five checks made afterwards fall short, the match needs a loose spelling, and it does not stand once all tests are
   allowed for. [verified] [knossos-words.yml](../../computed/knossos-words.yml), [DAMOS](../../catalog/damos-linear-b-corpus.md)
+  A lexicon that gives the judgement of Chadwick and Ventris calls 13 of 15 matches names, but so many Knossos words are names that all 15 would have been needed. That test would pass only
+  28 times in 100 if every match beyond chance were a person. [verified] [knossos-labels.yml](../../computed/knossos-labels.yml)
   It was counted among the proposals that held until the tests were weighed together. That Linear A words recur in Linear B still
   stands, and it shows that words were shared, not that they are names. [inference] [weigh-together.yml](../../computed/weigh-together.yml)
   [KU-NI-SU as emmer](../hypothesis/ku-ni-su-is-emmer.yml). The sound is good, with a chance of 1.5 in 100 at best, but the tablets seem to use the word as a name. [inference] [grain-word.yml](../../computed/grain-word.yml)
@@ -81,16 +83,16 @@ description: |
   standard for that reason in 1959. [inference] [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md)
   Fourth, a pattern noticed first and counted afterwards is worth little until fresh words bear it out. The Luwian likeness failed on them, and -RE and -RU have had none. [inference]
 
-  Many tests were made, and some should pass by luck. So the results were weighed together, 37 questions that were asked and nine patterns that were noticed in the texts first. The rules
+  Many tests were made, and some should pass by luck. So the results were weighed together, 38 questions that were asked and nine patterns that were noticed in the texts first. The rules
   were fixed before the sum was done, but every figure had been seen, so they are not blind. [verified] [weigh-together.yml](../../computed/weigh-together.yml)
-  Four results stand when the chance of even one false find among all 37 is kept under 1 in 20. They are the KU-RO sums, the words spelled as in Linear B, the value DA, and that signs keep to
-  certain places in a word. The first two stand even against all 428 figures the calculators print. DA is close to the mark. [verified] [weigh-together.yml](../../computed/weigh-together.yml)
+  Four results stand when the chance of even one false find among all 38 is kept under 1 in 20. They are the KU-RO sums, the words spelled as in Linear B, the value DA, and that signs keep to
+  certain places in a word. The first two stand even against all 485 figures the calculators print. DA is close to the mark. [verified] [weigh-together.yml](../../computed/weigh-together.yml)
   Seven more are under 1 in 20 by themselves and fall short together. They are the Cretan place names, KU-RO beside words for "all", the people at Knossos, entries of one list that end alike,
   the value DI, headings that are seldom entries, and changed beginnings. [verified] [weigh-together.yml](../../computed/weigh-together.yml)
-  Eleven of the 37 are under 1 in 20, where luck gives about two. So some of the seven may be real, but nothing says which, and several rest on the same matches with Knossos. [inference] [weigh-together.yml](../../computed/weigh-together.yml)
+  Eleven of the 38 are under 1 in 20, where luck gives about two. So some of the seven may be real, but nothing says which, and several rest on the same matches with Knossos. [inference] [weigh-together.yml](../../computed/weigh-together.yml)
   None of the nine noticed patterns stands under the harsh rule set for them, the order of the formula and the endings -RE and -RU among them. Such a pattern may be real all the same. It needs fresh
   words. [inference] [weigh-together.yml](../../computed/weigh-together.yml)
-  Of the 17 questions about a particular language one is under 1 in 20, about as many as luck gives. It is KU-RO beside words for "all", which can be borrowed. Of the other 20 questions
+  Of the 17 questions about a particular language one is under 1 in 20, about as many as luck gives. It is KU-RO beside words for "all", which can be borrowed. Of the other 21 questions
   ten are. [verified] [weigh-together.yml](../../computed/weigh-together.yml)
   So nothing that stands points to a language. [inference]
 
@@ -99,7 +101,7 @@ description: |
   Failure means more in some tests than in others. The counts of shared words and of Luwian syllables were shown able to find a likeness that is there. The test
   for Finkelberg's verb endings finds them in only 13 of 100 samples of real Luwian, so finding none in Linear A says little. [verified] [anatolian.yml](../../computed/anatolian.yml), [luwian-syllables.yml](../../computed/luwian-syllables.yml)
 
-  Four things would move this most. The full publication of the ivory sceptre from Knossos would test the fractions and give fresh words. An index of the names at Knossos would test the people on other grounds than the layout of the tablets. A list of personal names from western or southern
+  Four things would move this most. The full publication of the ivory sceptre from Knossos would test the fractions and give fresh words. More listed words would test the people, since a second judge of the Knossos words could not settle it. A list of personal names from western or southern
   Anatolia of Linear A's own time would test the Anatolian case, since names of Greek and Roman times do not reach back so far. New Linear A texts would supply the fresh words that most of the undecided proposals lack. [inference]
   Which language Linear A records is [open].
 properties:
