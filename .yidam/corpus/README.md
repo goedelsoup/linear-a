@@ -31,7 +31,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [ku-pa3-na-tu-is-a-plural.yml](hypothesis/ku-pa3-na-tu-is-a-plural.yml) | hypothesis | KU-PA3-NA-TU is the plural of KU-PA3-NU | 14 | 14v / 5i / 2o | 0v / 0i / 13o | 93 |
 | [ku-ro-semitic-cognate.yml](hypothesis/ku-ro-semitic-cognate.yml) | hypothesis | KU-RO is cognate with Semitic kl, "whole" | 4 | 21v / 11i / 3o | — | 88 |
 | [ku-ro-total.yml](hypothesis/ku-ro-total.yml) | hypothesis | KU-RO means "total" | 22 | 17v / 15i / 0o | 0v / 21i / 0o | 140 |
-| [libation-word-is-a-divine-name.yml](hypothesis/libation-word-is-a-divine-name.yml) | hypothesis | A-SA-SA-RA-ME names a goddess | 14 | 38v / 29i / 2o | 0v / 0i / 6o | 212 |
+| [libation-word-is-a-divine-name.yml](hypothesis/libation-word-is-a-divine-name.yml) | hypothesis | A-SA-SA-RA-ME names a goddess | 14 | 39v / 32i / 2o | 0v / 0i / 13o | 229 |
 | [libation-word-is-a-verb.yml](hypothesis/libation-word-is-a-verb.yml) | hypothesis | The libation word is an Akkadian verb, "sets aright" | 11 | 20v / 16i / 2o | 0v / 0i / 10o | 106 |
 | [libation-word-is-the-offering.yml](hypothesis/libation-word-is-the-offering.yml) | hypothesis | JA-SA-SA-RA-ME names the thing dedicated | 24 | 44v / 33i / 2o | 0v / 0i / 23o | 271 |
 | [linear-b-values-carry-over.yml](hypothesis/linear-b-values-carry-over.yml) | hypothesis | Linear B sound values carry over to Linear A | 34 | 31v / 30i / 3o | 0v / 22i / 11o | 280 |
@@ -138,7 +138,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [pk-za-18.yml](inscription/pk-za-18.yml) | inscription | PK Za 18 | 3 | 4v / 0i / 0o | 2v / 0i / 0o | 23 |
 | [pk-za-20.yml](inscription/pk-za-20.yml) | inscription | PK Za 20 | 4 | 3v / 1i / 0o | 2v / 1i / 0o | 26 |
 | [pk-za-27.yml](inscription/pk-za-27.yml) | inscription | PK Za 27 | 5 | 3v / 1i / 0o | 3v / 1i / 0o | 32 |
-| [pk-za-4.yml](inscription/pk-za-4.yml) | inscription | PK Za 4 | 4 | 3v / 1i / 0o | 2v / 1i / 0o | 27 |
+| [pk-za-4.yml](inscription/pk-za-4.yml) | inscription | PK Za 4 | 4 | 4v / 1i / 1o | 2v / 1i / 0o | 30 |
 | [pk-za-8.yml](inscription/pk-za-8.yml) | inscription | PK Za 8 | 8 | 4v / 2i / 0o | 2v / 5i / 0o | 47 |
 | [pl-zf-1.yml](inscription/pl-zf-1.yml) | inscription | PL Zf 1 | 4 | 4v / 1i / 0o | 2v / 1i / 0o | 31 |
 | [por-zg-1.yml](inscription/por-zg-1.yml) | inscription | POR Zg 1 | 4 | 8v / 1i / 1o | 2v / 0i / 1o | 34 |
