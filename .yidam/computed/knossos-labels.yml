@@ -176,15 +176,15 @@ not_by_place:
     - "RI-KA-TA: re-ka-ta, people"
     - "KI-RE-TA2: ki-ri-ta, other"
 others:
-  entries: 185
+  entries: 184
   matches:
-    all: {observed: 6, chance_mean: 3.64, chance_most: 13, p: 0.1518, shuffles: 5000}
-    places: {knossos_words: 58, observed: 3, chance_mean: 0.25, chance_most: 3, p: 0.0026, shuffles: 5000}
-    people: {knossos_words: 591, observed: 2, chance_mean: 2.56, chance_most: 9, p: 0.7391, shuffles: 5000}
-    other: {knossos_words: 287, observed: 1, chance_mean: 0.83, chance_most: 5, p: 0.5747, shuffles: 5000}
+    all: {observed: 6, chance_mean: 3.64, chance_most: 13, p: 0.157, shuffles: 5000}
+    places: {knossos_words: 58, observed: 3, chance_mean: 0.23, chance_most: 3, p: 0.0016, shuffles: 5000}
+    people: {knossos_words: 591, observed: 2, chance_mean: 2.56, chance_most: 10, p: 0.7327, shuffles: 5000}
+    other: {knossos_words: 287, observed: 1, chance_mean: 0.85, chance_most: 6, p: 0.5687, shuffles: 5000}
   kinds:
-    people: {matches: 6, of_the_kind: 2, share: 0.333, share_among_chance_matches: 0.702, p_chance_matches: 0.9885, share_among_words_of_the_lengths: 0.659, p_words_of_the_lengths: 0.9789, shown: false}
-    places: {matches: 6, of_the_kind: 3, share: 0.5, share_among_chance_matches: 0.069, p_chance_matches: 0.0056, share_among_words_of_the_lengths: 0.069, p_words_of_the_lengths: 0.005, shown: true}
+    people: {matches: 6, of_the_kind: 2, share: 0.333, share_among_chance_matches: 0.703, p_chance_matches: 0.9885, share_among_words_of_the_lengths: 0.658, p_words_of_the_lengths: 0.9785, shown: false}
+    places: {matches: 6, of_the_kind: 3, share: 0.5, share_among_chance_matches: 0.064, p_chance_matches: 0.0048, share_among_words_of_the_lengths: 0.069, p_words_of_the_lengths: 0.0048, shown: true}
   power: {people_needed_to_pass: null, matches_beyond_chance: 2, all_of_them_people: 0.0, half_of_them_people: 0.0, three_in_four_people: 0.0}
   the_matches:
     - "SE-TO-I-JA: se-to-i-ja, places"
@@ -193,6 +193,6 @@ others:
     - "DA-NA-TU: ta-na-to, people"
     - "I-TA-JA: i-ta-ja, people"
     - "KI-RI-TA2: ki-ri-ta, other"
-listed_or_not: {people_listed: 13, of_entries: 157, people_not_listed: 2, of_others: 185, p_people: 0.00113}
+listed_or_not: {people_listed: 13, of_entries: 157, people_not_listed: 2, of_others: 184, p_people: 0.00116}
 matches_not_in_the_lexicon:
   - "PA-RA-NE: pa-ra-ne"
