@@ -23,7 +23,7 @@ description: |
   So three such pairs in so short a list are more than Linear B leads one to expect, and a language with prefixes gives them more often. That speaks for A- a little. [inference]
   It is no proof, for three reasons. The same pairs are half of the six that already set Linear A apart from Linear B in [another count](../../computed/word-beginnings.yml), so this is not a second witness. [inference]
   Longer words begin with A in Linear A about one time in four and in Linear B about one in six, so pairs by accident are commoner here. The shuffle that allows for this gives some sign as rare a count 9 times in 100. [inference] [i-prefix.yml](../../computed/i-prefix.yml)
-  And the pattern was noticed before it was tested. By the rule this corpus sets for such patterns, which multiplies the chance by 544, it does not stand. [inference] [weigh-together.yml](../../computed/weigh-together.yml)
+  And the pattern was noticed before it was tested. By the rule this corpus sets for such patterns, which multiplies the chance by 544, it does not stand. It has the smallest chance of the ten such patterns, 1 in 400. [verified] [weigh-together.yml](../../computed/weigh-together.yml)
   Whether A- is a prefix is still [open]. Counting again in the texts held here will not settle it. A new pair, or a word used both ways in one kind of list, would help it.
 properties:
   kind: structural
