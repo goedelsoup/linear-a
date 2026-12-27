@@ -1,0 +1,77 @@
+# Written by .yidam/capabilities/te-or-ti.py, which states the rules. Do not edit.
+words: 394
+in_te: 28
+in_ti: 21
+alike_but_for_the_last_sign: 35
+swap: {observed: 1, chance_mean: 0.13, chance_most: 3, p: 0.1222, shuffles: 20000, passes: false}
+swap_without_ta_na: {observed: 0, chance_mean: 0.11, chance_most: 2, p: 1.0, shuffles: 20000}
+vowel: {observed: 1, chance_mean: 0.34, chance_most: 4, p: 0.2884, shuffles: 20000, passes: false}
+vowel_without_ta_na: {observed: 0, chance_mean: 0.31, chance_most: 4, p: 1.0, shuffles: 20000}
+vowel_pairs:
+  - "TA-NA-TE / TA-NA-TI"
+place:
+  haghia_triada: {te: 7, ti: 8}
+  elsewhere: {te: 12, ti: 4}
+  p: 0.1467
+  passes: false
+  words:
+    - "*312-TE-TE: HT"
+    - "A-KI-PI-E-TE: KH"
+    - "A-TA-NA-TE: ZA"
+    - "AU-RE-TE: KH"
+    - "DA-JU-TE: HT"
+    - "DA-KU-SE-NE-TI: HT"
+    - "DA-NE-KU-TI: HT"
+    - "DA-RU-NE-TE: HT"
+    - "I-DU-TI: HT"
+    - "JA-DU-RA-TI: KN"
+    - "JA-KU-TI: KN"
+    - "KA-KU-NE-TE: ZA"
+    - "KA-NU-TI: HT"
+    - "KO-SA-I-TI: HT"
+    - "KU-NI-TE: KH"
+    - "MA-KA-RI-TE: HT"
+    - "MA-KI-DE-TE: ZA"
+    - "MA-TE-TI: PK"
+    - "MA-TI-ZA-I-TE: PK"
+    - "MI-NU-TE: HT"
+    - "PA-DA-SU-TI: HT"
+    - "PA3-KA-RA-TI: HT"
+    - "PI-*34-TE: HT"
+    - "QA-TI-DA-TE: HT"
+    - "RI-RU-MA-TI: PH"
+    - "SI-DA-TE: ARKH"
+    - "TA-NA-TE: ZA"
+    - "TA-NA-TI: HT"
+    - "TA2-TI-TE: PK"
+    - "TI-MA-RU-WI-TE: PYR"
+    - "WI-RA-RE-MI-TE: ZA"
+  several: 6
+  together:
+    - "HT117: DA-NE-KU-TI, KO-SA-I-TI, MA-KA-RI-TE"
+    - "HT98: DA-RU-NE-TE, TA-NA-TI"
+    - "PK1: MA-TE-TI, MA-TI-ZA-I-TE, TA2-TI-TE"
+fresh:
+  pieces: 68
+  pieces_in_te_or_ti: 9
+  alike_but_for_the_last_sign: 19
+  swap: {observed: 0, chance_mean: 0.09, chance_most: 3, p: 1.0, shuffles: 20000}
+  vowel: {observed: 1, chance_mean: 0.24, chance_most: 4, p: 0.2074, shuffles: 20000}
+  pairs:
+    - "U-TA-I-SE / U-TA-I-SI"
+every_vowel:
+  AE: {observed: 1, chance_mean: 0.53, chance_most: 5, p: 0.4198, shuffles: 20000}
+  AI: {observed: 0, chance_mean: 0.4, chance_most: 4, p: 1.0, shuffles: 20000}
+  AO: {observed: 1, chance_mean: 0.16, chance_most: 3, p: 0.1491, shuffles: 20000}
+  AU: {observed: 0, chance_mean: 0.38, chance_most: 4, p: 1.0, shuffles: 20000}
+  EI: {observed: 1, chance_mean: 0.34, chance_most: 4, p: 0.2885, shuffles: 20000}
+  EO: {observed: 1, chance_mean: 0.22, chance_most: 4, p: 0.1981, shuffles: 20000}
+  EU: {observed: 0, chance_mean: 0.28, chance_most: 4, p: 1.0, shuffles: 20000}
+  IO: {observed: 0, chance_mean: 0.08, chance_most: 3, p: 1.0, shuffles: 20000}
+  IU: {observed: 0, chance_mean: 0.2, chance_most: 4, p: 1.0, shuffles: 20000}
+  OU: {observed: 1, chance_mean: 0.12, chance_most: 3, p: 0.1098, shuffles: 20000}
+free: {words: 48, in_two_texts_or_more: 5, pairs_expected: 3.62, none_or_one: 0.007, which: "I-DA-MA 2, MA-KA-RI 2, MI-NU 3, SI-RU 7, TA-NA 5"}
+reach:
+  swap_pairs_needed: 2
+  swap: {1_in_20: 0.734, 1_in_10: 0.968, 1_in_5: 1.0}
+  vowel_in_linear_b: {lists: 400, passes: 0.062, pairs_on_average: 0.15, chance_on_average: 0.02}

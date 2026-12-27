@@ -39,10 +39,22 @@ description: |
   clear parallel in the texts as they are divided now. [inference] [same-endings.yml](../../computed/same-endings.yml)
   An ending with a use remains the simpler reading of HT 104. It does not say that the use is "from". [inference]
   One more pair bears on the variant. TA-NA-TI is on HT 7, HT 10, HT 49 and HT 98, all from Haghia Triada, and TA-NA-TE is on [ZA 10](../inscription/za-10.yml) at Zakros. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
-  That is what one ending written -TI in one place and -TE in another would give. It was noticed on 27 December 2026 and not counted against chance. [inference]
+  That is what one ending written -TI in one place and -TE in another would give. It was noticed on 27 December 2026, and then counted, as told below. [inference]
   It is just as well one word whose last vowel varied. TA-NA by itself is not on either page, so nothing shows that TI or TE was added. [inference] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
   [HT 97](../inscription/ht-97.yml) has three entries in TI, KA-NU-TI, NA-TI and TA-TI, among others that end otherwise. It speaks for an ending with a use, if for anything, and not for "from". [inference] [Younger, HT texts](../../catalog/younger-ht-texts.md)
   [KO Za 1](../inscription/ko-za-1.yml) is not linked as evidence, because the word Younger cites from it is not the one he prints there. [inference]
+  Whether -TI is a variant of -TE was tested by itself on 27 December 2026, with three marks of 1 in 60 set before the count. None is passed. [verified] [te-or-ti.yml](../../computed/te-or-ti.yml)
+  Among 394 words of three signs or more, 28 end in TE and 21 in TI. TA-NA is the only one found with both. Chance gives one such pair or more 1 time in 8, and the pair was known before the count. [verified] [te-or-ti.yml](../../computed/te-or-ti.yml)
+  No other sign in -E swaps with its fellow in -I at the end of a whole word, so there is no sign that scribes were unsure between the two vowels in general. Lists of Linear B pass that test only 6 times in 100, so failing it says little. [inference] [te-or-ti.yml](../../computed/te-or-ti.yml)
+  A word written once cannot show two spellings, and only five of the 48 are in two texts or more. If each writing had TE or TI by luck, 3.6 words would still be expected to show both, and one or none would do so 7 times in 1,000. [verified] [te-or-ti.yml](../../computed/te-or-ti.yml)
+  So the scribes did not write either as they pleased. This was worked out after the first run, and it leans on the libation word SI-RU-TE, which has TE on all seven of its texts. [inference] [te-or-ti.yml](../../computed/te-or-ti.yml)
+  One ending spelled by the habit of a place is not shown either. On tablets 8 of 15 words have TI at Haghia Triada and 4 of 16 elsewhere, which is the direction supposed, but chance gives as wide a gap 1 time in 7. [verified] [te-or-ti.yml](../../computed/te-or-ti.yml)
+  Three of the six tablets that have two such words have both endings, HT 98, HT 117 and PK 1. HT 98 has TA-NA-TI on one side and DA-RU-NE-TE on the other. [verified] [te-or-ti.yml](../../computed/te-or-ti.yml), [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  A scribe who writes both on one tablet is hardly spelling one ending by a local habit. [inference]
+  Broken words with their end whole were counted too. They give no pair of TE and TI, where chance gives 0.09, so that says nothing. [verified] [te-or-ti.yml](../../computed/te-or-ti.yml)
+  They do give one of SE and SI. U-TA-I-SE is on KH 7 and ]U-TA-I-SI on KH 16, both from Khania, and both before the sign *303+D. No sign of either is marked doubtful. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger lists both places under U-TA-I-SE. If the word is one, E and I could change places at the end of a word. One pair is within chance, at 1 in 5. [inference] [te-or-ti.yml](../../computed/te-or-ti.yml), [Younger, other texts](../../catalog/younger-other-texts.md)
+  So the count gives no support to the view that -TE and -TI are one ending. If they are two, a proof that one means "from" would not carry over to the other. [inference]
   The sign TE by itself is another matter from the ending. It follows eight whole headings on nine tablets, and only one of them, RA-*164-TI on [HT 17](../inscription/ht-17.yml) and [HT 19](../inscription/ht-19.yml), ends in TI. [verified] [headings.yml](../../computed/headings.yml)
   If both meant "from", that heading would say it twice. [inference]
   Whether TE or TI means "from" is [open].
