@@ -182,6 +182,16 @@ description: |
   It is not the transcription volume by Consani and Negri of the same year. Library and
   bibliography listings put the paper at pages 245 to 247. It is print, with no copy found
   online, and is known here only through Soldani. [inference]
+  The texts linked here as support were read again on 27 December 2026. They are not equal. [inference]
+  Two show the word third with nothing lost before it, IO Za 6 and TL Za 1, and its last sign is
+  doubtful on TL Za 1. On IO Za 2, PR Za 1 and PS Za 2 it is third only across a loss. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Seven show only what stands beside the word, because the start of the text is lost or a sign
+  before the word is doubtful or missing: IO Za 12, IO Za 16, KN Za 10, PK Za 8, PK Za 11,
+  PK Za 14 and PL Zf 1. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  KO Za 1 and SY Za 2 do not have the word. They support the reading only if I-DA-A and the olive
+  sign stand in its place, and the same two texts are linked as counting against it. [inference]
+  Every link to a text is tagged open, the clear ones too. What each text shows is where the word
+  stands, and that the place belongs to the thing given is the point in question. [inference]
   This reading excludes a goddess's name. The word order behind it may not. Which of the two holds is [open].
 properties:
   kind: lexical-reading
@@ -190,43 +200,61 @@ properties:
 links:
   - target: ../sign-sequence/ja-sa-sa-ra-me.yml
     relationship: interprets
+    claim_tag: open
   - target: ../sign-sequence/a-sa-sa-ra-me.yml
     relationship: interprets
+    claim_tag: open
   - target: ../inscription/tl-za-1.yml
     relationship: rests-on
+    claim_tag: open
   - target: ../hypothesis/libation-word-is-a-divine-name.yml
     relationship: competes-with
+    claim_tag: open
   - target: ../hypothesis/libation-word-is-a-verb.yml
     relationship: competes-with
+    claim_tag: open
   - target: ../inscription/io-za-2.yml
     relationship: rests-on
+    claim_tag: open
   - target: ../inscription/io-za-6.yml
     relationship: rests-on
+    claim_tag: open
   - target: ../inscription/io-za-12.yml
     relationship: rests-on
+    claim_tag: open
   - target: ../inscription/io-za-16.yml
     relationship: rests-on
+    claim_tag: open
   - target: ../inscription/kn-za-10.yml
     relationship: rests-on
+    claim_tag: open
   - target: ../inscription/ko-za-1.yml
     relationship: rests-on
+    claim_tag: open
   - target: ../inscription/pk-za-8.yml
     relationship: rests-on
+    claim_tag: open
   - target: ../inscription/pk-za-11.yml
     relationship: rests-on
+    claim_tag: open
   - target: ../inscription/pk-za-14.yml
     relationship: rests-on
+    claim_tag: open
   - target: ../inscription/por-zg-1.yml
     relationship: rests-on
     claim_tag: open
   - target: ../inscription/pl-zf-1.yml
     relationship: rests-on
+    claim_tag: open
   - target: ../inscription/pr-za-1.yml
     relationship: rests-on
+    claim_tag: open
   - target: ../inscription/ps-za-2.yml
     relationship: rests-on
+    claim_tag: open
   - target: ../inscription/sy-za-2.yml
     relationship: rests-on
+    claim_tag: open
   - target: ../inscription/sy-za-4.yml
     relationship: challenged-by
     claim_tag: open
