@@ -60,73 +60,75 @@ description: |
   words. [open]
   All the results here were weighed together on 26 December 2026. Among 37 questions asked, 1 in 70 is no longer rare: the chance that luck alone gives a result
   as strong as this somewhere among those not yet explained is about 2 in 5. Counting all five tests of this proposal together gives 1 in 15 at best. [verified] [weigh-together.yml](../../computed/weigh-together.yml)
-  So by its own test the proposal does not stand. What keeps it an inference is that listed words recur at Knossos far beyond chance, and that
-  of the words not before a number only one matches a person. [inference]
+  So by its own test the proposal does not stand. In its favour, listed words recur at Knossos far beyond chance, and of the words not before a number only
+  one matches a person. But the first shows that words were shared and not of what kind, and the second was among the checks made afterwards. [inference]
   Nothing here tells what language Linear A is. Names pass from one language to another, and
   these stand in Greek records at Knossos. [inference]
-  The standing is an inference. More listed words, or an index that sorts the Knossos words by other means, would be a fair test of it. Beginnings and endings
+  The standing was an inference until 26 December 2026 and is now [open]. No text and no count changed. What changed is that the number of tests made was allowed for. That does not
+  show the proposal wrong. [inference]
+  More listed words, or an index that sorts the Knossos words by other means, would be a fair test of it. Beginnings and endings
   are not. [inference]
 properties:
   kind: structural
   proponent: Younger, among others, who takes most listed words for names
-  standing: "[inference]"
+  standing: "[open]"
 links:
   - target: ../sign-sequence/a-ti-ru.yml
     relationship: interprets
-    claim_tag: inference
+    claim_tag: open
   - target: ../sign-sequence/di-de-ru.yml
     relationship: interprets
-    claim_tag: inference
+    claim_tag: open
   - target: ../sign-sequence/ka-sa-ru.yml
     relationship: interprets
-    claim_tag: inference
+    claim_tag: open
   - target: ../sign-sequence/ki-da-ro.yml
     relationship: interprets
-    claim_tag: inference
+    claim_tag: open
   - target: ../sign-sequence/pa-ra-ne.yml
     relationship: interprets
-    claim_tag: inference
+    claim_tag: open
   - target: ../sign-sequence/qa-qa-ru.yml
     relationship: interprets
-    claim_tag: inference
+    claim_tag: open
   - target: ../inscription/ht-10.yml
     relationship: rests-on
-    claim_tag: inference
+    claim_tag: open
   - target: ../inscription/ht-39.yml
     relationship: rests-on
-    claim_tag: inference
+    claim_tag: open
   - target: ../inscription/ht-47.yml
     relationship: rests-on
-    claim_tag: inference
+    claim_tag: open
   - target: ../inscription/ht-86.yml
     relationship: rests-on
-    claim_tag: inference
+    claim_tag: open
   - target: ../inscription/ht-93.yml
     relationship: rests-on
-    claim_tag: inference
+    claim_tag: open
   - target: ../inscription/ht-94.yml
     relationship: rests-on
-    claim_tag: inference
+    claim_tag: open
   - target: ../inscription/ht-95-113bis.yml
     relationship: rests-on
-    claim_tag: inference
+    claim_tag: open
   - target: ../inscription/ht-115.yml
     relationship: rests-on
-    claim_tag: inference
+    claim_tag: open
   - target: ../inscription/ht-117.yml
     relationship: rests-on
-    claim_tag: inference
+    claim_tag: open
   - target: ../inscription/ht-118.yml
     relationship: rests-on
-    claim_tag: inference
+    claim_tag: open
   - target: ../inscription/ht-122.yml
     relationship: rests-on
-    claim_tag: inference
+    claim_tag: open
   - target: ../inscription/za-4.yml
     relationship: rests-on
-    claim_tag: inference
+    claim_tag: open
   - target: linear-b-values-carry-over.yml
     relationship: depends-on
-    claim_tag: inference
+    claim_tag: open
   - target: ../hypothesis.ont.yml
     relationship: instance-of
