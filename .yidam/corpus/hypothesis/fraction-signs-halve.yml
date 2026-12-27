@@ -30,6 +30,10 @@ description: |
   E, in 76, where the fraction sign D is in 12 of 32. [verified] [fraction-values.yml](../../computed/fraction-values.yml)
   At Phaistos E is doubled in 4 of 11 amounts and J in 1 of 2. [verified] [fraction-values.yml](../../computed/fraction-values.yml)
   These are three small tablets of E and one of J, from the older period MM II, and Younger marks the reading E E with "if that is what it is". [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  The four tablets were read one by one on 27 December 2026. J J is on [PH 9](../inscription/ph-9.yml), and E E on [PH 12](../inscription/ph-12.yml), [PH 13](../inscription/ph-13.yml), twice there, and [PH 22](../inscription/ph-22.yml). [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  On PH 22 GORILA reads J J, and Younger changes it to E E because J J makes little sense if J is a half. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  So that reading assumes the values. By GORILA's, J would be doubled on two of these tablets and E on two. The case against J at Phaistos is then stronger than the count shows, and the case against E weaker. [inference]
+  These four are linked as counting against the values, and so is ZA 8, with E before J. The sums on HT 9, HT 13 and ZA 15 are not linked, since they miss by either set of values and decide nothing. [inference]
   Corazza and others leave the tablets out for their date. So the values are shown for the later texts, and Phaistos may have used the signs in another way. [inference] [Corazza and others 2021](../../catalog/corazza-fraction-values.md)
 
   [KU-RO as a sum](ku-ro-total.yml) does not hang on this. Without any sum that has a fraction, 8 of 13 whole sums are exact and 11 come within one. With the other set of values it is 9 and
@@ -63,6 +67,21 @@ links:
     claim_tag: inference
   - target: ../inscription/pe-1.yml
     relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ph-9.yml
+    relationship: challenged-by
+    claim_tag: inference
+  - target: ../inscription/ph-12.yml
+    relationship: challenged-by
+    claim_tag: inference
+  - target: ../inscription/ph-13.yml
+    relationship: challenged-by
+    claim_tag: inference
+  - target: ../inscription/ph-22.yml
+    relationship: challenged-by
+    claim_tag: inference
+  - target: ../inscription/za-8.yml
+    relationship: challenged-by
     claim_tag: inference
   - target: ../hypothesis.ont.yml
     relationship: instance-of
