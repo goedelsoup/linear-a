@@ -31,8 +31,9 @@ description: |
   Younger's notes name them without the break, and that had made a second pair out of the libation
   word. The shuffle for the looser count had split words of one family. [verified]
   A third fix came later. SA-SA-RA-ME, a piece of the libation word, was taken out of the list. It moved
-  these figures a little and no conclusion. E-TA2-QE, on [PH Wg 45](../inscription/ph-wg-45.yml), was then put back,
-  which moved them less. [verified]
+  these figures a little and no conclusion. E-TA2-QE, on [PH Wg 45](../inscription/ph-wg-45.yml), was then added,
+  which moved the main figure less. The chance of one pair or more went from 0.193 to 0.181 and then to 0.186, in the runs of
+  24 December 2026 kept in commits 924be1e, 32c932d and 0cdf8d2. [verified] [j-prefix.yml](../../computed/j-prefix.yml)
   Younger calls the reading of that word very doubtful, and all three of its signs are marked so. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
   The other half of the proposal is I- before a consonant, as in I-DA-MA-TE beside DA-MA-TE. It was
   counted in the same way, with the rules fixed first. The figures are in

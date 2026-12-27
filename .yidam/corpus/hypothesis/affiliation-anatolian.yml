@@ -79,7 +79,8 @@ description: |
   The ending both writers accept, -TI or -DI, is common. It closes 8 of 84 words or ends of words on those
   objects, or 9.5 percent, and one other sign does as well or better. It closes 6.6 percent of all whole words, those on
   tablets included. [verified] [anatolian.yml](../../computed/anatolian.yml)
-  Two of the eight were added later, the first word of the graffito HT Zd 157+156 on 26 December 2026 and A-TU-RI-SI-TI on [KN Zb 5](../inscription/kn-zb-5.yml) the day after. Before them it was 6 of 77. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
+  Two of the eight were added later, the first word of the graffito HT Zd 157+156 on 26 December 2026 and A-TU-RI-SI-TI on [KN Zb 5](../inscription/kn-zb-5.yml) the day after. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
+  Before them it was 6 of 77, in the earliest count that was committed, on 25 December 2026 in commit 9bdd5ca. [verified] [anatolian.yml](../../computed/anatolian.yml)
   So it is little commoner on these objects, the votive ones among them, where the verbs should be, than anywhere else. [inference]
   The first person -KA closes two words, as many as 16 other signs do or more, and the locative -I closes
   one. [verified] [anatolian.yml](../../computed/anatolian.yml)
