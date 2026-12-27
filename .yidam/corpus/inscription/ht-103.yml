@@ -1,0 +1,22 @@
+class: inscription
+label: HT 103
+description: |
+  A clay page tablet from room 7 of the Casa del Lebete at Haghia Triada, Heraklion Museum 1315, published in GORILA I, pages 170 to 171. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  It lists figs and other goods. DA-KU-SE-NE stands twice, once before a break and a doubtful 6 and a half, and once before 1. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  Younger sees no explanation for how its numbers work. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+properties:
+  siglum: HT 103
+  period: LM IB
+  condition: fragmentary
+  content: "U?-TA2 FIC 40; PA3?; DA-KU-SE-NE[ ]6? 1/2; *188 13; DA-KU-NA 1; DA-KU-SE-NE 1; KI-RA 5 1/2 [verified]"
+links:
+  - target: ../site/haghia-triada.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-ht-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of
