@@ -1,0 +1,23 @@
+class: inscription
+label: PH 13
+description: |
+  A small bar-shaped clay tablet from vano 25 at Phaistos, in an MM II context, Heraklion Museum 1514, published in GORILA I, pages 302 to 303. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  The fraction E is written twice on two faces, once with a break after it and once with one before it. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger adds to the reading E E the words "if that is what it is". [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Capital letters after a number are fraction signs left unconverted. [inference]
+properties:
+  siglum: PH 13
+  period: MM II
+  condition: fragmentary
+  content: "]*328 *180 ]E E // ]TE ZU E E[ // ]*356 [verified]"
+links:
+  - target: ../site/phaistos.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

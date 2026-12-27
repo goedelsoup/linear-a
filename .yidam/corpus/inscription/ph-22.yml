@@ -1,0 +1,24 @@
+class: inscription
+label: PH 22
+description: |
+  A small bar-shaped clay tablet from vano 25 at Phaistos, in an MM II context, Heraklion Museum 1523, published in GORILA I, pages 310 to 311. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It has nothing that can be read but a fraction written twice, with a break after it. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  GORILA reads it as J J. Younger prefers E E, because J J makes little sense if J is a half. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  So his reading here rests on the values and cannot be used to test them. [inference]
+  Capital letters after a number are fraction signs left unconverted. [inference]
+properties:
+  siglum: PH 22
+  period: MM II
+  condition: fragmentary
+  content: "E E[ // ]vest.[ [verified]"
+links:
+  - target: ../site/phaistos.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of
