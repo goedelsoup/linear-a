@@ -237,13 +237,13 @@ undoubted:
   last_vowel_only:
     - "di-de-ru / di-de-ro"
 internal:
-  types: 391
+  types: 390
   same_vowel: 0
   assignments_at_least_as_many_of_120: 120
   all_pairs_any_vowel:
     - "di-ri-na / ta-ri-na"
 including_short:
-  types: 540
+  types: 539
   same_vowel: 1
   assignments_at_least_as_many_of_120: 100
   all_pairs_any_vowel:
