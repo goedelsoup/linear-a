@@ -1,0 +1,22 @@
+class: inscription
+label: ARKH 4
+description: |
+  A clay page tablet from Kapetanaki Street at Archanes, in an LM IB context, Heraklion Museum 1670, published in GORILA III, pages 12 to 15. Its top and foot are lost. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It lists words with small numbers and one sign for goods at most, so what it counts is not known. [inference]
+  A-KI-RO has 3, and all its signs are sure. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  siglum: ARKH 4
+  period: LM IB
+  condition: fragmentary
+  content: "[lost above]; ]-NI-TA?[; ]TA RE? 5; A-[.]-[.]-JU 4; DE-SU-[.]-*47-TE 5?; PI-TI-NE-A-[.][; [lost below] // [lost above]; ]vest.[; ]-RE? 10; U?[; ]DE-MI 10; I-*47[ ]9; A-KI-RO 3; ZA?-SI?-ZU?[ ]3; [lost below] [verified]"
+links:
+  - target: ../site/archanes.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

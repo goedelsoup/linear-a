@@ -1,0 +1,23 @@
+class: inscription
+label: GO 2
+description: |
+  A clay page tablet written on both faces, from room 16 of the palace at Gournia, in an LM IB context. Its top and foot are lost. The clay does not seem to be local. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  SI-DA-RO stands before the fraction E and a break, and all its signs are sure. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger thinks it conceivable that the word is a place, Cape Sidero, if that name is older than Greek. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Capital letters after a number are fraction signs left unconverted. [inference]
+properties:
+  siglum: GO 2
+  period: LM IB
+  condition: fragmentary
+  content: "[lost above]; SI[; KA F; SI 2?; DA[; SI-DA-RO 1/4[; [.]-SE[; [lost below] // [lost above]; ] 1? F; DA[; RE? 1?[ ]; SE-SI[; vest.; [lost below] [verified]"
+links:
+  - target: ../site/gournia.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of

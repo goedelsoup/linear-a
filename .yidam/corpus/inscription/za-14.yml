@@ -1,0 +1,22 @@
+class: inscription
+label: ZA 14
+description: |
+  A clay page tablet from the palace at Zakros, perhaps from room XVI A, in an LM IB context, Heraklion Museum 1626, published in GORILA III, pages 180 to 181. Its foot is lost. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  It lists words with numbers and no sign for goods. Schoep, as Younger reports, classes it as perhaps a list of people. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  ME-KI-DI is the first entry, with 1. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  siglum: ZA 14
+  period: LM IB
+  condition: fragmentary
+  content: "ME-KI-DI 1; QIf-*118 1; PU-NI-KA-SO 3; QA-TI-JU 8; KU-PI? 1; TU-MI-TI-ZA-SE 45?[; PA-NU-QE 2; JA-WI[; ]vest.[; [vacant]; [lost below] [verified]"
+links:
+  - target: ../site/zakros.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/tablet.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../inscription.ont.yml
+    relationship: instance-of
