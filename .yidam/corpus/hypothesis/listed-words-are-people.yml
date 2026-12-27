@@ -78,6 +78,11 @@ description: |
   these stand in Greek records at Knossos. [inference]
   The standing was an inference until 26 December 2026 and is now [open]. No text and no count changed. What changed is that the number of tests made was allowed for. That does not
   show the proposal wrong. [inference]
+  Three of the eleven words are found on one tablet each, and those tablets were read on 27 December 2026. A-KI-RO has 3 on [ARKH 4](../inscription/arkh-4.yml), ME-KI-DI has 1 on [ZA 14](../inscription/za-14.yml), and
+  SI-DA-RO has the fraction E on [GO 2](../inscription/go-2.yml). All their signs are sure. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  ZA 14 suits the proposal, since Schoep classes it as perhaps a list of people. ARKH 4 does not say what it counts. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  GO 2 suits it less. A quarter is not a count of people, though a person can be down for a quarter of something. Younger thinks SI-DA-RO may be a place, Cape Sidero, where the match at Knossos is a man. [inference] [Younger, other texts](../../catalog/younger-other-texts.md)
+  So one of the eleven has a rival reading as a place, and the count of people among the matches would be ten if it holds. [inference]
   A second judge of the Knossos words has now been tried and could not settle it, since there are too few matches. More listed words would be a fair test of it. Beginnings and endings
   are not. [inference]
 properties:
@@ -141,6 +146,18 @@ links:
     claim_tag: open
   - target: linear-b-values-carry-over.yml
     relationship: depends-on
+    claim_tag: open
+  - target: ../inscription/arkh-4.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/za-14.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/go-2.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/go-2.yml
+    relationship: challenged-by
     claim_tag: open
   - target: ../hypothesis.ont.yml
     relationship: instance-of
