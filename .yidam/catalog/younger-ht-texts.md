@@ -35,8 +35,8 @@ doubt and breakage: HT 9, 11, 25, 27+48, 39, 40+76, 46, 67, 74, 85, 88, 89, 94, 
 which added HT 1, 15, 30+77, 34, 37, 55 and 93, and for the words shared with Linear B, which
 added HT 28, 47, 97, 115 and 120, and for the words in -RE and -RU that Linear B has with -ro,
 which added HT 8, 10, 29, 86 and 95+113bis. Every word on the page was then extracted by script with its
-marks for doubt and breakage. On 27 December 2026 the entries for HT 3, 7, 17, 19, 26, 42+59, 49, 106 and Zb 160 were
-read. The
+marks for doubt and breakage. On 27 December 2026 the entries for HT 3, 7, 17, 19, 26, 42+59, 49, 106, Zb 160 and
+Wc 3024 were read. The
 rest was not read through.
 
 ## What it establishes
