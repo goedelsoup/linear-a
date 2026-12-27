@@ -38,7 +38,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [libation-word-is-the-offering.yml](hypothesis/libation-word-is-the-offering.yml) | hypothesis | JA-SA-SA-RA-ME names the thing dedicated | 24 | 44v / 33i / 2o | 0v / 0i / 23o | 271 |
 | [linear-b-values-carry-over.yml](hypothesis/linear-b-values-carry-over.yml) | hypothesis | Linear B sound values carry over to Linear A | 34 | 31v / 30i / 3o | 0v / 22i / 11o | 280 |
 | [listed-names-are-anatolian.yml](hypothesis/listed-names-are-anatolian.yml) | hypothesis | The names listed on the tablets are Anatolian | 8 | 32v / 10i / 3o | 0v / 0i / 7o | 112 |
-| [listed-words-are-people.yml](hypothesis/listed-words-are-people.yml) | hypothesis | Linear A lists name people, and some of the names are still in use at Knossos | 27 | 28v / 27i / 3o | 0v / 0i / 26o | 184 |
+| [listed-words-are-people.yml](hypothesis/listed-words-are-people.yml) | hypothesis | Linear A lists name people, and some of the names are still in use at Knossos | 30 | 29v / 28i / 3o | 0v / 0i / 29o | 195 |
 | [other-fraction-values.yml](hypothesis/other-fraction-values.yml) | hypothesis | The fraction signs B, D, K and L2 are a fifth, a sixth, a tenth and a twentieth | 8 | 14v / 9i / 2o | 0v / 0i / 7o | 70 |
 | [po-to-ku-ro-grand-total.yml](hypothesis/po-to-ku-ro-grand-total.yml) | hypothesis | PO-TO-KU-RO means "grand total" | 6 | 9v / 8i / 0o | 0v / 5i / 0o | 58 |
 | [re-and-ru-answer-to-linear-b-ro.yml](hypothesis/re-and-ru-answer-to-linear-b-ro.yml) | hypothesis | Linear A words in -RE and -RU answer to Linear B words in -ro | 25 | 6v / 13i / 2o | 0v / 0i / 24o | 130 |
@@ -178,6 +178,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [za-20.yml](inscription/za-20.yml) | inscription | ZA 20 | 4 | 5v / 2i / 0o | 3v / 0i / 0o | 34 |
 | [za-26.yml](inscription/za-26.yml) | inscription | ZA 26 | 3 | 5v / 1i / 0o | 2v / 0i / 0o | 25 |
 | [za-4.yml](inscription/za-4.yml) | inscription | ZA 4 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
+| [za-5.yml](inscription/za-5.yml) | inscription | ZA 5 | 4 | 9v / 2i / 0o | 3v / 0i / 0o | 33 |
 | [za-7.yml](inscription/za-7.yml) | inscription | ZA 7 | 3 | 4v / 1i / 0o | 2v / 0i / 0o | 24 |
 | [za-8.yml](inscription/za-8.yml) | inscription | ZA 8 | 5 | 3v / 1i / 0o | 4v / 0i / 0o | 35 |
 | [za-wc-2.yml](inscription/za-wc-2.yml) | inscription | ZA Wc 2 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 28 |
