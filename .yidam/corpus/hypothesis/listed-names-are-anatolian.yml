@@ -69,7 +69,7 @@ description: |
   This time the test can see something. Put in place of the entries, the names of Caria, Pisidia or Cilicia Tracheia, neighbours of Lycia, pass at least 95 times in 100 by whole names. Words of Hittite, Hurrian, Hattic and
   Akkadian pass at most 4 times. [verified] [lycian-greek-names.yml](../../computed/lycian-greek-names.yml)
   So the listed words are not names of the kind that Lycia and its neighbours used in Greek and Roman times. If half of them were, the test would see it only 60 times in 100, and if a quarter were, 32 times. [inference] [lycian-greek-names.yml](../../computed/lycian-greek-names.yml)
-  It cannot reach far back. Names of the Hittite archives pass only 8 times in 100, though many of them are Anatolian. Of the 40 names in Lycian script, sure kin, two are found where chance gives 0.5, at 1 in 12. [verified] [lycian-greek-names.yml](../../computed/lycian-greek-names.yml)
+  It cannot reach far back. Names of the Hittite archives pass only 8 times in 100, and those are of mixed origin. Of the 40 names in Lycian script, sure kin, two are found where chance gives 0.5, at 1 in 12. [verified] [lycian-greek-names.yml](../../computed/lycian-greek-names.yml)
   Linear A is as old as the earliest of those archives or older. So names from its own time that were kin to the later names of Lycia could go unseen. [inference]
   The proposal has lost the support it leaned on most, a likeness to the names of Lycia, and is not shown wrong by that. [inference]
   The test has limits. The collection of names that Finkelberg uses is not held here. The archives name people of many origins and do not say which. Names keep their case endings, d and t, k and g, and e and i
