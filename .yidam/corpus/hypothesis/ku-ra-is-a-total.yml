@@ -1,0 +1,26 @@
+class: hypothesis
+label: KU-RA marks a total on ZA 20
+description: |
+  The proposal that [KU-RA](../sign-sequence/ku-ra.yml) is a totalling word, as KU-RO is. Younger says that it looks like one on [ZA 20](../inscription/za-20.yml). [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  Its place there suits a total. It is the last word, with 130, and nothing is written below it before the clay breaks off. [inference] [Younger, other texts](../../catalog/younger-other-texts.md)
+  The numbers that survive above it are 4, 1, 6, 12 and 3, which make 26. The top of the tablet is lost, so 104 would have to stand in the lost part. That is possible and cannot be tried. [inference] [Younger, other texts](../../catalog/younger-other-texts.md)
+  The word is found on one other tablet, [ARKH 2](../inscription/arkh-2.yml). There it is the first entry under a heading, with 5 of wine, and two of the three numbers after it are larger. It cannot be a total there. [inference] [Younger, other texts](../../catalog/younger-other-texts.md)
+  That does not exclude a total on ZA 20, since the two tablets are from different places. But one word would then have two uses, and a name or a place would fit both tablets with one. [inference]
+  The change of vowel has no known use. KU-RO is the word on [ZA 15](../inscription/za-15.yml), so Zakros had the usual one. [inference]
+  Whether KU-RA is a total is [open]. The lost top of ZA 20, or the word at the foot of another list, would settle it.
+properties:
+  kind: lexical-reading
+  proponent: Younger
+  standing: "[open]"
+links:
+  - target: ../sign-sequence/ku-ra.yml
+    relationship: interprets
+    claim_tag: open
+  - target: ../inscription/za-20.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/arkh-2.yml
+    relationship: challenged-by
+    claim_tag: open
+  - target: ../hypothesis.ont.yml
+    relationship: instance-of
