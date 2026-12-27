@@ -8,6 +8,12 @@ location:
   - kind: url
     value: https://raw.githubusercontent.com/GaetanDrouet/-V-spatio-temporal-analysis/71e2d8985b8b5debf1b193215a7d6a8aebdac3a7/df/df0_lgpn_1_390678.csv
     description: the file as it stood at the repository's commit of 23 June 2026
+artifacts:
+  - sha256: c59e0fcf7a835d2ffd4c901c66d8440ee1da6000248e832e0f8185098d440a5a
+    bytes: 24561327
+    media_type: text/plain
+    retrieved: 2026-12-27
+    from: 0
 ---
 
 # The persons of the Lexicon of Greek Personal Names
