@@ -13,7 +13,18 @@ description: |
   The base of Younger's own example is not found alone. KU-MI-NA occurs in KU-MI-NA-QE and in A-DU-KU-MI-NA, which is also on ZA 10. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
   The libation word is found as A-SA-SA-RA-ME and as JA-SA-SA-RA-ME, and never without either sign. There A- looks like part of the word. [inference]
   A occurs first in 75 of 543 spellings and seldom elsewhere, so some words will differ by an A- through accident. [inference] [position controls](../../computed/position-controls.yml)
-  Whether A- is a prefix is [open]. A new pair, or a word used both ways in one kind of list, would help it.
+  A test of its own was made on 27 December 2026. The three pairs raised the question, so they could not answer it, and the test looked at words not counted before. [inference]
+  Those are the words with their beginning whole and their end lost, 90 of them. None makes a pair with an added A-, and none with any other added sign. [verified] [a-prefix.yml](../../computed/a-prefix.yml)
+  That says little. If A- were added there as often as in the whole words, 0.87 pairs would be expected, and none at all would turn up 42 times in 100. [verified] [a-prefix.yml](../../computed/a-prefix.yml)
+  It could hardly have come out in favour either. About three pairs were needed, and they would be found 6 times in 100. The first run gave a wrong figure for this, which was put right after its result was seen. [verified] [a-prefix.yml](../../computed/a-prefix.yml)
+  The second part asked whether three pairs are ordinary. They are not beside Linear B. In lists of the same size and lengths some sign makes three pairs in 0.25 percent, and in lists drawn by whole tablets in 0.1 percent. [verified] [a-prefix.yml](../../computed/a-prefix.yml)
+  The drawing by tablets was added after the first run, since words drawn singly may lose the ones that belong together. [verified] [a-prefix.yml](../../computed/a-prefix.yml)
+  In Hattic, which has prefixes, some sign makes three pairs in 16 percent of the lists, and the sign a in 5 percent. [verified] [a-prefix.yml](../../computed/a-prefix.yml)
+  So three such pairs in so short a list are more than Linear B leads one to expect, and a language with prefixes gives them more often. That speaks for A- a little. [inference]
+  It is no proof, for three reasons. The same pairs are half of the six that already set Linear A apart from Linear B in [another count](../../computed/word-beginnings.yml), so this is not a second witness. [inference]
+  Longer words begin with A in Linear A about one time in four and in Linear B about one in six, so pairs by accident are commoner here. The shuffle that allows for this gives some sign as rare a count 9 times in 100. [inference] [i-prefix.yml](../../computed/i-prefix.yml)
+  And the pattern was noticed before it was tested. By the rule this corpus sets for such patterns, which multiplies the chance by 544, it does not stand. [inference] [weigh-together.yml](../../computed/weigh-together.yml)
+  Whether A- is a prefix is still [open]. Counting again in the texts held here will not settle it. A new pair, or a word used both ways in one kind of list, would help it.
 properties:
   kind: structural
   proponent: Younger, for A-KU-MI-NA
