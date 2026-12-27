@@ -11,7 +11,7 @@ description: |
   one kind of vessel. [inference]
   It is a reading of syntax and needs no sound values. [inference]
   Ferrara, Montecchi and Valério note that the word also stands on two objects without the
-  rest of the formula, PL Zf 1 and POR Zg 1, and say this "might support" the reading. [verified] [Ferrara, Montecchi and Valério 2021](../../catalog/ferrara-archanes-formula.md)
+  rest of the formula, PL Zf 1 and [POR Zg 1](../inscription/por-zg-1.yml), and say this "might support" the reading. [verified] [Ferrara, Montecchi and Valério 2021](../../catalog/ferrara-archanes-formula.md)
   On both it follows another word, u-qe-ti, on POR Zg 1 by their own tentative reading. They
   stress that it is never found on its own on an intact inscription. [verified] [Ferrara, Montecchi and Valério 2021](../../catalog/ferrara-archanes-formula.md)
   Finkelberg reached the same place in the sentence in 1990 by another road. In four texts
@@ -216,6 +216,9 @@ links:
     relationship: rests-on
   - target: ../inscription/pk-za-14.yml
     relationship: rests-on
+  - target: ../inscription/por-zg-1.yml
+    relationship: rests-on
+    claim_tag: open
   - target: ../inscription/pl-zf-1.yml
     relationship: rests-on
   - target: ../inscription/pr-za-1.yml

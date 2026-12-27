@@ -90,7 +90,7 @@ description: |
   is far from settled. The word also stands on objects that are not libation tables, among them the
   silver hairpin PL Zf 1, which he counts as profane. At least three libation texts that he calls
   unbroken lack it, KO Za 1, SY Za 2 and SY Za 3. It has no fixed place in the formulas, its end
-  varies on KN Za 10, and on POR Zg 1 he takes it as part of a compound. [verified] [Consani 1998](../../catalog/consani-non-administrative-inscriptions.md)
+  varies on KN Za 10, and on [POR Zg 1](../inscription/por-zg-1.yml) he takes it as part of a compound. [verified] [Consani 1998](../../catalog/consani-non-administrative-inscriptions.md)
   His own table marks a gap in SY Za 3, so that text is a weaker witness than the other two. [verified] [Consani 1998](../../catalog/consani-non-administrative-inscriptions.md)
   These facts weaken the reading and do not exclude it. A name can be left out of a prayer, be
   inflected, enter a compound or stand on a personal ornament. What they remove is the
@@ -118,7 +118,7 @@ description: |
   report. [inference]
   Rosen's thesis of 2026 argues for a deity from the objects and not from the sound of the word.
   It is the only word of the formula found apart from the rest, on the conical cup PK Za 4 and the
-  cup KH Zc 106. It stands on a clay figurine, PO Zc 1, and on the silver pin PL Zf 1, and she
+  cup [KH Zc 106](../inscription/kh-zc-106.yml). It stands on a clay figurine, PO Zc 1, which is POR Zg 1 here, and on the silver pin PL Zf 1, and she
   compares Hittite texts that name a "cup of the god". [verified] [Rosen 2026](../../catalog/rosen-cups-jars-and-cult.md)
   She gives the two cups as A-SA-SA-RA-[ and ]SA-SA-RA-ME, and reports that Pope in 1961 called
   the restoration of PK Za 4 not certain. [verified] [Rosen 2026](../../catalog/rosen-cups-jars-and-cult.md)
@@ -182,6 +182,12 @@ links:
     relationship: interprets
   - target: ../inscription/pk-za-4.yml
     relationship: rests-on
+  - target: ../inscription/kh-zc-106.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/por-zg-1.yml
+    relationship: rests-on
+    claim_tag: open
   - target: ../hypothesis/linear-b-values-carry-over.yml
     relationship: depends-on
   - target: ../hypothesis/libation-word-is-the-offering.yml

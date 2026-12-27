@@ -1,0 +1,37 @@
+class: inscription
+label: KH Zc 106
+description: |
+  A clay cup, rounded and with one handle, with painted decoration and a painted text. [verified] [Rosen 2026](../../catalog/rosen-cups-jars-and-cult.md)
+  Rosen gives the text as ]SA-SA-RA-ME, with the start broken, and cites Younger for it by way of the LinearA.xyz site. [verified] [Rosen 2026](../../catalog/rosen-cups-jars-and-cult.md)
+  The word-split file has the same four signs. [verified] [word-split file](../../catalog/pyaegean-linear-a-inscriptions.md)
+  Neither text page of Younger's that is held here lists it. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
+  The lost sign before SA may have been A or JA. Both words of the formula are linked, both links are [open], and only one of them can hold.
+  Rosen says that it appears to be the only word on the cup, from the space left around it. She adds that the records of its findspot
+  are sparse. [verified] [Rosen 2026](../../catalog/rosen-cups-jars-and-cult.md)
+  The word is broken, so the cup does not show it whole and alone. [inference]
+  The siglum puts it at Khania, and the word-split file at Knossos. [verified] [word-split file](../../catalog/pyaegean-linear-a-inscriptions.md)
+  Khania is followed here, since that file is known to get the kind of some objects wrong, and no source read here describes the find. [inference]
+properties:
+  siglum: KH Zc 106
+  condition: fragmentary
+  content: "]SA-SA-RA-ME [verified]"
+links:
+  - target: ../site/khania.yml
+    relationship: found-at
+    claim_tag: inference
+  - target: ../support/cup.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: rosen-cups-jars-and-cult
+  - target: ../sign-sequence/a-sa-sa-ra-me.yml
+    relationship: attests
+    preservation: part-lost
+    claim_tag: open
+    source: rosen-cups-jars-and-cult
+  - target: ../sign-sequence/ja-sa-sa-ra-me.yml
+    relationship: attests
+    preservation: part-lost
+    claim_tag: open
+    source: rosen-cups-jars-and-cult
+  - target: ../inscription.ont.yml
+    relationship: instance-of

@@ -1,0 +1,34 @@
+class: inscription
+label: POR Zg 1
+description: |
+  A female figurine made on the wheel, with its text painted on and written from right to left, Heraklion Museum 27663. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Younger lists it as POR Zc 1 and says that the first publication called it PO Zg 1. Ferrara, Montecchi and Valério call it POR Zg 1. [verified] [Younger, other texts](../../catalog/younger-other-texts.md), [Ferrara, Montecchi and Valério 2021](../../catalog/ferrara-archanes-formula.md)
+  It is of LM IIIA, and Younger calls it the latest example of Linear A. He gives LM IIIA:1-2, and the other three LM IIIA1. [verified] [Younger, other texts](../../catalog/younger-other-texts.md), [Ferrara, Montecchi and Valério 2021](../../catalog/ferrara-archanes-formula.md)
+  The two readings differ. Younger prints one word of eight signs, RI-QE-TI-A-SA-SA-RA-*325, and finds every sign slightly doubtful. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Ferrara, Montecchi and Valério propose two words, u-qe-ti and a-sa-sa-ra-me, with U and ME doubtful. They call the proposal
+  tentative. [verified] [Ferrara, Montecchi and Valério 2021](../../catalog/ferrara-archanes-formula.md)
+  Their reasons are the likeness to [PL Zf 1](pl-zf-1.yml), which has U-QE-TI before JA-SA-SA-RA-ME, the rarity of *325, and the usual ending in ME. [verified] [Ferrara, Montecchi and Valério 2021](../../catalog/ferrara-archanes-formula.md)
+  Those reasons bring the text closer to the formula by assuming that it belongs there. [inference]
+  Younger too expects *325 to stand for the ending, ME or MA-NA. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  Which reading is right is [open]. The content below is Younger's.
+properties:
+  siglum: POR Zg 1
+  period: LM IIIA
+  condition: complete
+  content: "RI?-QE-TI-A?-SA-SA-RA-*325? • [verified]"
+links:
+  - target: ../site/poros.yml
+    relationship: found-at
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../support/figurine.yml
+    relationship: inscribed-on
+    claim_tag: verified
+    source: younger-other-texts
+  - target: ../sign-sequence/a-sa-sa-ra-me.yml
+    relationship: attests
+    preservation: doubtful
+    claim_tag: open
+    source: ferrara-archanes-formula
+  - target: ../inscription.ont.yml
+    relationship: instance-of

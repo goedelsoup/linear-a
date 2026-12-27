@@ -25,15 +25,15 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [formula-second-word-is-a-name.yml](hypothesis/formula-second-word-is-a-name.yml) | hypothesis | The second word of the libation formula is the dedicant's name | 13 | 11v / 6i / 2o | 0v / 0i / 12o | 101 |
 | [fraction-signs-halve.yml](hypothesis/fraction-signs-halve.yml) | hypothesis | The fraction signs J, E and F are a half, a quarter and an eighth | 7 | 13v / 12i / 1o | 0v / 6i / 0o | 68 |
 | [headings-are-another-kind-of-word.yml](hypothesis/headings-are-another-kind-of-word.yml) | hypothesis | The words that head Linear A lists are of another kind than the words inside them | 13 | 13v / 3i / 2o | 0v / 0i / 12o | 71 |
-| [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- or I- is a prefix | 11 | 20v / 8i / 2o | 0v / 0i / 10o | 127 |
+| [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- or I- is a prefix | 11 | 21v / 8i / 2o | 0v / 0i / 10o | 128 |
 | [ki-ro-deficit.yml](hypothesis/ki-ro-deficit.yml) | hypothesis | KI-RO means "deficit" | 6 | 6v / 9i / 2o | 0v / 5i / 0o | 67 |
 | [ku-ni-su-is-emmer.yml](hypothesis/ku-ni-su-is-emmer.yml) | hypothesis | KU-NI-SU means "emmer" | 8 | 15v / 7i / 2o | 0v / 0i / 7o | 81 |
 | [ku-pa3-na-tu-is-a-plural.yml](hypothesis/ku-pa3-na-tu-is-a-plural.yml) | hypothesis | KU-PA3-NA-TU is the plural of KU-PA3-NU | 14 | 14v / 5i / 2o | 0v / 0i / 13o | 93 |
 | [ku-ro-semitic-cognate.yml](hypothesis/ku-ro-semitic-cognate.yml) | hypothesis | KU-RO is cognate with Semitic kl, "whole" | 4 | 21v / 11i / 3o | — | 88 |
 | [ku-ro-total.yml](hypothesis/ku-ro-total.yml) | hypothesis | KU-RO means "total" | 22 | 17v / 15i / 0o | 0v / 21i / 0o | 140 |
-| [libation-word-is-a-divine-name.yml](hypothesis/libation-word-is-a-divine-name.yml) | hypothesis | A-SA-SA-RA-ME names a goddess | 12 | 38v / 29i / 2o | 0v / 0i / 4o | 206 |
+| [libation-word-is-a-divine-name.yml](hypothesis/libation-word-is-a-divine-name.yml) | hypothesis | A-SA-SA-RA-ME names a goddess | 14 | 38v / 29i / 2o | 0v / 0i / 6o | 212 |
 | [libation-word-is-a-verb.yml](hypothesis/libation-word-is-a-verb.yml) | hypothesis | The libation word is an Akkadian verb, "sets aright" | 11 | 19v / 15i / 2o | 0v / 0i / 2o | 93 |
-| [libation-word-is-the-offering.yml](hypothesis/libation-word-is-the-offering.yml) | hypothesis | JA-SA-SA-RA-ME names the thing dedicated | 23 | 42v / 30i / 2o | 0v / 0i / 4o | 240 |
+| [libation-word-is-the-offering.yml](hypothesis/libation-word-is-the-offering.yml) | hypothesis | JA-SA-SA-RA-ME names the thing dedicated | 24 | 42v / 30i / 2o | 0v / 0i / 5o | 243 |
 | [linear-b-values-carry-over.yml](hypothesis/linear-b-values-carry-over.yml) | hypothesis | Linear B sound values carry over to Linear A | 34 | 28v / 29i / 3o | 0v / 10i / 2o | 251 |
 | [listed-names-are-anatolian.yml](hypothesis/listed-names-are-anatolian.yml) | hypothesis | The names listed on the tablets are Anatolian | 8 | 32v / 10i / 3o | 0v / 0i / 7o | 112 |
 | [listed-words-are-people.yml](hypothesis/listed-words-are-people.yml) | hypothesis | Linear A lists name people, and some of the names are still in use at Knossos | 20 | 23v / 16i / 3o | 0v / 0i / 19o | 146 |
@@ -115,6 +115,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [io-za-9.yml](inscription/io-za-9.yml) | inscription | IO Za 9 | 5 | 3v / 1i / 0o | 2v / 2i / 0o | 32 |
 | [io-zb-10.yml](inscription/io-zb-10.yml) | inscription | IO Zb 10 | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 29 |
 | [kh-7.yml](inscription/kh-7.yml) | inscription | KH 7 | 5 | 4v / 1i / 0o | 4v / 0i / 0o | 32 |
+| [kh-zc-106.yml](inscription/kh-zc-106.yml) | inscription | KH Zc 106 | 5 | 7v / 2i / 1o | 1v / 1i / 2o | 37 |
 | [kn-za-10.yml](inscription/kn-za-10.yml) | inscription | KN Za 10 | 3 | 3v / 1i / 0o | 2v / 0i / 0o | 25 |
 | [kn-zb-5.yml](inscription/kn-zb-5.yml) | inscription | KN Zb 5 | 3 | 3v / 0i / 0o | 2v / 0i / 0o | 23 |
 | [kn-zc-7.yml](inscription/kn-zc-7.yml) | inscription | KN Zc 7 | 3 | 4v / 1i / 0o | 2v / 0i / 0o | 26 |
@@ -126,6 +127,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [pe-1.yml](inscription/pe-1.yml) | inscription | PE 1 | 4 | 4v / 1i / 0o | 3v / 0i / 0o | 27 |
 | [ph-31.yml](inscription/ph-31.yml) | inscription | PH(?) 31 | 4 | 6v / 0i / 1o | 3v / 0i / 0o | 37 |
 | [ph-wa-32.yml](inscription/ph-wa-32.yml) | inscription | PH Wa 32 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
+| [ph-wg-45.yml](inscription/ph-wg-45.yml) | inscription | PH Wg 45 | 3 | 4v / 0i / 0o | 1v / 1i / 0o | 22 |
 | [ph-zb-4.yml](inscription/ph-zb-4.yml) | inscription | PH Zb 4 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
 | [pk-za-10.yml](inscription/pk-za-10.yml) | inscription | PK Za 10 | 3 | 3v / 1i / 0o | 2v / 0i / 0o | 24 |
 | [pk-za-11.yml](inscription/pk-za-11.yml) | inscription | PK Za 11 | 5 | 4v / 0i / 0o | 3v / 1i / 0o | 34 |
@@ -139,6 +141,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [pk-za-4.yml](inscription/pk-za-4.yml) | inscription | PK Za 4 | 4 | 3v / 1i / 0o | 2v / 1i / 0o | 27 |
 | [pk-za-8.yml](inscription/pk-za-8.yml) | inscription | PK Za 8 | 8 | 4v / 2i / 0o | 2v / 5i / 0o | 47 |
 | [pl-zf-1.yml](inscription/pl-zf-1.yml) | inscription | PL Zf 1 | 4 | 4v / 1i / 0o | 2v / 1i / 0o | 31 |
+| [por-zg-1.yml](inscription/por-zg-1.yml) | inscription | POR Zg 1 | 4 | 8v / 1i / 1o | 2v / 0i / 1o | 34 |
 | [pr-za-1.yml](inscription/pr-za-1.yml) | inscription | PR Za 1 | 5 | 3v / 1i / 0o | 4v / 0i / 0o | 35 |
 | [ps-za-2.yml](inscription/ps-za-2.yml) | inscription | PS Za 2 | 4 | 3v / 2i / 0o | 2v / 1i / 0o | 31 |
 | [sy-za-1.yml](inscription/sy-za-1.yml) | inscription | SY Za 1 | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 27 |
@@ -200,7 +203,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [a-di-ki-te-te.yml](sign-sequence/a-di-ki-te-te.yml) | sign-sequence | A-DI-KI-TE-TE | 5 | 3v / 1i / 1o | 4v / 0i / 0o | 34 |
 | [a-ra-na-re.yml](sign-sequence/a-ra-na-re.yml) | sign-sequence | A-RA-NA-RE | 5 | 3v / 0i / 0o | 4v / 0i / 0o | 32 |
 | [a-ro-te.yml](sign-sequence/a-ro-te.yml) | sign-sequence | A-RO-TE | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 27 |
-| [a-sa-sa-ra-me.yml](sign-sequence/a-sa-sa-ra-me.yml) | sign-sequence | A-SA-SA-RA-ME | 2 | 5v / 0i / 1o | 1v / 0i / 0o | 25 |
+| [a-sa-sa-ra-me.yml](sign-sequence/a-sa-sa-ra-me.yml) | sign-sequence | A-SA-SA-RA-ME | 2 | 5v / 1i / 1o | 1v / 0i / 0o | 26 |
 | [a-ta-i-301-wa-ja.yml](sign-sequence/a-ta-i-301-wa-ja.yml) | sign-sequence | A-TA-I-*301-WA-JA | 3 | 4v / 0i / 1o | 0v / 2i / 0o | 27 |
 | [a-ta-re.yml](sign-sequence/a-ta-re.yml) | sign-sequence | A-TA-RE | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 28 |
 | [a-ti-ka.yml](sign-sequence/a-ti-ka.yml) | sign-sequence | A-TI-KA | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 28 |
@@ -247,6 +250,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [petsofas.yml](site/petsofas.yml) | site | Petsofas | 1 | 2v / 0i / 0o | — | 15 |
 | [phaistos.yml](site/phaistos.yml) | site | Phaistos | 1 | 1v / 0i / 0o | — | 11 |
 | [platanos.yml](site/platanos.yml) | site | Platanos | 1 | 1v / 0i / 0o | — | 10 |
+| [poros.yml](site/poros.yml) | site | Poros | 1 | 1v / 0i / 0o | — | 9 |
 | [prassa.yml](site/prassa.yml) | site | Prassa | 1 | 1v / 0i / 0o | — | 12 |
 | [psykhro.yml](site/psykhro.yml) | site | Psykhro | 1 | 1v / 0i / 0o | — | 12 |
 | [syme.yml](site/syme.yml) | site | Syme | 1 | 1v / 0i / 0o | — | 13 |
@@ -257,6 +261,7 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [base.yml](support/base.yml) | support | Base | 1 | 1v / 0i / 1o | — | 11 |
 | [box.yml](support/box.yml) | support | Box | 1 | 1v / 0i / 1o | — | 10 |
 | [cup.yml](support/cup.yml) | support | Cup | 1 | 1v / 1i / 0o | — | 12 |
+| [figurine.yml](support/figurine.yml) | support | Figurine | 1 | 2v / 0i / 0o | — | 10 |
 | [ivory-sceptre.yml](support/ivory-sceptre.yml) | support | Ivory sceptre | 1 | 2v / 1i / 0o | — | 12 |
 | [jar.yml](support/jar.yml) | support | Jar | 1 | 1v / 1i / 0o | — | 10 |
 | [ladle.yml](support/ladle.yml) | support | Ladle | 1 | 3v / 3i / 0o | — | 19 |

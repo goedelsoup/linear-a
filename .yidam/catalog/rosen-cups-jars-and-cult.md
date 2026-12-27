@@ -24,7 +24,8 @@ It studies four inscribed vessels, PK Za 4, ZA Zb 3, IO Za 6 and AP Za 2, each a
 
 The abstract, the introduction as far as the review of scholarship (pages 7 to 14), the second half of the chapter on PK Za 4 (pages
 37 to 61), the passages on the verb in the chapters on ZA Zb 3 and IO Za 6 (pages 86 to 92 and
-110 to 116), the conclusions (pages 158 to 163), and single passages on pages 25 and 44. The PDF holds its own text and is not a
+110 to 116), the conclusions (pages 158 to 163), and single passages on pages 25 and 44. The passages
+on KH Zc 106, on pages 46 to 50, were read again on 27 December 2026, and no file was kept. The PDF holds its own text and is not a
 scan, so there was no page image to check figures against. Its rights statement forbids further
 copying, so no file is held and no artifact is declared.
 

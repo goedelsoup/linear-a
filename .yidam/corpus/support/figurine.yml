@@ -1,0 +1,10 @@
+class: support
+label: Figurine
+description: |
+  A small figure of clay. POR Zg 1 is one, a woman in a bell-shaped skirt, made on the wheel, with its text painted on. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+properties:
+  material: clay
+  function: "Not stated for POR Zg 1. Ferrara, Montecchi and Valério say it has no context of use, and that its text could still be a dedication. [verified] [Ferrara, Montecchi and Valério 2021](../../catalog/ferrara-archanes-formula.md)"
+links:
+  - target: ../support.ont.yml
+    relationship: instance-of
