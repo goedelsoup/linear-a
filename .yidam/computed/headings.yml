@@ -8,7 +8,7 @@ main:
   length: {p: 0.3642, passes: false, mean_heading: 3.13, mean_entry: 2.99, verdict: "too few to tell"}
   te_headings: {headings_with: 5, of: 47, entries_with: 22, of_entries: 255, chance_mean: 4.5, p: 0.4829, passes: false}
   recur: {headings: 55, entries: 339, seen: 12, chance_mean: 19.57, p: 0.0222, passes: false}
-te_pairs: {words: 541, pairs: "DA-KU-SE-NE-TI, I-JA-TE, JA-KU-TI, RI-RU-MA-TI, SI-RU-TE", observed: 5, chance_mean: 1.97, chance_most: 9, p: 0.0414, shuffles: 20000, passes: false, every_added_sign: "JA 5 of 23, TI 3 of 21, NA 2 of 27, PA 2 of 4, RE 2 of 24, RO 2 of 10, TE 2 of 28, *188 1 of 1, A 1 of 4, DA 1 of 6, ME 1 of 6, MI 1 of 9, MU 1 of 4, NE 1 of 13, PU2 1 of 1, QE 1 of 4, RA 1 of 15, RI 1 of 6, SA 1 of 3, SE 1 of 14, SU 1 of 4, TU 1 of 7, WA 1 of 4, WI 1 of 3, ZA 1 of 8, ZU 1 of 2"}
+te_pairs: {words: 540, pairs: "DA-KU-SE-NE-TI, I-JA-TE, JA-KU-TI, RI-RU-MA-TI, SI-RU-TE", observed: 5, chance_mean: 1.95, chance_most: 9, p: 0.0402, shuffles: 20000, passes: false, every_added_sign: "JA 5 of 23, TI 3 of 21, NA 2 of 27, PA 2 of 4, RE 2 of 23, RO 2 of 10, TE 2 of 28, *188 1 of 1, A 1 of 4, DA 1 of 6, ME 1 of 6, MI 1 of 9, MU 1 of 4, NE 1 of 13, PU2 1 of 1, QE 1 of 4, RA 1 of 15, RI 1 of 6, SA 1 of 3, SE 1 of 14, SU 1 of 4, TU 1 of 7, WA 1 of 4, WI 1 of 3, ZA 1 of 8, ZU 1 of 2"}
 te_power: {1_in_10: 0.315, 1_in_5: 0.855, 1_in_3: 1.0}
 control:
   headings: 301
