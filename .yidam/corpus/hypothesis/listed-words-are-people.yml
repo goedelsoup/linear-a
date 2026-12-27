@@ -99,8 +99,11 @@ description: |
   ZA 5 adds a third. Younger calls O-TA-NI-ZA-SE, on its front, a probable place name. If that is right, the list has at least one place among its parties, and MA-KA-I-TA could be another. [inference] [Younger, HT texts](../../catalog/younger-ht-texts.md)
   That place name was then checked, and [ZA 5](../inscription/za-5.yml) has the details. Younger gives no reason for it, and the introduction names I-TI-NI-SA on ZA 15 as Itanos instead. Both fit the name loosely, and about half of such fits should be accidents. [inference] [Younger, introduction](../../catalog/younger-linear-a-index.md), [place-names.yml](../../computed/place-names.yml)
   So O-TA-NI-ZA-SE is a suggestion and hardly evidence, and ZA 5 counts less against people than the third point supposed. The link stays, as open. [inference]
-  A better sign that places are listed is Younger's comment on HT 85. DA-RE is taken there for a place, since it recurs often, and TE-TU for a person. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  Younger gives reasons for places on [HT 85](../inscription/ht-85.yml). DA-RE is taken there for a place, since it recurs often, and TE-TU for a person. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
   Both words have 1 on HT 7. If Younger is right, that list has places and people side by side, and TA-NA-TI could be either. [inference] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  The reasons were then checked, and the node for HT 85 has the details. How often a name recurs does not part the two sides, since MA-DI of the people recurs as often as DA-RE of the places. Elsewhere Younger counts MA-DI among places, and puts QA-*310-I, also of the people, in a list of places. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md), [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
+  What HT 85 does show is groups on one side and single items on the other. A group may be named for a place or for whoever leads it. [inference]
+  So none of the grounds for places that were read holds firmly, and none shows people either. The words are best called parties, and which kind is not settled. [inference]
   The 1 beside twelve of the 13 words of PK 1 suits single people, but it cannot be used as proof. PK 1 was in the third test, and words with 1 matched people no more often than the others. [inference] [one-lists.yml](../../computed/one-lists.yml)
   Nor is every word there sure to be a name. Younger lists A-DU-ZA with the forms of a word of transactions. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
   The two words were picked because they were noticed, and how often one word stands in both sorts of list was not counted. [inference]
@@ -198,6 +201,12 @@ links:
     claim_tag: open
   - target: ../inscription/za-15.yml
     relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-85.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-85.yml
+    relationship: challenged-by
     claim_tag: open
   - target: ../hypothesis.ont.yml
     relationship: instance-of
