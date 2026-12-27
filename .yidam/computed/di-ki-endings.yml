@@ -3,7 +3,7 @@
 # Opening test: any repeat among distinct types of at least four signs, sampled without replacement.
 # The extra Petsofas item assumes both a cut and a position. No A/JA merger.
 whole_words:
-  types: 544
+  types: 543
   final_TE_including_TE_TE: 29
   final_TU: 12
   final_TE_TE:
@@ -111,18 +111,18 @@ slot_words:
   - "TU-RU-SA"
 observed_slot:
   pairs: []
-  any_initial: {pool: 170, draw: 5, subsets: 1115034284, with_repeat: 8502038, share: 0.007625}
+  any_initial: {pool: 169, draw: 5, subsets: 1082239158, with_repeat: 8349951, share: 0.007715}
   JA_only: {pool: 13, draw: 3, subsets: 286, with_repeat: 22, share: 0.076923}
   JA_matching_lengths: {subsets: 20, with_repeat: 0, share: 0.0}
 adding_Petsofas:
   pairs:
     - "JA-DI-KI-TE-TE / JA-DI-KI-TU"
-  any_initial: {pool: 170, draw: 6, subsets: 30663442810, with_repeat: 349973940, share: 0.011413}
+  any_initial: {pool: 169, draw: 6, subsets: 29581203652, with_repeat: 341623989, share: 0.011549}
   JA_only: {pool: 13, draw: 4, subsets: 715, with_repeat: 109, share: 0.152448}
   JA_matching_lengths: {subsets: 60, with_repeat: 0, share: 0.0}
 adding_Petsofas_reference_excludes_JA_DI_KI:
   pairs:
     - "JA-DI-KI-TE-TE / JA-DI-KI-TU"
-  any_initial: {pool: 168, draw: 6, subsets: 28530983404, with_repeat: 303049698, share: 0.010622}
+  any_initial: {pool: 167, draw: 6, subsets: 27512019711, with_repeat: 295731962, share: 0.010749}
   JA_only: {pool: 11, draw: 4, subsets: 330, with_repeat: 36, share: 0.109091}
   JA_matching_lengths: {subsets: 30, with_repeat: 0, share: 0.0}
