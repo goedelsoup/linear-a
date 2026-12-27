@@ -153,6 +153,11 @@ description: |
   Such a word can also be borrowed. [inference]
   Of what has been tested here for a Semitic language, only the sounds of KU-NI-SU and KU-RO did better than chance. The use of
   KU-NI-SU leans the other way, and Chadwick says no Semitic language totals an account with the word "all". None of it is shown to be wrong. [inference] [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md)
+  The tablets named here were linked on 27 December 2026, all as open, since what each shows hangs on a reading that is itself open. [inference]
+  HT 117 and HT 122 are where Pope finds his word for "and". HT 95+113bis is the joined tablet that made Chadwick call KU-NI-SU promising. [verified] [Pope 1958](../../catalog/pope-language-of-linear-a.md), [Chadwick 1959](../../catalog/chadwick-provisional-balance-sheet.md)
+  HT 10, HT 86 and HT 95+113bis are the tablets on which Younger finds KU-NI-SU used as a name. [verified] [Younger, introduction](../../catalog/younger-linear-a-index.md)
+  So HT 95+113bis is linked on both sides, because Chadwick and Younger read the same list differently. [inference]
+  The links to the sound values and to the proposal of no known family are open as well. [inference]
   Whether any Semitic reading survives those objections is [open].
 properties:
   kind: language-affiliation
@@ -165,7 +170,27 @@ links:
     claim_tag: open
   - target: linear-b-values-carry-over.yml
     relationship: depends-on
+    claim_tag: open
   - target: affiliation-unclassified.yml
     relationship: competes-with
+    claim_tag: open
+  - target: ../inscription/ht-95-113bis.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-117.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-122.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-10.yml
+    relationship: challenged-by
+    claim_tag: open
+  - target: ../inscription/ht-86.yml
+    relationship: challenged-by
+    claim_tag: open
+  - target: ../inscription/ht-95-113bis.yml
+    relationship: challenged-by
+    claim_tag: open
   - target: ../hypothesis.ont.yml
     relationship: instance-of
