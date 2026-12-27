@@ -617,3 +617,27 @@ reads  = [
 ]
 writes = [".yidam/computed/weigh-together.yml"]
 verb   = "compute"
+
+# Whether the listed Linear A words that recur at Knossos are names of people by the notes of a Linear B lexicon.
+[capability.knossos-labels]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/knossos-labels.py"]
+reads  = [
+  ".yidam/capabilities/akkadian.py",
+  ".yidam/capabilities/anatolian.py",
+  ".yidam/capabilities/formula_words.py",
+  ".yidam/capabilities/knossos-labels.py",
+  ".yidam/capabilities/knossos-words.py",
+  ".yidam/capabilities/name-slot.py",
+  ".yidam/capabilities/printed_words.py",
+  ".yidam/capabilities/syllables.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/catalog/damos-linear-b-corpus.md",
+  ".yidam/catalog/linear-b-lexicon-kinezika.md",
+  ".yidam/catalog/pyaegean-linear-a-inscriptions.md",
+  ".yidam/catalog/younger-ht-texts.md",
+  ".yidam/catalog/younger-other-texts.md",
+  ".yidam/corpus/inscription/*.yml",
+]
+writes = [".yidam/computed/knossos-labels.yml"]
+verb   = "compute"
