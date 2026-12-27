@@ -575,3 +575,45 @@ reads  = [
 ]
 writes = [".yidam/computed/lycian-greek-names.yml"]
 verb   = "compute"
+
+# Which results still stand once it is allowed for how many tests were made. Reads the other calculators' results.
+[capability.weigh-together]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/weigh-together.py"]
+reads  = [
+  ".yidam/capabilities/weigh-together.py",
+  ".yidam/capabilities/word_lists.py",
+  ".yidam/computed/all-words.yml",
+  ".yidam/computed/anatolian.yml",
+  ".yidam/computed/d-series.yml",
+  ".yidam/computed/di-ki-endings.yml",
+  ".yidam/computed/formula-order.yml",
+  ".yidam/computed/fraction-ranks.yml",
+  ".yidam/computed/fraction-values.yml",
+  ".yidam/computed/grain-word.yml",
+  ".yidam/computed/headings.yml",
+  ".yidam/computed/i-prefix.yml",
+  ".yidam/computed/j-prefix.yml",
+  ".yidam/computed/knossos-words.yml",
+  ".yidam/computed/libation-verb.yml",
+  ".yidam/computed/list-sums.yml",
+  ".yidam/computed/luwian-syllables.yml",
+  ".yidam/computed/lycian-greek-names.yml",
+  ".yidam/computed/lycian-names.yml",
+  ".yidam/computed/name-endings.yml",
+  ".yidam/computed/name-slot.yml",
+  ".yidam/computed/one-lists.yml",
+  ".yidam/computed/personal-names.yml",
+  ".yidam/computed/place-names.yml",
+  ".yidam/computed/plural.yml",
+  ".yidam/computed/position-controls.yml",
+  ".yidam/computed/positional-entropy.yml",
+  ".yidam/computed/re-ru-endings.yml",
+  ".yidam/computed/same-endings.yml",
+  ".yidam/computed/shared-words.yml",
+  ".yidam/computed/sign-frequency.yml",
+  ".yidam/computed/vessel-names.yml",
+  ".yidam/computed/word-beginnings.yml",
+]
+writes = [".yidam/computed/weigh-together.yml"]
+verb   = "compute"
