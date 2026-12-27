@@ -1,0 +1,9 @@
+format_version: 1
+phase: te-or-ti
+type: Assessment
+input:
+  commit: bb1e6751e3121295078961cddb42de12c6f8d436
+  manifest_sha256: de085d48a05c2bfc419cb6ca0a00aeea0cbacc9481fe3c753324c72826da7db9
+  config_sha256: 7173b9b3c1096c3d658b89b1d77ed7b1c11aa83e63835c30b65b94f96c869157
+  kuten: inquiry
+  kuten_revision: 2
