@@ -36,11 +36,13 @@ Which words of Linear B the scholars it names took for names of people, of place
 
 ## What it does not establish
 
-That they were right. Chadwick and Ventris also went by where a word stands on a tablet, so their judgement is a second opinion and not independent evidence.
+That they were right. Chadwick and Ventris also went by where a word stands on a tablet, so their judgement is a second opinion and not independent evidence. The notes on di-de-ro and qa-qa-ro
+also point to the Linear A words they resemble.
 
 ## Defects
 
-It is a copy made by third parties, and was not checked here against the printed glossary.
+It is a copy made by third parties, and was not checked here against the printed glossary. Of 969 Knossos words of three signs or more that it lists, nine have an empty note. It lacks others,
+among them pa-ra-ne. Labels of words that a note only mentions are often run together with the word before them.
 
 ## Access constraints
 
