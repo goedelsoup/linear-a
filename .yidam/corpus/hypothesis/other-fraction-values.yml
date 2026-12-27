@@ -63,5 +63,8 @@ links:
   - target: ../inscription/kh-7.yml
     relationship: rests-on
     claim_tag: open
+  - target: ../inscription/ht-zd-157-156.yml
+    relationship: challenged-by
+    claim_tag: open
   - target: ../hypothesis.ont.yml
     relationship: instance-of

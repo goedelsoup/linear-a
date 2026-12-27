@@ -53,9 +53,6 @@ links:
   - target: ../sign-sequence/ku-pa3-nu.yml
     relationship: interprets
     claim_tag: open
-  - target: ../inscription/ht-1.yml
-    relationship: rests-on
-    claim_tag: open
   - target: ../inscription/ht-47.yml
     relationship: rests-on
     claim_tag: open
@@ -76,6 +73,9 @@ links:
     claim_tag: open
   - target: linear-b-values-carry-over.yml
     relationship: depends-on
+    claim_tag: open
+  - target: ../inscription/ht-1.yml
+    relationship: challenged-by
     claim_tag: open
   - target: ../hypothesis.ont.yml
     relationship: instance-of

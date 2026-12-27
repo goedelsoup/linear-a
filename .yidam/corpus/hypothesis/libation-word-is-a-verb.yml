@@ -37,6 +37,7 @@ description: |
   On the 26 texts counted first the word is never first. Where the opening survives, the first word
   is on the root I-*301 on 10 texts and on SU-TE on one, and this word comes third or later.
   [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  On PR Za 1 and IO Za 2, which show its two spellings, it is third. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
   On the cup PK Za 4, added later, it is first: the text opens A-SA-SA-RA and breaks off. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
   That removes the claim that it never opens a text. It is one broken cup outside the full formula,
   so it is weak support for a verb. [inference]
@@ -82,5 +83,11 @@ links:
     relationship: rests-on
   - target: ../inscription/io-za-2.yml
     relationship: rests-on
+  - target: ../inscription/pr-za-1.yml
+    relationship: challenged-by
+    claim_tag: open
+  - target: ../inscription/io-za-2.yml
+    relationship: challenged-by
+    claim_tag: open
   - target: ../hypothesis.ont.yml
     relationship: instance-of
