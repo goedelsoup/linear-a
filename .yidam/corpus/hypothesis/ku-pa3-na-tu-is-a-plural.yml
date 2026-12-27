@@ -30,8 +30,9 @@ description: |
   one. [verified] [plural.yml](../../computed/plural.yml)
   That is too good, since the first pair raised the question. Without it the one pair left comes 1 time in 8, and some
   consonant or other has two pairs 5 times in 100. [verified] [plural.yml](../../computed/plural.yml)
-  A-RA-TU is on ZA 7 with 4. A-RU has 4 and a quarter of wine on HT 9 and 1 on HT 49, so it does not keep to 1
+  A-RA-TU is on [ZA 7](../inscription/za-7.yml) with 4. A-RU has 4 and a quarter of wine on HT 9 and 1 on HT 49, so it does not keep to 1
   either. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
+  A-RA-TU also begins a longer word. The roundel HT Wc 3024 has A-RA-TU-ME, with ME doubtful, and the sign for a sheep. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
   With any vowel after the T there are still two pairs, where chance gives 1.2. [verified] [plural.yml](../../computed/plural.yml)
   Pope's second pair, DA-KU-SE-NE and DA-KU-SE-NE-TI, adds a sign and changes nothing. Six words pair so, where chance gives
   4.7. All three entries of HT 104 end in TI, and Younger allows that it is a commodity sign there. [verified] [plural.yml](../../computed/plural.yml), [Younger, HT texts](../../catalog/younger-ht-texts.md)
@@ -77,6 +78,9 @@ links:
     relationship: depends-on
     claim_tag: open
   - target: ../inscription/ht-49.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/za-7.yml
     relationship: rests-on
     claim_tag: open
   - target: ../inscription/ht-1.yml

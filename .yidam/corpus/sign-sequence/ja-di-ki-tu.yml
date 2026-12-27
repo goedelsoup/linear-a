@@ -18,11 +18,13 @@ description: |
   ends in TE-TE, and neither *312-TE nor *312-TU occurs. [verified] [Younger, HT](../../catalog/younger-ht-texts.md), [word list](../../catalog/pyaegean-linear-a-inscriptions.md)
   I-JA and SI-RU each occur with and without a final TE. SI-TE also occurs with a further TU.
   [verified] [endings count](../../computed/di-ki-endings.yml)
+  The SI of SI-TE is doubtful on ZA 26, and the word is found nowhere else. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  So that third pair is a weak one. [inference]
   This gives two possible parallels for adding TE, neither with a base ending in TE. A shared
   spelling alone cannot show that the shorter word is the stem or that TE means "of". [inference]
   Both endings occur on tablets at Haghia Triada, Arkhalkhori and Zakros. Among 255 spellings on tablets
-  or bars immediately before numbers, nine end in TE and eight in TU. SI-TU and SI-TE-TU stand on ZA 20
-  and SI-TE on ZA 26. The check for a whole word
+  or bars immediately before numbers, nine end in TE and eight in TU. SI-TU and SI-TE-TU stand on [ZA 20](../inscription/za-20.yml)
+  and SI-TE on [ZA 26](../inscription/za-26.yml). The check for a whole word
   applies to the spelling, so individual occurrences can still be damaged. [verified] [endings count](../../computed/di-ki-endings.yml)
   The endings by themselves therefore distinguish neither those sites nor list entries from
   other uses. A regular change from TU to TE-TE has no independent example here. [inference]
