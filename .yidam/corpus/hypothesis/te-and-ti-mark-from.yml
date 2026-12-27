@@ -38,6 +38,11 @@ description: |
   TI does stand by itself directly before a number seven times on tablets, but never between a whole word and its number. So that reading is possible and has no
   clear parallel in the texts as they are divided now. [inference] [same-endings.yml](../../computed/same-endings.yml)
   An ending with a use remains the simpler reading of HT 104. It does not say that the use is "from". [inference]
+  One more pair bears on the variant. TA-NA-TI is on HT 7, HT 10, HT 49 and HT 98, all from Haghia Triada, and TA-NA-TE is on [ZA 10](../inscription/za-10.yml) at Zakros. [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
+  That is what one ending written -TI in one place and -TE in another would give. It was noticed on 27 December 2026 and not counted against chance. [inference]
+  It is just as well one word whose last vowel varied. TA-NA by itself is not on either page, so nothing shows that TI or TE was added. [inference] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
+  [HT 97](../inscription/ht-97.yml) has three entries in TI, KA-NU-TI, NA-TI and TA-TI, among others that end otherwise. It speaks for an ending with a use, if for anything, and not for "from". [inference] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  [KO Za 1](../inscription/ko-za-1.yml) is not linked as evidence, because the word Younger cites from it is not the one he prints there. [inference]
   The sign TE by itself is another matter from the ending. It follows eight whole headings on nine tablets, and only one of them, RA-*164-TI on [HT 17](../inscription/ht-17.yml) and [HT 19](../inscription/ht-19.yml), ends in TI. [verified] [headings.yml](../../computed/headings.yml)
   If both meant "from", that heading would say it twice. [inference]
   Whether TE or TI means "from" is [open].
@@ -72,6 +77,18 @@ links:
     claim_tag: open
   - target: ../sign-sequence/si-ru-te.yml
     relationship: interprets
+    claim_tag: open
+  - target: ../inscription/za-10.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-7.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-10.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-97.yml
+    relationship: rests-on
     claim_tag: open
   - target: ../hypothesis.ont.yml
     relationship: instance-of
