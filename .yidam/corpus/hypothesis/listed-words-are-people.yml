@@ -83,6 +83,17 @@ description: |
   ZA 14 suits the proposal, since Schoep classes it as perhaps a list of people. ARKH 4 does not say what it counts. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
   GO 2 suits it less. A quarter is not a count of people, though a person can be down for a quarter of something. Younger thinks SI-DA-RO may be a place, Cape Sidero, where the match at Knossos is a man. [inference] [Younger, other texts](../../catalog/younger-other-texts.md)
   So one of the eleven has a rival reading as a place, and the count of people among the matches would be ten if it holds. [inference]
+  [HT 98](../inscription/ht-98.yml) and [PK 1](../inscription/pk-1.yml) were weighed on 27 December 2026 by reading, with no new count. Their words were already among those tested, so they are no fresh evidence for the counts above. [inference]
+  None of their words is among the 16 that recur at Knossos. With the last vowel left free TA-NA-TI goes with ta-na-to and TA2-TA-RE with ta-ta-ro, both people there. [verified] [knossos-words.yml](../../computed/knossos-words.yml)
+  That count fell short of its mark, and TA-NA-TE goes with the same ta-na-to, as does DA-NA-TU, which is not a listed word. So it lends the two tablets little. [inference] [knossos-words.yml](../../computed/knossos-words.yml)
+  What they add does not need Linear B. TA-NA-TI has 1 in the list of men on [HT 7](../inscription/ht-7.yml), three quarters on HT 98, and 9 and a quarter on [HT 10](../inscription/ht-10.yml). [verified] [Younger, HT texts](../../catalog/younger-ht-texts.md)
+  MA-KA-I-TA has 1 on PK 1, which Younger classes as perhaps a list of people, and on ZA 5 it has 3, a doubtful figure, in a list headed by a sign for wine. [verified] [Younger, other texts](../../catalog/younger-other-texts.md)
+  A word for a kind of goods would hardly be counted with men in one list and stand beside parts of a unit or beside wine in another. A word for whoever gives or receives would. KI-DA-RO and KU-RE-JU point the same way. [inference]
+  So these two words most likely name a party to the transaction. That party can be a person, but a group or a place would fit as well. [inference]
+  Two things keep the place open. On HT 7 other words have 3 and 4 men, so what is named there may be where men come from. Of PK 1 Younger asks whether its order is geographic, with MA-KA-I-TA on the border of Zakros and Palaikastro. [inference] [Younger, HT texts](../../catalog/younger-ht-texts.md), [Younger, other texts](../../catalog/younger-other-texts.md)
+  The 1 beside twelve of the 13 words of PK 1 suits single people, but it cannot be used as proof. PK 1 was in the third test, and words with 1 matched people no more often than the others. [inference] [one-lists.yml](../../computed/one-lists.yml)
+  The two words were picked because they were noticed, and how often one word stands in both sorts of list was not counted. [inference]
+  So the two tablets favour names of parties over names of goods, and leave people against places where it was. The standing does not change. [inference]
   A second judge of the Knossos words has now been tried and could not settle it, since there are too few matches. More listed words would be a fair test of it. Beginnings and endings
   are not. [inference]
 properties:
@@ -158,6 +169,15 @@ links:
     claim_tag: open
   - target: ../inscription/go-2.yml
     relationship: challenged-by
+    claim_tag: open
+  - target: ../inscription/ht-7.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/ht-98.yml
+    relationship: rests-on
+    claim_tag: open
+  - target: ../inscription/pk-1.yml
+    relationship: rests-on
     claim_tag: open
   - target: ../hypothesis.ont.yml
     relationship: instance-of
