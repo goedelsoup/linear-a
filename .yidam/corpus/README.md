@@ -27,18 +27,18 @@ Fields per node: instance, class, label, outgoing link count, claim tags, line c
 | [headings-are-another-kind-of-word.yml](hypothesis/headings-are-another-kind-of-word.yml) | hypothesis | The words that head Linear A lists are of another kind than the words inside them | 11 | 12v / 2i / 2o | 0v / 0i / 10o | 62 |
 | [initial-j-is-a-prefix.yml](hypothesis/initial-j-is-a-prefix.yml) | hypothesis | An initial J- or I- is a prefix | 11 | 20v / 8i / 2o | 0v / 0i / 10o | 127 |
 | [ki-ro-deficit.yml](hypothesis/ki-ro-deficit.yml) | hypothesis | KI-RO means "deficit" | 6 | 6v / 9i / 2o | 0v / 5i / 0o | 67 |
-| [ku-ni-su-is-emmer.yml](hypothesis/ku-ni-su-is-emmer.yml) | hypothesis | KU-NI-SU means "emmer" | 7 | 14v / 6i / 2o | 0v / 0i / 6o | 75 |
+| [ku-ni-su-is-emmer.yml](hypothesis/ku-ni-su-is-emmer.yml) | hypothesis | KU-NI-SU means "emmer" | 8 | 14v / 6i / 2o | 0v / 0i / 7o | 78 |
 | [ku-pa3-na-tu-is-a-plural.yml](hypothesis/ku-pa3-na-tu-is-a-plural.yml) | hypothesis | KU-PA3-NA-TU is the plural of KU-PA3-NU | 11 | 12v / 5i / 2o | 0v / 0i / 10o | 81 |
 | [ku-ro-semitic-cognate.yml](hypothesis/ku-ro-semitic-cognate.yml) | hypothesis | KU-RO is cognate with Semitic kl, "whole" | 4 | 21v / 11i / 3o | — | 88 |
-| [ku-ro-total.yml](hypothesis/ku-ro-total.yml) | hypothesis | KU-RO means "total" | 21 | 16v / 14i / 0o | 0v / 20i / 0o | 135 |
-| [libation-word-is-a-divine-name.yml](hypothesis/libation-word-is-a-divine-name.yml) | hypothesis | A-SA-SA-RA-ME names a goddess | 12 | 38v / 29i / 2o | — | 202 |
-| [libation-word-is-a-verb.yml](hypothesis/libation-word-is-a-verb.yml) | hypothesis | The libation word is an Akkadian verb, "sets aright" | 9 | 18v / 15i / 2o | — | 86 |
-| [libation-word-is-the-offering.yml](hypothesis/libation-word-is-the-offering.yml) | hypothesis | JA-SA-SA-RA-ME names the thing dedicated | 20 | 42v / 30i / 2o | — | 230 |
+| [ku-ro-total.yml](hypothesis/ku-ro-total.yml) | hypothesis | KU-RO means "total" | 22 | 16v / 14i / 0o | 0v / 21i / 0o | 138 |
+| [libation-word-is-a-divine-name.yml](hypothesis/libation-word-is-a-divine-name.yml) | hypothesis | A-SA-SA-RA-ME names a goddess | 12 | 38v / 29i / 2o | 0v / 0i / 4o | 206 |
+| [libation-word-is-a-verb.yml](hypothesis/libation-word-is-a-verb.yml) | hypothesis | The libation word is an Akkadian verb, "sets aright" | 11 | 19v / 15i / 2o | 0v / 0i / 2o | 93 |
+| [libation-word-is-the-offering.yml](hypothesis/libation-word-is-the-offering.yml) | hypothesis | JA-SA-SA-RA-ME names the thing dedicated | 23 | 42v / 30i / 2o | 0v / 0i / 4o | 240 |
 | [linear-b-values-carry-over.yml](hypothesis/linear-b-values-carry-over.yml) | hypothesis | Linear B sound values carry over to Linear A | 34 | 28v / 29i / 3o | 0v / 10i / 2o | 251 |
 | [listed-names-are-anatolian.yml](hypothesis/listed-names-are-anatolian.yml) | hypothesis | The names listed on the tablets are Anatolian | 8 | 32v / 10i / 3o | 0v / 0i / 7o | 112 |
 | [listed-words-are-people.yml](hypothesis/listed-words-are-people.yml) | hypothesis | Linear A lists name people, and some of the names are still in use at Knossos | 20 | 23v / 16i / 3o | 0v / 0i / 19o | 146 |
-| [other-fraction-values.yml](hypothesis/other-fraction-values.yml) | hypothesis | The fraction signs B, D, K and L2 are a fifth, a sixth, a tenth and a twentieth | 7 | 14v / 9i / 2o | 0v / 0i / 6o | 67 |
-| [po-to-ku-ro-grand-total.yml](hypothesis/po-to-ku-ro-grand-total.yml) | hypothesis | PO-TO-KU-RO means "grand total" | 5 | 8v / 6i / 0o | 0v / 1i / 0o | 45 |
+| [other-fraction-values.yml](hypothesis/other-fraction-values.yml) | hypothesis | The fraction signs B, D, K and L2 are a fifth, a sixth, a tenth and a twentieth | 8 | 14v / 9i / 2o | 0v / 0i / 7o | 70 |
+| [po-to-ku-ro-grand-total.yml](hypothesis/po-to-ku-ro-grand-total.yml) | hypothesis | PO-TO-KU-RO means "grand total" | 6 | 8v / 6i / 0o | 0v / 2i / 0o | 48 |
 | [re-and-ru-answer-to-linear-b-ro.yml](hypothesis/re-and-ru-answer-to-linear-b-ro.yml) | hypothesis | Linear A words in -RE and -RU answer to Linear B words in -ro | 25 | 6v / 13i / 2o | 0v / 0i / 24o | 130 |
 | [te-and-ti-mark-from.yml](hypothesis/te-and-ti-mark-from.yml) | hypothesis | TE, by itself or as an ending -TE or -TI, means "from" | 7 | 16v / 8i / 2o | 0v / 0i / 6o | 66 |
 | [ap-za-1.yml](inscription/ap-za-1.yml) | inscription | AP Za 1 | 3 | 4v / 1i / 0o | 2v / 0i / 0o | 25 |

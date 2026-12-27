@@ -101,13 +101,7 @@ links:
   - target: ../inscription/ht-94.yml
     relationship: rests-on
     claim_tag: inference
-  - target: ../inscription/ht-102.yml
-    relationship: rests-on
-    claim_tag: inference
   - target: ../inscription/ht-104.yml
-    relationship: rests-on
-    claim_tag: inference
-  - target: ../inscription/ht-110.yml
     relationship: rests-on
     claim_tag: inference
   - target: ../inscription/ht-116.yml
@@ -125,11 +119,20 @@ links:
   - target: ../inscription/ht-123-124.yml
     relationship: rests-on
     claim_tag: inference
-  - target: ../inscription/ht-127.yml
-    relationship: rests-on
-    claim_tag: inference
   - target: ../inscription/za-15.yml
     relationship: rests-on
+    claim_tag: inference
+  - target: ../inscription/ht-102.yml
+    relationship: challenged-by
+    claim_tag: inference
+  - target: ../inscription/ht-110.yml
+    relationship: challenged-by
+    claim_tag: inference
+  - target: ../inscription/ht-127.yml
+    relationship: challenged-by
+    claim_tag: inference
+  - target: ../inscription/ht-118.yml
+    relationship: challenged-by
     claim_tag: inference
   - target: ../hypothesis.ont.yml
     relationship: instance-of

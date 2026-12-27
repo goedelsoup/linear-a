@@ -18,7 +18,10 @@ properties:
     description: The function the sign is taken to serve
   - name: conventional_value
     type: string
-    description: The transliteration carried over from the Linear B counterpart, used by convention and not as a proven sound
+    description: |
+      What the sign is called in transliteration, by convention and not as a proven sound. For a
+      sign with a Linear B counterpart it is the value carried over from there. For a fraction sign
+      it is the letter scholars call it by, which stands for no sound.
 edge_policy: exhaustive
 edges:
   - relationship: composed-of

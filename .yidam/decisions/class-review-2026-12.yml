@@ -1,0 +1,59 @@
+id: class-review-2026-12
+summary: The seven classes were read against their 240 nodes; no class is changed here, and four changes are recommended
+reviews: ontology
+context: |
+  The ontology clock was due. The corpus had taken 211 commits since the first class file of
+  15 December 2026, and no reading of the classes was on record. The review was made on
+  27 December 2026.
+  `yidam fit` reports that all seven classes fit what they declare: no undeclared relationship,
+  no unused property and no unstated policy. It reads form. This review asked what it cannot,
+  whether the nodes still mean what the class descriptions say.
+decision: |
+  The seven classes stay, and none is added, split, merged or retired. No class file is changed by
+  this record. Four changes are recommended to the elector.
+
+  1. A relationship for a text that counts against a hypothesis. `rests-on` is described as "an
+  inscription the hypothesis cites as evidence", and it now carries texts that go the other way.
+  Four KU-RO lists can be added up and fail the sum, HT 102, HT 110, HT 118 and HT 127, and
+  ku-ro-total links all four as it links the lists that fit. The grain signs on HT 86 and HT 120
+  weaken ku-ni-su-is-emmer, and both are linked in the same way. The graffito HT Zd 157+156
+  speaks against one value in other-fraction-values and is not linked at all.
+  The proposals record set aside hypothesis contradicted-by inscription "until a case needs it",
+  and these are such cases. `challenged-by` is suggested as the name. A failed sum weighs against
+  a reading and does not refute it. One text may both support and challenge, as HT 118 does,
+  whose KI figure is exact and whose other total is not.
+
+  2. The description of sign-sequence calls it "a recurring group of signs". Of the 36, 14 are
+  linked to one text. Thirteen of those were entered because Linear B has the same word or nearly
+  the same. The word "recurring" should go, and the description should say why a sequence is entered.
+
+  3. The description of hypothesis names a sound value, a reading and a language affiliation, and
+  leaves out the fourth kind, `structural`, which 8 of the 24 have. No kind is defined. A short
+  definition of each is wanted: `structural` for a proposal about how words, signs or numbers
+  behave, `lexical-reading` for one that gives a word or an ending a meaning.
+
+  4. `conventional_value` on sign is described as carried over from the Linear B counterpart. The
+  seven fraction signs have no such counterpart, and theirs is the letter scholars call them by.
+  The description should say so.
+rationale: |
+  The first change is the only one that alters what a query answers. Asked what KU-RO as a total
+  rests on, the graph now returns the four lists that fail it. The other three change words and no node.
+  The changes are left to the elector, because the classes were settled with them at genesis and a
+  new relationship means reading the 153 rests-on links again.
+
+  Considered and not recommended:
+  A class for tests. The 33 calculators write 33 reports, and 22 of the 24 hypotheses cite at
+  least one. A test node would repeat what the report and the hypothesis already say, and
+  weigh-together.yml lists the questions by hypothesis. chance-test-calculators still holds.
+  A class for scholars. `proponent` holds several names at once on some hypotheses, but nothing in
+  the corpus asks a question about a person, and the publications are in the catalog.
+  Required properties for site and support. `region` is on 5 of 20 sites and `setting` on 11. A gap
+  there says that the sources held here do not say, or that nobody has looked, and no hypothesis
+  turns on it.
+  Values that no node uses, `both` for a register, `numeral` and `uncertain` for a sign and `untested`
+  for an outcome. Each is a case that can still come up.
+  A rule that every link carries a claim tag. 78 of the 245 links that hypotheses write to other nodes
+  have none, mostly on the libation word and on the signs of linear-b-values-carry-over. That is a gap in the nodes and not in a class.
+
+  Also found: the ACTIONS.md of sign and of sign-sequence call sign-frequency and
+  positional-entropy "declared, not built". Both are built and run.

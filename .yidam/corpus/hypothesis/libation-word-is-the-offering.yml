@@ -225,6 +225,16 @@ links:
   - target: ../inscription/sy-za-2.yml
     relationship: rests-on
   - target: ../inscription/sy-za-4.yml
-    relationship: rests-on
+    relationship: challenged-by
+    claim_tag: open
+  - target: ../inscription/ko-za-1.yml
+    relationship: challenged-by
+    claim_tag: open
+  - target: ../inscription/sy-za-2.yml
+    relationship: challenged-by
+    claim_tag: open
+  - target: ../inscription/io-za-16.yml
+    relationship: challenged-by
+    claim_tag: open
   - target: ../hypothesis.ont.yml
     relationship: instance-of

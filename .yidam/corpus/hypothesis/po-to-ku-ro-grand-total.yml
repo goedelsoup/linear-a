@@ -41,5 +41,8 @@ links:
     claim_tag: inference
   - target: ku-ro-total.yml
     relationship: depends-on
+  - target: ../inscription/ht-122.yml
+    relationship: challenged-by
+    claim_tag: inference
   - target: ../hypothesis.ont.yml
     relationship: instance-of

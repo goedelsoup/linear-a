@@ -1,14 +1,19 @@
 class: hypothesis
 label: Hypothesis
 description: |
-  A proposed sound value, reading or language affiliation, together with its standing. It is
-  the unit of decipherment: a claim that can be supported, weakened or displaced.
+  A proposal about the script or its language, together with its standing: a sound value, a
+  reading, a language affiliation, or a rule in how words, signs or numbers behave. It is the unit
+  of decipherment: a claim that can be supported, weakened or displaced.
 properties:
   - name: kind
     type: string
     required: true
     values: [sound-value, lexical-reading, language-affiliation, structural]
-    description: What sort of proposal this is
+    description: |
+      What sort of proposal this is. `sound-value`: what a sign or a set of signs sounded like.
+      `lexical-reading`: what a word or an ending means. `language-affiliation`: what language or
+      family the texts or the names in them belong to. `structural`: how words, signs or numbers
+      behave, such as what kind of word fills a slot or what a fraction sign is worth.
   - name: candidate_language
     type: string
     description: The language or family proposed, for an affiliation or a reading that depends on one
@@ -31,7 +36,14 @@ edges:
   - relationship: rests-on
     target: inscription
     direction: out
-    description: An inscription the hypothesis cites as evidence
+    description: An inscription the hypothesis cites as evidence for it
+  - relationship: challenged-by
+    target: inscription
+    direction: out
+    description: |
+      An inscription that counts against the hypothesis, by its own account or by failing a check
+      the proposal sets. It weighs against the proposal and need not refute it. One text may have
+      both this link and `rests-on`.
   - relationship: depends-on
     target: hypothesis
     direction: out

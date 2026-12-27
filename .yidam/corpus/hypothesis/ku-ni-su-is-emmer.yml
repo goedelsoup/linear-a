@@ -56,20 +56,23 @@ links:
   - target: ../sign-sequence/ku-ni-su.yml
     relationship: interprets
     claim_tag: open
-  - target: ../inscription/ht-86.yml
-    relationship: rests-on
-    claim_tag: open
   - target: ../inscription/ht-95-113bis.yml
     relationship: rests-on
     claim_tag: open
   - target: ../inscription/ht-10.yml
     relationship: rests-on
     claim_tag: open
-  - target: ../inscription/ht-120.yml
-    relationship: rests-on
-    claim_tag: open
   - target: linear-b-values-carry-over.yml
     relationship: depends-on
+    claim_tag: open
+  - target: ../inscription/ht-86.yml
+    relationship: challenged-by
+    claim_tag: open
+  - target: ../inscription/ht-120.yml
+    relationship: challenged-by
+    claim_tag: open
+  - target: ../inscription/ht-95-113bis.yml
+    relationship: challenged-by
     claim_tag: open
   - target: ../hypothesis.ont.yml
     relationship: instance-of

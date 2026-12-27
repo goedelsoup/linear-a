@@ -47,7 +47,11 @@ edges:
   - relationship: rests-on
     target: hypothesis
     direction: in
-    description: A hypothesis that cites this inscription as evidence
+    description: A hypothesis that cites this inscription as evidence for it
+  - relationship: challenged-by
+    target: hypothesis
+    direction: in
+    description: A hypothesis that this inscription counts against
   - relationship: bears
     target: sign
     direction: out
