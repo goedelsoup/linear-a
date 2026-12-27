@@ -49,7 +49,7 @@ import unicodedata
 sys.dont_write_bytecode = True  # a calculator may write only what it declares
 import word_lists as wl
 import anatolian
-from anatolian import known, redealt_signs
+from anatolian import known
 from printed_words import linear_a
 
 value = functools.lru_cache(None)(anatolian.value)  # it is asked for the same few signs millions of times
@@ -116,9 +116,9 @@ def sort_matches(ours, knossos, spell, rnd, order=KINDS):
     hits = {w: by[r] for w, r in own.items() if r in by}
     met = {spell(w): by[spell(w)][0] for w in hits}
     n, seen = len(met), collections.Counter(met.values())
-    trials, luck = [], collections.Counter()
+    trials, luck, deal = [], collections.Counter(), wl.dealer(ours)
     for _ in range(SHUFFLES):
-        got = collections.Counter(by[r][0] for r in {spell(w) for w in redealt_signs(ours, rnd)} if r in by)
+        got = collections.Counter(by[r][0] for r in {spell(w) for w in wl.dealt_words(deal(rnd))} if r in by)
         trials.append(got)
         luck.update(got)
     size = collections.Counter(k for k, _ in by.values())

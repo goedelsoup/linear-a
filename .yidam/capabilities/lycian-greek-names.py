@@ -36,7 +36,6 @@ Run with `yidam run lycian-greek-names`. The seeds are fixed, so the same source
 import collections
 import csv
 import importlib
-import itertools
 import random
 import re
 import sys
@@ -86,25 +85,19 @@ def lexicon():
     return found
 
 
-def dealer(words):
-    firsts, middles, lasts = [w[0] for w in words], [s for w in words for s in w[1:-1]], [w[-1] for w in words]
-
-    def deal(rnd):
-        for part in (firsts, middles, lasts):
-            rnd.shuffle(part)
-        rest = iter(middles)
-        return [(a, *itertools.islice(rest, len(w) - 2), z) for w, a, z in zip(words, firsts, lasts)]
-    return deal
-
-
 def counter(names):
     held, stems = set(names), {n[:-1] for n in names}
     return lambda words: (sum(w in held for w in words), sum(w[:-1] in stems for w in words))
 
 
 def test(words, names, rnd, shuffles):
-    count, deal = counter(names), dealer(words)
-    here, trials = count(words), [count(deal(rnd)) for _ in range(shuffles)]
+    deal, held, stems = wl.dealer(words, onward=True), set(names), {n[:-1] for n in names}
+
+    def count(columns):
+        # a whole word needs its stem, so without a stem there is nothing more to look for
+        found = sum(sum(map(stems.__contains__, zip(*signs[:-1]))) for signs in columns)
+        return sum(sum(map(held.__contains__, zip(*signs))) for signs in columns) if found else 0, found
+    here, trials = counter(names)(words), [count(deal(rnd)) for _ in range(shuffles)]
     return {k: {"observed": here[i], "chance_mean": round(sum(t[i] for t in trials) / shuffles, 2),
                 "p": round((sum(t[i] >= here[i] for t in trials) + 1) / (shuffles + 1), 4)} for i, k in enumerate(("whole", "stem"))}
 
@@ -134,7 +127,7 @@ def main():
     rnd, report["others"] = random.Random(2), {}
     here = counter(names)(ours)
     for label, ws in {**lists, "persons": persons}.items():
-        got = [counter(rnd.sample(ws, min(len(names), len(ws))))(ours) for _ in range(DRAWS)]
+        got = [counter(wl.sample(ws, min(len(names), len(ws)), rnd))(ours) for _ in range(DRAWS)]
         report["others"][label] = {"words": len(ws), "whole_mean": round(sum(g[0] for g in got) / DRAWS, 2), "whole_as_many": round(sum(g[0] >= here[0] for g in got) / DRAWS, 3),
                                    "stem_mean": round(sum(g[1] for g in got) / DRAWS, 2), "stem_as_many": round(sum(g[1] >= here[1] for g in got) / DRAWS, 3)}
     for k in ("whole", "stem"):
@@ -145,12 +138,12 @@ def main():
     stock = {**{n.lower().replace(" ", "_"): kin[n] for n in NEIGHBOURS if len(kin[n]) >= size}, "persons_of_the_hittite_archives": persons, **lists}
     for label, ws in stock.items():
         rnd = random.Random(label)
-        report["reach"][label] = {"words": len(ws), **rate(lambda: rnd.sample(ws, size), names, rnd)}
+        report["reach"][label] = {"words": len(ws), **rate(lambda: wl.sample(ws, size, rnd), names, rnd)}
     report["names_in_lycian_script"] = {"names": len(script), **test(script, names, random.Random(3), SHUFFLES)}
     report["mixed"] = {}
     for label, share in (("half", 0.5), ("quarter", 0.25), ("tenth", 0.1)):
         rnd, n = random.Random(label), round(share * size)
-        report["mixed"][label] = rate(lambda: rnd.sample(kin["Cilicia Tracheia"], n) + rnd.sample(lists["hittite"], size - n), names, rnd)
+        report["mixed"][label] = rate(lambda: wl.sample(kin["Cilicia Tracheia"], n, rnd) + wl.sample(lists["hittite"], size - n, rnd), names, rnd)
     around = sorted(set().union(*kin.values()))
     often = rows(greek(n) for n, k in plain.items() if k > 1)
     report["checks"] = {"neighbours": {"names": len(around), **test(ours, around, random.Random(4), SHUFFLES)}, "each_twice": {"names": len(often), **test(ours, often, random.Random(5), SHUFFLES)}}

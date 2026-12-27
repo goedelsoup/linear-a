@@ -23,7 +23,7 @@ def shuffled_endings(words, rnd, trials):
         dealt = last[:]
         for where in places.values():
             signs = [last[i] for i in where]
-            rnd.shuffle(signs)
+            wl.shuffle(signs, rnd)
             for i, s in zip(where, signs):
                 dealt[i] = s
         yield dealt

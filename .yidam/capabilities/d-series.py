@@ -55,7 +55,7 @@ def chance(words, target, sign, trials=10000):
     own, dental_t, best = [], [], []
     for _ in range(trials):
         for pool in pools:
-            rnd.shuffle(pool)
+            wl.shuffle(pool, rnd)
         draws = list(map(iter, pools))
         # A random prefix of each shuffled pool suffices for the tested slots.
         keys = {tuple(None if s == sign else next(draws[bucket(w, i)])

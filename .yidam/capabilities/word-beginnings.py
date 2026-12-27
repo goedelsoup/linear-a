@@ -42,6 +42,7 @@ Run with `yidam run word-beginnings`. The seeds are fixed, so the same sources g
 """
 import collections
 import math
+import operator
 import random
 import re
 import sys
@@ -49,13 +50,17 @@ from multiprocessing import Pool
 
 sys.dont_write_bytecode = True  # a calculator may write only what it declares
 import word_lists as wl
-from anatolian import redealt_signs
 from formula_words import FORMS
 from printed_words import linear_a, linear_a_in_agreed_signs, printed_whole
 from syllables import languages, spell
 
 DRAWS, SHUFFLES = 2000, 2000
 OTHERS = ("hattic", "akkadian", "hurrian", "hittite", "luwian")
+
+
+def _hold(lists):
+    global LISTS
+    LISTS = lists
 
 
 def frames(words, start, rest=3, reach=1):
@@ -70,8 +75,34 @@ def frames(words, start, rest=3, reach=1):
     return {r: signs for r, signs in found.items() if len(signs) > 1}
 
 
+class Changes:
+    """Counts the changes at the start and at the end while words are added.
+
+    A rest with n signs beside it, where standing alone counts as one, has n - 1 changes, and a rest
+    with one sign has none. So the changes are all the different pairs of a rest and what stands
+    beside it, less all the different rests. The pairs are the words that are long enough, standing
+    alone, and the words or parts of words one sign longer than a rest.
+    """
+    def __init__(self, rest=3, reach=1):
+        self.rest, self.reach, self.alone = rest, reach, set()
+        self.sides = [(slice(k - 1, None), slice(1, None)) for k in range(1, reach + 1)], [(slice(None, 1 - k or None), slice(None, -1)) for k in range(1, reach + 1)]
+        self.longer, self.rests = (set(), set()), (set(), set())
+
+    def add(self, words):
+        self.alone.update(w for w in words if len(w) >= self.rest)
+        for cuts, longer, rests in zip(self.sides, self.longer, self.rests):
+            for k, (part, inner) in enumerate(cuts, 1):
+                new = {w[part] for w in words if len(w) >= self.rest + k}
+                longer |= new
+                rests.update(map(operator.itemgetter(inner), new))
+        return self
+
+    def count(self):
+        return tuple(len(longer) - len(rests - self.alone) for longer, rests in zip(self.longer, self.rests))
+
+
 def changes(words, rest=3, reach=1):
-    return tuple(sum(len(s) - 1 for s in frames(words, start, rest, reach).values()) for start in (True, False))
+    return Changes(rest, reach).add(words).count()
 
 
 def bits(counts):
@@ -99,12 +130,15 @@ def sample(groups, profile, factor):
 
 def same_changes(job):
     """The share at the start in one sample that has as many changes as asked for, and its size."""
-    label, groups, profile, wanted, reach = job
-    rnd, factor = random.Random(label), 0.5
-    groups = {n: rnd.sample(ws, len(ws)) for n, ws in groups.items()}
+    label, name, profile, wanted, reach = job
+    rnd, factor, taken, found = random.Random(label), 0.5, collections.Counter(), Changes(3, reach)
+    groups = {n: wl.front(ws, round(profile[n] * 6.2), rnd) for n, ws in LISTS[name].items()}  # more than the largest factor asks for
     while True:
-        words = sample(groups, profile, factor)
-        start, end = changes(words, 3, reach)
+        # a larger sample holds every smaller one, so only the new words are added
+        for n, k in profile.items():
+            found.add(groups[n][taken[n]:round(k * factor)])
+            taken[n] = max(taken[n], round(k * factor))
+        start, end = found.count()
         if start + end >= wanted or factor >= 6:
             return start / max(1, start + end), start + end
         factor += 0.1
@@ -112,20 +146,21 @@ def same_changes(job):
 
 def same_size(job):
     """(lead beyond chance, variety gap) of one sample as large as the Linear A list."""
-    label, groups, profile = job
+    label, name, profile = job
     rnd = random.Random(label)
-    words = sorted(sample({n: rnd.sample(ws, len(ws)) for n, ws in groups.items()}, profile, 1))
+    words = sorted(sample({n: wl.front(ws, profile[n], rnd) for n, ws in LISTS[name].items()}, profile, 1))
     return beyond(words, rnd, 40)["lead"], gap(words)
 
 
 def only_changes(job):
-    label, groups, profile = job
+    label, name, profile = job
     rnd = random.Random(label)
-    return changes(sample({n: rnd.sample(ws, len(ws)) for n, ws in groups.items()}, profile, 1))
+    return changes(sample({n: wl.front(ws, profile[n], rnd) for n, ws in LISTS[name].items()}, profile, 1))
 
 
 def beyond(words, rnd, times):
-    here, dealt = changes(words, 2), [changes(redealt_signs(words, rnd), 2) for _ in range(times)]
+    deal = wl.dealer(words)
+    here, dealt = changes(words, 2), [changes(wl.dealt_words(deal(rnd)), 2) for _ in range(times)]
     chance = [sum(d[i] for d in dealt) / times for i in (0, 1)]
     return {"start": here[0], "start_by_chance": round(chance[0], 1), "end": here[1], "end_by_chance": round(chance[1], 1),
             "lead": round(here[0] - chance[0] - here[1] + chance[1], 1)}
@@ -136,13 +171,13 @@ def quantiles(values):
     return {"low_5": round(v[len(v) // 20], 3), "middle": round(v[len(v) // 2], 3), "high_5": round(v[-len(v) // 20], 3)}
 
 
-def compared(words, lists, pool, label, reach=1, draws=DRAWS, names=("linear_b", "hattic")):
+def compared(words, pool, label, reach=1, draws=DRAWS, names=("linear_b", "hattic")):
     """Linear A words against samples with as many changes, by the marks."""
     start, end = changes(words, 3, reach)
     if not start + end:
         return {"start": 0, "end": 0}
     share, profile = start / (start + end), collections.Counter(min(len(w), 6) for w in words if len(w) > 2)
-    got = {n: pool.map(same_changes, [(f"{label} {n} {i}", lists[n], profile, start + end, reach) for i in range(draws)], chunksize=50) for n in names}
+    got = {n: pool.map(same_changes, [(f"{label} {n} {i}", n, profile, start + end, reach) for i in range(draws)], chunksize=50) for n in names}
     shares = {n: [s for s, _ in rows] for n, rows in got.items()}
     as_large = sum(s >= share - 1e-9 for s in shares["linear_b"]) / draws
     as_small = sum(s <= share + 1e-9 for s in shares["hattic"]) / draws
@@ -180,28 +215,28 @@ def main():
     profile = collections.Counter(min(len(w), 6) for w in words)
     start, end = changes(words)
     long = collections.Counter(min(len(w), 6) for w in words if len(w) > 2)
-    with Pool(5) as pool:
-        report = {"main": compared(words, lists, pool, "main", names=tuple(lists))}
+    with Pool(5, _hold, (lists,)) as pool:
+        report = {"main": compared(words, pool, "main", names=tuple(lists))}
         report["whole_lists"] = {}
         for n, ws in whole.items():
             first, last = changes(ws)
             report["whole_lists"][n] = {"words": len(ws), "start": first, "end": last, "share_at_start": round(first / (first + last), 3)}
-        report["checks"] = {k: compared(ws, lists, pool, k, draws=1000) for k, ws in parts.items()}
-        report["checks"]["two_signs"] = compared(words, lists, pool, "two_signs", reach=2, draws=1000)
-        fewer = pool.map(same_changes, [(f"one_out {i}", lists["linear_b"], long, start + end - 1, 1) for i in range(DRAWS)], chunksize=50)
+        report["checks"] = {k: compared(ws, pool, k, draws=1000) for k, ws in parts.items()}
+        report["checks"]["two_signs"] = compared(words, pool, "two_signs", reach=2, draws=1000)
+        fewer = pool.map(same_changes, [(f"one_out {i}", "linear_b", long, start + end - 1, 1) for i in range(DRAWS)], chunksize=50)
         report["checks"]["one_out"] = {f"{which}_left_out": round(sum(f >= k / (start + end - 1) - 1e-9 for f, _ in fewer) / DRAWS, 4)
                                        for which, k in (("start", start - 1), ("end", start))}
         report["same_words"] = {}
         for k, ws in (("all", words), ("tablets_only", parts["tablets_only"]), ("undoubted", parts["undoubted"])):
             lengths, (a, z) = collections.Counter(min(len(w), 6) for w in ws), changes(ws)
-            seen = pool.map(only_changes, [(f"same {k} {i}", lists["linear_b"], lengths) for i in range(DRAWS)], chunksize=50)
-            rnd = random.Random(k)
-            dealt = [changes(redealt_signs(ws, rnd)) for _ in range(500)]
+            seen = pool.map(only_changes, [(f"same {k} {i}", "linear_b", lengths) for i in range(DRAWS)], chunksize=50)
+            rnd, deal = random.Random(k), wl.dealer(ws)
+            dealt = [changes(wl.dealt_words(deal(rnd))) for _ in range(500)]
             report["same_words"][k] = {"start": a, "start_in_linear_b": round(sum(x for x, _ in seen) / DRAWS, 2), "start_by_chance": round(sum(x for x, _ in dealt) / 500, 2),
                                        "samples_with_as_many_at_start": round(sum(x >= a for x, _ in seen) / DRAWS, 4),
                                        "end": z, "end_in_linear_b": round(sum(y for _, y in seen) / DRAWS, 2), "end_by_chance": round(sum(y for _, y in dealt) / 500, 2),
                                        "samples_with_as_many_at_end": round(sum(y >= z for _, y in seen) / DRAWS, 4)}
-        drawn = {n: pool.map(same_size, [(f"size {n} {i}", lists[n], profile) for i in range(200)], chunksize=10) for n in lists}
+        drawn = {n: pool.map(same_size, [(f"size {n} {i}", n, profile) for i in range(200)], chunksize=10) for n in lists}
     here = beyond(words, random.Random(1), SHUFFLES)
     report["beyond_chance"] = {**here, "samples_with_as_large_a_lead": {n: round(sum(l >= here["lead"] for l, _ in rows) / 200, 3) for n, rows in drawn.items()},
                                **{n: quantiles(l for l, _ in rows) for n, rows in drawn.items()}}
