@@ -61,10 +61,10 @@ yidam phase settle
 ```
 
 `start` opens the branch and commits the **input state** the anatomy table above names: the
-baseline commit, the digests of the manifest and the config, and the revision of the kuten the
-declared type was checked against. It lands at `.yidam/phases/<name>.yml`, on the phase's own
-branch, so a phase somebody else opened is as legible from a fresh clone as one you opened
-yourself.
+baseline and its commit, the digests of the manifest and the config, and the kuten revision the
+declared type was checked against, each as that commit holds it. It lands at
+`.yidam/phases/<name>.yml`, on the phase's own branch, so somebody else's phase is just as
+legible from a fresh clone.
 
 `run` invokes the manifest's runnable steps, recording the plan before the first step and each
 step as it completes. A step already recorded is not re-invoked, so a run killed partway
@@ -72,12 +72,12 @@ completes rather than restarts — and until every step is recorded, `yidam phas
 phase as **interrupted** rather than active. That is the state nothing could say before: a
 phase whose run died and a phase opened this morning were the same row.
 
-`settle` refreshes the REGEN blocks and stages them, checks the phase produced outputs and
-drafts the merge subject. A block still stale after that, or one no generator writes, is not
-ready: closing a phase over it is a merge that fails its first build. It merges only
-under `--merge` — see the next section.
+`settle` refreshes the REGEN blocks and stages them, checks the phase produced outputs
+beyond its own record and drafts the merge subject. A block still stale after that, or one no
+generator writes, is not ready: closing over it is a merge that fails its first build. It merges
+only under `--merge` (see the next section).
 
-A phase without a record is listed exactly as it always was, with its state read from the ref
+A phase without a record is listed as it always was, with its state read from the ref
 and the table saying how many rows are an inference.
 
 ## Phase discipline

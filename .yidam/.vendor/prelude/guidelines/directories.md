@@ -304,6 +304,9 @@ artifacts:                     # optional; what was actually obtained
   - `resource` names **which file or query at that location** these bytes are, when it serves
     several. A new digest supersedes only a record with the same `from:` and `resource:`.
     [why](directories.evidence.md#resource-key)
+  - `same_text_as` is **written by `yidam catalog fetch`**: the `sha256` of the earlier record whose
+    text these bytes repeat. Such a record supersedes nothing.
+    [why](directories.evidence.md#same-text-as)
   - `vault` says **where these bytes may be kept**, and is optional. Omitted, the artifact goes
     wherever the config routes its kind: a lone vault that declares no `holds` takes
     everything, and where there are several, the one whose `holds` lists `catalog` takes it.
@@ -1048,17 +1051,16 @@ The provenance pin: which yidam this repository was derived from. Written by `yi
 [yidam]
 origin    = "git@github.com:goedelsoup/yidam.git"
 commit    = "4f2a…"      # the resolvable pin — what re-vendor and CI check out
-template  = "v0.1.0"     # release tag at that commit, or "untagged"
 committed = "2026-08-08" # that commit's date — how old this prelude is
+release   = "cli/v0.16.0" # nearest release at or behind that commit, or "unreleased"
 cli       = "0.16.0 (ce5e738)" # the yidam binary in use when this was written
 ```
 
-`commit` is the field that does the work. `template` is a semantic version and is only
-meaningful once the origin is tagged; a pin that records a version but no commit points at
+`commit` is the field that does the work: a pin that records a version but no commit points at
 nothing. `committed` is the *upstream* commit's date, not the date this repo last ran the vendor
 step — it answers how old the prelude is, which is what staleness turns on. See
-[VERSIONING.md](https://github.com/goedelsoup/yidam/blob/main/VERSIONING.md) for the three
-release layers.
+[VERSIONING.md](https://github.com/goedelsoup/yidam/blob/main/VERSIONING.md) for the release
+layers.
 
 **Re-vendoring.** The prelude is not frozen at the repository's birth. Corrections made upstream
 reach a derived repo when it re-vendors:

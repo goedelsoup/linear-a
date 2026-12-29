@@ -102,4 +102,4 @@ fixtures = { "title:(history of allen county ohio)" = "ia-search.json" }
 [vendored]
 pin = "archive@^0.2"
 from = "https://github.com/goedelsoup/yidam.git"
-commit = "8d9204b86c6dba6f595e8b85e1638ba84bdd88e7"
+commit = "b47e80976b837a525a6d37f50683cafc49480c1f"
