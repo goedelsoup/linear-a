@@ -106,7 +106,7 @@ Read off the workflow and nothing else, so it cannot disagree with what a push i
 to. A gate added to the workflow appears here on the next `mise run regen`; a table
 edited by hand is a stale block, and `regen --check` says so.
 -->
-Generated from [`.github/workflows/ci.yml`](.github/workflows/ci.yml): 29 steps across 7 jobs, in the order they run. Every row can fail a push unless its notes say otherwise.
+Generated from [`.github/workflows/ci.yml`](.github/workflows/ci.yml): 30 steps across 7 jobs, in the order they run. Every row can fail a push unless its notes say otherwise.
 
 | job | step | runs | notes |
 |---|---|---|---|
@@ -123,6 +123,7 @@ Generated from [`.github/workflows/ci.yml`](.github/workflows/ci.yml): 29 steps 
 | corpus (graph gate) | Compile the yidam CLI (light build) | _a 3-line script_ | when `steps.download.outputs.ok != 'true' && steps.yidam-cache.outputs.cache-hit != 'true'` |
 | corpus (graph gate) | Say which yidam is answering | `yidam --version` |  |
 | corpus (graph gate) | Report how stale the vendored prelude is | _a 60-line script_ | reports, gates nothing |
+| corpus (graph gate) | Install declared dependencies | `yidam tonpa install` | when `hashFiles('.yidam/tonpa.toml') != ''` |
 | corpus (graph gate) | graph-check | `yidam gates run graph-check --format github` | runs `yidam graph-check` |
 | corpus (graph gate) | lint | `yidam gates run lint --range origin/main..HEAD --format github` | runs `yidam lint --commits` |
 | corpus (graph gate) | REGEN blocks are current | `yidam gates run regen` | runs `yidam regen --check` |
